@@ -1,38 +1,39 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 1,
-  "book_review_candidate_count": 1,
-  "checked_at_utc": "2026-11-28T22:12:16.536424+00:00",
-  "collected_on": "2026-11-29",
+  "book_review_abstracts_missing": 0,
+  "book_review_candidate_count": 0,
+  "checked_at_utc": "2026-11-29T22:12:26.574400+00:00",
+  "collected_on": "2026-11-30",
   "counts": {
     "checked": 135,
     "failed": 1,
     "truncated": 0,
     "unresolved": 9
   },
-  "eligible_candidate_count": 5,
+  "eligible_candidate_count": 3,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
     {
-      "abstract": "Retroactive redescriptions of past actions in the philosophy of Ian Hacking raise interesting questions about the indeterminacy of historical reality and the truth of statements that use concepts unavailable at the time they refer to. Hacking initially developed this idea within his philosophy of psychiatry, but his discussion also points to possible implications for historical methodology. Following this line of thought, Paul Roth has recently linked Hacking’s ideas to a conception of historical method based on narrative explanations. Hacking’s philosophy certainly has historiographical significance, but its scope is more limited than Roth suggests, at least if we want to stay close to Hacking’s own development. After critically examining Roth’s interpretation, I will develop my own account. The historiographical significance of Hacking’s philosophy is confined to the intentionality of historical agents and the evaluative content of redescriptions. These aspects connect retroactive redescriptions with certain forms of presentism. As I will argue, in cases relevant to historiography, such redescriptions can also contribute to historical understanding. Throughout the paper, I will refer to the example of the possible mental illnesses of the Roman emperor Caligula to illustrate my points.",
+      "abstract": "This study examines how the roles and practices of grassroots brokering evolve across institutional, partnership, and community levels in cross-sector social partnerships (CSSPs). Drawing on an embedded case study of the India Water Project (IWP), a decade-long collaboration that delivered solar-powered drinking water systems to more than 200,000 people in 618 remote villages, the analysis traces how a locally embedded NGO translated national sustainability agendas into culturally resonant and locally governed outcomes. The findings show that grassroots brokering is a dynamic, ethically charged process that shifts from initial access provision and contextual translation to the design of governance structures, alignment of state schemes, and stewardship of community-led decision-making. As brokering practices evolve, they become increasingly routinized and institutionalized, enabling the scaling, replication and long-term viability of partnership interventions. The study contributes to CSSP scholarship by conceptualizing grassroots brokering as a multilevel, adaptive practice that synchronizes institutional mandates with community realities. It further develops an ethics-sensitive understanding of brokering by illustrating how brokers enact representational, procedural, and relational forms of moral agency that address power asymmetries and foster inclusion and community empowerment in contexts marked by institutional voids. For practitioners, the study suggests that CSSPs become more durable and equitable when they center and support grassroots brokers whose relational, ethical, and governance capabilities align institutional ambitions with local priorities.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10670-026-01196-8"
+        "publisher:https://doi.org/10.1007/s10551-026-06518-y"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Saúl Álvarez Arias"
+        "Ahaana Mahanti",
+        "Esben Rahbek Gjerdrum Pedersen"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-11-28",
-      "doi": "10.1007/s10670-026-01196-8",
-      "first_seen_jst": "2026-11-29",
-      "journal": "Erkenntnis",
-      "journal_id": "J092",
+      "date": "2026-11-29",
+      "doi": "10.1007/s10551-026-06518-y",
+      "first_seen_jst": "2026-11-30",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "publisher_doi_matched",
@@ -41,168 +42,88 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10670-026-01196-8",
-      "publisher_online_date": "2026-11-28",
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06518-y",
+      "publisher_online_date": "2026-11-29",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10670-026-01196-8"
+        "https://doi.org/10.1007/s10551-026-06518-y"
       ],
       "requires_manual_verification": false,
-      "title": "Historiographical Implications of Hacking’s Indeterminacy on the Past",
-      "url": "https://doi.org/10.1007/s10670-026-01196-8"
+      "title": "Brokering Across Boundaries: A Multi-level Perspective on Grassroot Mediation in Cross- Sector Social Partnerships",
+      "url": "https://doi.org/10.1007/s10551-026-06518-y"
     },
     {
-      "abstract": "Digital goods constitute an increasingly important categoryof personal and commercial property. These goods are often held within platform-and blockchain-based systems. This paper examines whether such systems adequatelysecure and protect ownership of such goods. The paper is based on bundle-of-rightsaccounts of property that analyzes property as depending on three centralownership powers, control, exclusion, and transferability, and two supportingdimensions, security and recourse. This account is used to argue that digital platforms,which frequently mediate the creation, use, and exchange of digital goods,often fail to secure digital property rights, offering quasi-ownership instead.This is the case because they tend to have the power to alter or revoke users’powers over digital goods. Blockchain systems offer a decentralized alternativethat promises more robust ownership. Whether they deliver depends on theirdesign and governance. Public blockchains can protect control, exclusion, andtransferability over on-chain assets without intermediaries, supporting genuineand sometimes robust ownership. Yet custodians, restrictive software rules,concentrated governance powers, and limited recourse may weaken theseprotections. NFTs illustrate this: blockchain may secure robust ownership atone level while providing weaker ownership or quasi-ownership at another. Theanalysis provides a basis for evaluating whether digital systems adequatelyrespect and protect users’ ownership rights, and how their design andgovernance could be improved.",
+      "abstract": "Abstract This article focuses on the underexplored topic of trustee vulnerability. Specifically, we look at situations in which managers may not grant the trust employees believe is their due and how this renders the latter vulnerable. Drawing on Axel Honneth’s recognition theory, we argue that withholding trust can be a form of misrecognition. We contribute to business ethics by articulating the moral choices managers (potential trustors) face when they must decide whether to trust their employees (prospective trustees) or not. Moreover, by focusing on trustee vulnerability, we provide three contributions to a deeper understanding of trust relationships. We first argue that trustees are vulnerable to not one, but to various forms of misrecognition through being denied trust. Secondly, we consider how a prospective trustee’s vulnerability may precede the trust relationship in which they aspire to be a trustee, thereby developing a new view on the temporal order of trust and vulnerability. Thirdly, we discuss how trustees may struggle for trust-as-recognition and what this means for managers making trust decisions. After discussing the implications and limitations of our account, we end by proposing a research agenda.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10676-026-09934-w"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Philip Brey"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-28",
-      "doi": "10.1007/s10676-026-09934-w",
-      "first_seen_jst": "2026-11-29",
-      "journal": "Ethics and Information Technology",
-      "journal_id": "J064",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10676-026-09934-w",
-      "publisher_online_date": "2026-11-28",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10676-026-09934-w"
-      ],
-      "requires_manual_verification": false,
-      "title": "Digital ownership and its limits: platforms, blockchains, and decentralization",
-      "url": "https://doi.org/10.1007/s10676-026-09934-w"
-    },
-    {
-      "abstract": "In civil law jurisdictions, some scholars argue that dolus should be attributed even when an agent fails to realize that her conduct creates a substantial and unjustified risk of harm, provided that this failure reflects an attitude of indifference toward legally protected values. Similarly, in the common law, it has been argued that recklessness may be ascribed to agents who, due to such indifference, do not recognize the risks their conduct imposes on others. These views prioritize the attitudinal dimension of culpability over its cognitive component. While this attitudinal approach is theoretically attractive, this paper defends the orthodox view that recklessness and dolus fundamentally require awareness of risk. The central claim is that culpability of these mental states presupposes that the agent’s conduct can be understood as the product of a choice, and such choice is only possible if she is aware of the relevant elements of the offense. Agents who create unjustified risks while aware of them thereby express a deeper disregard for the interests of others than those who fail to perceive such risks. On this basis, the paper argues that awareness of risk remains a necessary condition for attributing recklessness and dolus , despite the insights offered by attitudinal theories.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11572-026-09822-w"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Bruno Rusca"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-28",
-      "doi": "10.1007/s11572-026-09822-w",
-      "first_seen_jst": "2026-11-29",
-      "journal": "Criminal Law and Philosophy",
-      "journal_id": "J008",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11572-026-09822-w",
-      "publisher_online_date": "2026-11-28",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11572-026-09822-w"
-      ],
-      "requires_manual_verification": false,
-      "title": "Guilty Minds and Guilty Attitudes: On The Blameworthiness of Recklessness and Dolus",
-      "url": "https://doi.org/10.1007/s11572-026-09822-w"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70081",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70081",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70081",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Benjamin Teng"
-      ],
-      "crossref_online_date": "2026-11-28",
-      "crossref_subtype": "",
-      "date": "2026-11-28",
-      "doi": "10.1111/1468-2230.70081",
-      "first_seen_jst": "2026-11-29",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70081",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70081",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70081"
-      ],
-      "requires_manual_verification": true,
-      "title": "AndySummers, Mitigation in the Law of Damages, Oxford: OUP, 2025, 288 pp, hb £100.00",
-      "url": "https://doi.org/10.1111/1468-2230.70081"
-    },
-    {
-      "abstract": "In recent years, radical realism has emerged as a distinctive approach in political philosophy, but critics ask what difference it makes in practice. This research note answers by demonstration. We first offer an explicit definition of radical realism, distinguishing it from liberal realism, from moralist ideology critique and from non-ideal theory. We then run a question of wide scholarly concern – political corruption – through the approach’s three central tools. Genealogy reconceptualises corruption from illicit exchange to the capture of public power. Epistemic ideology critique explains the persistence of the narrow concept and yields a testable hypothesis about perception-based measurement. Problem-solving, disciplined by conditions of power and motivation, redirects remedies from integrity management to counter-power institutions. The result is a jointly normative and empirical research agenda.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/00323217261506848"
+        "publisher:https://doi.org/10.1007/s10551-026-06536-w"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Ugur Aytac",
-        "Carlo Burelli",
-        "Ben Cross",
-        "Koshka Duff",
-        "Janosch Prinz",
-        "Paul Raekstad",
-        "Enzo Rossi",
-        "Manon Westphal"
+        "Marijn Knieriem",
+        "Simon Schafheitle"
       ],
-      "crossref_online_date": "2026-11-28",
+      "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-11-28",
-      "doi": "10.1177/00323217261506848",
-      "first_seen_jst": "2026-11-29",
-      "journal": "Political Studies",
-      "journal_id": "J032",
+      "date": "2026-11-29",
+      "doi": "10.1007/s10551-026-06536-w",
+      "first_seen_jst": "2026-11-30",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06536-w",
+      "publisher_online_date": "2026-11-29",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/00323217261506848"
+        "https://doi.org/10.1007/s10551-026-06536-w"
       ],
-      "requires_manual_verification": true,
-      "title": "What difference does radical realism make? Political corruption as a test case",
-      "url": "https://doi.org/10.1177/00323217261506848"
+      "requires_manual_verification": false,
+      "title": "The Trustee’s Vulnerability to Misrecognition: On the Moral Meanings and Dynamics of Trust Relationships",
+      "url": "https://doi.org/10.1007/s10551-026-06536-w"
+    },
+    {
+      "abstract": "Argumentation by analogy plays a crucial role in everyday reasoning, scientific discourse, legal debates, and philosophical inquiry. It is a prevalent form of reasoning in philosophy, particularly in thought experiments, conceptual analysis, and the development of philosophical theories. By drawing on similarities or correspondences between different cases, analogical arguments allow us to approach unfamiliar or controversial issues in light of more familiar ones. They can help us evaluate novel situations, support conclusions, challenge established positions, and persuade others. Analogical argumentation is particularly valuable in situations where direct evidence is limited or where the application of general principles is uncertain or contested. Despite its widespread use and philosophical significance, the nature of argumentation by analogy remains a matter of considerable debate. There is no general agreement on what distinguishes arguments by analogy from other forms of reasoning, such as inductive generalization, reasoning from precedent, or arguments based on similarity. Nor is there a universally accepted account of how analogical arguments should be evaluated. While some approaches emphasize the number and relevance of similarities and differences between the cases being compared, others focus on structural correspondences, underlying principles, or the relationships between reasons and conclusions. These differences raise fundamental questions about whether arguments by analogy constitute a distinct form of argumentation and, if so, what accounts for their inferential force. Moreover, analogies serve functions that extend beyond the justification of conclusions. They can facilitate the discovery of new hypotheses, contribute to conceptual innovation, and shape how problems are understood and discussed. This raises further questions about the relationship between the argumentative, heuristic, and rhetorical functions of analogy, as well as the extent to which these functions can be accommodated within a unified theoretical framework. These issues have been addressed in several important collections of research. An early contribution was the special issue on reasoning by analogy published in Informal Logic ( 1989 ; vol. 11, no. 3), which included discussions of analogical argumentation, parity of reasoning, and the relationship between analogy and inference. More recently, Systematic Approaches to Argument by Analogy , edited by Henrique Jales Ribeiro ( 2014 ), brought together theoretical and applied approaches to analogical argumentation across several disciplines. Analogy and Exemplary Reasoning in Legal Discourse , edited by Hendrik Kaptein and Bastiaan van der Velden ( 2018 ), examined the role of analogy and related forms of reasoning in legal argumentation. The special issue Philosophies on Analogy , edited by Katarzyna Gan-Krzywoszyńska, Juan Manuel Campos Benítez, and Piotr Leśniewski ( 2019 ), further illustrated the diversity of philosophical perspectives on analogy. These publications have made important contributions to the field, while also demonstrating the variety of theoretical approaches and disciplinary contexts in which analogy is investigated. Building on this research, the present collection, Exploring the Foundations and Frontiers of Argumentation by Analogy , brings together contributions that address fundamental questions concerning the nature, structure, evaluation, and functions of analogical argumentation. By combining theoretical investigations with studies of analogical reasoning in scientific inquiry, legal argumentation, cognitive processes, and communicative practices, the collection aims to promote dialogue between different approaches and contribute to a more comprehensive understanding of both the possibilities and limitations of argumentation by analogy. The contributions can be divided into four groups: (1) The Nature and Structure of Analogical Argumentation; (2) the Justification and Evaluation of Analogical Arguments; (3) the Cognitive and Heuristic Functions of Analogy; (4) Analogy, Metaphor, and Argumentative Practice. What follows is a brief summary of the articles in each section.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11245-026-10524-0"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "André Juthe",
+        "José Alhambra"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-11-29",
+      "doi": "10.1007/s11245-026-10524-0",
+      "first_seen_jst": "2026-11-30",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10524-0",
+      "publisher_online_date": "2026-11-29",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11245-026-10524-0"
+      ],
+      "requires_manual_verification": false,
+      "title": "Introduction: Exploring the Foundations and Frontiers of Argumentation by Analogy",
+      "url": "https://doi.org/10.1007/s11245-026-10524-0"
     }
   ],
   "journal_total": 145,
@@ -214,15 +135,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 54,
+  "political_backlog_unverified_count": 52,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 3,
-  "raw_candidate_count": 5,
-  "research_candidate_abstracts_available": 4,
+  "raw_candidate_count": 3,
+  "research_candidate_abstracts_available": 3,
   "research_candidate_abstracts_missing": 0,
   "research_candidate_suspect_abstracts": 0,
-  "research_candidate_unverified_count": 4,
+  "research_candidate_unverified_count": 3,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-11-29",
-  "window_start_jst": "2026-11-28"
+  "window_end_jst": "2026-11-30",
+  "window_start_jst": "2026-11-29"
 }

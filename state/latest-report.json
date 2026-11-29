@@ -1,7 +1,7 @@
 {
-  "candidate_count": 842,
+  "candidate_count": 830,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-11-28T22:12:16.536424+00:00",
+  "checked_at_utc": "2026-11-29T22:12:26.574400+00:00",
   "counts": {
     "checked": 135,
     "failed": 1,
@@ -9,10 +9,10 @@
     "unresolved": 9
   },
   "daily_abstracts_missing": 0,
-  "daily_candidate_count": 5,
-  "daily_unverified_research_candidate_count": 4,
+  "daily_candidate_count": 3,
+  "daily_unverified_research_candidate_count": 3,
   "dry_run": false,
-  "first_observed_doi_count": 6,
+  "first_observed_doi_count": 3,
   "journal_status": {
     "J001": {
       "candidate_count": 4,
@@ -40,7 +40,7 @@
       "status": "checked"
     },
     "J006": {
-      "candidate_count": 7,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -122,7 +122,7 @@
       "status": "checked"
     },
     "J022": {
-      "candidate_count": 2,
+      "candidate_count": 1,
       "errors": [],
       "status": "checked"
     },
@@ -292,7 +292,7 @@
       "status": "checked"
     },
     "J055": {
-      "candidate_count": 5,
+      "candidate_count": 3,
       "errors": [],
       "status": "checked"
     },
@@ -407,7 +407,7 @@
       "status": "checked"
     },
     "J078": {
-      "candidate_count": 10,
+      "candidate_count": 9,
       "errors": [],
       "status": "checked"
     },
@@ -455,7 +455,7 @@
       "status": "checked"
     },
     "J088": {
-      "candidate_count": 28,
+      "candidate_count": 24,
       "errors": [],
       "status": "checked"
     },
@@ -500,7 +500,7 @@
       "status": "checked"
     },
     "J097": {
-      "candidate_count": 15,
+      "candidate_count": 13,
       "errors": [],
       "status": "checked"
     },
@@ -520,7 +520,7 @@
       "status": "checked"
     },
     "J101": {
-      "candidate_count": 12,
+      "candidate_count": 11,
       "errors": [],
       "status": "checked"
     },
@@ -761,8 +761,8 @@
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 842,
+  "possible_new_count": 830,
   "publisher_pages_verified": false,
-  "window_end": "2026-11-29",
-  "window_start": "2026-10-15"
+  "window_end": "2026-11-30",
+  "window_start": "2026-10-16"
 }

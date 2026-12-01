@@ -1,2353 +1,19 @@
 {
-  "already_introduced_count": 27,
-  "book_review_abstracts_missing": 2,
-  "book_review_candidate_count": 2,
-  "checked_at_utc": "2026-12-01T05:50:34.867437+00:00",
-  "collected_on": "2026-12-01",
+  "already_introduced_count": 4,
+  "book_review_abstracts_missing": 0,
+  "book_review_candidate_count": 1,
+  "checked_at_utc": "2026-12-01T23:06:46.831330+00:00",
+  "collected_on": "2026-12-02",
   "counts": {
     "checked": 135,
     "failed": 1,
     "truncated": 0,
     "unresolved": 9
   },
-  "eligible_candidate_count": 42,
+  "eligible_candidate_count": 23,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "The 2022–2024 moonlighting controversy in India’s IT sector, initiated by corporate declarations condemning the practice as unethical, created a high-stakes moral contest between powerful employers and their anonymous, digitally mediated workforce. Drawing on moral economy and democratic business ethics to examine contestation of corporate moral sovereignty, we use computational topic modeling on 10,253 Reddit comments to map recurring moral vocabularies and then apply Conversational Thread Archaeology to a purposive subset of focal threads to trace how moral claims gain collective force through dialogue. We triangulate these analyses with 29 corporate and public communications and 16 interviews. We find that conflict evolved through a five-stage process of Asymmetric Moral Negotiation (AMN), where workers forged a thin-tie moral economy online and challenged corporate moral authority, forcing corporate adaptation. This study extends moral economy theory into digital contexts, provides a micro-level account of how corporate sovereignty is contested, and identifies a pattern of contained transformation that refines theories of workplace resistance.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06410-9"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Dharma Raju Bathini",
-        "Vipin Kumar Chathayam",
-        "Swati Suravi"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s10551-026-06410-9",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06410-9",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06410-9"
-      ],
-      "requires_manual_verification": false,
-      "title": "Cheating, Plain and Simple: Asymmetric Moral Negotiation and the Contestation of Corporate Sovereignty in the Digital Workplace",
-      "url": "https://doi.org/10.1007/s10551-026-06410-9"
-    },
-    {
-      "abstract": "Contemporary forms of economic organizing increasingly operate beyond ecological and social limits, prompting calls for alternative foundations. The principle of sufficiency has emerged as a compelling ethical alternative to addressing these challenges through self-limitation and self-accountability. Drawing on ethnographic fieldwork in Australia, this article explores the development of sufficiency at the meso-organizational level, rather than individual or societal, by investigating how sufficiency is framed and practiced as a moral principle in ecopreneurship informed by Indigenous ethics. The findings reveal that sufficiency manifests through a model of triple reciprocity encompassing moral obligations toward (i) present communities, (ii) past and future generations, and (iii) the natural environment. These obligations are collectively calibrated according to a “just enough” principle of systemic relational justice, where “too much” is defined by unjust consequences for others’ ability to access “enough”. This study contributes to conversations in business ethics, entrepreneurship, and Indigenous studies in management. It repositions sufficiency-oriented ecopreneurship as a morally embedded and dialogical process, grounded in boundary-related responsibility, care, and ecological accountability. In doing so, it positions sufficiency as a foundation for alternative organizing—one that resists the unjust imposition of insufficiency on others, whether human or more-than-human, present and future.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06530-2"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Simona Grande",
-        "Francesca Ricciardi"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s10551-026-06530-2",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06530-2",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06530-2"
-      ],
-      "requires_manual_verification": false,
-      "title": "Just Enough and the Ethics of Triple Reciprocity in Indigenous Ecopreneurship: The Collective Calibration of Sufficiency as a Foundation for Alternative Organizing",
-      "url": "https://doi.org/10.1007/s10551-026-06530-2"
-    },
-    {
-      "abstract": "Gig workers in app-work operate under algorithmic control that regulates task allocation, performance evaluation, and incentive structures, thereby generating sustained pressure and moral tension. Although prior research has linked algorithmic control to unethical behavior, the collective processes through which such behaviors are justified, reinforced, and normalized remain poorly understood. Drawing on a two-year netnographic study of four WeChat rider groups and 35 semi-structured interviews, we identify a four-stage process model of how unethical behaviors evolve from individual coping responses to institutionalized subcultural norms: individual neutralization, discursive legitimation, collective reinforcement, and subcultural institutionalization. What distinguishes these stages is not the behaviors themselves, but the evolving role played by peer groups: from individual coping, to collective filtering, to social consolidation, and ultimately to normative enforcement. We extend moral disengagement theory by relocating its explanatory logic from individual cognition to collective, peer-mediated interactions. Our findings show that established moral disengagement mechanisms acquire normative force through peer validation and collective circulation, while revealing the collective mechanisms through which moral disengagement is socially sustained, reinforced, and enforced in digital communities. We further show how informal digital communities evolve into normatively closed spaces that sustain and enforce misconduct, revealing the dark side of digital solidarity. These findings advance understanding of algorithmic control, collective moral processes, and the social construction of unethical behavior in digital workplaces.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06531-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jiawei Yu",
-        "Hongli Wang",
-        "Zhipeng Zhang",
-        "Xixia Zhang"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s10551-026-06531-1",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06531-1",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06531-1"
-      ],
-      "requires_manual_verification": false,
-      "title": "From Rationalization to Normalization: How Gig Workers Collectively Construct Unethical Behaviors Under Algorithmic Control?",
-      "url": "https://doi.org/10.1007/s10551-026-06531-1"
-    },
-    {
-      "abstract": "Abstract As global supply chains are pressured to decarbonise and address Scope 3 emissions, understanding how supply chain actors interpret and respond to decarbonisation tools such as carbon offsets and green investments has become critical. This study employs a controlled experimental design to examine how message framing and decision context influence supply chain actors’ willingness to allocate resources towards carbon offsets and green investments. Participants were given a less risky decarbonisation lever often used in supply chains, a carbon-offset allocation task, and a riskier more transformative supply chain lever, a green investment task, and were randomly assigned to either an optimistic, pessimistic or a neutral tone communication framing. The results indicate that optimistic framing increased allocations to carbon offsets significantly more when the offset task was encountered first than when it came second. This sequencing effect is theoretically important: the initial task establishes the reference point through which later sustainability choices are interpreted, demonstrating that ethical meaning is constructed sequentially rather than in isolation. Under optimistic framing, participants who completed the offset task first subsequently invested more in the green option, providing evidence of path dependency and a moral spillover process in which an early prosocial act increases the likelihood of further sustainable behaviour. We contribute to sustainable supply chain management and behavioural ethics by showing that framing and task sequencing jointly shape moral motivation and perceived legitimacy in sustainability management decisions. The study concludes by outlining implications for supplier engagement and sustainability communication in ethically complex procurement environments.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06534-y"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tiho Ancev",
-        "Rohan Best",
-        "Daniel Campbell",
-        "Sol Chung",
-        "Jason Collins",
-        "Danielle Kent"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s10551-026-06534-y",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06534-y",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06534-y"
-      ],
-      "requires_manual_verification": false,
-      "title": "Decarbonising Supply Chains Starts with Optimism: Evidence from a Moral Spillover Framing Experiment",
-      "url": "https://doi.org/10.1007/s10551-026-06534-y"
-    },
-    {
-      "abstract": "AI advisory can expand what executives are capable of doing while altering how responsibility for those decisions is perceived and monitored. Existing accounts often treat these consequences as a single effect of more AI, obscuring whether ethical risk arises from capability itself or from configurations in which capability outpaces attributable responsibility. We develop two conceptually linked agent-based simulations to formalize this distinction. Study 1 independently varies AI search capacity, autonomy, explainability, and vendor distance and separates technical complexity from ethical severity in the executive strategy space. The analysis identifies capability-responsibility decoupling as a conditional pattern: expanded strategic capacity becomes more ethically consequential when perceived retained responsibility is low; in the hold-fixed surface, the search-capacity effect was more than ten times larger under low than under high responsibility (0.1275 vs. 0.0113). Study 2 examines audit-committee oversight under partial revelation. Rather than imposing a fixed AI-deference coefficient, source trust is heterogeneous and updated from verified performance; oversight is evaluated by challenge selectivity. Under AI-supported reporting, challenge selectivity fell by more than half, from 0.461 in the lower-trust quartile to 0.212 in the higher-trust quartile. Because the mechanism requires no AI-specific penalty, it is a general source-trust mechanism under selective feedback, and it bears directly on AI-supported reporting, which can become institutionally trusted while being only selectively verified. The paper contributes a computational account of AI ethics centered on the configuration of capability, responsibility, and organizational scrutiny rather than on AI adoption alone.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06546-8"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Han Li",
-        "Na Zhao"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s10551-026-06546-8",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06546-8",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06546-8"
-      ],
-      "requires_manual_verification": false,
-      "title": "When Capability Outruns Responsibility: A Computational Study of AI Advisory, Executive Misconduct, and Organizational Oversight",
-      "url": "https://doi.org/10.1007/s10551-026-06546-8"
-    },
-    {
-      "abstract": "This article proposes the Unified Causal Taxonomy of Algorithmic Biases (UCAB), an intervention-oriented diagnostic framework for generative AI. It is a conceptual and diagnostic proposal, and each of its claims is stated so that it can be tested and corrected. It takes Friedman and Nissenbaum’s [ 23 ] origin-based typology as its genealogical foundation and Woodward’s [ 77 ] interventionist account of causal explanation as its criterion, and respecifies origin as a time-indexed primary causal locus: corpus formation (emergent bias), computational and design architecture (architecture bias), or deliberate post-deployment intervention (implanted bias). Bias is defined relationally, against an explicitly declared reference standard, so that the framework is conditional on that standard and presupposes no standard-independent objectivity. The article makes one central contribution, the respecification of causal origin as an intervenable, time-indexed variable for systems whose outputs re-enter their conditions of production, and four developments that depend on it: computational architecture bias as an autonomous category, including a three-level, falsifiable account of access stratification; a differential-diagnosis heuristic with an abductive test for claims of deliberate implantation; three feedback circuits that model how the loci interact across generations; and a normative bridge from causal diagnosis to moral and legal responsibility. Nineteen subtypes are retained under stated individuation criteria, and established findings [E], inferences [I] and hypotheses [H] are distinguished throughout. The central normative implication, that mechanisms of deep historical and distributive origin cannot in general be removed by a single local technical intervention, is bounded by the documented cases; regulatory implications remain prospective.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01534-0"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Cristhian Mauricio Beltrán Calderón"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s43681-026-01534-0",
-      "first_seen_jst": "2026-12-01",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01534-0",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01534-0"
-      ],
-      "requires_manual_verification": false,
-      "title": "Ethical intervention requires causal diagnosis: the unified taxonomy of algorithmic bias",
-      "url": "https://doi.org/10.1007/s43681-026-01534-0"
-    },
-    {
-      "abstract": "Artificial intelligence (AI) ethics guidelines have proliferated worldwide, yet shared ethical vocabulary diverges in meaning across jurisdictions. This systematic review compares the ethical dimensions of AI in China with those articulated in the European Union, the United States, BRICS economies, and the Asia–Pacific region. Following PRISMA guidance, 447 studies were included from 12,422 records identified in Scopus, Web of Science, Google Scholar, and CNKI; 176 were coded in full and synthesized, and 271 were used to validate the comparative codes. The search strategy, screening protocol, coding rules, a source-quality check, and a full-text validation of the comparative codes are reported in full. Eight recurring ethical dimensions structure the analysis: transparency, privacy, accountability and responsibility, beneficence, non-maleficence, justice and fairness, freedom and autonomy, and trust. The synthesis indicates convergence at the level of principle labels but divergence in interpretation, prioritization, and enforcement. A full-text validation set corroborated the main contrasts but corresponded only weakly with the comparative codes at the level of individual cells, which were assigned by a single coder. China embeds AI ethics within a state-led, harmony-oriented, and collectivist governance project that draws selectively on Confucian ethical vocabulary alongside socialist and developmental commitments. The European Union pursues a rights-led, precautionary model. The United States follows a market-led, sectoral model. Jurisdictions grouped as BRICS and Asia–Pacific combine these templates in heterogeneous ways that regional codes only summarize. The analysis separates ethical priorities from binding legal obligations and enforcement, examines how Confucian thought shapes the language of Chinese law and regulation, and considers how AI value chains carry ethical priorities across borders. Drawing on cultural dimensions theory, nine propositions link national cultural dimensions to AI ethical-dimension emphasis, moderated by governance regime type. The propositions are stated as untested associations rather than causal claims; two are restricted to particular governance regimes and three are exploratory. The review contributes an integrated cultural-institutional framework for comparative AI ethics research, with implications for policymakers seeking interoperable governance without ethical homogeneity.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01556-8"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gatot Gunarso",
-        "Huang JinSong"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s43681-026-01556-8",
-      "first_seen_jst": "2026-12-01",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01556-8",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01556-8"
-      ],
-      "requires_manual_verification": false,
-      "title": "Comparison of AI ethical dimensions in China and other countries: a systematic review and cultural proposition framework",
-      "url": "https://doi.org/10.1007/s43681-026-01556-8"
-    },
-    {
-      "abstract": "This paper analyses the ethical and societal implications of quantum artificial intelligence (QAI). Compared to classical technologies, quantum computing is often described as disruptive, particularly in terms of processing speed and efficiency. However, despite growing interest in quantum technologies, the ethical implications of QAI – currently one of the most promising applications of quantum computing, arising from the hybridisation of AI and quantum technologies – remain largely underexplored. To address this gap, the paper proposes an ethical framework for the assessment of QAI models, with a specific focus on ethical risks embedded at the level of model design and circuit architecture. The focus of the framework encompasses three specific ethical requirements that are at the core of the AI ethics debate: explainability, fairness, and sustainability. Such requirements enable both a comparison between the ethical issues common to both classical and quantum AI and the identification of novel challenges that arise specifically at the intersection of AI and quantum computing. By highlighting emerging ethical criticalities at the architectural and design level, this work points to the need for an ethical analysis specifically tailored to the distinctive features of QAI.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01557-7"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ermanno Petrocchi",
-        "Filippo Caruso",
-        "Simona Tiribelli"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s43681-026-01557-7",
-      "first_seen_jst": "2026-12-01",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01557-7",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01557-7"
-      ],
-      "requires_manual_verification": false,
-      "title": "Ethical and societal aspects of quantum AI",
-      "url": "https://doi.org/10.1007/s43681-026-01557-7"
-    },
-    {
-      "abstract": "Generative AI can accelerate access to religious texts while presenting fluent outputs whose provenance and reliability are difficult to assess. Hadith study is a demanding case because claims of authenticity depend on traceable sources and scholarly evaluation. This exploratory study analysed an online survey of 76 respondents with experience of hadith study in Malaysia ( n = 20) and Indonesia ( n = 56). Respondents reported strong turath-reference orientation (M = 4.39), high verification requirements (M = 4.11), perceived digital-verification challenges (M = 4.17), and endorsement of AI for translation (M = 3.89) and search or takhrij (M = 3.72). General social-media trust was slightly below the scale midpoint (M = 2.84), with about half of responses ‘unsure’, whereas the item on influential preachers received higher endorsement (M = 3.43). After Holm adjustment across ten comparisons, the Malaysian subsample reported higher training endorsement and perceived digital risks; Mann-Whitney tests retained the same three contrasts. These differences are confounded with recruitment period and cannot be interpreted as national effects. The survey describes self-reported orientations, not observed verification or AI accuracy. The ethical analysis distinguishes finding a text, attributing a report, assessing its authenticity, and interpreting its use. Developers, curators and deploying institutions should preserve actionable provenance, distinguish evidence states, limit authentication claims and enable accountable expert referral. Platformized religious authority serves as the integrating sensitizing framework for these coexisting signals, while the safeguards are domain-specific normative proposals whose effectiveness remains untested.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01563-9"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Mohammad Muizzuddin Nizar Omar",
-        "Norazam Khair Mohd Ithnin",
-        "Ishak Suliaman",
-        "Khadher Ahmad",
-        "Mohamad Khalid Bahrudin"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s43681-026-01563-9",
-      "first_seen_jst": "2026-12-01",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01563-9",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01563-9"
-      ],
-      "requires_manual_verification": false,
-      "title": "Platformized hadith authority in the age of generative AI: exploratory evidence on hadith verification among students in Malaysia and Indonesia",
-      "url": "https://doi.org/10.1007/s43681-026-01563-9"
-    },
-    {
-      "abstract": "Abstract This article examines the criteria for distinguishing the legitimate use of artificial intelligence (AI) as institutional assistance from configurations in which algorithmic influence becomes substantively substitutive within the Brazilian Public Prosecutor’s Office, taking as its point of departure the limitations of approaches centred solely on automated decisions, outcome explainability, or formal human oversight. Because problem-solving institutional action develops through a broader process that includes problem framing, information selection, participation by affected persons, strategic choice, justification, implementation, and monitoring, the study adopts a qualitative design aimed at developing a conceptual and normative model through doctrinal legal and documentary analysis, supported by interdisciplinary literature relevant to the research question. Within this analytical structure, Kant’s practical philosophy provides the central normative basis through the requirement that persons be treated as ends rather than merely as means, while the model distinguishes auxiliary, structuring, and substitutive uses of AI and assesses their legitimacy through three dimensions of institutional-response integrity: epistemic and hermeneutic, decision-making and authorship, and organisational and temporal. Accordingly, legitimate AI assistance requires effective institutional capacities to reconstruct, contest, justify, implement, and revise the resulting response, whereas substantive substitution describes configurations in which algorithmic influence predominantly determines one or more of its constitutive elements, without necessarily establishing illegitimacy. Although developed from the Brazilian Public Prosecutor’s Office, the model may also inform AI governance in other public institutions in which technology participates in the formation of state responses.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01566-6"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "José Renato Nascimento Tiraboschi Filho",
-        "Eduardo Ribeiro da Silva"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1007/s43681-026-01566-6",
-      "first_seen_jst": "2026-12-01",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01566-6",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01566-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "When artificial intelligence shapes institutional responses: legitimate assistance and substantive substitution in the Brazilian Public Prosecutor’s Office",
-      "url": "https://doi.org/10.1007/s43681-026-01566-6"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2752613526101192/resource/name/firstPage-pdf-S2752613526101192a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/elo.2026.10119"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Floris de Witte"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/elo.2026.10119",
-      "first_seen_jst": "2026-12-01",
-      "journal": "European Law Open",
-      "journal_id": "J013",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10119",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/elo.2026.10119"
-      ],
-      "requires_manual_verification": true,
-      "title": "Approaching EU law",
-      "url": "https://doi.org/10.1017/elo.2026.10119"
-    },
-    {
-      "abstract": "Abstract When credal opinions differ among individuals in a group, an epistemic compromise may be called for. Such a compromise can be reached by pooling the group members’ opinions. But credal opinions can be pooled in various plausible ways. The group could arrive at an epistemic compromise by taking a linear average , a geometric average , or the convex hull of credences. Which of these approaches should the group adopt? From a procedural standpoint, a satisfactory compromise ought to provide a fair representation of the individuals’ opinions. This paper does not determine which pooling methods achieve fair representation, but instead identifies those that result in unfair underrepresentation , thereby ruling out, on procedural grounds, certain methods that are otherwise epistemically plausible. In evaluating epistemic compromises, I introduce a No Worsening constraint, which I argue is necessary for preventing unfair underrepresentation. The main takeaway is that, among the pooling methods considered, a commitment to fair representation entails a commitment to imprecise group opinions. This result uncovers a tension between certain epistemic aims and procedural fairness.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/epi.2026.10163"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Lee Elkin"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/epi.2026.10163",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Episteme",
-      "journal_id": "J095",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/epi.2026.10163",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/epi.2026.10163"
-      ],
-      "requires_manual_verification": false,
-      "title": "Fair Group Opinions Are Imprecise",
-      "url": "https://doi.org/10.1017/epi.2026.10163"
-    },
-    {
-      "abstract": "Abstract This article explores the relationship between blood and the law through a careful analysis of Daniela Ortiz’s art in relation to citizenship and kinship (mainly Jus sanguinis, Risk factors, and Jus sanguinis*patria potestas) . It shows that the history of the legal regime of jus sanguinis has to do with the establishment of a post-colonial regime that aims to keep the colonized out—it is a racist, colonial law that is reinstated to maintain the whiteness of both Europe and the colonized Americas. For this, it looks at two operations of blood as organizational principle: circulation and inheritance. It interrogates the metaphorical status of blood in jus sanguinis, in particular: What does blood stand for in the law and the family? What does blood do in the political arena? What is blood and how can thinking of blood in its materiality interrupt the metaphorical codification of its movement as a movement of inheritance? At the center of the analysis is Luce Irigaray’s “The Eternal Irony of the Community” as a text that fundamentally questions the relationship between law and blood. Sara Ahmed’s work on inheritance in relation to whiteness is central also to the analysis of whiteness in legal conceptions of blood right.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10109"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Paula Landerreche Cardillo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/hyp.2026.10109",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10109",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10109"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Mechanics of Blood: A Feminist Critique of Inheritance and Circulation in the Law",
-      "url": "https://doi.org/10.1017/hyp.2026.10109"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0887536726101135/resource/name/firstPage-pdf-S0887536726101135a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10113"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Victoria Browne"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/hyp.2026.10113",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10113",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10113"
-      ],
-      "requires_manual_verification": true,
-      "title": "Found Cluster: Anti-carceral feminism",
-      "url": "https://doi.org/10.1017/hyp.2026.10113"
-    },
-    {
-      "abstract": "Abstract Establishing a synergy between public policy, community empowerment, and public health, the 1986 Ottawa Charter for Health Promotion launched a focus on “healthy public policy” in global health policy that has now extended across a series of ten global conferences on health promotion over the past 40 years, shaping the continuing development of global health law to address underlying determinants of health.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/jme.2026.10314"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Benjamin Mason Meier",
-        "Roojin Habibi",
-        "Ayush Khanna",
-        "Judith Murungi",
-        "Sam Halabi",
-        "Vanessa Gruben"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/jme.2026.10314",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10314",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/jme.2026.10314"
-      ],
-      "requires_manual_verification": false,
-      "title": "Health Promotion under Global Health Law",
-      "url": "https://doi.org/10.1017/jme.2026.10314"
-    },
-    {
-      "abstract": "Abstract The Comprehensive Addiction and Recovery Act (CARA) requires states to ensure the development of plans of safe care (PoSC) for substance-affected infants and their caregivers. This descriptive policy analysis examines how states have interpreted and operationalized CARA by reviewing statutes, regulations, administrative guidance, and other policy documents in 48 states and the District of Columbia. Despite CARA’s stated goal of supporting families, its implementation has materially expanded the reach of the the child welfare system into clinical encounters. We find that CARA has increased opportunities to report pregnant and postpartum patients, authorized state access to extensive medical information, including toxicology results, treatment histories, and mental health records, and created new pathways for surveillance through PoSC monitoring. These policies generate jurisdictional tension between healthcare and child welfare systems as clinical indicators of treatment needs are operationalized as evidence of child maltreatment risk. As a result, healthcare providers are increasingly positioned at the intersection of clinical care and state oversight, with implications for information-sharing practices and patient-provider relationships. CARA implementation, thus, warrants closer examination to clarify the boundaries between maternal and perinatal care and child welfare systems and to ensure that policies align with clinical goals and patient well-being.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/jme.2026.10327"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Katharine McCabe",
-        "Kara Sheli Wallis"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/jme.2026.10327",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10327",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/jme.2026.10327"
-      ],
-      "requires_manual_verification": false,
-      "title": "Harmful Reports: How Federal Law Compromises Health Care Delivery Through Surveillance of Pregnant Patients",
-      "url": "https://doi.org/10.1017/jme.2026.10327"
-    },
-    {
-      "abstract": "Abstract Emergency department (ED) boarding entails the longstanding hospital practice of temporarily holding admitted patients in the ED due to lack of available inpatient beds. Widespread boarding across urban and rural hospitals has escalated into a national public health crisis creating dangerous gridlock, delaying care for existing and new emergency patients, and significantly increasing the risks of medical errors and mortality. Congress and the Centers for Medicare and Medicaid Services have introduced legislative and regulatory proposals to modernize bed tracking and care model innovations. High-level policy accountability and strategic, site-specific prioritization are needed to protect EDs’ core clinical missions of assuring the highest quality care for critical need patients.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/jme.2026.10328"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Summer Ghaith",
-        "James G. Hodge",
-        "Emma K. Schmidt"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/jme.2026.10328",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10328",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/jme.2026.10328"
-      ],
-      "requires_manual_verification": false,
-      "title": "Addressing Emergency Department Boarding Systems and Policies to Protect Patient Health",
-      "url": "https://doi.org/10.1017/jme.2026.10328"
-    },
-    {
-      "abstract": "Abstract This review essay takes Christopher J. Finlay’s The Philosophy of Force: Violence, Domination, and the Ethics of Republican War as an occasion to reconsider the republican tradition’s understanding of war, violence, and political domination. Finlay argues that war may be justified when necessary to resist or prevent domination and develops a sophisticated republican framework for assessing the ethics of force. I examine both the strengths and limits of this approach. While republicanism has historically recognized the possibility of just wars, it has also been deeply concerned with the dangers war poses to liberty, self-government, and responsible political agency. I argue that these concerns raise questions about whether modern states possess the institutional capacities required for the responsible use of war that republican theory presupposes. The essay explores Finlay’s account of war through its treatment of historical examples, including World War II, the American Civil War, and the Haitian Revolution, and situates these cases within a broader republican analysis of war making and war building institutions. Republican anxieties about standing armies, executive power, militarization, and empire suggest that war tends to undermine the very conditions necessary for its legitimate conduct. The essay concludes by recovering the citizen-soldier ideal as republicanism’s distinctive contribution to just war thinking and argues that, when taken seriously, republican principles point toward a form of political pacifism grounded in opposition to systems of organized war.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0892679426100586"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Cheyney Ryan"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1017/s0892679426100586",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Ethics &amp; International Affairs",
-      "journal_id": "J065",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0892679426100586",
-      "publisher_online_date": "2026-11-30",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0892679426100586"
-      ],
-      "requires_manual_verification": false,
-      "title": "Republicanism, Violence, and Domination: Reflections on the Possibility of Just Wars",
-      "url": "https://doi.org/10.1017/s0892679426100586"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/13698230.2026.2769620",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Cédric Cortial"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/13698230.2026.2769620",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/13698230.2026.2769620"
-      ],
-      "requires_manual_verification": true,
-      "title": "Fake problems can create real communities, but not real democracy",
-      "url": "https://doi.org/10.1080/13698230.2026.2769620"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756634",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Autumn Fiester"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756634",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756634"
-      ],
-      "requires_manual_verification": true,
-      "title": "Responding to Moral Distress Requires the Conflict Management Competency the Field Never Mandates",
-      "url": "https://doi.org/10.1080/15265161.2026.2756634"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756637",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tenny R. Zhang",
-        "Stephen D. Brown",
-        "Faye F. Holder-Niles",
-        "Kerri O. Kennedy",
-        "Margaret F. Kirber",
-        "Mark R. Mercurio",
-        "David K. Urion",
-        "Jonathan M. Marron"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756637",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756637"
-      ],
-      "requires_manual_verification": true,
-      "title": "Whose Problem is Moral Distress? Against Pathologizing the Distressed, and Towards Valuing the Upstream Role of Clinical Ethics",
-      "url": "https://doi.org/10.1080/15265161.2026.2756637"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756638",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ryan J. Dougherty"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756638",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756638"
-      ],
-      "requires_manual_verification": true,
-      "title": "Attending To, But Not Alleviating, Moral Distress in Clinical Ethics Practice",
-      "url": "https://doi.org/10.1080/15265161.2026.2756638"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756639",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Connie M. Ulrich",
-        "Christine Grady",
-        "Carol Taylor"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756639",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756639"
-      ],
-      "requires_manual_verification": true,
-      "title": "Who Should Address Moral Distress: Are Healthcare Ethics Consultants the “Right” Resource?",
-      "url": "https://doi.org/10.1080/15265161.2026.2756639"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756641",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Aimee Milliken"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756641",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756641"
-      ],
-      "requires_manual_verification": true,
-      "title": "Yes, and: A Multi-Level Approach to Addressing Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756641"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756642",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Matthew H. Armstrong",
-        "Jeffrey Byrnes"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756642",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756642"
-      ],
-      "requires_manual_verification": true,
-      "title": "Moral Distress and Conceptual Clarity",
-      "url": "https://doi.org/10.1080/15265161.2026.2756642"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756644",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Olivia Schuman"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756644",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756644"
-      ],
-      "requires_manual_verification": true,
-      "title": "Moral Distress Mitigation and the Limits of Clinical Ethics Consultation",
-      "url": "https://doi.org/10.1080/15265161.2026.2756644"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756645",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Nana Arai",
-        "Yoshiyuki Takimoto",
-        "Kyoko Takashima",
-        "Eisuke Nakazawa"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756645",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756645"
-      ],
-      "requires_manual_verification": true,
-      "title": "Bringing the Unnamed into Focus: Recognizing Moral Distress Through Clinical Ethics Consultation",
-      "url": "https://doi.org/10.1080/15265161.2026.2756645"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756646",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Kelly M. Werner"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756646",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756646"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Need for Joint Expertise: A Multidisciplinary Response to Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756646"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756647",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Azgad Gold"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756647",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756647"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Distress Is Not Moral, But the Solution May Not Be Psychological: Expanding the Scope of Ethical Consultation",
-      "url": "https://doi.org/10.1080/15265161.2026.2756647"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756648",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Victoria Seavilleklein",
-        "Katherine Duthie",
-        "Virginia McLaughlin",
-        "Kayla Wiebe"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756648",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756648"
-      ],
-      "requires_manual_verification": true,
-      "title": "Clarifying the Role of Clinical Ethicists in Responding to Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756648"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756649",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Lucia Wocial"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756649",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756649"
-      ],
-      "requires_manual_verification": true,
-      "title": "A Taxonomy for Advanced Clinical Ethics Practices: Move Beyond Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756649"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756652",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Amelia Barwise",
-        "Melissa Wilson"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756652",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756652"
-      ],
-      "requires_manual_verification": true,
-      "title": "Beyond Moral Distress: Recognizing Occupational Distress Across the Healthcare Team",
-      "url": "https://doi.org/10.1080/15265161.2026.2756652"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756653",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Erica Bigelow",
-        "Lina Benson",
-        "Carina Fourie"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756653",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756653"
-      ],
-      "requires_manual_verification": true,
-      "title": "Responsibilities of Clinical Ethicists and Institutions for Addressing Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756653"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756654",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Chiara Crico"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756654",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756654"
-      ],
-      "requires_manual_verification": true,
-      "title": "What If Moral Distress Comes Before Moral Beliefs?",
-      "url": "https://doi.org/10.1080/15265161.2026.2756654"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756655",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Neal W. Dickert"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756655",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756655"
-      ],
-      "requires_manual_verification": true,
-      "title": "Pragmatic Clinical Trials As a Team Sport",
-      "url": "https://doi.org/10.1080/15265161.2026.2756655"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756656",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Georgina Morley",
-        "Lauren Sankary"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756656",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756656"
-      ],
-      "requires_manual_verification": true,
-      "title": "Perspective-Taking, Not Persuading: The Relational Work of Clinical Ethics",
-      "url": "https://doi.org/10.1080/15265161.2026.2756656"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756657",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Julia S. Etkin",
-        "Christopher T. Robertson"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756657",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756657"
-      ],
-      "requires_manual_verification": true,
-      "title": "How Expertise Persuades",
-      "url": "https://doi.org/10.1080/15265161.2026.2756657"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756658",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Catherine L. Auriemma",
-        "Emily A. Largent"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756658",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756658"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is Transparency Good? The Answer is Opaque",
-      "url": "https://doi.org/10.1080/15265161.2026.2756658"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756660",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Adam Trainer"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756660",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756660"
-      ],
-      "requires_manual_verification": true,
-      "title": "Separating Institutional Permission from Participant Consent",
-      "url": "https://doi.org/10.1080/15265161.2026.2756660"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756661",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gavin Enck",
-        "Ian Doherty",
-        "Jake Wojtowicz",
-        "Lauren Rose",
-        "Beth Condley"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756661",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756661"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is It Moral Distress All the Way Down?",
-      "url": "https://doi.org/10.1080/15265161.2026.2756661"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756662",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Katherine R. Courtright"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756662",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756662"
-      ],
-      "requires_manual_verification": true,
-      "title": "Mind the Gap: Institutional Obligations to Apply the Evidence from Pragmatic Clinical Trials",
-      "url": "https://doi.org/10.1080/15265161.2026.2756662"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756663",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Pepijn Al",
-        "Johannes J. M. van Delden"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756663",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756663"
-      ],
-      "requires_manual_verification": true,
-      "title": "Waivers of Consent Should Not be Considered the Standard for Pragmatic Clinical Trials",
-      "url": "https://doi.org/10.1080/15265161.2026.2756663"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756664",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Michael O. S. Afolabi",
-        "Feras Darwish Elhajji",
-        "Stephen Sodeke"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756664",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756664"
-      ],
-      "requires_manual_verification": true,
-      "title": "Balancing the Obligations and Logistics of Pragmatic Clinical Trials: A Non-Static Normative Framework",
-      "url": "https://doi.org/10.1080/15265161.2026.2756664"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756665",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Edward McArdle"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756665",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756665"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is It Time to Hit Pause on Clinician Moral Distress Interventions by Clinical Ethicists?",
-      "url": "https://doi.org/10.1080/15265161.2026.2756665"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756666",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Elizabeth Lanphier",
-        "Uchenna E. Anani"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756666",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756666"
-      ],
-      "requires_manual_verification": true,
-      "title": "Reframing the Scope of Clinical Ethicists: Using a Trauma-Informed Approach to Navigate Clinician Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756666"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756671",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Sean Mann",
-        "Skye A. Miner"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756671",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756671"
-      ],
-      "requires_manual_verification": true,
-      "title": "Health Institution Obligations to Address Potential Spillover Effects in Pragmatic Clinical Trials",
-      "url": "https://doi.org/10.1080/15265161.2026.2756671"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756673",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Virginia L. Bartlett",
-        "Andy Kondrat",
-        "Stuart G. Finder"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756673",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756673"
-      ],
-      "requires_manual_verification": true,
-      "title": "Responding Responsibly to Moral Distress: Paying Attention to People (Not Problems)",
-      "url": "https://doi.org/10.1080/15265161.2026.2756673"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756674",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Suzanne Metselaar",
-        "Malene Vera van Schaik"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756674",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756674"
-      ],
-      "requires_manual_verification": true,
-      "title": "Taking Moral Distress Seriously: Rethinking Clinical Ethics Instruments",
-      "url": "https://doi.org/10.1080/15265161.2026.2756674"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2756821",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Beth Epstein",
-        "Dawn Bourne",
-        "Dea Mahanes",
-        "Peter Murray",
-        "Julia F. Taylor",
-        "Mary Faith Marshall"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2756821",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2756821"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Place of Moral Distress in Clinical Ethics: A Defense of Ethical Relevance and Professional Expertise",
-      "url": "https://doi.org/10.1080/15265161.2026.2756821"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2759690",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Robert M. Califf"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1080/15265161.2026.2759690",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2759690"
-      ],
-      "requires_manual_verification": true,
-      "title": "Obligations of Health Systems for Pragmatic Trials: Quite Presumptuous of Ethicists!",
-      "url": "https://doi.org/10.1080/15265161.2026.2759690"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/analys/anag057",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Christopher Bennett"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/analys/anag057",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/analys/anag057"
-      ],
-      "requires_manual_verification": true,
-      "title": "Intimations of Morality: What Kind of Inquiry Is Moral Articulation?",
-      "url": "https://doi.org/10.1093/analys/anag057"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/analys/anag058",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Kyla Ebels-Duggan"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/analys/anag058",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/analys/anag058"
-      ],
-      "requires_manual_verification": true,
-      "title": "In Defence of an Immutable Moral Core: Comments on Matthew Congdon’s\n                    Moral Articulation",
-      "url": "https://doi.org/10.1093/analys/anag058"
-    },
-    {
-      "abstract": "Abstract Serena Olsaretti’s motivational account of voluntariness holds that an action is non-voluntary iff it is motivated by the agent’s belief that there is no objectively acceptable alternative, together with her desire to avoid that alternative. While the account treats voluntariness as binary, it leaves open what it means for an action to be “motivated by” a belief-desire pair. I argue that being “motivated by” should be understood in causal terms and that, once this is done, voluntariness can plausibly be treated as a matter of degree. Actions are typically produced by multiple causes, and causal contribution admits of degree. Drawing on recent work in causation theory, I distinguish between causal identification and causal weighting and develop a simple framework for assessing relative causal contribution. Making the causal structure of motivation explicit clarifies the concept of voluntariness and enables normatively attractive uses of causal degrees.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/analys/anag100"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ilkin Huseynli"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/analys/anag100",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/analys/anag100"
-      ],
-      "requires_manual_verification": true,
-      "title": "Voluntariness and Causation",
-      "url": "https://doi.org/10.1093/analys/anag100"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [],
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "likely_nonresearch",
-      "authors": [],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/jmp/jhag037",
-      "first_seen_jst": "2026-10-21",
-      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
-      "journal_id": "J069",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "skipped_likely_nonresearch",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "title": "To Our Guest Reviewers: Thank You",
-      "url": "https://doi.org/10.1093/jmp/jhag037"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag059",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": true,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Raamy Majeed"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/mind/fzag059",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag059"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Race Illusion: On the Reality of Racialization and the Myth of Race\n                    , by Adam Hochman",
-      "url": "https://doi.org/10.1093/mind/fzag059"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag067",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": true,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Luke Roelofs"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/mind/fzag067",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag067"
-      ],
-      "requires_manual_verification": true,
-      "title": "All Things Act\n                    , by Mercedes Valmisa",
-      "url": "https://doi.org/10.1093/mind/fzag067"
-    },
-    {
-      "abstract": "Abstract The Rule of Law is typically understood to comprise in a cluster of distinct but related principles. To be a coherent doctrine, however, there must be some underlying normative rationale that explains both its content and its purpose. This article argues that the dominant accounts, grounded in action guidance and non-arbitrariness, must be displaced by deeper commitments regarding the moral status of the legal subject. Further, this entails both deontological constraints that preclude aggregating individual rights for collective benefit and an obligation on legal officials to act as custodians of the best interests of the governed. Together, these commitments direct the Rule of Law towards the end of good governance, with legal officials adopting an attitude of appropriate respect towards legal subjects that not only protects their moral rights, but actively seeks to advance their interests as members of a political community of moral equals.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/ojls/gqag038"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Michael Foran"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/ojls/gqag038",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Oxford Journal of Legal Studies",
-      "journal_id": "J003",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/ojls/gqag038"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Rule of Law and Good Governance",
-      "url": "https://doi.org/10.1093/ojls/gqag038"
-    },
-    {
-      "abstract": "Abstract On an influential view, the speech act of assertion is governed by a knowledge norm and the speech act of questioning by an ignorance norm. While this ignorance norm captures information-seeking inquiries, it cannot account for the wide variety of questioning practices. This paper develops an alternative on which performing a speech act is the undertaking of a public commitment to a discursive goal. From general structural requirements on coordinated public commitment the discursive commitments of both assertion and questioning are derived: asserters are committed to defending their assertion against legitimate challenges or retracting it; questioners are committed to challenging any proposition addressing the question or accepting it and updating the question accordingly. This yields a shared normative architecture underlying both speech acts, accommodates the full diversity of questioning practices, and offers a unified explanation of the infelicity of Moore-paradoxical question-assertion pairs.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/pq/pqag087"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Maximilian van Remmen"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1093/pq/pqag087",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The Philosophical Quarterly",
-      "journal_id": "J101",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/pq/pqag087"
-      ],
-      "requires_manual_verification": true,
-      "title": "Asking beyond ignorance",
-      "url": "https://doi.org/10.1093/pq/pqag087"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70087",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70087",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70087",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jonathan Hardman"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1111/1468-2230.70087",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70087",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70087",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70087"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Company is an Agent and an Outcome of Politics",
-      "url": "https://doi.org/10.1111/1468-2230.70087"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70222",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70222",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70222",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hazem Zohny",
-        "Zohar Lederman"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1111/bioe.70222",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70222",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70222",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70222"
-      ],
-      "requires_manual_verification": true,
-      "title": "Political Commitment, Editorial Balance and Evidence: A Response to Simon Lucas",
-      "url": "https://doi.org/10.1111/bioe.70222"
-    },
-    {
-      "abstract": "Abstract Many agree that physicalism entails a supervenience thesis such as the following: (PSV) Any minimal physical duplicate of our world is a duplicate simpliciter of our world (Jackson 1998, 12). Does PSV entail physicalism? Horgan (1993), Kim (2005), Melnyk (2003), Wilson (2005, 2021), and others argue that it does not, based on the premise that PSV is consistent with a non‐physicalist version of emergentism. Howell (2009, 2013) challenges that premise. Although Wilson (2021) criticizes Howell's argument, the present paper argues that her criticisms fail. More is needed to answer Howell's argument. This paper fills that gap, replacing the premise about emergence with a corresponding premise about neutral monism. It also proposes an alternative sufficient condition for physicalism: the conjunction of PSV and the thesis that the base properties in PSV are fundamental.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/meta.70056",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70056",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70056"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Torin Alter"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1111/meta.70056",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/meta.70056",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70056",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70056"
-      ],
-      "requires_manual_verification": true,
-      "title": "Supervenience Physicalism Revisited",
-      "url": "https://doi.org/10.1111/meta.70056"
-    },
-    {
-      "abstract": "ABSTRACT Dispositional views hold that an action has moral worth insofar as it manifests some degree of the agent's disposition to treat a right‐making reason as such. These views are attractive because they get things right in cases of inverse akrasia and avoid the deviance problem. However, in this paper, I challenge those views. I argue that such dispositions are not necessary: there might be actions that possess moral worth yet do not manifest any degree of the relevant disposition whatsoever. Moreover, I raise an additional, more qualified challenge to them. I argue that the manifestation of the dispositions specified by those views does not, by itself, fully explain differences in degrees of moral worth. I then tentatively propose a way out: an alternative view that grounds moral worth in good reasoning from the right‐making considerations.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/rati.70052",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70052",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70052"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jean Caiaffo Caldas"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1111/rati.70052",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Ratio",
-      "journal_id": "J093",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/rati.70052",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70052",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70052"
-      ],
-      "requires_manual_verification": true,
-      "title": "Moral Worth and Dispositions",
-      "url": "https://doi.org/10.1111/rati.70052"
-    },
-    {
-      "abstract": "One year after the Universal Declaration of Human Rights was adopted, the French Catholic philosopher Jacques Maritain delivered the prominent Walgreen Foundation Lectures at the University of Chicago. In them, he offers a nuanced philosophical justification for why a universal declaration on human rights could be made, and why it possesses the moral authority to be enforced. Analyzing those lectures and his other works, this paper explores Maritain’s idiosyncratic theory of natural law, which is rooted in Aristotelian and Thomistic philosophy but incorporates a Hegelian understanding of historical contingency and progress. I argue that Maritain’s natural law theory provides a novel approach to moral philosophy (one that navigates between historicism and essentialism), while providing firm philosophical grounding to a human rights project that is increasingly tenuous.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/00905917261509341"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tyler Grant Castle"
-      ],
-      "crossref_online_date": "2026-11-30",
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "doi": "10.1177/00905917261509341",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Political Theory",
-      "journal_id": "J031",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/00905917261509341"
-      ],
-      "requires_manual_verification": true,
-      "title": "Natural Law and History: Jacques Maritain on the Moral Foundation of Human Rights",
-      "url": "https://doi.org/10.1177/00905917261509341"
-    },
     {
       "abstract": "Voluntary sustainability standards (VSS), such as Fairtrade, seek to improve social and environmental conditions by linking consumer demand for ethically produced goods to production standards. These market-based initiatives are particularly relevant in sectors where public regulation is weak. Their ethical legitimacy depends on whether they generate meaningful welfare improvements for the workers they are intended to benefit. This study addresses this issue by investigating the effects of adopting Fairtrade mining standards on workers in Ghana’s artisanal and small-scale gold mining (ASGM) sector. Using survey data from more than 1,700 miners, we employ a difference-in-differences design to estimate the effects of VSS adoption on earnings, health outcomes, and workforce composition. Our findings indicate modest improvements in health outcomes alongside substantial reductions in earnings. Risk-averse workers experience greater health improvements, while differences in risk preferences between treatment and comparison groups point to selective participation. These findings reveal a central tension in sustainability governance: in hazardous production environments, efforts to reduce occupational risks may also limit workers’ earning opportunities, particularly when market incentives fail to compensate for the economic costs of compliance. They underscore the importance of evaluating the ethical legitimacy of VSS based on their consequences for workers and the distribution of costs and benefits.",
       "abstract_attempts": [
@@ -2385,7 +51,783 @@
       "url": "https://doi.org/10.1007/s10551-026-06544-w"
     },
     {
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.Over the past two decades, there has been an unprecedented surge in developments in outer space. Notable examples include reusable rockets and the emergence of new activities, such as mining, human settlement, and tourism. The term “New Space” has been coined to capture the significance of these advances. However, this new era of space exploration remains extremely costly. Against this backdrop, this article examines the conditions under which engaging in space exploration is justified. Drawing on a critical analysis of recent studies on territorial rights over unoccupied territories, this article proposes a principle of justice for the new space age. This principle clarifies the conditions under which space exploration is justified and concludes that, given the current circumstances of such exploration, the funding of New Space activities is unjust. For these activities to be just, a fundamental reorientation would be required. Furthermore, this principle of justice has important implications for debates surrounding space colonization and the terraforming of Mars.",
+      "abstract": "What is the role of observation in knowing what we are doing? Since Elizabeth Anscombe’s Intention , a popular answer is that this form of self-knowledge is distinctively ‘without observation’. On this view, our agentive self-knowledge may be enabled by observation but is not itself grounded in, or justified by observational sources. In this paper, I examine the way the possibility of self-knowledge of action by observation has been discussed in the literature, and set out what I will term ‘the success criterion’ as a coherent and more promising approach. I then draw on evidence from experimental studies and neurological conditions to argue that self-knowledge of action by observation is plausible in at least some cases, such as those involving proprioceptive loss. I finally respond to various objections before concluding that we can procure self-knowledge of action in different, observational and non-observational, ways.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05843-z"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Víctor M. Verdejo"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s11229-026-05843-z",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05843-z",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05843-z"
+      ],
+      "requires_manual_verification": false,
+      "title": "Self-knowing and self-observing agents",
+      "url": "https://doi.org/10.1007/s11229-026-05843-z"
+    },
+    {
+      "abstract": "Abstract According to Phenomenal Conservatism (PC), we have mental states called “seemings” that play a foundational role in justifying beliefs (Huemer, 2007; McAllister, 2023). John Hawthorne and Maria Lasonen-Aarnio (2021) have recently argued that PC should be rejected because it has implications that are contrary to Bayesian reasoning. This paper shows that Hawthorne and Lasonen-Aarnio’s Bayesian objections fail due to four unjustified assumptions they make about the nature of epistemic justifications and evidential priors. The analysis clarifies the limits of Bayesian modeling for PC and strengthens the case for PC as a viable foundationalist theory.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05887-1"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Dan Baras"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s11229-026-05887-1",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05887-1",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05887-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "No Bayesian threat to phenomenal conservatism",
+      "url": "https://doi.org/10.1007/s11229-026-05887-1"
+    },
+    {
+      "abstract": "Recent debates about predicates of taste seek to explain how disagreements can be both genuine and, in some sense, faultless. I develop a realist but non-absolutist account that preserves determinate evaluation without requiring a final specification of evaluative standards. I motivate this view through a critical engagement with Tarnowski’s ( 2025 ) epistemicist absolutism, arguing that it relies on a tacit closure assumption (CA): that the standards governing predicate application admit of a final specification capable of fixing their extension across cases. Since the articulation of evaluative standards is structurally open-ended, this assumption cannot be sustained. In its place, I develop a form of conditioned realism grounded in condition-dependent evaluative determination. Determinate verdicts arise under specified conditions that may be complete without being final. Conditioned realism preserves the realist aspirations of absolutism while offering a unified account of faultless disagreement, reason-giving, and evaluative determination in matters of taste.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s12136-026-00714-1"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Raja Rosenhagen"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s12136-026-00714-1",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Acta Analytica",
+      "journal_id": "J099",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00714-1",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s12136-026-00714-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "Beyond Closure: Conditioned Realism and Disagreement About Taste",
+      "url": "https://doi.org/10.1007/s12136-026-00714-1"
+    },
+    {
+      "abstract": "Abstract Many studies have reported that large language models (LLMs) tend to express similar values to people from Western countries, such as prioritizing individualism over collectivism. However, evidence for this ethical bias comes mostly from LLMs made by American companies, which raises the possibility that culture-specific decisions about how to pretrain and fine-tune LLMs dictate their values. The current crop of state-of-the-art LLMs includes several made in China, so we conducted the first large-scale interdisciplinary investigation of how models made in China and the USA align with people from China and the USA. We elicited responses from ten Chinese models and ten American models to the Moral Foundations Questionnaire 2.0 and the World Values Survey, two well-validated measures with responses from thousands of Chinese and American people. We found that all 20 models respond to both surveys more like American people than like Chinese people. This skew toward American responses tends to be smaller when comparing LLMs to people who are younger or more educated, and it is slightly mitigated when prompting the models in Chinese or imposing a Chinese persona on the models. Given that LLMs may serve as tools for soft power competition between China and the USA, this persistent alignment with Americans may have important implications for geopolitics, and given that LLMs already help people make decisions, it has important implications for daily life.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01568-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "David A. Haslett",
+        "Linus Ta-Lun Huang",
+        "Leila Khalatbari",
+        "Antoni B. Chan",
+        "Janet H. Hsiao"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s43681-026-01568-4",
+      "first_seen_jst": "2026-12-02",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01568-4",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01568-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Made in China, aligned with the USA: Chinese LLMs express similar moral values to American people",
+      "url": "https://doi.org/10.1007/s43681-026-01568-4"
+    },
+    {
+      "abstract": "Debates on artificial intelligence (AI) and consciousness often focus on technical capabilities and behavioral outputs while overlooking the political assumptions through which entities are classified as objects or subjects. This article examines the relationship between artificial creation, ownership, and moral personhood through a feminist philosophical framework. Drawing on objectification theory, relational autonomy, reproductive ethics, and intergenerational care, it asks whether an entity deliberately built and governed as an artifact could, under hypothetical conditions of phenomenal consciousness, challenge its classification as property. Rather than claiming that existing AI systems possess consciousness, sentience, or moral standing, this conceptual analysis separates computational intelligence, behavioral agency, phenomenal consciousness, moral status, and legal recognition. It shows that feminist philosophy helps clarify how power shapes moral recognition and what responsibilities current decision-makers owe to future generations and underrepresented groups who will inherit the consequences of AI governance.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01573-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Robyn Keramaty"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s43681-026-01573-7",
+      "first_seen_jst": "2026-12-02",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01573-7",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01573-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "Would it be murder? Power, personhood, and the politics of creation",
+      "url": "https://doi.org/10.1007/s43681-026-01573-7"
+    },
+    {
+      "abstract": "Abstract The United States’ immigration adjudication framework is constrained by a critical backlog of 3.5 million cases, challenging administrative justice and due process. While the U.S. Executive Office for Immigration Review (EOIR) remains paralyzed by obsolete software and passive digitization, the Brazilian Judiciary successfully utilizes a microservices-based algorithmic governance ecosystem to manage its national docket. This Article advances a modernized doctrine of Digital Legal Transplants to theorize an urgent South-to-North migration of judicial technology. Embracing the paradigm where Law is Code, this research demonstrates how Natural Language Processing (NLP) and unsupervised clustering algorithms—specifically the Brazilian Bem-te-vi system—can resolve mass U.S. asylum litigation. Deploying these algorithms consolidates the adjudication of objective Country Conditions, preserving judicial resources for subjective credibility assessments. Furthermore, utilizing artificial intelligence for Intelligent Triage to enforce strict procedural compliance—resolving the defective notices dilemma from Niz–Chavez v. Garland —recasts AI as a guardian of algorithmic due process. Ultimately, the Article establishes a global ethical-regulatory arc, juxtaposing Brazil’s National Council of Justice (CNJ) Resolution No. 615/2025 with the European Union’s Artificial Intelligence Act (EU AI Act) to construct a tripartite governance model mandating non-delegable human oversight for high-risk judicial AI.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/glj.2026.10257"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Glauber Laranjo"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/glj.2026.10257",
+      "first_seen_jst": "2026-12-02",
+      "journal": "German Law Journal",
+      "journal_id": "J126",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/glj.2026.10257",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/glj.2026.10257"
+      ],
+      "requires_manual_verification": false,
+      "title": "Coded Justice: Digital Legal Transplants and the Algorithmic Rescue of U.S. Immigration Courts",
+      "url": "https://doi.org/10.1017/glj.2026.10257"
+    },
+    {
+      "abstract": "Abstract Colonial and imperial aggressors have long co-opted women’s rights. At times, colonized peoples also deploy similar frameworks against one another. In this article, I trace this dynamic with respect to the hijab (the Islamic veil), and with a focus on two advocacy movements: “World Hijab Day” (WHD) and “No Hijab Day” (NHD). These movements capture the “freedom” versus “oppression” dichotomy that structures most public debate on the practice. Despite both movements’ aim of protecting Muslim girls and women, their opposition creates an obstacle for both movements and benefits third-party aggressors: the Islamophobes and the Islamist Right. Recalling Edward Said’s work (1978, 1998), I trace the influence of orientalism and flipped-orientalism on these third-party aggressors and show how their narratives structure the disagreement between the two movements. Comparing this case with Luvell Anderson’s (2017) account of a Type 4 impasse, I argue that the case of World Hijab Day (WHD)-No Hijab Day (NHD) constitutes a new type of hermeneutical impasse, the “third-party impasse,” characterized by contributory injustice, as conceptualized by Kristie Dotson (2012). This impasse is further cemented by the gatekeeping of white-Western feminists in academia, and the dangerous illusion, explained by Mahmood Mamdani (2002, 2004), that “good Muslims” will be protected by the West.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/hyp.2026.10115"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Tasneem Alsayyed"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/hyp.2026.10115",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Hypatia",
+      "journal_id": "J075",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10115",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/hyp.2026.10115"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Third-Party Impasse: Contributory Injustice and Hijab Discourse",
+      "url": "https://doi.org/10.1017/hyp.2026.10115"
+    },
+    {
+      "abstract": "Abstract This paper follows the financing of the development of Zolgensma (onasemnogene abeparvovec), a gene therapy for spinal muscular atrophy (SMA), which included contributions or subsidies from governments, universities, research organizations and charities. This paper finds that private investments in research and development only occurred after the therapy had entered a clinical trial that was initially funded by charities, and that the costs of all trials undertaken to obtain FDA approval were relatively small (less than $10 million), due to the small number of patients enrolled. The upfront costs of acquiring rights to the patents on Zolgensma, before FDA approval, was more than $200 million – more than 20 times the costs of the clinical trials. The paper discusses the impact of the high price of the treatment on access, and discusses a number of policy issues, including those relating to improved transparency, pricing policies and more fundamental reforms in the way that new treatments for rare diseases are financed.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10315"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "James Packard Love",
+        "Claire Cassedy",
+        "Arianna Schouten"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/jme.2026.10315",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10315",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10315"
+      ],
+      "requires_manual_verification": false,
+      "title": "Following the Money: Financing the Development of Zolgensma",
+      "url": "https://doi.org/10.1017/jme.2026.10315"
+    },
+    {
+      "abstract": "Abstract Corporate actors have increasingly asserted proprietary interests in information not traditionally recognized as trade secrets. In one ongoing legal challenge, Vanda Pharmaceuticals alleges that Food and Drug Administration (FDA)-recommended dissolution specifications, impurities testing, and micronization information are the company’s trade secrets. Vanda claims FDA’s alleged use and disclosure of the information to generic competitors violates the Takings Clause of the US Constitution. Vanda argues that agency disclosure of a trade secret is a per se taking. Vanda’s case exemplifies a worrisome recent trend in which regulated companies use claims of interference with trade secrets to challenge regulatory action they dislike. The Vanda case is likely to set an important precedent. In this article, we challenge Vanda’s argument through a review of case law and original public policy analysis. We show that, as a matter of law, no alleged taking of a trade secret can succeed without a government promise of secrecy. Absent a promise, regulators have latitude to use and disclose information that regulated companies claim to be trade secrets. Next, we argue that if courts find otherwise, generic competition, FDA’s ability to communicate important health and safety information to the public, and federal regulation writ large could be obstructed.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10325"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Claire Huang",
+        "Benjamin Anderson",
+        "Liam Bendicksen",
+        "Humphrey Shen",
+        "Aaron S. Kesselheim",
+        "Christopher Morten"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/jme.2026.10325",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10325",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10325"
+      ],
+      "requires_manual_verification": false,
+      "title": "Trade Secrecy’s Encroachment on Federal Regulation:\n                    Vanda v. United States\n                    and the Future of Regulators’ Right to Use “Secret” Information",
+      "url": "https://doi.org/10.1017/jme.2026.10325"
+    },
+    {
+      "abstract": "Abstract In this article, we theorize a counterpart to legal estrangement, which we call “legal alignment,” wherein white people’s perceptions of institutionalized racism translate into increased alignment with police. We draw on mixed-methods results from a survey administered at two colleges in 2008 and 2019 – a period marked by the Black Lives Matter Movement and social awareness of racialized police violence. Using vignettes, the survey examines participants’ legal consciousness regarding constitutional rights in police encounters. Distinct patterns emerged between cohorts: In 2008, cultural capital was significantly associated with police compliance while racialized identities were not. In 2019, these results reversed: Black and Latine respondents expressed less willingness to comply than white and Asian respondents, and cultural capital ceased to predict compliance. In 2019 compared to 2008, Black respondents showed the largest decrease in compliance, while white respondents showed the largest increase. Respondents’ justifications shed light on these trends. In 2019 versus 2008, Black and Latine respondents justified their rights assertions with more distrust reasoning; white respondents justified their compliance with more trust reasoning. Bridging legal consciousness with critical race theory, we identify “legal alignment,” wherein heightened awareness of racialized policing translated into increased white trust in and compliance with police requests.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/lsr.2026.10139"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Katie R. Billings",
+        "Kathryne M. Young"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/lsr.2026.10139",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Law &amp; Society Review",
+      "journal_id": "J020",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10139",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/lsr.2026.10139"
+      ],
+      "requires_manual_verification": false,
+      "title": "Legal Consciousness and Critical Race Theory: Understanding Racialized Legal Alignment with Police",
+      "url": "https://doi.org/10.1017/lsr.2026.10139"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921626101418/resource/name/firstPage-pdf-S0023921626101418a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/lsr.2026.10141"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Andrew Graan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/lsr.2026.10141",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Law &amp; Society Review",
+      "journal_id": "J020",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10141",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/lsr.2026.10141"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Pandemic Workplace: How We Learned to Be Citizens in the Office\n                    . By Ilana Gershon. Chicago: University of Chicago Press, 2024.",
+      "url": "https://doi.org/10.1017/lsr.2026.10141"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101272/resource/name/firstPage-pdf-S0034670526101272a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101272"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Charlotte Lee"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/s0034670526101272",
+      "first_seen_jst": "2026-12-02",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101272",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101272"
+      ],
+      "requires_manual_verification": true,
+      "title": "Matthew Bell, Goethe: A Life in Ideas (Princeton and Oxford: Princeton University Press, 2025. Pp. x, 755.)",
+      "url": "https://doi.org/10.1017/s0034670526101272"
+    },
+    {
+      "abstract": "Abstract Increasingly influential illiberal and authoritarian movements are seeking an intellectual foundation for their attacks on liberal democracy. In this context, a new reception of Eric Voegelin’s works has departed from the image of an antitotalitarian thinker defending a robust conception of liberal democracy and presents him as a resource for their projects. Critics have responded by questioning Voegelin’s antitotalitarian image, accusing him of being closer to the Austrian authoritarian regime and National Socialism than previously thought. By analyzing a substantial amount of previously unknown archival materials, this article presents a decisive contribution to the debate. It demonstrates that Voegelin, to a significant extent, sided with the Austrian dictatorship and defended it as an authoritarian alternative to both parliamentary democracy and National Socialism. This analysis not only clarifies Voegelin’s position at that time but also sheds light on the multiple aspects of democratic erosion and the political role of intellectuals today.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101351"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bruno Godefroy"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/s0034670526101351",
+      "first_seen_jst": "2026-12-02",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101351",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101351"
+      ],
+      "requires_manual_verification": false,
+      "title": "Eric Voegelin and the Austrian Dictatorship: Science and Politics under Authoritarianism",
+      "url": "https://doi.org/10.1017/s0034670526101351"
+    },
+    {
+      "abstract": "Abstract This article examines theologian Stanley Hauerwas’s political theology as a radical challenge to American liberalism, positioning his thought within Louis Hartz’s framework of America’s Lockean consensus. Drawing on narrative theology and post-liberal epistemology, Hauerwas argues that liberalism’s foundational claim—that we have “no story”—renders it fundamentally false and incapable of sustaining coherent meaning or genuine political obligation. Against liberalism’s privatization of religion, Hauerwas envisions the church as an alternative polis with ontological and moral priority over the nation-state. This counter-polity, rooted in the story of Jesus Christ, calls Christians to reject Constantinian accommodation with secular power, embrace radical non-violence, and understand their primary political task as being the church rather than reforming liberal society. If taken seriously by Christians, it could create genuine signs of contradiction capable of destabilizing both the liberal consensus and contemporary understandings of Christianity’s relationship to democratic politics.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101363"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Christopher M. Duncan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/s0034670526101363",
+      "first_seen_jst": "2026-12-02",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101363",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101363"
+      ],
+      "requires_manual_verification": false,
+      "title": "Stanley Hauerwas on the Contingency of the American Liberal State",
+      "url": "https://doi.org/10.1017/s0034670526101363"
+    },
+    {
+      "abstract": "Abstract Bernard Bolzano (*1781 in Prague, †1848 in Prague), known as the greatest logician between Leibniz and Frege, was also the most important exponent of utilitarianism among German-speaking philosophers in the 19th century. This paper explains his principle of the general welfare ( Princip des gemeinen Wohles ) as a criterion of moral rightness that covers both obligatory and supererogatory actions. It also comments on the conception of happiness that is invoked in that principle, and it briefly reports on the history of the principle. Finally, the paper shows that Bolzano also anticipated some of the most important objections against utilitarianism which were put forward many decades after his death by anglophone philosophers, and it argues that his attempts at defusing them are largely successful.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100491"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Wolfgang Künne"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/s0953820826100491",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100491",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100491"
+      ],
+      "requires_manual_verification": false,
+      "title": "Bolzano’s Utilitarian Ethics",
+      "url": "https://doi.org/10.1017/s0953820826100491"
+    },
+    {
+      "abstract": "Abstract Henry Sidgwick’s The Methods of Ethics , which this special issue celebrates, is remarkably innovative moral philosophizing. This introduction explains why and then summarizes each of the contributions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100508"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "David Weinstein"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1017/s0953820826100508",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100508",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100508"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Methods of Ethics\n                    at 150",
+      "url": "https://doi.org/10.1017/s0953820826100508"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/13698230.2026.2769624",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Will Kujala"
+      ],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1080/13698230.2026.2769624",
+      "first_seen_jst": "2026-12-02",
+      "journal": "Critical Review of International Social and Political Philosophy",
+      "journal_id": "J038",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/13698230.2026.2769624"
+      ],
+      "requires_manual_verification": true,
+      "title": "Nonideal theory and the critique of policing",
+      "url": "https://doi.org/10.1080/13698230.2026.2769624"
+    },
+    {
+      "abstract": "Abstract Mila Versteeg’s Foreword offers a precise and illuminating map of what empirical constitutional studies has become. The observations that follow aim to advance that agenda, focusing on decoupling, timing, and null results. I argue that decoupling is not only an outcome to explain, but also a phenomenon whose causes and consequences deserve further empirical exploration. Understanding why, when, and where constitutions matter requires attention to their full lifecycle and a distinction between precisely estimated nulls and merely non-significant effects. I conclude by emphasizing the value of convergence across methods, datasets, and settings.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag124"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Tamar Kricheli Katz"
+      ],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1093/icon/moag124",
+      "first_seen_jst": "2026-12-02",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag124"
+      ],
+      "requires_manual_verification": true,
+      "title": "When do constitutions matter?",
+      "url": "https://doi.org/10.1093/icon/moag124"
+    },
+    {
+      "abstract": "While abortion pills have sparked a revolution in legal and illegal abortion in many parts of the world, one important fact about them has been largely forgotten. An early vision saw these pills as ‘contragestives’, technologies of fertility control that challenge existing understandings of the distinction between contraception and abortion. While medical researchers are again increasingly excited about contragestives’ transformative potential, this can only be unlocked if the significant legal hurdles that have blocked research and development thus far can be overcome. In this paper, we explore the promise and challenge of contragestives with a focus on UK laws. We frame our analysis in terms of ‘minding the gap’ in two senses. First, we show how complex and deep‐rooted investments in the hidden time of early pregnancy beginnings have blocked potentially beneficial research and development, with law deeply implicated in the significant work done to ‘mind the gap’ between contraception and abortion. Second, we argue that the resulting laws are unclear, unjustified, poorly aligned with modern clinical practice, and unsupported by democratic mandate. This risks denying potentially important new options in fertility control to those who might use them, resulting in a gap in services about which we should mind deeply.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/1468-2230.70090",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70090",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70090"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sally Sheldon",
+        "Elena Caruso"
+      ],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1111/1468-2230.70090",
+      "first_seen_jst": "2026-12-02",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/1468-2230.70090",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70090",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70090"
+      ],
+      "requires_manual_verification": true,
+      "title": "Minding the Gap: Contragestive Futures and Regulatory Barriers",
+      "url": "https://doi.org/10.1111/1468-2230.70090"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/ejop.70052",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70052",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70052",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1111/ejop.70052",
+      "first_seen_jst": "2026-12-02",
+      "journal": "European Journal of Philosophy",
+      "journal_id": "J102",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/ejop.70052",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70052",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70052"
+      ],
+      "requires_manual_verification": true,
+      "title": "Issue Information",
+      "url": "https://doi.org/10.1111/ejop.70052"
+    },
+    {
+      "abstract": "Abstract Timothy Williamson has urged that we are at fault if we fail to take scepticism about knowledge and epistemic justification seriously. The paper is focused on the question, what it is to take scepticism seriously. One common thought is that the classical sceptical routines typically rely on assumptions that require an internalist understanding of epistemic justification, so that by going externalist, we can finesse them, The paper develops a case that the resulting externalist response to scepticism, when thought through, is open to Williamson's reproach. There is a potential defence, involving bringing to bear a leading idea in Wittgenstein's On Certainty. But resort to this defence involves qualifying the natural understanding of what it is to take scepticism seriously and has the effect that externalism has no essential role to play in the dissolution of the sceptical paradoxes.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/ejop.70129",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70129",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70129"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Crispin Wright"
+      ],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1111/ejop.70129",
+      "first_seen_jst": "2026-12-02",
+      "journal": "European Journal of Philosophy",
+      "journal_id": "J102",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/ejop.70129",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70129",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70129"
+      ],
+      "requires_manual_verification": true,
+      "title": "Taking Scepticism Seriously: Radical Externalism, Factive Warrant and\n                    On Certainty",
+      "url": "https://doi.org/10.1111/ejop.70129"
+    },
+    {
+      "abstract": "Over the past two decades, there has been an unprecedented surge in developments in outer space. Notable examples include reusable rockets and the emergence of new activities, such as mining, human settlement, and tourism. The term “New Space” has been coined to capture the significance of these advances. However, this new era of space exploration remains extremely costly. Against this backdrop, this article examines the conditions under which engaging in space exploration is justified. Drawing on a critical analysis of recent studies on territorial rights over unoccupied territories, this article proposes a principle of justice for the new space age. This principle clarifies the conditions under which space exploration is justified and concludes that, given the current circumstances of such exploration, the funding of New Space activities is unjust. For these activities to be just, a fundamental reorientation would be required. Furthermore, this principle of justice has important implications for debates surrounding space colonization and the terraforming of Mars.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.16995/pp.33468"
       ],
@@ -2562,7 +1004,7 @@
     }
   ],
   "journal_total": 145,
-  "likely_nonresearch_count": 1,
+  "likely_nonresearch_count": 0,
   "major_publishers": {
     "checked": 89,
     "failed": 0,
@@ -2570,15 +1012,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 41,
+  "political_backlog_unverified_count": 45,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 19,
-  "raw_candidate_count": 69,
-  "research_candidate_abstracts_available": 30,
-  "research_candidate_abstracts_missing": 36,
-  "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 66,
+  "publisher_first_online_in_window_verified_count": 16,
+  "raw_candidate_count": 27,
+  "research_candidate_abstracts_available": 24,
+  "research_candidate_abstracts_missing": 2,
+  "research_candidate_suspect_abstracts": 1,
+  "research_candidate_unverified_count": 26,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-01",
-  "window_start_jst": "2026-11-30"
+  "window_end_jst": "2026-12-02",
+  "window_start_jst": "2026-12-01"
 }

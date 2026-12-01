@@ -1,8 +1,8 @@
 {
-  "already_introduced_count": 0,
+  "already_introduced_count": 27,
   "book_review_abstracts_missing": 2,
   "book_review_candidate_count": 2,
-  "checked_at_utc": "2026-11-30T23:05:47.524850+00:00",
+  "checked_at_utc": "2026-12-01T05:50:34.867437+00:00",
   "collected_on": "2026-12-01",
   "counts": {
     "checked": 135,
@@ -10,7 +10,7 @@
     "truncated": 0,
     "unresolved": 9
   },
-  "eligible_candidate_count": 65,
+  "eligible_candidate_count": 42,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
@@ -21,7 +21,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Dharma Raju Bathini",
@@ -59,7 +59,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Simona Grande",
@@ -96,7 +96,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Jiawei Yu",
@@ -135,7 +135,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Tiho Ancev",
@@ -176,7 +176,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Han Li",
@@ -213,7 +213,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Cristhian Mauricio Beltrán Calderón"
@@ -249,7 +249,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Gatot Gunarso",
@@ -286,7 +286,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Ermanno Petrocchi",
@@ -324,7 +324,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Mohammad Muizzuddin Nizar Omar",
@@ -364,7 +364,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "José Renato Nascimento Tiraboschi Filho",
@@ -437,7 +437,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Lee Elkin"
@@ -473,7 +473,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Paula Landerreche Cardillo"
@@ -545,7 +545,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Benjamin Mason Meier",
@@ -586,7 +586,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Katharine McCabe",
@@ -623,7 +623,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Summer Ghaith",
@@ -661,7 +661,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Cheyney Ryan"
@@ -689,6 +689,42 @@
       "requires_manual_verification": false,
       "title": "Republicanism, Violence, and Domination: Reflections on the Possibility of Just Wars",
       "url": "https://doi.org/10.1017/s0892679426100586"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/13698230.2026.2769620",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Cédric Cortial"
+      ],
+      "crossref_online_date": "2026-11-30",
+      "crossref_subtype": "",
+      "date": "2026-11-30",
+      "doi": "10.1080/13698230.2026.2769620",
+      "first_seen_jst": "2026-12-01",
+      "journal": "Critical Review of International Social and Political Philosophy",
+      "journal_id": "J038",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/13698230.2026.2769620"
+      ],
+      "requires_manual_verification": true,
+      "title": "Fake problems can create real communities, but not real democracy",
+      "url": "https://doi.org/10.1080/13698230.2026.2769620"
     },
     {
       "abstract": "",
@@ -1560,7 +1596,7 @@
         "Feras Darwish Elhajji",
         "Stephen Sodeke"
       ],
-      "crossref_online_date": "2026-11-30",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-11-30",
       "doi": "10.1080/15265161.2026.2756664",
@@ -1569,7 +1605,7 @@
       "journal_id": "J062",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "unconfirmed",
       "publication_date_is_api_candidate": true,
       "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
@@ -1633,7 +1669,7 @@
         "Elizabeth Lanphier",
         "Uchenna E. Anani"
       ],
-      "crossref_online_date": "2026-11-30",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-11-30",
       "doi": "10.1080/15265161.2026.2756666",
@@ -1642,7 +1678,7 @@
       "journal_id": "J062",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "unconfirmed",
       "publication_date_is_api_candidate": true,
       "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
@@ -1853,7 +1889,7 @@
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Christopher Bennett"
@@ -1889,7 +1925,7 @@
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Kyla Ebels-Duggan"
@@ -1924,7 +1960,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Ilkin Huseynli"
@@ -1984,7 +2020,7 @@
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "book_review_candidate",
       "authors": [
         "Raamy Majeed"
@@ -2020,7 +2056,7 @@
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "book_review_candidate",
       "authors": [
         "Luke Roelofs"
@@ -2055,7 +2091,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Michael Foran"
@@ -2090,7 +2126,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Maximilian van Remmen"
@@ -2239,6 +2275,45 @@
       "url": "https://doi.org/10.1111/meta.70056"
     },
     {
+      "abstract": "ABSTRACT Dispositional views hold that an action has moral worth insofar as it manifests some degree of the agent's disposition to treat a right‐making reason as such. These views are attractive because they get things right in cases of inverse akrasia and avoid the deviance problem. However, in this paper, I challenge those views. I argue that such dispositions are not necessary: there might be actions that possess moral worth yet do not manifest any degree of the relevant disposition whatsoever. Moreover, I raise an additional, more qualified challenge to them. I argue that the manifestation of the dispositions specified by those views does not, by itself, fully explain differences in degrees of moral worth. I then tentatively propose a way out: an alternative view that grounds moral worth in good reasoning from the right‐making considerations.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/rati.70052",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70052",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70052"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jean Caiaffo Caldas"
+      ],
+      "crossref_online_date": "2026-11-30",
+      "crossref_subtype": "",
+      "date": "2026-11-30",
+      "doi": "10.1111/rati.70052",
+      "first_seen_jst": "2026-12-01",
+      "journal": "Ratio",
+      "journal_id": "J093",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/rati.70052",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70052",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70052"
+      ],
+      "requires_manual_verification": true,
+      "title": "Moral Worth and Dispositions",
+      "url": "https://doi.org/10.1111/rati.70052"
+    },
+    {
       "abstract": "One year after the Universal Declaration of Human Rights was adopted, the French Catholic philosopher Jacques Maritain delivered the prominent Walgreen Foundation Lectures at the University of Chicago. In them, he offers a nuanced philosophical justification for why a universal declaration on human rights could be made, and why it possesses the moral authority to be enforced. Analyzing those lectures and his other works, this paper explores Maritain’s idiosyncratic theory of natural law, which is rooted in Aristotelian and Thomistic philosophy but incorporates a Hegelian understanding of historical contingency and progress. I argue that Maritain’s natural law theory provides a novel approach to moral philosophy (one that navigates between historicism and essentialism), while providing firm philosophical grounding to a human rights project that is increasingly tenuous.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1177/00905917261509341"
@@ -2274,13 +2349,85 @@
       "url": "https://doi.org/10.1177/00905917261509341"
     },
     {
+      "abstract": "Voluntary sustainability standards (VSS), such as Fairtrade, seek to improve social and environmental conditions by linking consumer demand for ethically produced goods to production standards. These market-based initiatives are particularly relevant in sectors where public regulation is weak. Their ethical legitimacy depends on whether they generate meaningful welfare improvements for the workers they are intended to benefit. This study addresses this issue by investigating the effects of adopting Fairtrade mining standards on workers in Ghana’s artisanal and small-scale gold mining (ASGM) sector. Using survey data from more than 1,700 miners, we employ a difference-in-differences design to estimate the effects of VSS adoption on earnings, health outcomes, and workforce composition. Our findings indicate modest improvements in health outcomes alongside substantial reductions in earnings. Risk-averse workers experience greater health improvements, while differences in risk preferences between treatment and comparison groups point to selective participation. These findings reveal a central tension in sustainability governance: in hazardous production environments, efforts to reduce occupational risks may also limit workers’ earning opportunities, particularly when market incentives fail to compensate for the economic costs of compliance. They underscore the importance of evaluating the ethical legitimacy of VSS based on their consequences for workers and the distribution of costs and benefits.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10551-026-06544-w"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Frank Hubers"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.1007/s10551-026-06544-w",
+      "first_seen_jst": "2026-12-01",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06544-w",
+      "publisher_online_date": "2026-12-01",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06544-w"
+      ],
+      "requires_manual_verification": false,
+      "title": "Fairtrade and the Limits of Voluntary Sustainability Standards: Empirical Insights from Artisanal and Small-Scale Gold Miners",
+      "url": "https://doi.org/10.1007/s10551-026-06544-w"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.Over the past two decades, there has been an unprecedented surge in developments in outer space. Notable examples include reusable rockets and the emergence of new activities, such as mining, human settlement, and tourism. The term “New Space” has been coined to capture the significance of these advances. However, this new era of space exploration remains extremely costly. Against this backdrop, this article examines the conditions under which engaging in space exploration is justified. Drawing on a critical analysis of recent studies on territorial rights over unoccupied territories, this article proposes a principle of justice for the new space age. This principle clarifies the conditions under which space exploration is justified and concludes that, given the current circumstances of such exploration, the funding of New Space activities is unjust. For these activities to be just, a fundamental reorientation would be required. Furthermore, this principle of justice has important implications for debates surrounding space colonization and the terraforming of Mars.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.16995/pp.33468"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "S. A. Vrech"
+      ],
+      "crossref_online_date": "2026-12-01",
+      "crossref_subtype": "",
+      "date": "2026-12-01",
+      "doi": "10.16995/pp.33468",
+      "first_seen_jst": "2026-12-01",
+      "journal": "Political Philosophy",
+      "journal_id": "J027",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.16995/pp.33468",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.16995/pp.33468"
+      ],
+      "requires_manual_verification": true,
+      "title": "Is it Just to Engage in Space Exploration?",
+      "url": "https://doi.org/10.16995/pp.33468"
+    },
+    {
       "abstract": "After the 2008 Financial Crisis, regulators in the United States and abroad enacted a wide range of policies designed to strengthen the financial system. Despite considering several proposed changes to the tax code, lawmakers almost exclusively relied on other regulatory tools. That inaction was a missed opportunity, and the consequences of that oversight persist. Tax policy is an underappreciated dimension of financial regulation. The tax code already promotes financial stability in several important ways, such as by incentivizing banks to build reserves for bad loans and recognize losses on debt securities, and by providing predictable tax treatment during crises. These provisions demonstrate that well-designed taxation can reinforce the goals of traditional financial regulation. However, this Note identifies areas where the tax code pushes banks to engage in behavior at odds with the typical goals of bank regulation. Most prominently, while many lawmakers and scholars want banks to hold more capital, the tax code’s distinct treatment of debt and equity incentivizes banks to issue less. Preferential treatment for securitized assets contributed to the securitization boom in the lead-up to the 2008 Financial Crisis and continues to push risk outside the regulatory perimeter. Additionally, the credit union tax exemption has subsidized the growth of large institutions whose activities are increasingly indistinguishable from those of taxable banks and that operate under a separate regulatory framework that is in some respects less stringent.\n\nThese tensions are not inevitable, and this Note argues that bank taxation should be understood and deployed as a financial stability tool. To that end, this Note surveys several proposals that would better align bank taxation and financial regulation. Policymakers should consider three tax-based reforms: an allowance for common equity regulatory capital to reduce the bias against equity issuance, a balance sheet levy on unstable bank liabilities to force large institutions to internalize their systemic risk, and the repeal of the credit union exemption for large institutions to eliminate a competitive distortion that benefits less stringently regulated entities. Finally, this Note addresses a fourth often-discussed proposal, a financial transaction tax, which would likely undermine rather than promote financial stability and should be approached with caution. Financial regulation does not exist in a vacuum. Lawmakers and scholars can and should treat tax policy as an integral component of the financial regulatory agenda.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.36644/mlr125.3.bank"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Jacob Gerszten"
@@ -2315,7 +2462,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Travis Crum"
@@ -2350,7 +2497,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Nadia Cianca"
@@ -2385,7 +2532,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Eve Primus"
@@ -2423,14 +2570,14 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 39,
+  "political_backlog_unverified_count": 41,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 18,
-  "raw_candidate_count": 65,
-  "research_candidate_abstracts_available": 27,
-  "research_candidate_abstracts_missing": 35,
+  "publisher_first_online_in_window_verified_count": 19,
+  "raw_candidate_count": 69,
+  "research_candidate_abstracts_available": 30,
+  "research_candidate_abstracts_missing": 36,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 62,
+  "research_candidate_unverified_count": 66,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
   "window_end_jst": "2026-12-01",
   "window_start_jst": "2026-11-30"

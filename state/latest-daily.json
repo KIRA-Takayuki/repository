@@ -1,1308 +1,19 @@
 {
-  "already_introduced_count": 24,
+  "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 1,
-  "checked_at_utc": "2026-12-02T13:11:52.845396+00:00",
-  "collected_on": "2026-12-02",
+  "book_review_candidate_count": 0,
+  "checked_at_utc": "2026-12-02T16:16:53.542608+00:00",
+  "collected_on": "2026-12-03",
   "counts": {
     "checked": 135,
     "failed": 1,
     "truncated": 0,
     "unresolved": 9
   },
-  "eligible_candidate_count": 35,
+  "eligible_candidate_count": 32,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "Voluntary sustainability standards (VSS), such as Fairtrade, seek to improve social and environmental conditions by linking consumer demand for ethically produced goods to production standards. These market-based initiatives are particularly relevant in sectors where public regulation is weak. Their ethical legitimacy depends on whether they generate meaningful welfare improvements for the workers they are intended to benefit. This study addresses this issue by investigating the effects of adopting Fairtrade mining standards on workers in Ghana’s artisanal and small-scale gold mining (ASGM) sector. Using survey data from more than 1,700 miners, we employ a difference-in-differences design to estimate the effects of VSS adoption on earnings, health outcomes, and workforce composition. Our findings indicate modest improvements in health outcomes alongside substantial reductions in earnings. Risk-averse workers experience greater health improvements, while differences in risk preferences between treatment and comparison groups point to selective participation. These findings reveal a central tension in sustainability governance: in hazardous production environments, efforts to reduce occupational risks may also limit workers’ earning opportunities, particularly when market incentives fail to compensate for the economic costs of compliance. They underscore the importance of evaluating the ethical legitimacy of VSS based on their consequences for workers and the distribution of costs and benefits.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06544-w"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Frank Hubers"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s10551-026-06544-w",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06544-w",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06544-w"
-      ],
-      "requires_manual_verification": false,
-      "title": "Fairtrade and the Limits of Voluntary Sustainability Standards: Empirical Insights from Artisanal and Small-Scale Gold Miners",
-      "url": "https://doi.org/10.1007/s10551-026-06544-w"
-    },
-    {
-      "abstract": "What is the role of observation in knowing what we are doing? Since Elizabeth Anscombe’s Intention , a popular answer is that this form of self-knowledge is distinctively ‘without observation’. On this view, our agentive self-knowledge may be enabled by observation but is not itself grounded in, or justified by observational sources. In this paper, I examine the way the possibility of self-knowledge of action by observation has been discussed in the literature, and set out what I will term ‘the success criterion’ as a coherent and more promising approach. I then draw on evidence from experimental studies and neurological conditions to argue that self-knowledge of action by observation is plausible in at least some cases, such as those involving proprioceptive loss. I finally respond to various objections before concluding that we can procure self-knowledge of action in different, observational and non-observational, ways.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11229-026-05843-z"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Víctor M. Verdejo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s11229-026-05843-z",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05843-z",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11229-026-05843-z"
-      ],
-      "requires_manual_verification": false,
-      "title": "Self-knowing and self-observing agents",
-      "url": "https://doi.org/10.1007/s11229-026-05843-z"
-    },
-    {
-      "abstract": "Abstract According to Phenomenal Conservatism (PC), we have mental states called “seemings” that play a foundational role in justifying beliefs (Huemer, 2007; McAllister, 2023). John Hawthorne and Maria Lasonen-Aarnio (2021) have recently argued that PC should be rejected because it has implications that are contrary to Bayesian reasoning. This paper shows that Hawthorne and Lasonen-Aarnio’s Bayesian objections fail due to four unjustified assumptions they make about the nature of epistemic justifications and evidential priors. The analysis clarifies the limits of Bayesian modeling for PC and strengthens the case for PC as a viable foundationalist theory.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11229-026-05887-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Dan Baras"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s11229-026-05887-1",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05887-1",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11229-026-05887-1"
-      ],
-      "requires_manual_verification": false,
-      "title": "No Bayesian threat to phenomenal conservatism",
-      "url": "https://doi.org/10.1007/s11229-026-05887-1"
-    },
-    {
-      "abstract": "Recent debates about predicates of taste seek to explain how disagreements can be both genuine and, in some sense, faultless. I develop a realist but non-absolutist account that preserves determinate evaluation without requiring a final specification of evaluative standards. I motivate this view through a critical engagement with Tarnowski’s ( 2025 ) epistemicist absolutism, arguing that it relies on a tacit closure assumption (CA): that the standards governing predicate application admit of a final specification capable of fixing their extension across cases. Since the articulation of evaluative standards is structurally open-ended, this assumption cannot be sustained. In its place, I develop a form of conditioned realism grounded in condition-dependent evaluative determination. Determinate verdicts arise under specified conditions that may be complete without being final. Conditioned realism preserves the realist aspirations of absolutism while offering a unified account of faultless disagreement, reason-giving, and evaluative determination in matters of taste.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12136-026-00714-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Raja Rosenhagen"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s12136-026-00714-1",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Acta Analytica",
-      "journal_id": "J099",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00714-1",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12136-026-00714-1"
-      ],
-      "requires_manual_verification": false,
-      "title": "Beyond Closure: Conditioned Realism and Disagreement About Taste",
-      "url": "https://doi.org/10.1007/s12136-026-00714-1"
-    },
-    {
-      "abstract": "Abstract Many studies have reported that large language models (LLMs) tend to express similar values to people from Western countries, such as prioritizing individualism over collectivism. However, evidence for this ethical bias comes mostly from LLMs made by American companies, which raises the possibility that culture-specific decisions about how to pretrain and fine-tune LLMs dictate their values. The current crop of state-of-the-art LLMs includes several made in China, so we conducted the first large-scale interdisciplinary investigation of how models made in China and the USA align with people from China and the USA. We elicited responses from ten Chinese models and ten American models to the Moral Foundations Questionnaire 2.0 and the World Values Survey, two well-validated measures with responses from thousands of Chinese and American people. We found that all 20 models respond to both surveys more like American people than like Chinese people. This skew toward American responses tends to be smaller when comparing LLMs to people who are younger or more educated, and it is slightly mitigated when prompting the models in Chinese or imposing a Chinese persona on the models. Given that LLMs may serve as tools for soft power competition between China and the USA, this persistent alignment with Americans may have important implications for geopolitics, and given that LLMs already help people make decisions, it has important implications for daily life.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01568-4"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "David A. Haslett",
-        "Linus Ta-Lun Huang",
-        "Leila Khalatbari",
-        "Antoni B. Chan",
-        "Janet H. Hsiao"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s43681-026-01568-4",
-      "first_seen_jst": "2026-12-02",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01568-4",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01568-4"
-      ],
-      "requires_manual_verification": false,
-      "title": "Made in China, aligned with the USA: Chinese LLMs express similar moral values to American people",
-      "url": "https://doi.org/10.1007/s43681-026-01568-4"
-    },
-    {
-      "abstract": "Debates on artificial intelligence (AI) and consciousness often focus on technical capabilities and behavioral outputs while overlooking the political assumptions through which entities are classified as objects or subjects. This article examines the relationship between artificial creation, ownership, and moral personhood through a feminist philosophical framework. Drawing on objectification theory, relational autonomy, reproductive ethics, and intergenerational care, it asks whether an entity deliberately built and governed as an artifact could, under hypothetical conditions of phenomenal consciousness, challenge its classification as property. Rather than claiming that existing AI systems possess consciousness, sentience, or moral standing, this conceptual analysis separates computational intelligence, behavioral agency, phenomenal consciousness, moral status, and legal recognition. It shows that feminist philosophy helps clarify how power shapes moral recognition and what responsibilities current decision-makers owe to future generations and underrepresented groups who will inherit the consequences of AI governance.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01573-7"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Robyn Keramaty"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1007/s43681-026-01573-7",
-      "first_seen_jst": "2026-12-02",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01573-7",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01573-7"
-      ],
-      "requires_manual_verification": false,
-      "title": "Would it be murder? Power, personhood, and the politics of creation",
-      "url": "https://doi.org/10.1007/s43681-026-01573-7"
-    },
-    {
-      "abstract": "Abstract The United States’ immigration adjudication framework is constrained by a critical backlog of 3.5 million cases, challenging administrative justice and due process. While the U.S. Executive Office for Immigration Review (EOIR) remains paralyzed by obsolete software and passive digitization, the Brazilian Judiciary successfully utilizes a microservices-based algorithmic governance ecosystem to manage its national docket. This Article advances a modernized doctrine of Digital Legal Transplants to theorize an urgent South-to-North migration of judicial technology. Embracing the paradigm where Law is Code, this research demonstrates how Natural Language Processing (NLP) and unsupervised clustering algorithms—specifically the Brazilian Bem-te-vi system—can resolve mass U.S. asylum litigation. Deploying these algorithms consolidates the adjudication of objective Country Conditions, preserving judicial resources for subjective credibility assessments. Furthermore, utilizing artificial intelligence for Intelligent Triage to enforce strict procedural compliance—resolving the defective notices dilemma from Niz–Chavez v. Garland —recasts AI as a guardian of algorithmic due process. Ultimately, the Article establishes a global ethical-regulatory arc, juxtaposing Brazil’s National Council of Justice (CNJ) Resolution No. 615/2025 with the European Union’s Artificial Intelligence Act (EU AI Act) to construct a tripartite governance model mandating non-delegable human oversight for high-risk judicial AI.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/glj.2026.10257"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Glauber Laranjo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/glj.2026.10257",
-      "first_seen_jst": "2026-12-02",
-      "journal": "German Law Journal",
-      "journal_id": "J126",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/glj.2026.10257",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/glj.2026.10257"
-      ],
-      "requires_manual_verification": false,
-      "title": "Coded Justice: Digital Legal Transplants and the Algorithmic Rescue of U.S. Immigration Courts",
-      "url": "https://doi.org/10.1017/glj.2026.10257"
-    },
-    {
-      "abstract": "Abstract Colonial and imperial aggressors have long co-opted women’s rights. At times, colonized peoples also deploy similar frameworks against one another. In this article, I trace this dynamic with respect to the hijab (the Islamic veil), and with a focus on two advocacy movements: “World Hijab Day” (WHD) and “No Hijab Day” (NHD). These movements capture the “freedom” versus “oppression” dichotomy that structures most public debate on the practice. Despite both movements’ aim of protecting Muslim girls and women, their opposition creates an obstacle for both movements and benefits third-party aggressors: the Islamophobes and the Islamist Right. Recalling Edward Said’s work (1978, 1998), I trace the influence of orientalism and flipped-orientalism on these third-party aggressors and show how their narratives structure the disagreement between the two movements. Comparing this case with Luvell Anderson’s (2017) account of a Type 4 impasse, I argue that the case of World Hijab Day (WHD)-No Hijab Day (NHD) constitutes a new type of hermeneutical impasse, the “third-party impasse,” characterized by contributory injustice, as conceptualized by Kristie Dotson (2012). This impasse is further cemented by the gatekeeping of white-Western feminists in academia, and the dangerous illusion, explained by Mahmood Mamdani (2002, 2004), that “good Muslims” will be protected by the West.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10115"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tasneem Alsayyed"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/hyp.2026.10115",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10115",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10115"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Third-Party Impasse: Contributory Injustice and Hijab Discourse",
-      "url": "https://doi.org/10.1017/hyp.2026.10115"
-    },
-    {
-      "abstract": "Abstract This paper follows the financing of the development of Zolgensma (onasemnogene abeparvovec), a gene therapy for spinal muscular atrophy (SMA), which included contributions or subsidies from governments, universities, research organizations and charities. This paper finds that private investments in research and development only occurred after the therapy had entered a clinical trial that was initially funded by charities, and that the costs of all trials undertaken to obtain FDA approval were relatively small (less than $10 million), due to the small number of patients enrolled. The upfront costs of acquiring rights to the patents on Zolgensma, before FDA approval, was more than $200 million – more than 20 times the costs of the clinical trials. The paper discusses the impact of the high price of the treatment on access, and discusses a number of policy issues, including those relating to improved transparency, pricing policies and more fundamental reforms in the way that new treatments for rare diseases are financed.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/jme.2026.10315"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "James Packard Love",
-        "Claire Cassedy",
-        "Arianna Schouten"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/jme.2026.10315",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10315",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/jme.2026.10315"
-      ],
-      "requires_manual_verification": false,
-      "title": "Following the Money: Financing the Development of Zolgensma",
-      "url": "https://doi.org/10.1017/jme.2026.10315"
-    },
-    {
-      "abstract": "Abstract Corporate actors have increasingly asserted proprietary interests in information not traditionally recognized as trade secrets. In one ongoing legal challenge, Vanda Pharmaceuticals alleges that Food and Drug Administration (FDA)-recommended dissolution specifications, impurities testing, and micronization information are the company’s trade secrets. Vanda claims FDA’s alleged use and disclosure of the information to generic competitors violates the Takings Clause of the US Constitution. Vanda argues that agency disclosure of a trade secret is a per se taking. Vanda’s case exemplifies a worrisome recent trend in which regulated companies use claims of interference with trade secrets to challenge regulatory action they dislike. The Vanda case is likely to set an important precedent. In this article, we challenge Vanda’s argument through a review of case law and original public policy analysis. We show that, as a matter of law, no alleged taking of a trade secret can succeed without a government promise of secrecy. Absent a promise, regulators have latitude to use and disclose information that regulated companies claim to be trade secrets. Next, we argue that if courts find otherwise, generic competition, FDA’s ability to communicate important health and safety information to the public, and federal regulation writ large could be obstructed.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/jme.2026.10325"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Claire Huang",
-        "Benjamin Anderson",
-        "Liam Bendicksen",
-        "Humphrey Shen",
-        "Aaron S. Kesselheim",
-        "Christopher Morten"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/jme.2026.10325",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10325",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/jme.2026.10325"
-      ],
-      "requires_manual_verification": false,
-      "title": "Trade Secrecy’s Encroachment on Federal Regulation:\n                    Vanda v. United States\n                    and the Future of Regulators’ Right to Use “Secret” Information",
-      "url": "https://doi.org/10.1017/jme.2026.10325"
-    },
-    {
-      "abstract": "Abstract In this article, we theorize a counterpart to legal estrangement, which we call “legal alignment,” wherein white people’s perceptions of institutionalized racism translate into increased alignment with police. We draw on mixed-methods results from a survey administered at two colleges in 2008 and 2019 – a period marked by the Black Lives Matter Movement and social awareness of racialized police violence. Using vignettes, the survey examines participants’ legal consciousness regarding constitutional rights in police encounters. Distinct patterns emerged between cohorts: In 2008, cultural capital was significantly associated with police compliance while racialized identities were not. In 2019, these results reversed: Black and Latine respondents expressed less willingness to comply than white and Asian respondents, and cultural capital ceased to predict compliance. In 2019 compared to 2008, Black respondents showed the largest decrease in compliance, while white respondents showed the largest increase. Respondents’ justifications shed light on these trends. In 2019 versus 2008, Black and Latine respondents justified their rights assertions with more distrust reasoning; white respondents justified their compliance with more trust reasoning. Bridging legal consciousness with critical race theory, we identify “legal alignment,” wherein heightened awareness of racialized policing translated into increased white trust in and compliance with police requests.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2026.10139"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Katie R. Billings",
-        "Kathryne M. Young"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/lsr.2026.10139",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Law &amp; Society Review",
-      "journal_id": "J020",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10139",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/lsr.2026.10139"
-      ],
-      "requires_manual_verification": false,
-      "title": "Legal Consciousness and Critical Race Theory: Understanding Racialized Legal Alignment with Police",
-      "url": "https://doi.org/10.1017/lsr.2026.10139"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921626101418/resource/name/firstPage-pdf-S0023921626101418a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2026.10141"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Andrew Graan"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/lsr.2026.10141",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Law &amp; Society Review",
-      "journal_id": "J020",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10141",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/lsr.2026.10141"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Pandemic Workplace: How We Learned to Be Citizens in the Office\n                    . By Ilana Gershon. Chicago: University of Chicago Press, 2024.",
-      "url": "https://doi.org/10.1017/lsr.2026.10141"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101272/resource/name/firstPage-pdf-S0034670526101272a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0034670526101272"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Charlotte Lee"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/s0034670526101272",
-      "first_seen_jst": "2026-12-02",
-      "journal": "The Review of Politics",
-      "journal_id": "J050",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101272",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0034670526101272"
-      ],
-      "requires_manual_verification": true,
-      "title": "Matthew Bell, Goethe: A Life in Ideas (Princeton and Oxford: Princeton University Press, 2025. Pp. x, 755.)",
-      "url": "https://doi.org/10.1017/s0034670526101272"
-    },
-    {
-      "abstract": "Abstract Increasingly influential illiberal and authoritarian movements are seeking an intellectual foundation for their attacks on liberal democracy. In this context, a new reception of Eric Voegelin’s works has departed from the image of an antitotalitarian thinker defending a robust conception of liberal democracy and presents him as a resource for their projects. Critics have responded by questioning Voegelin’s antitotalitarian image, accusing him of being closer to the Austrian authoritarian regime and National Socialism than previously thought. By analyzing a substantial amount of previously unknown archival materials, this article presents a decisive contribution to the debate. It demonstrates that Voegelin, to a significant extent, sided with the Austrian dictatorship and defended it as an authoritarian alternative to both parliamentary democracy and National Socialism. This analysis not only clarifies Voegelin’s position at that time but also sheds light on the multiple aspects of democratic erosion and the political role of intellectuals today.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0034670526101351"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Bruno Godefroy"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/s0034670526101351",
-      "first_seen_jst": "2026-12-02",
-      "journal": "The Review of Politics",
-      "journal_id": "J050",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101351",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0034670526101351"
-      ],
-      "requires_manual_verification": false,
-      "title": "Eric Voegelin and the Austrian Dictatorship: Science and Politics under Authoritarianism",
-      "url": "https://doi.org/10.1017/s0034670526101351"
-    },
-    {
-      "abstract": "Abstract This article examines theologian Stanley Hauerwas’s political theology as a radical challenge to American liberalism, positioning his thought within Louis Hartz’s framework of America’s Lockean consensus. Drawing on narrative theology and post-liberal epistemology, Hauerwas argues that liberalism’s foundational claim—that we have “no story”—renders it fundamentally false and incapable of sustaining coherent meaning or genuine political obligation. Against liberalism’s privatization of religion, Hauerwas envisions the church as an alternative polis with ontological and moral priority over the nation-state. This counter-polity, rooted in the story of Jesus Christ, calls Christians to reject Constantinian accommodation with secular power, embrace radical non-violence, and understand their primary political task as being the church rather than reforming liberal society. If taken seriously by Christians, it could create genuine signs of contradiction capable of destabilizing both the liberal consensus and contemporary understandings of Christianity’s relationship to democratic politics.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0034670526101363"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Christopher M. Duncan"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/s0034670526101363",
-      "first_seen_jst": "2026-12-02",
-      "journal": "The Review of Politics",
-      "journal_id": "J050",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101363",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0034670526101363"
-      ],
-      "requires_manual_verification": false,
-      "title": "Stanley Hauerwas on the Contingency of the American Liberal State",
-      "url": "https://doi.org/10.1017/s0034670526101363"
-    },
-    {
-      "abstract": "Abstract Bernard Bolzano (*1781 in Prague, †1848 in Prague), known as the greatest logician between Leibniz and Frege, was also the most important exponent of utilitarianism among German-speaking philosophers in the 19th century. This paper explains his principle of the general welfare ( Princip des gemeinen Wohles ) as a criterion of moral rightness that covers both obligatory and supererogatory actions. It also comments on the conception of happiness that is invoked in that principle, and it briefly reports on the history of the principle. Finally, the paper shows that Bolzano also anticipated some of the most important objections against utilitarianism which were put forward many decades after his death by anglophone philosophers, and it argues that his attempts at defusing them are largely successful.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0953820826100491"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Wolfgang Künne"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/s0953820826100491",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Utilitas",
-      "journal_id": "J052",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100491",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0953820826100491"
-      ],
-      "requires_manual_verification": false,
-      "title": "Bolzano’s Utilitarian Ethics",
-      "url": "https://doi.org/10.1017/s0953820826100491"
-    },
-    {
-      "abstract": "Abstract Henry Sidgwick’s The Methods of Ethics , which this special issue celebrates, is remarkably innovative moral philosophizing. This introduction explains why and then summarizes each of the contributions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0953820826100508"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "David Weinstein"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1017/s0953820826100508",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Utilitas",
-      "journal_id": "J052",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100508",
-      "publisher_online_date": "2026-12-01",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0953820826100508"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Methods of Ethics\n                    at 150",
-      "url": "https://doi.org/10.1017/s0953820826100508"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/13698230.2026.2769624",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Will Kujala"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1080/13698230.2026.2769624",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/13698230.2026.2769624"
-      ],
-      "requires_manual_verification": true,
-      "title": "Nonideal theory and the critique of policing",
-      "url": "https://doi.org/10.1080/13698230.2026.2769624"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/13698230.2026.2772315",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Fausto Corvino"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1080/13698230.2026.2772315",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/13698230.2026.2772315"
-      ],
-      "requires_manual_verification": true,
-      "title": "Extreme wealth and climate justice: a limitarian defence of the Global Justice Platform’s top 1% priority proposal",
-      "url": "https://doi.org/10.1080/13698230.2026.2772315"
-    },
-    {
-      "abstract": "Abstract Mila Versteeg’s Foreword offers a precise and illuminating map of what empirical constitutional studies has become. The observations that follow aim to advance that agenda, focusing on decoupling, timing, and null results. I argue that decoupling is not only an outcome to explain, but also a phenomenon whose causes and consequences deserve further empirical exploration. Understanding why, when, and where constitutions matter requires attention to their full lifecycle and a distinction between precisely estimated nulls and merely non-significant effects. I conclude by emphasizing the value of convergence across methods, datasets, and settings.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/icon/moag124"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tamar Kricheli Katz"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1093/icon/moag124",
-      "first_seen_jst": "2026-12-02",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/icon/moag124"
-      ],
-      "requires_manual_verification": true,
-      "title": "When do constitutions matter?",
-      "url": "https://doi.org/10.1093/icon/moag124"
-    },
-    {
-      "abstract": "Abstract Public law has traditionally associated vulnerability with the characteristics of individuals and their affiliation with protected groups. This article argues that in the administrative state, the sources lie instead in the procedural and institutional architecture through which the state acts. It introduces the concept of “administrative vulnerability,” a relational, layered, and situational condition arising from the power asymmetries and dependencies that structure the relationship between individuals and public authorities. Drawing on EU and European Convention on Human Rights frameworks, on illustrations from a selected number of domestic legal systems (France, The Netherlands, Denmark, and Belgium), on legal and sociolegal scholarship on vulnerability, and on interdisciplinary work on digital exclusion, the article explains why, who, and when individuals become vulnerable before government. The conceptual framework of administrative vulnerability offers both theoretical and operational contributions to public law. Theoretically, it brings together public law and sociolegal theories of vulnerability and structural injustice and situates them within the state–individual relationship and the administrative law principles that have traditionally governed it. In doing so, it calls for a reorientation of administrative law from a logic of standardization and procedural neutrality to one of structural attentiveness and contextual sensitivity. Operationally, the framework invites public authorities to replace fixed categories of “vulnerable groups” with dynamic, situational, relational, and layered assessments of the position of individuals before government, to conduct audits of bureaucracy that trace the impact of administrative burdens on the exercise of rights, to communicate with individuals more empathically, and to adopt adaptive safeguards such as flexible deadlines, personalized assistance, and hybrid digital–human interfaces.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/icon/moag127"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Malou Beck",
-        "Sofia Ranchordás",
-        "Gianclaudio Malgieri"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1093/icon/moag127",
-      "first_seen_jst": "2026-12-02",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/icon/moag127"
-      ],
-      "requires_manual_verification": true,
-      "title": "On why we need a theory of administrative vulnerability: Toward a reconceptualization of vulnerability in administrative law",
-      "url": "https://doi.org/10.1093/icon/moag127"
-    },
-    {
-      "abstract": "Abstract This Afterword to Mila Versteeg’s Foreword on empirical constitutional studies examines the capabilities of large language models (LLMs) to code legal materials. Using hand-coded equality decisions as a benchmark, it asked ChatGPT 5.4 and Claude Opus 4.6 to code fifty judgments each from the US Supreme Court and the German Federal Constitutional Court. When given the texts of the decisions, both models achieved accuracy rates mostly of 90% or above, comparable to human coders. However, they struggled more with interpretively demanding variables. Furthermore, ChatGPT also showed a doctrinal majority-class bias. When the models were not given the texts of the decisions, but had to locate the information themselves, accuracy dropped sharply. The Afterword concludes that the reliability of LLMs depends on the task and must be validated rather than assumed. It also identifies new risks, such as researcher degrees of freedom in prompting and the erosion of coding expertise, and argues that empirical researchers will increasingly focus on designing coding schemes and validating machine output.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/icon/moag131"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Niels Petersen"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1093/icon/moag131",
-      "first_seen_jst": "2026-12-02",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/icon/moag131"
-      ],
-      "requires_manual_verification": true,
-      "title": "Empirical constitutional studies—On the potential of artificial intelligence: Afterword to the Foreword by Mila Versteeg",
-      "url": "https://doi.org/10.1093/icon/moag131"
-    },
-    {
-      "abstract": "While abortion pills have sparked a revolution in legal and illegal abortion in many parts of the world, one important fact about them has been largely forgotten. An early vision saw these pills as ‘contragestives’, technologies of fertility control that challenge existing understandings of the distinction between contraception and abortion. While medical researchers are again increasingly excited about contragestives’ transformative potential, this can only be unlocked if the significant legal hurdles that have blocked research and development thus far can be overcome. In this paper, we explore the promise and challenge of contragestives with a focus on UK laws. We frame our analysis in terms of ‘minding the gap’ in two senses. First, we show how complex and deep‐rooted investments in the hidden time of early pregnancy beginnings have blocked potentially beneficial research and development, with law deeply implicated in the significant work done to ‘mind the gap’ between contraception and abortion. Second, we argue that the resulting laws are unclear, unjustified, poorly aligned with modern clinical practice, and unsupported by democratic mandate. This risks denying potentially important new options in fertility control to those who might use them, resulting in a gap in services about which we should mind deeply.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70090",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70090",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70090"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Sally Sheldon",
-        "Elena Caruso"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/1468-2230.70090",
-      "first_seen_jst": "2026-12-02",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70090",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70090",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70090"
-      ],
-      "requires_manual_verification": true,
-      "title": "Minding the Gap: Contragestive Futures and Regulatory Barriers",
-      "url": "https://doi.org/10.1111/1468-2230.70090"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/ejop.70052",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70052",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70052",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/ejop.70052",
-      "first_seen_jst": "2026-12-02",
-      "journal": "European Journal of Philosophy",
-      "journal_id": "J102",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/ejop.70052",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70052",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70052"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/ejop.70052"
-    },
-    {
-      "abstract": "Abstract Timothy Williamson has urged that we are at fault if we fail to take scepticism about knowledge and epistemic justification seriously. The paper is focused on the question, what it is to take scepticism seriously. One common thought is that the classical sceptical routines typically rely on assumptions that require an internalist understanding of epistemic justification, so that by going externalist, we can finesse them, The paper develops a case that the resulting externalist response to scepticism, when thought through, is open to Williamson's reproach. There is a potential defence, involving bringing to bear a leading idea in Wittgenstein's On Certainty. But resort to this defence involves qualifying the natural understanding of what it is to take scepticism seriously and has the effect that externalism has no essential role to play in the dissolution of the sceptical paradoxes.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/ejop.70129",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70129",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70129"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Crispin Wright"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/ejop.70129",
-      "first_seen_jst": "2026-12-02",
-      "journal": "European Journal of Philosophy",
-      "journal_id": "J102",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/ejop.70129",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/ejop.70129",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/ejop.70129"
-      ],
-      "requires_manual_verification": true,
-      "title": "Taking Scepticism Seriously: Radical Externalism, Factive Warrant and\n                    On Certainty",
-      "url": "https://doi.org/10.1111/ejop.70129"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/josp.70048",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/josp.70048",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/josp.70048",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/josp.70048",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Journal of Social Philosophy",
-      "journal_id": "J035",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/josp.70048",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/josp.70048",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/josp.70048"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/josp.70048"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/josp.70049",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/josp.70049",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/josp.70049",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/josp.70049",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Journal of Social Philosophy",
-      "journal_id": "J035",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/josp.70049",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/josp.70049",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/josp.70049"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information ‐ NASSP Page",
-      "url": "https://doi.org/10.1111/josp.70049"
-    },
-    {
-      "abstract": "Abstract This paper examines the nature of philosophising, aiming to clarify what it means to engage in philosophical activity. It takes a critical stance towards teleologism, the view that philosophy must be defined by its aims, arguing that such an externalist framework fails to capture the essence of philosophy adequately. Instead, the paper proposes that philosophising should be understood internally, in terms of the structure and character of the activity itself. Philosophy is primarily an act of inquiry about a specific set of concepts. These concepts are taken here as abstract second‐order properties. These concepts tend to generate paradoxes or contradictions when closely examined. This makes concepts elusive and difficult to grasp. Philosophical inquiry is, however, uniquely suited to engage with these concepts. It does not resolve them in the way empirical science resolves problems but provides a framework for continual reflection, clarification, and critique. In light of this, the paper argues that the value of philosophy does not lie in its capacity to generate concrete knowledge or practical outcomes. Instead, its worth lies in its capacity to confront the fundamental questions and paradoxes embedded in our conceptual world.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/meta.70057",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70057",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70057"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ajay M. Mohan"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/meta.70057",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/meta.70057",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70057",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70057"
-      ],
-      "requires_manual_verification": true,
-      "title": "What It Means to Philosophise: Structure, Paradox, and Conceptual Reflection",
-      "url": "https://doi.org/10.1111/meta.70057"
-    },
-    {
-      "abstract": "ABSTRACT Slurs have a stinging impact that is virtually inescapable—in any context, whether used or mentioned, slurs cause a psychological slap. This observation makes available a sweeping style of objection to content‐based theories of slurs, and in doing so paves the way for non‐content‐based theories. Such views face two orthogonal choice‐points. First, what exactly triggers a slur's impact? Second, what psychological mechanism links trigger to effect? After charting the (heretofore uncharted) conceptual terrain, I defend a word‐based prohibitionist account of slurs' impactfulness. Along the way, I demonstrate the importance of empirical psycholinguistic research in assessing competing theories of slurs.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/nous.70080",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70080",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70080"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Elek Lane"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/nous.70080",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Noûs",
-      "journal_id": "J086",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/nous.70080",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70080",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70080"
-      ],
-      "requires_manual_verification": true,
-      "title": "Slurs: The Sound and the Fury",
-      "url": "https://doi.org/10.1111/nous.70080"
-    },
-    {
-      "abstract": "ABSTRACT This paper provides a critique of Matthew Boyle's theory of transparent self‐knowledge. I argue that his Sartre‐inspired reflectivist position fails to satisfy the theoretical requirements that Boyle himself sets for a sound account of transparency. Despite being explicitly designed to avoid the shortcomings of inferentialism, reflectivism falls into both the alienation problem and a variety of the Myth of the Given because it reproduces the two‐state structure of self‐knowledge and renders self‐knowledge rationally unintelligible. I argue that both failures share a common root in a psychologistic assumption that Boyle's account shares with the very inferentialism it seeks to overcome. According to the psychologistic assumption, the concepts through which a rational subject achieves an understanding of her own mental states are acquired on the basis of a prior nonconceptual grasp of generic forms of representation and volitionally exercised upon such states, rather than being constitutive of her mental activity as such. Once this assumption is identified and abandoned, a broadly idealist account of transparent self‐knowledge—one on which the self‐understanding of mental activity is internal to that activity—comes into view.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70139",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70139",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70139"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jakub Kańtoch"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.1111/theo.70139",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70139",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70139",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70139"
-      ],
-      "requires_manual_verification": true,
-      "title": "Transparency, Reflection and Psychologism",
-      "url": "https://doi.org/10.1111/theo.70139"
-    },
-    {
-      "abstract": "Over the past two decades, there has been an unprecedented surge in developments in outer space. Notable examples include reusable rockets and the emergence of new activities, such as mining, human settlement, and tourism. The term “New Space” has been coined to capture the significance of these advances. However, this new era of space exploration remains extremely costly. Against this backdrop, this article examines the conditions under which engaging in space exploration is justified. Drawing on a critical analysis of recent studies on territorial rights over unoccupied territories, this article proposes a principle of justice for the new space age. This principle clarifies the conditions under which space exploration is justified and concludes that, given the current circumstances of such exploration, the funding of New Space activities is unjust. For these activities to be just, a fundamental reorientation would be required. Furthermore, this principle of justice has important implications for debates surrounding space colonization and the terraforming of Mars.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.16995/pp.33468"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "S. A. Vrech"
-      ],
-      "crossref_online_date": "2026-12-01",
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.16995/pp.33468",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Political Philosophy",
-      "journal_id": "J027",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.16995/pp.33468",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.16995/pp.33468"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is it Just to Engage in Space Exploration?",
-      "url": "https://doi.org/10.16995/pp.33468"
-    },
-    {
-      "abstract": "After the 2008 Financial Crisis, regulators in the United States and abroad enacted a wide range of policies designed to strengthen the financial system. Despite considering several proposed changes to the tax code, lawmakers almost exclusively relied on other regulatory tools. That inaction was a missed opportunity, and the consequences of that oversight persist. Tax policy is an underappreciated dimension of financial regulation. The tax code already promotes financial stability in several important ways, such as by incentivizing banks to build reserves for bad loans and recognize losses on debt securities, and by providing predictable tax treatment during crises. These provisions demonstrate that well-designed taxation can reinforce the goals of traditional financial regulation. However, this Note identifies areas where the tax code pushes banks to engage in behavior at odds with the typical goals of bank regulation. Most prominently, while many lawmakers and scholars want banks to hold more capital, the tax code’s distinct treatment of debt and equity incentivizes banks to issue less. Preferential treatment for securitized assets contributed to the securitization boom in the lead-up to the 2008 Financial Crisis and continues to push risk outside the regulatory perimeter. Additionally, the credit union tax exemption has subsidized the growth of large institutions whose activities are increasingly indistinguishable from those of taxable banks and that operate under a separate regulatory framework that is in some respects less stringent.\n\nThese tensions are not inevitable, and this Note argues that bank taxation should be understood and deployed as a financial stability tool. To that end, this Note surveys several proposals that would better align bank taxation and financial regulation. Policymakers should consider three tax-based reforms: an allowance for common equity regulatory capital to reduce the bias against equity issuance, a balance sheet levy on unstable bank liabilities to force large institutions to internalize their systemic risk, and the repeal of the credit union exemption for large institutions to eliminate a competitive distortion that benefits less stringently regulated entities. Finally, this Note addresses a fourth often-discussed proposal, a financial transaction tax, which would likely undermine rather than promote financial stability and should be approached with caution. Financial regulation does not exist in a vacuum. Lawmakers and scholars can and should treat tax policy as an integral component of the financial regulatory agenda.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.36644/mlr125.3.bank"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jacob Gerszten"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.36644/mlr125.3.bank",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Michigan Law Review",
-      "journal_id": "J119",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.36644/mlr125.3.bank"
-      ],
-      "requires_manual_verification": true,
-      "title": "Bank Taxation as Financial Regulation",
-      "url": "https://doi.org/10.36644/mlr125.3.bank"
-    },
-    {
-      "abstract": "Post-ratification history has long been used as evidence of original understanding. But in recent years, post-ratification history has been invoked more expansively. Under the liquidation theory of constitutional interpretation, a course of deliberate practice can liquidate and thus settle the meaning of an ambiguous constitutional provision. As in other areas of constitutional law, the Founding and its aftermath loom large, and liquidation has been developed under the assumption that those who adopted a constitutional provision will remain in power and implement it in good faith.\n\nBut Reconstruction, Redemption, and Jim Crow problematize this newfound fascination with post-ratification history. The Reconstruction Amendments were backed almost exclusively by Republicans. After these Amendments’ adoptions, Republicans passed several enforcement acts protecting the rights of freed people, which are persuasive evidence of the original understanding of the Reconstruction Amendments. Reconstruction, however, was notoriously short-lived. As Democrats seized power across the South, they undermined Reconstruction’s gains and disenfranchised the overwhelming majority of Black men. This backsliding raises the question whether Redemption and Jim Crow liquidated—and thus subverted—the Reconstruction Amendments.\n\nThis Article unpacks numerous open questions about liquidation with an eye toward Reconstruction and its downfall. Using voting qualifications as a case study, this Article outlines how certain potential factors in the liquidation analysis—such as contemporaneousness, duration, motive, and democratic assent—impact the analysis of the Reconstruction Amendments. Specifically, if liquidation counts no contemporaneous practices and does not require democratic assent, then Redemption and Jim Crow plausibly—and alarmingly—liquidated the Reconstruction Amendments. More broadly, this Article posits that liquidation may need to be tailored for the Reconstruction Amendments and that a deferential approach to Congress’s Reconstruction Amendment enforcement authority may be a preferable solution that sidesteps many of liquidation’s pitfalls.\n\nThis Article is particularly timely as next year marks the 150th anniversary of the end of Reconstruction. Our nation must reckon with the consequences of Reconstruction’s failure. This Article calls for constitutional law and liquidation theory to take that tragedy seriously.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.36644/mlr125.3.liquidating"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Travis Crum"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.36644/mlr125.3.liquidating",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Michigan Law Review",
-      "journal_id": "J119",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.36644/mlr125.3.liquidating"
-      ],
-      "requires_manual_verification": true,
-      "title": "Liquidating Reconstruction",
-      "url": "https://doi.org/10.36644/mlr125.3.liquidating"
-    },
-    {
-      "abstract": "American courts treat tortiously killed or injured dogs as discrete units of property when calculating damages awards for their owners. In doing so, judges rely on tort doctrines developed for family pets and livestock, which all assume that the animal’s economic value inheres in the animal itself. This Note argues that this “discrete-asset assumption” cannot fully capture value in cases involving dogs whose economic value arises from an enterprise jointly created by the dog and its owner, rather than from the dog alone. This Note contrasts traditional income-producing dogs, whose value is derived from their services or pedigree, with modern pet-influencers, whose commercial value stems from online engagement and is relational, non-fungible, and coproduced with its owner. The damages-analysis valuation methods used by courts for centuries fail to capture the value of pets that generate income through social media. Without a workable framework for valuing tortiously killed or injured pet influencers, courts risk either systematically undercompensating these dogs’ owners or resorting to doctrinal workarounds that could set destabilizing and undesirable precedent.\n\nTo address these risks, this Note proposes a targeted adjustment to the existing valuation doctrine. In this “synthetic value” approach, the dog is still considered injured property, but courts can account for documented enterprise loss in cases where a dog’s economic value is tied to the social media enterprise created with the owner. This Note then proposes a practical framework that courts can use to assess documented income, enterprise longevity, relational non-fungibility, and mitigation. By moving beyond the discrete-asset assumption for a narrow subset of modern income-producing dogs, this Note offers a doctrinally grounded method for valuing the destruction of a pet-influencer enterprise.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.36644/mlr125.3.top"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Nadia Cianca"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.36644/mlr125.3.top",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Michigan Law Review",
-      "journal_id": "J119",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.36644/mlr125.3.top"
-      ],
-      "requires_manual_verification": true,
-      "title": "Top Dog, Bottom Dollar: A Synthetic Value Approach to Tort Damages",
-      "url": "https://doi.org/10.36644/mlr125.3.top"
-    },
-    {
-      "abstract": "The Constitution guarantees a right to counsel in criminal cases, but indigent criminal defendants are commonly left to languish in jail without legal representation for weeks, months, or even years before counsel is appointed to represent them. These delays are not isolated anomalies. They are systemic features of indigent defense delivery in many states, and the judiciary has begun to intervene. Courts in Maine, Massachusetts, Missouri, and Oregon have recently declared these delays unconstitutional and are ordering defendants released, dismissing charges, and imposing structural remedies to address these systemic failures.\n\nThis Article examines and synthesizes this emerging body of case law. It identifies the structural causes driving appointment delays, explaining why jurisdictions that rely heavily on private attorneys for indigent defense are especially likely to have unconstitutional delays in representation. Drawing on decades of judicial precedent, the Article articulates a framework for determining when the Constitution requires counsel’s presence. It then applies that framework to explain why counsel must be appointed at—or closely following—the initiation of adversarial judicial proceedings and must thereafter be in place continuously until the end of the critical early investigation period. Finally, the Article evaluates the remedial strategies courts are employing. It concludes that state court litigation combining civil rights claims with common law writs is uniquely positioned to provide immediate relief to unrepresented defendants while also catalyzing durable systemwide reforms, including greater reliance on institutional public defender offices.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.36644/mlr125.3.waiting"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Eve Primus"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-01",
-      "doi": "10.36644/mlr125.3.waiting",
-      "first_seen_jst": "2026-12-01",
-      "journal": "Michigan Law Review",
-      "journal_id": "J119",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.36644/mlr125.3.waiting"
-      ],
-      "requires_manual_verification": true,
-      "title": "Waiting for Justice: Unconstitutional Delays in the Appointment of Criminal Defense Counsel",
-      "url": "https://doi.org/10.36644/mlr125.3.waiting"
-    },
     {
       "abstract": "It is common among information theorists to distinguish between data and information. Data refers to the physical substrates that carry information. Despite this widespread acceptance, however, relatively little has been said about the precise connection between data and information. Some theorists argue that information belongs to its own ontological category, while others claim that information is reducible to structured or organized data. In this paper, I develop a novel account of information that reduces information to dispositional properties of data. On this account, information is a part of the physical world.",
       "abstract_attempts": [
@@ -1410,6 +121,259 @@
       "requires_manual_verification": false,
       "title": "Dependence Corruption as Institutional Corruption",
       "url": "https://doi.org/10.1007/s10677-026-10593-5"
+    },
+    {
+      "abstract": "Abstract Typically, metaethical constructivists are ethical naturalists. Understood as metaphysical theses, however, it is not always clear what either constructivism or naturalism amount to, and for this reason, it is also unclear how exactly a constructivist could be a naturalist. The task of this paper is to shed light on this complex issue. In the first part of the paper, I will do some clarificatory work and outline an argument that takes one from constructivism to naturalism. Inevitably, as one tries to make progress on such issues, philosophical challenges arise, so it will be the task of this paper to illuminate such challenges and try to overcome them as best as possible. The second part of the paper addresses one of the largest challenges, the is-ought gap. I offer a characterization of the problem and give several options for the constructivist to overcome it.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05873-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "James Ewing"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05873-7",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05873-7",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05873-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "On the possibility of naturalism (for the constructivist)",
+      "url": "https://doi.org/10.1007/s11229-026-05873-7"
+    },
+    {
+      "abstract": "Care for others’ epistemic good could motivate one to avoid performing or funding investigations, scientific or otherwise, because one might worry about the possibility that others will be misled by the evidence. If one is striving to maximize expected epistemic utility as measured by a proper scoring rule, and if others have the same priors as oneself, the Greaves and Wallace Theorem shows that such a worry does not justify paternalistically holding back from investigations. But where priors are not shared, things are more complicated. A particularly counterintuitive kind of case is where the likelihoods are the same, and hence others will be expected to update on the results of the investigation in the “right way”, but nonetheless the expected epistemic utility calculation supports paternalistically avoiding the investigation due to a difference in priors in the hypothesis being investigated. Unfortunately, there are proper scoring rules which have such a paternalistic result—indeed all the standard bounded scoring rules. However, fortunately, there are also proper (and indeed strictly proper) scoring rules that do not have this more problematic paternalistic consequence. Necessary and sufficient conditions for such “strongly open-minded” rules are given. In particular, the logarithmic scoring rule is strongly open-minded, which counts in favor of it. Furthermore, a perhaps surprising connection between the considerations of epistemic paternalism and questions of faith is shown. It turns out that a strongly open-minded scoring rule justifies an agent who has faith in nonetheless seeking more evidence without this search constituting any kind of faith-incompatible hedging.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05888-0"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alexander R. Pruss"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05888-0",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05888-0",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05888-0"
+      ],
+      "requires_manual_verification": false,
+      "title": "Epistemic paternalism, epistemically risky investigations, and faith",
+      "url": "https://doi.org/10.1007/s11229-026-05888-0"
+    },
+    {
+      "abstract": "In this paper, we concentrate on the controversy over internalism and externalism about the normativity of social roles and defend internalism. According to the internalist, we are subject to the normativity of a social role we occupy only if we adopt an attitude or act in a way that makes the norm binding on us. According to the externalist, we can be subject to the normativity of a social role simply by virtue of occupying it, regardless of our attitudes or acts. We analyse a crucial problem raised by Charlotte Witt for internalism––namely, that internalism cannot explain important cases of role non-conforming behaviour––and argue that John Searle’s and Robert Brandom’s internalist theories offer responses to this problem, albeit incomplete ones. We then outline a novel internalist model of the normativity of social roles––loosely inspired by Hegel’s theories of recognition––according to which we are normatively subject to the social roles we occupy either through our uptake of their norms or our recognitive habituation to them. We show that this model is not afflicted by Witt’s problem. In the conclusion of the paper, we consider how we can be released from social role norms, and suggest that our model can shed new light on the mechanisms of social role oppression.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05896-0"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sandro Guli",
+        "Luca Moretti"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05896-0",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05896-0",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05896-0"
+      ],
+      "requires_manual_verification": false,
+      "title": "Internalism about the normativity of social roles: the Hegelian model",
+      "url": "https://doi.org/10.1007/s11229-026-05896-0"
+    },
+    {
+      "abstract": "Actualist Modal Realism is a metaphysical theory about the nature of possible worlds that aims to unite possibilist ideas with fundamentally actualist premises. In this paper, I present the core ideas of the theory, which stands out as the position that best captures our everyday intuitions about possible objects. Furthermore, using fictional objects as a case study, I attempt to show that, in many cases, being an actualist seems to push one towards accepting Actualist Modal Realism.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05900-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Andrea Visintini"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05900-7",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05900-7",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05900-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "Actualist Modal Realism",
+      "url": "https://doi.org/10.1007/s11229-026-05900-7"
+    },
+    {
+      "abstract": "Kant is often portrayed as the “all-destroyer” of metaphysics, echoing Mendelssohn’s famous dictum ( Morning Hours , 1785). But this familiar image is at best one-sided. While Kant’s critical project undoubtedly aims to restrict and transform traditional metaphysics, metaphysical questions run deep throughout his philosophy across both the pre-critical and critical periods, shaping its structures and assumptions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05902-5"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lorenzo Spagnesi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05902-5",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05902-5",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05902-5"
+      ],
+      "requires_manual_verification": false,
+      "title": "Essences, dispositions, and laws in Kant: introduction to the topical collection",
+      "url": "https://doi.org/10.1007/s11229-026-05902-5"
+    },
+    {
+      "abstract": "Graham Priest blocks Beall and Restall’s logical pluralism with the Collapse Argument: if a conclusion follows classically from a premise true in a case, it is simply true in that case, whatever a rival, weaker logic says. This licenses monism about validity within a case, while leaving Priest free to be a pluralist across cases: paraconsistent logic for inconsistent subject matters, classical logic elsewhere. The difficulty lies not in the mathematics of a case but in the mapping from discourse onto it. Recent contextualist and pragmatist proposals promise to meet the worry that cases are not simply given. I argue that Priest’s combination of within-case monism and across-case pluralism cannot draw on those resources without cost: it needs cases individuated in advance, and nothing in his abductive methodology secures that individuation ahead of theory choice. I press the point through a running example, a coaster and a pint at a pub, and show that a version of the difficulty resurfaces inside Priest’s own paradigm case of naive set theory and arithmetic. I close by asking what remains of logic’s normativity once the units over which validity is supposed to range are themselves abductively unstable, and I place the question within recent debates on the subject.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05903-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Abdulla Z. Kachkynbaev"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05903-4",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05903-4",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05903-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "How many cases? Individuation and the price of Priest’s monism about logic",
+      "url": "https://doi.org/10.1007/s11229-026-05903-4"
+    },
+    {
+      "abstract": "Abstract According to the second premise of the Kalām Cosmological Argument (KCA), the universe began to exist. The KCA’s primary proponent – William Lane Craig – has conceded that his various defenses of this premise establish merely that the past interval of metric time is finite. This leaves open the possibility that metric time was preceded by metrically amorphous time, where there would be no fact as to the length of a given interval. I show that Craig’s attempt to close this loophole does not succeed. Contrary to Craig, metrically amorphous intervals are neither finite nor infinite and the arguments against an infinite past do not apply to them. I finish by discussing some implications for naturalistic cosmology. Spacetime may have a metrically amorphous initial portion; if so, the universe might not have had a beginning.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05904-3"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Daniel Linford"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1007/s11229-026-05904-3",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05904-3",
+      "publisher_online_date": "2026-12-02",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05904-3"
+      ],
+      "requires_manual_verification": false,
+      "title": "Neither finite nor infinite: metrically amorphous time and the beginning of the universe",
+      "url": "https://doi.org/10.1007/s11229-026-05904-3"
     },
     {
       "abstract": "Abstract The legal standard authorizing the police to interfere with the public is—in the United States at least—either reasonable suspicion or probable cause. For each, the officer must have (broadly) some reasonable belief that the suspect has committed a crime. Importantly, that belief, though reasonable, can be wrong. I believe it is no accident that, in the Anglo-American tradition of policing, the reasonable-belief requirement for triggering the police powers to search and seize mirrors the structure of an excuse, even as it operates to provide legal authorization for police action. The excuse structure is one of the ways in which the law recognizes the responsibility and fallibility of the police and some of the ways the police must account to the public for their actions or risk authoritarian policing. Reasonable belief is sufficient to trigger a normative power to change the legal status of the police and the civilians, thereby providing a legal justification for targeting, searching, and seizing members of the public. However, especially in the context of policing on the street, where state officials make it their business to butt in, those acts, though legal, are not always morally or politically justified. Still they may hope those acts are at least morally and politically excused, and so present a variety of opportunities for regret and making amends. The scope of their power to make amends will tell us a great deal about the nature of the polity in which the police operate.",
@@ -1569,7 +533,7 @@
       "authors": [
         "Mantas Grigorovicius"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/cls.2026.10069",
@@ -1578,18 +542,17 @@
       "journal_id": "J015",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cls.2026.10069",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/cls.2026.10069"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Learning about the Rights of Others: Gay-Rights Consciousness of Older Heterosexual Adults",
       "url": "https://doi.org/10.1017/cls.2026.10069"
     },
@@ -1605,7 +568,7 @@
       "authors": [
         "Daniel Williams"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/epi.2026.10158",
@@ -1614,18 +577,17 @@
       "journal_id": "J095",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/epi.2026.10158",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/epi.2026.10158"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "The Social Scaffolding of Motivated Cognition",
       "url": "https://doi.org/10.1017/epi.2026.10158"
     },
@@ -1678,7 +640,7 @@
         "Mark Dawson",
         "Floris de Witte"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/glj.2026.10261",
@@ -1687,18 +649,17 @@
       "journal_id": "J126",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/glj.2026.10261",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/glj.2026.10261"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Balancing Capacity and Control: Explaining the Evolution of EU Law",
       "url": "https://doi.org/10.1017/glj.2026.10261"
     },
@@ -1714,7 +675,7 @@
       "authors": [
         "Daphne Pons"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/hyp.2026.10112",
@@ -1723,35 +684,35 @@
       "journal_id": "J075",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10112",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/hyp.2026.10112"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Reading Judith Butler on Subjection, Prohibition, and Resistance:Genealogy and the Limits of Psychoanalysis",
       "url": "https://doi.org/10.1017/hyp.2026.10112"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0887536726101160/resource/name/firstPage-pdf-S0887536726101160a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10116"
+        "publisher:https://doi.org/10.1017/hyp.2026.10116",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Kirsty Ironside",
         "Josh Wilburn"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/hyp.2026.10116",
@@ -1760,14 +721,13 @@
       "journal_id": "J075",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10116",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/hyp.2026.10116"
       ],
@@ -1787,7 +747,7 @@
       "authors": [
         "Millicent Churcher"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/hyp.2026.10117",
@@ -1796,20 +756,54 @@
       "journal_id": "J075",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10117",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/hyp.2026.10117"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Reciprocity Reframed: Sex and Mutual Regard",
       "url": "https://doi.org/10.1017/hyp.2026.10117"
+    },
+    {
+      "abstract": "The law of contract has long recognised the importance of visual textual clues to the formation and terms of a contract. A red hand pointing, italicised font, bold text, capital letters, underlining, and in older works red letters were all deemed signifiers of increased notice and good faith manifestation of terms. In the contemporary digital environment of on-screen virtual representation of contractual obligations and clickwrap agreement, the antique norms of scopic notice have come to play a novel and increased role in the semiotic evaluation of whether there has been manifestation of agreement to legal obligations. In two recent cases, Parker-Grennan v Camelot Lotteries , which went to the Court of Appeal, and in Durber v PPB Entertainment , the old dominance of textual terms, of the hyperlinked written contract preceding the on-screen, colour coded and often pictorial instance of contracting has started to yield to the prominence and immediacy of the imagery seen on-screen. 1",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/lst.2026.10146"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Peter Goodrich"
+      ],
+      "crossref_online_date": "2026-12-02",
+      "crossref_subtype": "",
+      "date": "2026-12-02",
+      "doi": "10.1017/lst.2026.10146",
+      "first_seen_jst": "2026-12-03",
+      "journal": "Legal Studies",
+      "journal_id": "J019",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/lst.2026.10146"
+      ],
+      "requires_manual_verification": true,
+      "title": "The optical offices of contract law:\n                    Durber v PPB Entertainment",
+      "url": "https://doi.org/10.1017/lst.2026.10146"
     },
     {
       "abstract": "Abstract Since 2019, English courts have followed FSHC Group Holdings Ltd. v GLAS Trust Corporation Ltd . [2019] EWCA Civ 1361, [2020] Ch. 365 and ostensibly applied a subjective test when making factual findings as to parties’ intentions in common mistake rectification claims. Commentators widely assumed that the return from the objective approach favoured in Chartbrook Ltd. v Persimmon Homes Ltd. [2009] UKHL 38, [2009] 1 A.C. 1101 to a subjective test would make common mistake rectification claims more difficult to establish. Analysis of trial decisions, however, reveals that courts following FSHC Group Holdings v GLAS Trust are still in substance taking an objective approach, and in certain commercial contexts the bar for claimants appears to have been lowered. The article explores the reasons for this and its doctrinal and policy implications.",
@@ -1931,7 +925,7 @@
       "authors": [
         "Daniel Hershenzon"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/s0738248026102119",
@@ -1940,18 +934,17 @@
       "journal_id": "J080",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026102119",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/s0738248026102119"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Enslaved Women’s Pursuit of Freedom Through Utero Ransom in the Early Modern Spanish Mediterranean",
       "url": "https://doi.org/10.1017/s0738248026102119"
     },
@@ -2028,18 +1021,19 @@
       "url": "https://doi.org/10.1017/s0892679426100562"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0892679426100574/resource/name/firstPage-pdf-S0892679426100574a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0892679426100574"
+        "publisher:https://doi.org/10.1017/s0892679426100574",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Cressida Arkwright"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-02",
       "crossref_subtype": "",
       "date": "2026-12-02",
       "doi": "10.1017/s0892679426100574",
@@ -2048,14 +1042,13 @@
       "journal_id": "J065",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_ReadTimeout",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0892679426100574",
-      "publisher_online_date": "2026-12-02",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/s0892679426100574"
       ],
@@ -2183,13 +1176,13 @@
   },
   "political_backlog_unverified_count": 44,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 37,
-  "raw_candidate_count": 59,
-  "research_candidate_abstracts_available": 50,
-  "research_candidate_abstracts_missing": 8,
-  "research_candidate_suspect_abstracts": 6,
-  "research_candidate_unverified_count": 58,
+  "publisher_first_online_in_window_verified_count": 20,
+  "raw_candidate_count": 32,
+  "research_candidate_abstracts_available": 27,
+  "research_candidate_abstracts_missing": 5,
+  "research_candidate_suspect_abstracts": 3,
+  "research_candidate_unverified_count": 32,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-02",
-  "window_start_jst": "2026-12-01"
+  "window_end_jst": "2026-12-03",
+  "window_start_jst": "2026-12-02"
 }

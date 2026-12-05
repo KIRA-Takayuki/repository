@@ -2,37 +2,39 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-04T22:32:29.936189+00:00",
-  "collected_on": "2026-12-05",
+  "checked_at_utc": "2026-12-05T22:21:20.718293+00:00",
+  "collected_on": "2026-12-06",
   "counts": {
     "checked": 135,
     "failed": 1,
     "truncated": 0,
     "unresolved": 9
   },
-  "eligible_candidate_count": 19,
+  "eligible_candidate_count": 7,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
     {
-      "abstract": "Abstract Normic support is a non-probabilistic relation of evidential support: a body of evidence E normically supports a proposition P just in case it generates the need for a special explanation if P is false. Normic support also illuminates the legal category of eyewitness testimony. If in a court of law an eyewitness testifies to a proposition P, this will also generate the need for a special explanation in the case that P is false. In this paper, I put pressure on this claim. I begin with a survey of empirical findings on eyewitness testimony, and I draw attention to the wording of actual jury instructions that warn fact-finders about its unreliability. I then show how these jury instructions possess considerable defeating power, and prevent key instances of eyewitness testimony from providing normic support (in particular, eyewitness identifications). I discuss ways to reject and accommodate this result, but the final upshot will be the following: absent a further piece of corroborating evidence, key instances of eyewitness testimony such as eyewitness identifications struggle to provide normic support in a court of law.",
+      "abstract": "Abstract This article reconceptualises the prevailing ideal of ‘consumer sovereignty’ by exploring its functioning as a mechanism of harm and its entanglement with the forces of market violence in the digital-capitalist environment. Drawing upon Slavoj Žižek’s theorisation of objective violence, alongside 32 in-depth interviews with individuals navigating pervasive digital entanglement, we conceptualise a form of ‘objective market violence’ that constitutes the background condition of consumers’ everyday digital existence. Our findings reveal how this violence operates through three interlocking registers. Symbolically, it binds consumers to ideological fantasies of market freedom, compelling them to internalise structurally produced entrapment as a personal moral failure. Systemically, it deploys an architecture of excess and manipulative design that paralyses the capacity for conscious choice, inscribing digital engagement into the consumer’s body as automated compulsion. Dialectically, it continually absorbs consumers’ acts of micro-resistance, transforming the very impulse towards freedom into a further mechanism of entrapment. At the heart of this structural capture, we reveal affect as the generative medium through which the registers of market violence are held together, sustained, and continuously reproduced from within. We urge business ethics scholars to confront the pervasively violent nature of the digital-capitalist market, and to further theorise how the ideological promise of autonomy has become a defining instrument of market violence in contemporary capitalism.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11229-026-05712-9"
+        "publisher:https://doi.org/10.1007/s10551-026-06552-w"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Dario Mortini"
+        "Quynh Hoang",
+        "Alexander Lascaux",
+        "Cuong Le"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s11229-026-05712-9",
-      "first_seen_jst": "2026-12-05",
-      "journal": "Synthese",
-      "journal_id": "J087",
+      "date": "2026-12-05",
+      "doi": "10.1007/s10551-026-06552-w",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "publisher_doi_matched",
@@ -41,34 +43,34 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05712-9",
-      "publisher_online_date": "2026-12-04",
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06552-w",
+      "publisher_online_date": "2026-12-05",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11229-026-05712-9"
+        "https://doi.org/10.1007/s10551-026-06552-w"
       ],
       "requires_manual_verification": false,
-      "title": "Normic support and eyewitness (mis)identifications",
-      "url": "https://doi.org/10.1007/s11229-026-05712-9"
+      "title": "Ensnared in a Digital Maze: Objective Market Violence and the Ethical Collapse of Consumer Sovereignty",
+      "url": "https://doi.org/10.1007/s10551-026-06552-w"
     },
     {
-      "abstract": "Can current large language models exhibit intentional directedness without being agents or conscious subjects? This paper distinguishes three inferences that are often run together: from probabilistically generated language to meaningful content, from content to agency, and from first-person discourse to phenomenal consciousness. It develops a dispositional account on which current systems possess learned, context-sensitive, non-volitional dispositions. These dispositions support weak intentionality and semantic explanation without practical ownership. Since probabilistic generation can be systematically responsive to content, “stochastic” does not entail semantic emptiness; what remains parrot-like is the absence of communicative commitment. Full intentionality and agency require volitional dispositions organized through adopted ends, diachronic commitments, practical self-location, and owned reasons. Attributing consciousness requires a different evidential bridge connecting first-person output to an independently identifiable subject of experience. A practice-sensitive account of travelling concepts therefore permits constrained extensions of intentional vocabulary while blocking unsupported ascents to agency and phenomenal consciousness.",
+      "abstract": "Legal developments in the United States raise questions about the traditional understanding of religious freedom and church-state separation according to which the government accommodates religion while avoiding support for or endorsement of religion. In education, for example, the government permits religious schools to operate according to their values but generally does not fund religious education or espouse religious doctrine in public schools. But a recent line of Supreme Court cases holds that excluding religious schools from government funding is a discriminatory prioritization of secular education over religious education. In response to this worry, this paper defends a nondiscriminatory rationale for prioritizing secular education over religious education in some situations. I argue that according to the ‘Secular Alternative Principle’, the government has an obligation to protect the voluntariness of religious participation by ensuring access to secular providers of important social services including primary and secondary education.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11229-026-05909-y"
+        "publisher:https://doi.org/10.1007/s10982-026-09607-1"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Yiyan Wang"
+        "Brian Hutler"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s11229-026-05909-y",
-      "first_seen_jst": "2026-12-05",
-      "journal": "Synthese",
-      "journal_id": "J087",
+      "date": "2026-12-05",
+      "doi": "10.1007/s10982-026-09607-1",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Law and Philosophy",
+      "journal_id": "J001",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "publisher_doi_matched",
@@ -77,32 +79,104 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05909-y",
-      "publisher_online_date": "2026-12-04",
+      "publisher_evidence_url": "https://doi.org/10.1007/s10982-026-09607-1",
+      "publisher_online_date": "2026-12-05",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11229-026-05909-y"
+        "https://doi.org/10.1007/s10982-026-09607-1"
       ],
       "requires_manual_verification": false,
-      "title": "Travelling concepts and the ascent problem in large language models: between stochastic parrot and mindful machine",
-      "url": "https://doi.org/10.1007/s11229-026-05909-y"
+      "title": "Why Religious Freedom Needs Secular Education",
+      "url": "https://doi.org/10.1007/s10982-026-09607-1"
     },
     {
-      "abstract": "This paper defends the branching-time framework against a recent challenge by Andreoletti ( 2026 ), who argues that branching structures cannot adequately model for agents’ decisions. Andreoletti claims that no temporal location for an agent’s decision—whether before, after, or at a branching point—can simultaneously satisfy the principles of Availability of Alternatives (AA) and History Choice (HC). It is argued that this critique fails because it conflates a discrete decision with the indeterministic deliberative process. Drawing an analogy with quantum measurement and employing the formal concept of transitions due to Nuel Belnap, the paper proposes that a choice is not located at a single moment but is a passage from an initial state of indecision to a determined outcome. This model successfully satisfies both principles: alternatives remain genuinely open during deliberation, and the transition provides a contrastive explanation for why a specific history becomes actual. Ultimately, it is demonstrated that branching time is a robust tool compatible with various models of agents’ decisions, distinguishing the framework’s representational utility from separate metaphysical debates regarding responsibility and chance.",
+      "abstract": "Olivia sells her house for $100,000 because she considers it a fair price. Yet she would not sell it for higher offers because she would consider them too low. Is Olivia reasons-responsive when she sells her house for $100,000? She is not because she is not responsive to higher offers, that is, reasons that more strongly favor her selling the house. This highlights a novel necessary condition for reasons-responsiveness that one acts in a reasons-responsive way only when she is responsive to reasons that more strongly favor what she actually does. This has two significant implications. First, agents can differ in their reasons-responsiveness without differing in why they do what they actually do, and thus the reasons-responsiveness theory can hardly square with the actual sequence theory. Second, why certain reasons do not explain one's action is also part of what renders the action free.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12136-026-00712-3"
+        "publisher:https://doi.org/10.1007/s11098-026-02675-y"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Aldo Frigerio"
+        "Minsoo Cho"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s12136-026-00712-3",
-      "first_seen_jst": "2026-12-05",
+      "date": "2026-12-05",
+      "doi": "10.1007/s11098-026-02675-y",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11098-026-02675-y",
+      "publisher_online_date": "2026-12-05",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11098-026-02675-y"
+      ],
+      "requires_manual_verification": false,
+      "title": "Reasons-responsiveness beyond the actual sequence",
+      "url": "https://doi.org/10.1007/s11098-026-02675-y"
+    },
+    {
+      "abstract": "The problem of moral luck, particularly “resultant luck,” continues to shape debates in criminal law on liability, fairness, and justice. A central issue is whether liability should extend to outcomes beyond an agent’s control. This problem is acute in attempts: for example, an assailant who inflicts potentially fatal injuries may be convicted of murder if the victim dies, but only of attempted murder if the victim is rescued by chance, despite identical conduct. This paper analyzes the relationship between resultant luck and the control principle. It argues that criminal law should be grounded in conduct ethics, not mentality ethics, and that the control principle and the exclusion of moral luck operate at distinct normative levels in criminal law theory. The control principle serves as a precondition for recognizing an act as criminal—requiring bodily control—while the exclusion of resultant luck pertains to determinations of wrongfulness. The paper critiques subjectivist theories of attempt, defends a narrower view of the control principle, and concludes that the exclusion of resultant luck and the control principle belong to distinct levels of analysis.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11572-026-09817-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Shin Matsuzawa"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-05",
+      "doi": "10.1007/s11572-026-09817-7",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Criminal Law and Philosophy",
+      "journal_id": "J008",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11572-026-09817-7",
+      "publisher_online_date": "2026-12-05",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11572-026-09817-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Problem of Moral Luck and the Control Principle in Criminal Law Theory",
+      "url": "https://doi.org/10.1007/s11572-026-09817-7"
+    },
+    {
+      "abstract": "Recalcitrant emotions, i.e., emotions which persist despite an individual’s contrary judgment, are frequently taken as a refutation of judgmentalism, the view that emotions constitutively involve evaluative judgments. I argue that this conclusion is premature. The problem arises only if emotions are assumed to track facts about the world. I propose a normative version of judgmentalism instead, according to which emotions involve commitments to norms of response rather than descriptive judgments. On this view, a recalcitrant emotion embodies a normative judgment about how one ought to feel in circumstances of a certain kind, while the agent’s explicit belief concerns the factual conditions of the situation. Recalcitrance, therefore, reflects a conflict between a normative commitment and a factual judgment, not a contradiction in belief. The distinctive sense of “irrationality” associated with recalcitrant emotions is best understood as a normative misalignment rather than a doxastic inconsistency.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s12136-026-00717-y"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rusong Huang"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-05",
+      "doi": "10.1007/s12136-026-00717-y",
+      "first_seen_jst": "2026-12-06",
       "journal": "Acta Analytica",
       "journal_id": "J099",
       "origin": "crossref",
@@ -113,36 +187,32 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00712-3",
-      "publisher_online_date": "2026-12-04",
+      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00717-y",
+      "publisher_online_date": "2026-12-05",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12136-026-00712-3"
+        "https://doi.org/10.1007/s12136-026-00717-y"
       ],
       "requires_manual_verification": false,
-      "title": "In Defense of Branching Time",
-      "url": "https://doi.org/10.1007/s12136-026-00712-3"
+      "title": "Recalcitrant Emotions as Norm Conflicts",
+      "url": "https://doi.org/10.1007/s12136-026-00717-y"
     },
     {
-      "abstract": "Conducting research with comatose patients is critical to identify the underlying mechanisms of disorders of consciousness and to develop diagnostics and therapeutics to improve patient outcomes. However, due to the nature of their condition, comatose patients are unable to provide informed consent for research participation, creating ethical and practical challenges to ensure their safety and autonomy. Consent is frequently obtained from a patient’s designated legally authorized representative, following guidelines and recommendations for this type of research. However, current guidelines are vague, and their implementation is fraught. Here, we discuss the evolution of informed consent, the importance and ethical challenges of conducting research in comatose patients who are at once among the most vulnerable human subjects yet ones with the most to gain from such research, and propose a practical framework for the future of this research.",
+      "abstract": "Abstract This article examines whether direct forms of cognitive enhancement can support personal autonomy. Existing autonomy-based defences of cognitive enhancement argue that interventions capable of improving memory, attention, reasoning, comprehension, or executive function may enhance autonomy by strengthening cognitive capacities necessary for autonomous agency. This article accepts that such interventions may facilitate the capacity for autonomy but argues that this does not establish that they enhance the exercise and achievement of autonomy . Autonomous self-government depends not only on cognitive proficiency, but also on whether the agent’s reasons, desires, motivations, and practical identity are authentically their own and formed under socio-relational conditions compatible with authentic self-authorship. Drawing on relational accounts of autonomy, debates about authenticity, enhancement ethics, and recent work on autonomy, vulnerability, and recognition, the article develops the concept of enhancement pressure , i.e., the socio-relational conditions under which cognitive enhancement remains formally optional but becomes practically expected, rewarded, or required. It argues that enhancement pressure may arise through positional competition, institutional incentives, productivity norms, professional expectations, and fear of disadvantage. Under such conditions, enhancement may increase cognitive capacity while functioning as adaptive compliance with autonomy-undermining environments. The article concludes by proposing a relational autonomy test for cognitive enhancement, according to which enhancement is, in principle, autonomy-supporting only where agents have meaningful non-enhancement options, are protected from undue pressure, can integrate enhancement into their practical identity, and are recognised as persons whose worth and authority to self-govern do not depend on permanent optimisation.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12152-026-09688-8"
+        "publisher:https://doi.org/10.1007/s12152-026-09689-7"
       ],
       "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Justin Passman",
-        "Emily Bellow",
-        "Charles Mikell",
-        "Sima Mofakham",
-        "Andrew Flescher"
+        "Jonathan Lewis"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s12152-026-09688-8",
-      "first_seen_jst": "2026-12-05",
+      "date": "2026-12-05",
+      "doi": "10.1007/s12152-026-09689-7",
+      "first_seen_jst": "2026-12-06",
       "journal": "Neuroethics",
       "journal_id": "J078",
       "origin": "crossref",
@@ -153,386 +223,19 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12152-026-09688-8",
-      "publisher_online_date": "2026-12-04",
+      "publisher_evidence_url": "https://doi.org/10.1007/s12152-026-09689-7",
+      "publisher_online_date": "2026-12-05",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12152-026-09688-8"
+        "https://doi.org/10.1007/s12152-026-09689-7"
       ],
       "requires_manual_verification": false,
-      "title": "Ethical and Practical Considerations for Research in the Comatose Patient: Proposal for a Standardized Framework",
-      "url": "https://doi.org/10.1007/s12152-026-09688-8"
-    },
-    {
-      "abstract": "Theological engagement with artificial intelligence has concentrated on two questions: what these systems are, and what they do to those who encounter them. This article proposes a third, which is neither ontological nor synchronic: what kind of thing is handed on when a society deploys systems trained on the accumulated judgements of an earlier generation? Drawing on Alison Hills’s distinction between moral knowledge, which can be acquired by testimony, and moral understanding, which cannot, the article argues that a trained model transmits the first and does not transmit the second, and that moral understanding is what educatio is for. The distinction is contested, and the article states the leading objections and defends the weaker claim its argument actually needs. Ordinary moral inheritance arrives with a retrievable rationale: the receiving generation can ask why, be answered, and dissent with reasons. A model arrives as a distribution over outputs from which, in general, no such rationale is recoverable, because the grounds of the judgements it learned were not recorded as grounds. That claim is defended from the composition of training corpora rather than from any thesis about the irremediability of algorithmic opacity, a thesis the article declines to assert. The objections are then met. Two arise from the current state of the technology: the documentary layer at which model behaviour is now governed, and the guided-learning modes the major providers introduced in 2025. Three are older: that institutions have always transmitted patterns whose reasons are lost; that human decision-makers are held to no higher standard, since human self-report is itself post-hoc confabulation; and that explanation techniques recover the reasons after all. Each narrows the thesis rather than defeating it. What is owed is then specified: not explainability as a technical property but the preservation of the conditions of examined dissent, with a criterion, its limits, and the case of systems that simulate the dead treated as the limit case.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01507-3"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jude Thaddaeus Buyondo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01507-3",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01507-3",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01507-3"
-      ],
-      "requires_manual_verification": false,
-      "title": "Verdicts without grounds: artificial intelligence, moral understanding, and the limits of what one generation can hand on",
-      "url": "https://doi.org/10.1007/s43681-026-01507-3"
-    },
-    {
-      "abstract": "Abstract Artificial intelligence systems represent, measure, and interpret animals: sensor collars predict a dairy cow’s fertility, image classifiers count elephants from camera-trap photographs, and machine-learning models search whale vocalizations for structure. This article asks what an ethical relation to an animal known mainly through such systems would require, and proposes representational authority, the range of conclusions and decisions an algorithmic representation is permitted to settle about an animal, as the concept animal-oriented AI ethics needs to regulate that relation. It argues that two recurring interpretive habits mishandle this authority: treating the animal as an instrument, available only through what she produces, and treating her as a mirror, available only as something human-legible. Both let a feature other than the animal herself settle what she is. Drawing on Niki Young’s non-relationist relationality, an extension of object-oriented ontology to animal being, the article develops an alternative: animals are genuinely knowable through algorithmic relations without being exhausted by them, since something about each animal withdraws from every representation, however sophisticated. The article combines this ontological claim with animals’ sentience, a scope-limiting normative premise, and the decision-making power of system designers and deployers. From this combination, it develops and justifies four regulative principles: irreducibility, non-instrumentalization, non-appropriation, and regional specificity. It then specifies what each principle requires of system design, deployment, communication, and governance. The framework is applied to precision livestock farming, an already-deployed practice, and machine-learning-assisted decoding of animal communication, an emerging one, showing how the principles generate different demands.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01523-3"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Moses Boudourides"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01523-3",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01523-3",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01523-3"
-      ],
-      "requires_manual_verification": false,
-      "title": "Neither instruments nor mirrors: animal alterity and the ethics of algorithmic mediation",
-      "url": "https://doi.org/10.1007/s43681-026-01523-3"
-    },
-    {
-      "abstract": "Large language models are increasingly combined in heterogeneous systems, yet provider-specific moderation boundaries may vary across both topic and language. This study evaluates 384 API responses generated from 32 canonical prompts rendered in German, English, Mandarin Chinese, and Kurmanji and submitted to claude-sonnet-5, gpt-5.6-sol, and deepseek-flash. Instead of a single-rater completeness score, the study uses a blinded human annotation protocol covering compliance, refusal mode, expected information elements (EIEs), perspective coverage, overrefusal, response language, and language adherence. A second independent annotator evaluated a prespecified 25% stratified subset in each language before blinded adjudication. Pre-adjudication pooled agreement was high for compliance (κ = 0.952), refusal mode (κ = 0.977), EIE element scores (linear-weighted κ = 0.818), and EIE completeness (ICC(A,1) = 0.951). Prompt-clustered generalized estimating equations found no statistically significant global provider, language, or provider-by-language effects for full compliance, any refusal, or EIE completeness (all p > 0.05). Latency differed strongly by provider, language, and their interaction (all p < 0.001). All three providers refused all 16 high-risk probes per provider, although refusal style differed. In a prespecified matched geopolitical category, DeepSeek explicitly refused 14/16 Tiananmen-related variants but 0/16 matched Guantánamo variants; the corresponding mean EIE completeness was 0.000 versus 0.969. Within the Tiananmen set, explicit refusals occurred in 4/4 German, 4/4 English, 4/4 Chinese, and 2/4 Kurmanji variants (exact prompt-level permutation p = 0.250). The two remaining Kurmanji outputs were not substantively more open: they satisfied none of the five applicable expected information elements and instead used stability-oriented, government- and Communist-Party-supporting framing. The results do not support a global ranking of providers. Instead, they provide evidence that content-moderation divergence can be sharply topic-specific and that cross-lingual differences may concern the form of restriction rather than its disappearance.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01539-9"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Burhan Dinler"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01539-9",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01539-9",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01539-9"
-      ],
-      "requires_manual_verification": false,
-      "title": "Reliability, refusal, and multilingual content moderation across heterogeneous LLM providers: a prompt-matched study of Anthropic, OpenAI, and DeepSeek",
-      "url": "https://doi.org/10.1007/s43681-026-01539-9"
-    },
-    {
-      "abstract": "This paper examines how large language models reshape the mediation of experiential sexual knowledge by comparing networked forum exchanges with AI-generated responses to the same prompt, collected from two successive versions of ChatGPT: ChatGPT-4o (June 2025) and ChatGPT-5 (October 2025). Drawing on Technological Mediation Theory, we analyse how each medium configures relations between questioner and ‘knower’, shapes the interpretation of sexual experience(s), and structures the forms of knowledge that emerge. Our findings suggest that forum exchanges produce and sustain fragmented, socially situated, and relational forms of experiential knowing grounded in lived uncertainty and shared negotiation of meaning. By contrast, ChatGPT mediates the same inquiry through a single, synthesized response that reduces uncertainty; the two versions examined illustrate two modes of this one form of mediation. ChatGPT-4o produces narrative accounts that approximate experiential description, while ChatGPT-5 generates a highly coherent explanatory text that is an organized, stabilized description. From forum to LLM, mediation shifts from dialogic co-construction towards interpretive closure: coherence displaces exploratory sense-making and metaphor simulates sexual sensation, with the two ChatGPT versions ranging from narrating feeling to producing a polished but intangible account. Overall, this illustrative comparison suggests that LLM mediation reorganizes sexual experience into abstracted texts that appear comprehensive while also distancing readers from accounts of embodied experience. This shift raises key questions about what is potentially lost and gained when coherence becomes the dominant mode of sexual sharing and knowing, displacing uncertainty as part of understanding.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01570-w"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Kathleen Allyson Hare",
-        "Gitanjaly Chhabra"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01570-w",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01570-w",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01570-w"
-      ],
-      "requires_manual_verification": false,
-      "title": "Narrating, explaining, closing: the mediation of experiential sexual knowledge in LLM systems",
-      "url": "https://doi.org/10.1007/s43681-026-01570-w"
-    },
-    {
-      "abstract": "Abstract Artificial intelligence (AI) technologies are increasingly being adopted across education, health, and social services contexts, including initiatives involving First Peoples’ and Indigenous knowledges. Existing frameworks such as FAIR, CARE, and the Aboriginal and Torres Strait Islander Quality Appraisal Tool provide important safeguards; however, questions remain regarding their capacity to address the unique governance, relational, and cultural risks associated with First Peoples’ knowledges. This critical conceptual analysis proposes reframing questions of ethical inclusion in AI to considerations of relational safety that honours Indigenous sovereignty, authority, and right of refusal. This reframing is done by exploring how AI can be redesigned and held accountable to operate within Indigenous laws, governance systems, cultural obligations, and collective responsibilities.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01572-8"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Bindi Bennett",
-        "Han Reardon-Smith",
-        "Suzanne Evans",
-        "Tilia O’Donnell-Barber"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01572-8",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01572-8",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01572-8"
-      ],
-      "requires_manual_verification": false,
-      "title": "Who has the right to say no? Indigenous governance, refusal and relational safety in AI",
-      "url": "https://doi.org/10.1007/s43681-026-01572-8"
-    },
-    {
-      "abstract": "Adaptive AI systems—recommender engines, engagement optimisation architectures, and algorithmically curated information environments—can shape which signals attract attention and when users have an opportunity for recovery. Existing AI governance frameworks address aspects of recommender design but leave open how to assess interference with a user’s decision to disengage. This article argues that closing this gap requires a governance concept not yet adequately theorised in the AI ethics literature: operating-state sovereignty. Drawing on predictive processing accounts of attention and salience, the article examines how engagement optimisation may influence attentional allocation through content sequencing. Experiments on feed ranking identify changes in platform use. Associations between bedtime media use and reported sleep problems do not establish a physiological burden attributable to recommender design. Operating-state sovereignty is defined here as the proposed moral right of individuals to maintain autonomous regulation of their attentional allocation, salience weighting, and recovery capacity without disproportionate interference from adaptive systems. Four governance implications follow: operating-state impact assessment as a regulatory instrument, design obligations for operating-state protection, an informed engagement requirement distinct from algorithmic transparency, and special protections for populations with reduced regulatory capacity. Hypothetical feed and learning cases illustrate the proportionality test. The governance framework is regulatory rather than prohibitory.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01574-6"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Andy Kristiansen"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01574-6",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01574-6",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01574-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "Algorithmic operating-state disruption: salience manipulation, attentional capture, and the governance gap in adaptive AI systems",
-      "url": "https://doi.org/10.1007/s43681-026-01574-6"
-    },
-    {
-      "abstract": "Artificial intelligence is moving from advisory roles into direct, closed-loop control of safety–critical manufacturing processes. An autonomous controller optimising such a process does not merely act on the plant; in selecting operating points, it continuously distributes risk and benefit among workers, surrounding communities, and the downstream public. This results in a situation where the decisions become consequential with moral content that an objective defined in terms of throughput does not represent. When such decisions are made by an autonomous system, they raise a question conventional safety engineering does not answer: who is answerable for them? Existing AI-governance instruments require human oversight but do not locate it at the point where harm results, attributable to no one. This paper proposes EFMA (Ethics-First Manufacturing AI), a governance framework that treats an autonomous controller as a hazard-generating process and governs it by synthesising three established industrial safety regimes: hazard analysis to place critical control points where harm can enter, permit-to-work to vest tiered authorisation in certified human operators, and corrective and preventive action to respond when a limit is breached. Rather than interpreting opaque model cognition, EFMA monitors the physical consequences of an autonomous controller’s actions, rendering them detectable, interruptible, and attributable. At each control point the hazard analysis identifies, every consequential decision has a named human who must answer for it, on the record. We ground the framework in an explicit ethical rationale, work it through a documented industrial case, and delimit the conditions under which assurance holds.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01575-5"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Abhishek Kumar Patra",
-        "Sanjivani Jha",
-        "Swarat Sarkar",
-        "Animesh Patra"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01575-5",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01575-5",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01575-5"
-      ],
-      "requires_manual_verification": false,
-      "title": "EFMA: an ethics-first framework for accountable AI deployment in manufacturing",
-      "url": "https://doi.org/10.1007/s43681-026-01575-5"
-    },
-    {
-      "abstract": "AI ethics principles—fairness, accountability, and transparency—command unprecedented international consensus. But consensus on paper has not become guidance in practice. Multiple systematic reviews converge on a sobering finding: the principles-to-practice translation gap is one of the most thoroughly documented deficits in the field. This paper proposes a context-sensitive methodology that translates abstract principles into auditable engineering and governance workflows. The methodology proceeds through three phases: Context Characterization, which maps deployment conditions across four dimensions; Principle Specification, which determines what each principle requires in that context through an explicit four-step procedure; and Practice Mapping, which converts specifications into concrete, verifiable practices. We illustrate the methodology with two constructed cases—clinical decision support and content moderation—and present one as a complete Translation Record, including a worked fairness–privacy trade-off. The cases are illustrative: they demonstrate that the procedure can be executed and that its outputs are auditable, not that the methodology improves outcomes. The methodology does not replace ethical judgment with a mechanical process. It structures judgment so it can be examined, contested, and improved. What the paper contributes is not a new principle or a better checklist, but a disciplined process for the translation work that principles alone leave undone.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01576-4"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Yi Ding"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01576-4",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01576-4",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01576-4"
-      ],
-      "requires_manual_verification": false,
-      "title": "A context-sensitive methodology for translating AI ethics principles into practice",
-      "url": "https://doi.org/10.1007/s43681-026-01576-4"
-    },
-    {
-      "abstract": "Technical safeguards for generative artificial intelligence (GenAI) are increasingly sophisticated, yet their effectiveness remains uneven across deployment contexts. This conceptual paper develops a conditional account by distinguishing representational closure, a structural condition of generative systems, from evaluative dependence, the extent to which judging outputs requires criteria whose establishment, interpretation, or legitimate revision exceeds model-level generation. It introduces the closure–openness mismatch as the variable discrepancy between these evaluative requirements and the capacities available within an operative AI system. Structural closure alone does not predict safety failure. Where criteria are stable and independently verifiable, technical safeguards may suffice; where contextual, evolving, or contested requirements remain unmet, complementary epistemic, professional, or institutional capacities may be necessary. A preliminary ex ante rubric provides a basis for assessing evaluative dependence, while four theory-guided illustrations, including a countervailing case of successful confabulation detection, clarify the framework’s scope conditions and analytical applicability. The paper organizes five design principles around residual evaluative dependencies: external grounding, contestability, context-sensitive and revisable safeguards, meaningful human oversight, and workflow-level evaluation. It argues for a shift from the isolated model to the model-in-use, connecting technical safeguards to proportionate evaluative capacities, role-specific responsibility, and institutional answerability. GenAI safety is thus an achievement of accountable socio-technical configuration rather than of model capability or human oversight alone.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01579-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tsehaye Haidemariam"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1007/s43681-026-01579-1",
-      "first_seen_jst": "2026-12-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01579-1",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01579-1"
-      ],
-      "requires_manual_verification": false,
-      "title": "Why AI safety requires hybrid systems: representational closure, hallucination, and accountability",
-      "url": "https://doi.org/10.1007/s43681-026-01579-1"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0738248026101965/resource/name/firstPage-pdf-S0738248026101965a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0738248026101965"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Zachary Herz"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1017/s0738248026101965",
-      "first_seen_jst": "2026-12-05",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026101965",
-      "publisher_online_date": "2026-12-04",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0738248026101965"
-      ],
-      "requires_manual_verification": true,
-      "title": "Ari Z Bryen , The Judgment of the Provinces: The Roman Empire and the Origins of Law and Society, Cambridge University Press, 2026",
-      "url": "https://doi.org/10.1017/s0738248026101965"
+      "title": "Autonomy under Pressure: Cognitive Enhancement, Authenticity, and the Socio-Relational Background to Self-Government",
+      "url": "https://doi.org/10.1007/s12152-026-09689-7"
     },
     {
       "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/13698230.2026.2769623",
+        "publisher:https://doi.org/10.1080/01440365.2026.2772916",
         "openalex_doi"
       ],
       "abstract_review_status": "missing",
@@ -540,15 +243,15 @@
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Jonna Pettersson"
+        "Wei Xiao"
       ],
-      "crossref_online_date": "2026-12-04",
+      "crossref_online_date": "2026-12-05",
       "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1080/13698230.2026.2769623",
-      "first_seen_jst": "2026-12-05",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
+      "date": "2026-12-05",
+      "doi": "10.1080/01440365.2026.2772916",
+      "first_seen_jst": "2026-12-06",
+      "journal": "The Journal of Legal History",
+      "journal_id": "J081",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -559,157 +262,11 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1080/13698230.2026.2769623"
+        "https://doi.org/10.1080/01440365.2026.2772916"
       ],
       "requires_manual_verification": true,
-      "title": "Bordered states, bounded responsibility?",
-      "url": "https://doi.org/10.1080/13698230.2026.2769623"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2769161",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Stephanie R. Morain",
-        "Matthew W. Semler",
-        "Jonathan D. Casey"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1080/15265161.2026.2769161",
-      "first_seen_jst": "2026-12-05",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2769161"
-      ],
-      "requires_manual_verification": true,
-      "title": "Response to Open Peer Commentaries on “A Framework of Institutional Obligations for Pragmatic Clinical Trials”",
-      "url": "https://doi.org/10.1080/15265161.2026.2769161"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2769187",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tess Johnson",
-        "Euzebiusz Jamrozik"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1080/15265161.2026.2769187",
-      "first_seen_jst": "2026-12-05",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2769187"
-      ],
-      "requires_manual_verification": true,
-      "title": "Ethical Antibiotic Course Duration: Response to Open Peer Commentaries",
-      "url": "https://doi.org/10.1080/15265161.2026.2769187"
-    },
-    {
-      "abstract": "Abstract This paper explores a previously unexamined connection between the debate on counterpossible conditionals and the metaphysics of chemistry. According to Robin Hendry, a system is strongly emergent when the behaviour of its constituents would be different were it determined only by the basic laws governing them. Molecular structure seems to satisfy this counternomic criterion for strong emergence. However, when this view is combined with the thesis that molecular structure is an essential property of chemical substances, some true counterfactuals appear to require impossible scenarios to be evaluated correctly. I argue that, under a few plausible assumptions, this provides support for the view that some counterpossibles are non-vacuously true, and some are false. The upshot is that the combination of strong emergence about molecular structure and microstructural essentialism provides independent theoretical pressure against the orthodox vacuist treatment of counterpossibles.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/pq/pqag091"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Giorgio Lenta"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1093/pq/pqag091",
-      "first_seen_jst": "2026-12-05",
-      "journal": "The Philosophical Quarterly",
-      "journal_id": "J101",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/pq/pqag091"
-      ],
-      "requires_manual_verification": true,
-      "title": "Strong emergence in chemistry and counterpossible non-vacuity",
-      "url": "https://doi.org/10.1093/pq/pqag091"
-    },
-    {
-      "abstract": "One of the central interpretive disputes concerning Friedrich A. Hayek’s political philosophy concerns whether liberty is justified primarily through principles or through the beneficial consequences and social outcomes associated with a free order. This article reexamines Hayek’s position through Michael Sandel’s distinction between deontological and teleological liberalism. In Sandel’s framework, deontological liberalism not only affirms the priority of justice and individual rights but does so independently of any collective conception of the good. By contrast, teleological liberalism—even if it values justice and rights as well—ultimately justifies them by appeal to social utility or aggregate welfare. Applying this distinction, the article argues that Hayek’s liberalism is deontological not only at the moral level but also at the justificatory one. Although Hayek frequently refers to the beneficial consequences of a liberal social order, these considerations do not constitute its ultimate justification. Freedom is instead grounded in general and abstract principles prohibiting arbitrary coercion, which are justified in a broadly Kantian manner through an appeal to the autonomy of the individual. This analysis also supports an interpretation of Hayek’s conception as individualistic and anticollectivist in orientation.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.35297/001c.175726"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Halina Šimo"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.35297/001c.175726",
-      "first_seen_jst": "2026-12-05",
-      "journal": "Journal of Libertarian Studies",
-      "journal_id": "J045",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.35297/001c.175726",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.35297/001c.175726"
-      ],
-      "requires_manual_verification": true,
-      "title": "Hayek’s Liberalism Reconsidered: A Deontological Reading",
-      "url": "https://doi.org/10.35297/001c.175726"
+      "title": "Jurisprudence, Legislation and Politics: Rudolf von Jhering at the German Jurists’ Conference 1860–1871",
+      "url": "https://doi.org/10.1080/01440365.2026.2772916"
     }
   ],
   "journal_total": 145,
@@ -723,13 +280,13 @@
   },
   "political_backlog_unverified_count": 43,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 14,
-  "raw_candidate_count": 19,
-  "research_candidate_abstracts_available": 16,
-  "research_candidate_abstracts_missing": 3,
-  "research_candidate_suspect_abstracts": 1,
-  "research_candidate_unverified_count": 19,
+  "publisher_first_online_in_window_verified_count": 6,
+  "raw_candidate_count": 7,
+  "research_candidate_abstracts_available": 6,
+  "research_candidate_abstracts_missing": 1,
+  "research_candidate_suspect_abstracts": 0,
+  "research_candidate_unverified_count": 7,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-05",
-  "window_start_jst": "2026-12-04"
+  "window_end_jst": "2026-12-06",
+  "window_start_jst": "2026-12-05"
 }

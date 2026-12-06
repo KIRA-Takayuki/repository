@@ -22,3 +22,5 @@ jobs:
           name: ooir-probe-results
           path: ooir-probe-result.json
           if-no-files-found: warn
+
+# Connectivity test workflow, manually maintained.

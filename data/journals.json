@@ -1,8 +1,8 @@
 {
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
-  "total": 166,
-  "note": "166 journals reconciled against user journal list on 2026-12-06. Stable IDs retained; 20 titles added as J147-J166.",
+  "total": 171,
+  "note": "171 journals reconciled against user list on 2026-12-06; stable J001-J166 IDs retained; J167-J171 added; identifiers verified from journal/publisher records.",
   "journals": [
     {
       "id": "J001",
@@ -2392,6 +2392,76 @@
       "check_status": "not_checked",
       "last_new_doi": null,
       "abbrev": "JuristenZ."
+    },
+    {
+      "id": "J167",
+      "category": "法哲学・法社会学",
+      "journal": "Law & Social Inquiry",
+      "site": "https://www.cambridge.org/core/journals/law-and-social-inquiry",
+      "domain": "www.cambridge.org",
+      "platform": "Cambridge University Press",
+      "issn": "1747-4469",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J168",
+      "category": "法哲学・法社会学",
+      "journal": "Social & Legal Studies",
+      "site": "https://journals.sagepub.com/home/sls",
+      "domain": "journals.sagepub.com",
+      "platform": "SAGE",
+      "issn": "1461-7390",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J169",
+      "category": "倫理学",
+      "journal": "Hastings Center Report",
+      "site": "https://onlinelibrary.wiley.com/journal/1552146x",
+      "domain": "onlinelibrary.wiley.com",
+      "platform": "Wiley",
+      "issn": "1552-146X",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J170",
+      "category": "ドイツ語",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "site": "https://www.degruyterbrill.com/journal/key/dzph/html",
+      "domain": "www.degruyterbrill.com",
+      "platform": "De Gruyter",
+      "issn": "2192-1482",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J171",
+      "category": "ドイツ語",
+      "journal": "Analyse & Kritik",
+      "site": "https://www.degruyterbrill.com/journal/key/auk/html",
+      "domain": "www.degruyterbrill.com",
+      "platform": "De Gruyter",
+      "issn": "2365-9858",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
     }
   ]
 }

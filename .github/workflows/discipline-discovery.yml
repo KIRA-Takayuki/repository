@@ -43,3 +43,5 @@ jobs:
           name: five-discipline-discovery
           path: state/latest-disciplinary-candidates.json
           if-no-files-found: warn
+
+# Trigger initial test of five-discipline collector.

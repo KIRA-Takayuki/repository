@@ -1,8 +1,8 @@
 {
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
-  "total": 145,
-  "note": "145 journals (original 144 plus Philosophy, Cambridge University Press FirstView, added 2026-10-21). New additions retain stable IDs.",
+  "total": 146,
+  "note": "146 journals (original 144, plus Philosophy added 2026-10-21 and Philosophy Compass added 2026-12-06). New additions retain stable IDs.",
   "journals": [
     {
       "id": "J001",
@@ -2077,6 +2077,21 @@
       "check_status": "not_checked",
       "last_new_doi": null,
       "abbrev": "Philosophy"
+    },
+    {
+      "id": "J146",
+      "category": "哲学一般",
+      "journal": "Philosophy Compass",
+      "site": "https://compass.onlinelibrary.wiley.com/journal/17479991",
+      "domain": "compass.onlinelibrary.wiley.com",
+      "platform": "Wiley",
+      "issn": "1747-9991",
+      "openalex_id": null,
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "abbrev": "Philos. Compass"
     }
   ]
 }

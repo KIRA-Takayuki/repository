@@ -1,40 +1,38 @@
 {
-  "already_introduced_count": 7,
+  "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-06T04:39:06.204095+00:00",
-  "collected_on": "2026-12-06",
+  "checked_at_utc": "2026-12-06T22:26:17.066143+00:00",
+  "collected_on": "2026-12-07",
   "counts": {
-    "checked": 160,
+    "checked": 170,
     "failed": 6,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 0,
+  "eligible_candidate_count": 6,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
     {
-      "abstract": "Abstract This article reconceptualises the prevailing ideal of ‘consumer sovereignty’ by exploring its functioning as a mechanism of harm and its entanglement with the forces of market violence in the digital-capitalist environment. Drawing upon Slavoj Žižek’s theorisation of objective violence, alongside 32 in-depth interviews with individuals navigating pervasive digital entanglement, we conceptualise a form of ‘objective market violence’ that constitutes the background condition of consumers’ everyday digital existence. Our findings reveal how this violence operates through three interlocking registers. Symbolically, it binds consumers to ideological fantasies of market freedom, compelling them to internalise structurally produced entrapment as a personal moral failure. Systemically, it deploys an architecture of excess and manipulative design that paralyses the capacity for conscious choice, inscribing digital engagement into the consumer’s body as automated compulsion. Dialectically, it continually absorbs consumers’ acts of micro-resistance, transforming the very impulse towards freedom into a further mechanism of entrapment. At the heart of this structural capture, we reveal affect as the generative medium through which the registers of market violence are held together, sustained, and continuously reproduced from within. We urge business ethics scholars to confront the pervasively violent nature of the digital-capitalist market, and to further theorise how the ideological promise of autonomy has become a defining instrument of market violence in contemporary capitalism.",
+      "abstract": "Abstract It seems that the only morally compromising elements of medicine are those that involve poor patient outcomes, futility, constraint, uncertainty, or dilemmas. But routine patient care regularly requires clinicians to perform actions which are prima facie bad. All things being equal, it is better for one person not to break another person’s ribs, force tubes into their orifices, or inject them with toxic chemicals. Physicians and nurses routinely do things to other people that are invasive, painful, and injurious, and they do so, by and large, with equanimity. In this paper, I contend that there is a moral cost associated with the performance of many medical procedures simpliciter , and that clinicians neglect this cost to their detriment and the detriment of their patients. Both the large moral distress literature since Andrew Jameton and the burgeoning discussion of agent-regret in healthcare introduced by Gavin Enck and Beth Condley focus solely on actions which are either wrong or lead to a bad outcome. However, I show that, with minor changes, Bernard Williams’ definition of agent-regret—a specific moral affect tied to one's own actions, which arises regardless of guilt, and is distinct from the regret of a spectator—can be expanded to characterize procedures which lack any of the features typically considered necessary to render medical practice morally complex. I then consider two major objections why someone might want to deny that performing routine medical procedures could require agent-regret from the clinician. Finally, I point out the significance of clinicians losing the ability to attend to their feelings of agent-regret as they progress from trainee to expert and I suggest three interventions that attending physicians, mentors, and clinical ethicists can employ to aid clinicians in curating the proper agent-regret that should attend much of their daily behavior in providing healthcare.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06552-w"
+        "publisher:https://doi.org/10.1007/s10892-026-09574-8"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
+      "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Quynh Hoang",
-        "Alexander Lascaux",
-        "Cuong Le"
+        "Julie D. Gunby"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s10551-026-06552-w",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
+      "date": "2026-12-06",
+      "doi": "10.1007/s10892-026-09574-8",
+      "first_seen_jst": "2026-12-07",
+      "journal": "The Journal of Ethics",
+      "journal_id": "J055",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "publisher_doi_matched",
@@ -43,178 +41,34 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06552-w",
-      "publisher_online_date": "2026-12-05",
+      "publisher_evidence_url": "https://doi.org/10.1007/s10892-026-09574-8",
+      "publisher_online_date": "2026-12-06",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06552-w"
+        "https://doi.org/10.1007/s10892-026-09574-8"
       ],
       "requires_manual_verification": false,
-      "title": "Ensnared in a Digital Maze: Objective Market Violence and the Ethical Collapse of Consumer Sovereignty",
-      "url": "https://doi.org/10.1007/s10551-026-06552-w"
+      "title": "Agent-Regret and Routine Healthcare",
+      "url": "https://doi.org/10.1007/s10892-026-09574-8"
     },
     {
-      "abstract": "Legal developments in the United States raise questions about the traditional understanding of religious freedom and church-state separation according to which the government accommodates religion while avoiding support for or endorsement of religion. In education, for example, the government permits religious schools to operate according to their values but generally does not fund religious education or espouse religious doctrine in public schools. But a recent line of Supreme Court cases holds that excluding religious schools from government funding is a discriminatory prioritization of secular education over religious education. In response to this worry, this paper defends a nondiscriminatory rationale for prioritizing secular education over religious education in some situations. I argue that according to the ‘Secular Alternative Principle’, the government has an obligation to protect the voluntariness of religious participation by ensuring access to secular providers of important social services including primary and secondary education.",
+      "abstract": "Abstract Disjunctivism is a view that tries to do justice to the way in which certain core achievements of perceiving and thinking beings involve the world. One such achievement is acting for a reason: by recognising the worldly facts that favour acting in some way, rational subjects can be moved to act by these very facts. In recent years, various authors have accordingly offered disjunctivist accounts of this phenomenon. In this essay, I focus on one influential version and argue that it fails to account for our practical answerability to the world, precisely because it models itself on a representationalist understanding of perception that, Charles Travis has argued, undermines the answerability of thought to experience. Various Travisian considerations can help us to see which assumptions in the philosophy of action stand in the way of theorising agents as capable of acting for the reasons the world provides.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10982-026-09607-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Brian Hutler"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s10982-026-09607-1",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Law and Philosophy",
-      "journal_id": "J001",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10982-026-09607-1",
-      "publisher_online_date": "2026-12-05",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10982-026-09607-1"
-      ],
-      "requires_manual_verification": false,
-      "title": "Why Religious Freedom Needs Secular Education",
-      "url": "https://doi.org/10.1007/s10982-026-09607-1"
-    },
-    {
-      "abstract": "Olivia sells her house for $100,000 because she considers it a fair price. Yet she would not sell it for higher offers because she would consider them too low. Is Olivia reasons-responsive when she sells her house for $100,000? She is not because she is not responsive to higher offers, that is, reasons that more strongly favor her selling the house. This highlights a novel necessary condition for reasons-responsiveness that one acts in a reasons-responsive way only when she is responsive to reasons that more strongly favor what she actually does. This has two significant implications. First, agents can differ in their reasons-responsiveness without differing in why they do what they actually do, and thus the reasons-responsiveness theory can hardly square with the actual sequence theory. Second, why certain reasons do not explain one's action is also part of what renders the action free.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11098-026-02675-y"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Minsoo Cho"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s11098-026-02675-y",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11098-026-02675-y",
-      "publisher_online_date": "2026-12-05",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11098-026-02675-y"
-      ],
-      "requires_manual_verification": false,
-      "title": "Reasons-responsiveness beyond the actual sequence",
-      "url": "https://doi.org/10.1007/s11098-026-02675-y"
-    },
-    {
-      "abstract": "The problem of moral luck, particularly “resultant luck,” continues to shape debates in criminal law on liability, fairness, and justice. A central issue is whether liability should extend to outcomes beyond an agent’s control. This problem is acute in attempts: for example, an assailant who inflicts potentially fatal injuries may be convicted of murder if the victim dies, but only of attempted murder if the victim is rescued by chance, despite identical conduct. This paper analyzes the relationship between resultant luck and the control principle. It argues that criminal law should be grounded in conduct ethics, not mentality ethics, and that the control principle and the exclusion of moral luck operate at distinct normative levels in criminal law theory. The control principle serves as a precondition for recognizing an act as criminal—requiring bodily control—while the exclusion of resultant luck pertains to determinations of wrongfulness. The paper critiques subjectivist theories of attempt, defends a narrower view of the control principle, and concludes that the exclusion of resultant luck and the control principle belong to distinct levels of analysis.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11572-026-09817-7"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Shin Matsuzawa"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s11572-026-09817-7",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Criminal Law and Philosophy",
-      "journal_id": "J008",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11572-026-09817-7",
-      "publisher_online_date": "2026-12-05",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11572-026-09817-7"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Problem of Moral Luck and the Control Principle in Criminal Law Theory",
-      "url": "https://doi.org/10.1007/s11572-026-09817-7"
-    },
-    {
-      "abstract": "Recalcitrant emotions, i.e., emotions which persist despite an individual’s contrary judgment, are frequently taken as a refutation of judgmentalism, the view that emotions constitutively involve evaluative judgments. I argue that this conclusion is premature. The problem arises only if emotions are assumed to track facts about the world. I propose a normative version of judgmentalism instead, according to which emotions involve commitments to norms of response rather than descriptive judgments. On this view, a recalcitrant emotion embodies a normative judgment about how one ought to feel in circumstances of a certain kind, while the agent’s explicit belief concerns the factual conditions of the situation. Recalcitrance, therefore, reflects a conflict between a normative commitment and a factual judgment, not a contradiction in belief. The distinctive sense of “irrationality” associated with recalcitrant emotions is best understood as a normative misalignment rather than a doxastic inconsistency.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12136-026-00717-y"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": true,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Rusong Huang"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s12136-026-00717-y",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Acta Analytica",
-      "journal_id": "J099",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00717-y",
-      "publisher_online_date": "2026-12-05",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12136-026-00717-y"
-      ],
-      "requires_manual_verification": false,
-      "title": "Recalcitrant Emotions as Norm Conflicts",
-      "url": "https://doi.org/10.1007/s12136-026-00717-y"
-    },
-    {
-      "abstract": "Abstract This article examines whether direct forms of cognitive enhancement can support personal autonomy. Existing autonomy-based defences of cognitive enhancement argue that interventions capable of improving memory, attention, reasoning, comprehension, or executive function may enhance autonomy by strengthening cognitive capacities necessary for autonomous agency. This article accepts that such interventions may facilitate the capacity for autonomy but argues that this does not establish that they enhance the exercise and achievement of autonomy . Autonomous self-government depends not only on cognitive proficiency, but also on whether the agent’s reasons, desires, motivations, and practical identity are authentically their own and formed under socio-relational conditions compatible with authentic self-authorship. Drawing on relational accounts of autonomy, debates about authenticity, enhancement ethics, and recent work on autonomy, vulnerability, and recognition, the article develops the concept of enhancement pressure , i.e., the socio-relational conditions under which cognitive enhancement remains formally optional but becomes practically expected, rewarded, or required. It argues that enhancement pressure may arise through positional competition, institutional incentives, productivity norms, professional expectations, and fear of disadvantage. Under such conditions, enhancement may increase cognitive capacity while functioning as adaptive compliance with autonomy-undermining environments. The article concludes by proposing a relational autonomy test for cognitive enhancement, according to which enhancement is, in principle, autonomy-supporting only where agents have meaningful non-enhancement options, are protected from undue pressure, can integrate enhancement into their practical identity, and are recognised as persons whose worth and authority to self-govern do not depend on permanent optimisation.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12152-026-09689-7"
+        "publisher:https://doi.org/10.1007/s11245-026-10515-1"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": true,
+      "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Jonathan Lewis"
+        "Alex Englander"
       ],
       "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1007/s12152-026-09689-7",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Neuroethics",
-      "journal_id": "J078",
+      "date": "2026-12-06",
+      "doi": "10.1007/s11245-026-10515-1",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Topoi",
+      "journal_id": "J088",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "publisher_doi_matched",
@@ -223,70 +77,178 @@
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": true,
       "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12152-026-09689-7",
-      "publisher_online_date": "2026-12-05",
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10515-1",
+      "publisher_online_date": "2026-12-06",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12152-026-09689-7"
+        "https://doi.org/10.1007/s11245-026-10515-1"
       ],
       "requires_manual_verification": false,
-      "title": "Autonomy under Pressure: Cognitive Enhancement, Authenticity, and the Socio-Relational Background to Self-Government",
-      "url": "https://doi.org/10.1007/s12152-026-09689-7"
+      "title": "Responding to the World",
+      "url": "https://doi.org/10.1007/s11245-026-10515-1"
     },
     {
-      "abstract": "",
+      "abstract": "In Grundgesetze der Arithmetik , Frege wrote: “Concept and relation are the cornerstones upon which I build my edifice.” I intend to display the extent to which Frege’s functional explication of these cornerstones impacted upon the shape of his logico-philosophical building. To do this, I begin by highlighting its originality and depth by contrasting it with the then dominant Kantian view of concepts and by showing how it overcame the shortcomings of the latter. However, to fully grasp the role concepts play within Frege’s general outlook, their functional explication needs to be considered of a piece with his views on Thought, on the True, and on Judgment. I thus claim that Frege’s objectivistic conception of Thought and of the True, his view of Judgment as True-Thought-apprehension , and his functional explication of concepts form a unique blend. This blend is tightly interwoven with his work on devising a Logic capable of accounting for mathematical reasoning and of avoiding the flaws afflicting Boole’s previous work. This is in line with Travis’s reading of Frege, according to which, for Frege, “in the beginning is the thought”, and nowhere in his writings do we find Frege theorizing about meaning or philosophizing about language.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/01440365.2026.2772916",
-        "openalex_doi"
+        "publisher:https://doi.org/10.1007/s11245-026-10516-0"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": true,
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Wei Xiao"
+        "António Zilhão"
       ],
-      "crossref_online_date": "2026-12-05",
+      "crossref_online_date": null,
       "crossref_subtype": "",
-      "date": "2026-12-05",
-      "doi": "10.1080/01440365.2026.2772916",
-      "first_seen_jst": "2026-12-06",
-      "journal": "The Journal of Legal History",
-      "journal_id": "J081",
+      "date": "2026-12-06",
+      "doi": "10.1007/s11245-026-10516-0",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Topoi",
+      "journal_id": "J088",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10516-0",
+      "publisher_online_date": "2026-12-06",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1080/01440365.2026.2772916"
+        "https://doi.org/10.1007/s11245-026-10516-0"
       ],
-      "requires_manual_verification": true,
-      "title": "Jurisprudence, Legislation and Politics: Rudolf von Jhering at the German Jurists’ Conference 1860–1871",
-      "url": "https://doi.org/10.1080/01440365.2026.2772916"
+      "requires_manual_verification": false,
+      "title": "Frege’s Logic as the Physics of the True (and the Foundation of the Chemistry of Thought)",
+      "url": "https://doi.org/10.1007/s11245-026-10516-0"
+    },
+    {
+      "abstract": "E.g., it is one of the very few named fallacies for which Walton does not identify an associated, legitimate defeasible argumentation type (Krabbe and Walton 1993 ; D. N. Walton 2006 ). I will not treat poisoning the well as a success term here – a person can commit poisoning the well by merely attempting it. I will, however, only say that someone’s well has been poisoned if the poisoning the well was successful. Further, as I will explain towards the end of this paper, I do believe that poisoning the well can be done unintentionally (and fallacious poisoning the well can be a paralogism). I am not entirely sure whether someone can poison the well both unintentionally and unsuccessfully – but I am fairly certain that we should make room for the possibility that someone may unintentionally but successfully poison someone else’s well – e.g. by accidentally activating an audience’s prejudices. I thank a reviewer for bringing these complications to my attention. One example is Aikin and Talisse’s ( 2006 ) “Two Forms of Straw Man”, which describes how straw- and weak-manning an opponent to a third party can render the opponent unable to make any argumentative contributions that the third party (or the arguer) will take seriously. Another is Hitchcock’s ( 2020 ) “Deep Disagreement as Intellectual Colonialism”, in which he diagnoses that identifying an argumentative exchange as having been caught in a “deep disagreement” can make one’s interlocutor appear unfit for serious argumentative engagement. This then renders them unable to make any further argumentative contributions and opens them up for targeting by “non-rational persuasion” (Fogelin 2005 ). Walton ( 2006 ) and Kotzee ( 2010 ) also assume that PTW can only be used against arguers who have already been admitted into the argument. This understanding was then picked up by Almagro Holgado & Haro Marchall (2024). It is, however, not in line with textbook definitions of PTW, and I suspect that it is a relic from Walton’s treatment in the context of his broader theory, which requires agreements about all kinds of meta-level decisions during an opening-stage before the argument can begin. Walton ( 2006 ) and Kotzee ( 2010 ) see PTW as always epistemically harmful because it furtively excludes an arguer who was originally admitted, thereby undermining the dialogue’s identified goal of reaching a certain outcome with respect to a certain group of arguers (the resolution of an issue in a persuasion dialogue; a reasonable settlement in a negotiation, etc. (Walton 1998 ). Linker ( 2014 ) (as described by Hundleby ( 2023 ) argues against them by showing that PTW can be advantageous for the realization of epistemic goals. E.g. if you coerce me to give you a promise by threatening me with a gun, then I might afterwards believe that I have a reason to fulfill my promise. But since coerced promises are invalid, my reason is merely perceived. E.g. if I mistakenly believe that my cup of coffee is poisoned, then I have a subjective, but not an objective reason not to drink the coffee. This is different from not having a reason at all because the thing I falsely believe would, if it was the case, constitute a reason for me – from the false premise onward I am making no mistake in reasoning . Compare this to the coerced promise: The promise really happened, it just does not constitute a reason. I do not follow O’Keefe ( 1982 ). I do not think the additions made in that paper create a useful terminology for normative argumentation theory. I agree with Almagro Holgado and Haro Marchal ( 2025 ) that we should turn to feminist accounts of silencing to understand what fallacious PTW does. However, in my exploration of what silencing – and especially argumentative silencing - is, I depart from Almagro Holgado and Haro Marchal in one important way: I will follow feminist philosophers of language who have described silencing as a potential moral, in addition to a political harm and who therefore treat it as something that can in principle be done by and to anyone, independent of whether they belong to an oppressed group. I believe that this will yield a concept of argumentative silencing that we can use to address a broader set of argumentative behaviors, including behaviors between arguers belonging to the same group, or behaviors by arguers who exploit uncommon power-imbalances that go against those set up by broad political injustices. Caponetto ( 2021 ) uses the term “authority” instead of “standing” when she lists these conditions, while Hesni ( 2018 ) uses the term “standing”. Caponetto claims that one can be silenced in virtue of one’s authority to perform an illocutionary act not being acknowledged, while Hesni calls the resulting illocutionary harm “illocutionary frustration”. I agree with Caponetto that this is a form of silencing in that the person is being stopped from performing a fully felicitous illocutionary act (not that they have performed the act and are somehow frustrated afterwards). I agree with Hesni that we ought to talk about standing instead of authority, since “authority” seems to be a more limiting term that suggests a special or elevated position, while “standing” is a broader term denoting simply that one is in the correct position/ the right kind of person to do something, be it an elevated position or not. Though whether this is really only about uptake is controversial, see, e.g. Hesni ( 2018 ). Hesni reads Langton as not including the failure to recognize the person’s standing to refuse in the category of illocutionary silencing. She seems to think that Langton would call this perlocutionary silencing. I did not read it that way – as I read it, Langton would consider this illocutionary silencing, and reserves perlocutionary silencing for cases where the addressee acknowledges that an illocutionary act has been performed with all speaker-centered felicity conditions met (including standing), but simply does not integrate the resulting, new, normative reasons into their decision making adequately (see below on perlocutionary silencing). I thank a reviewer for assistance with the analysis of this example. Langton ( 1993 ) presented perlocutionary frustration generally as a kind of silencing, probably because the example she gave of perlocutionary frustration was due to perlocutionary silencing (see below). However, later commentators have pointed out that there is a difference between those two, and that far from all cases of perlocutionary frustration are also cases of perlocutionary silencing (Medina 2021 ; Spewak Jr 2023 ). This is so because there are very few conditions we can even imagine under which not ceasing the attempt would not constitute flaunting the normative, moral reasons created by her refusal. It is hard to imagine that there are somehow more weighty moral reasons in favor of rape, but who knows, maybe the entire world will blow up otherwise. I here follow other argumentation theorists in treating arguing as its own kind of speech act. There is a wealth of competing accounts of how to best describe this speech act, and I derive my own from what I have said about arguing1 and arguing2 elsewhere (Stevens 2026 ). Other accounts of the kind of speech act arguing is can be found, e.g. in van Eemeren ( 2004 ) and Bermejo-Luque (2011). These are reasons having to do with their commitment to the inference claim between what they have presented as the premises of their argument 1 and its conclusion. They now have reason, e.g., to adjust their commitment to the conclusion in the appropriate ways should they realize that their premises were false. This is important and will be addressed in great detail below. If you now ask yourself what may be required to have standing to argue 2 in a given argument 2 , then I must ask you for just a little bit of patience: I will get to it. It may turn out that in fact arguers are only ever deprived of argumentative voice unduly, but this is something we would need to show, and to do so, we would need a neutral concept first. I use the term “active disposition” to denote a disposition that is not being suppressed or counterbalanced by the one who has it – i.e. a disposition that reliably and regularly leads to the associated behavior. By doing this, I am trying to exclude cases where an audience has a bias against an arguer (e.g. a disposition to wrongfully distrust them) but is successfully inhibiting or counterbalancing that bias. This would then not be a case of an active disposition. I thank a reviewer for pointing out this complication. Caponetto points out that a person is obviously not silenced if their audience experiences uptake failure because, e.g. it is extremely noisy and they cannot hear the speaker correctly, or because they are incredibly drunk and cannot process anything. She captures this by adding the requirement that normal input and output conditions are met, and I follow her in this for my account of having arg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11245-026-10523-1"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Katharina Stevens"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1007/s11245-026-10523-1",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10523-1",
+      "publisher_online_date": "2026-12-06",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11245-026-10523-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "Poisoning the Well as Voice Allocation",
+      "url": "https://doi.org/10.1007/s11245-026-10523-1"
+    },
+    {
+      "abstract": "Virtue argumentation theory (VAT) promises a normatively rich alternative to purely procedural or formal accounts of argument appraisal, yet it continues to face two persistent difficulties inherited from virtue ethics: the application problem and the conflict problem. Thin appeals to practical wisdom provide insufficient guidance for unformed arguers, while attempts to remedy this deficiency through virtue-based action rules generate recurrent collisions among competing virtues. Although these problems are usually treated separately, I argue that in combination they generate a deeper recursive instability within VAT: the theory prescribes v-rules or imitation of virtuous exemplars when practical wisdom is too indeterminate to guide action, and then prescribes practical wisdom when those same rules or exemplars prove overinclusive, underinclusive, or conflicting. The result is a self-reactivating cycle in which VAT appears to offer action guidance while repeatedly failing to supply it. I call this the conflict-in-application (CIA) problem. Moreover, repeated dependence upon such rules does not cultivate practical wisdom but risks displacing it, leaving moral discretion vulnerable to opportunistic self-authorization. I argue that VAT can escape this pathology only by subordinating lower-order virtue prescriptions to a thickly described ultimate telos capable of governing phronetic deliberation. By replacing atomized action rules with a superordinate teleological principle, virtue argumentation can both reconcile conflicts among subordinate virtues and provide a more determinate model for the cultivation of practical judgment. The paper establishes that such a governing telos must be thickly described, universal, and ultimate, and offers epistemic reconciliation as a tentative candidate, providing a prima facie justification for its satisfaction of these requirements.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11245-026-10528-w"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Nathan Fuehrer"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1007/s11245-026-10528-w",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10528-w",
+      "publisher_online_date": "2026-12-06",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11245-026-10528-w"
+      ],
+      "requires_manual_verification": false,
+      "title": "Can Virtue Argumentation Theory Guide Action? V-rules, Phronesis, and the Need for a Governing Telos",
+      "url": "https://doi.org/10.1007/s11245-026-10528-w"
+    },
+    {
+      "abstract": "In pluralist societies, there are good reasons to include diverse forms of knowledge in democratic deliberation and democratic institutions. Various philosophers (Landemore, Mouffe, and Fricker) have argued that pursuing diverse knowledge leads to better problem-solving, acknowledges pluralism, and may decrease epistemic injustice. So far, work in social and political epistemology has insufficiently considered how the physical design of deliberative spaces may help or hinder epistemically diverse and epistemically just deliberative practices. In this paper, I argue that spatial design interventions offer a promising way to make (institutional) deliberative processes more diverse and just. By designing deliberative spaces in ways that express norms of epistemic diversity and justice, extend community to marginalized persons and foster epistemic agency, epistemically diverse deliberative practices can be supported. As an example, I present the case of the Red Hook Community Justice Center to illustrate how these design interventions can function even in the heavily institutionalized context of the courtroom. Redesigning this courtroom space creates a welcoming and less threatening environment, facilitating knowledge sharing, and allowing the neighborhood’s community to be involved in the deliberative process. In this manner, spatial design can help to support epistemically diverse and just deliberation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11245-026-10530-2"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Merel Talbi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1007/s11245-026-10530-2",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10530-2",
+      "publisher_online_date": "2026-12-06",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11245-026-10530-2"
+      ],
+      "requires_manual_verification": false,
+      "title": "A Political Epistemology of Spatial Design: Reshaping Deliberative Spaces for Diverse Discourse",
+      "url": "https://doi.org/10.1007/s11245-026-10530-2"
     }
   ],
-  "journal_total": 166,
+  "journal_total": 176,
   "likely_nonresearch_count": 0,
   "major_publishers": {
-    "checked": 102,
+    "checked": 109,
     "failed": 0,
-    "total": 102,
+    "total": 109,
     "truncated": 0,
     "unresolved": 0
   },
   "political_backlog_unverified_count": 37,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 6,
-  "raw_candidate_count": 7,
+  "raw_candidate_count": 6,
   "research_candidate_abstracts_available": 6,
-  "research_candidate_abstracts_missing": 1,
+  "research_candidate_abstracts_missing": 0,
   "research_candidate_suspect_abstracts": 0,
-  "research_candidate_unverified_count": 7,
+  "research_candidate_unverified_count": 6,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-06",
-  "window_start_jst": "2026-12-05"
+  "window_end_jst": "2026-12-07",
+  "window_start_jst": "2026-12-06"
 }

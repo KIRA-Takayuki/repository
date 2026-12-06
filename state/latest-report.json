@@ -1,18 +1,18 @@
 {
-  "candidate_count": 1006,
+  "candidate_count": 1043,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-06T04:39:06.204095+00:00",
+  "checked_at_utc": "2026-12-06T22:26:17.066143+00:00",
   "counts": {
-    "checked": 160,
+    "checked": 170,
     "failed": 6,
     "truncated": 0,
     "unresolved": 0
   },
-  "daily_abstracts_missing": 1,
-  "daily_candidate_count": 7,
-  "daily_unverified_research_candidate_count": 7,
+  "daily_abstracts_missing": 0,
+  "daily_candidate_count": 6,
+  "daily_unverified_research_candidate_count": 6,
   "dry_run": false,
-  "first_observed_doi_count": 73,
+  "first_observed_doi_count": 69,
   "journal_status": {
     "J001": {
       "candidate_count": 4,
@@ -112,7 +112,7 @@
       "status": "checked"
     },
     "J020": {
-      "candidate_count": 7,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -127,7 +127,7 @@
       "status": "checked"
     },
     "J023": {
-      "candidate_count": 115,
+      "candidate_count": 114,
       "errors": [],
       "status": "checked"
     },
@@ -162,7 +162,7 @@
       "status": "checked"
     },
     "J030": {
-      "candidate_count": 6,
+      "candidate_count": 3,
       "errors": [],
       "status": "checked"
     },
@@ -292,7 +292,7 @@
       "status": "checked"
     },
     "J055": {
-      "candidate_count": 3,
+      "candidate_count": 4,
       "errors": [],
       "status": "checked"
     },
@@ -302,7 +302,7 @@
       "status": "checked"
     },
     "J057": {
-      "candidate_count": 40,
+      "candidate_count": 39,
       "errors": [],
       "status": "checked"
     },
@@ -312,7 +312,7 @@
       "status": "checked"
     },
     "J059": {
-      "candidate_count": 2,
+      "candidate_count": 1,
       "errors": [],
       "status": "checked"
     },
@@ -337,7 +337,7 @@
       "status": "checked"
     },
     "J064": {
-      "candidate_count": 10,
+      "candidate_count": 8,
       "errors": [],
       "status": "checked"
     },
@@ -357,7 +357,7 @@
       "status": "checked"
     },
     "J068": {
-      "candidate_count": 11,
+      "candidate_count": 10,
       "errors": [],
       "status": "checked"
     },
@@ -377,7 +377,7 @@
       "status": "checked"
     },
     "J072": {
-      "candidate_count": 8,
+      "candidate_count": 7,
       "errors": [],
       "status": "checked"
     },
@@ -454,12 +454,12 @@
       "status": "checked"
     },
     "J087": {
-      "candidate_count": 47,
+      "candidate_count": 45,
       "errors": [],
       "status": "checked"
     },
     "J088": {
-      "candidate_count": 23,
+      "candidate_count": 21,
       "errors": [],
       "status": "checked"
     },
@@ -479,7 +479,7 @@
       "status": "checked"
     },
     "J092": {
-      "candidate_count": 18,
+      "candidate_count": 9,
       "errors": [],
       "status": "checked"
     },
@@ -529,7 +529,7 @@
       "status": "checked"
     },
     "J102": {
-      "candidate_count": 6,
+      "candidate_count": 5,
       "errors": [],
       "status": "checked"
     },
@@ -571,7 +571,7 @@
       "status": "checked"
     },
     "J110": {
-      "candidate_count": 1,
+      "candidate_count": 0,
       "errors": [],
       "status": "checked"
     },
@@ -792,7 +792,7 @@
       "status": "checked"
     },
     "J151": {
-      "candidate_count": 29,
+      "candidate_count": 28,
       "errors": [],
       "status": "checked"
     },
@@ -879,21 +879,71 @@
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A"
       ],
       "status": "failed"
+    },
+    "J167": {
+      "candidate_count": 6,
+      "errors": [],
+      "status": "checked"
+    },
+    "J168": {
+      "candidate_count": 9,
+      "errors": [],
+      "status": "checked"
+    },
+    "J169": {
+      "candidate_count": 13,
+      "errors": [],
+      "status": "checked"
+    },
+    "J170": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J171": {
+      "candidate_count": 8,
+      "errors": [],
+      "status": "checked"
+    },
+    "J172": {
+      "candidate_count": 6,
+      "errors": [],
+      "status": "checked"
+    },
+    "J173": {
+      "candidate_count": 11,
+      "errors": [],
+      "status": "checked"
+    },
+    "J174": {
+      "candidate_count": 2,
+      "errors": [],
+      "status": "checked"
+    },
+    "J175": {
+      "candidate_count": 8,
+      "errors": [],
+      "status": "checked"
+    },
+    "J176": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     }
   },
-  "journal_total": 166,
+  "journal_total": 176,
   "mail_sent": false,
   "major_publishers": {
-    "checked": 102,
+    "checked": 109,
     "failed": 0,
-    "total": 102,
+    "total": 109,
     "truncated": 0,
     "unresolved": 0
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 1006,
+  "possible_new_count": 1043,
   "publisher_pages_verified": false,
-  "window_end": "2026-12-06",
-  "window_start": "2026-10-22"
+  "window_end": "2026-12-07",
+  "window_start": "2026-10-23"
 }

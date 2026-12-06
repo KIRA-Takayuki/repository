@@ -1,42 +1,21 @@
 {
-  "status": "failed",
+  "status": "structurally_valid_not_semantically_verified",
   "checked_on_jst": "2026-12-06",
   "raw_candidates": 7,
   "already_introduced": 7,
   "eligible_candidates": 0,
   "publisher_date_evidence_counts": {
-    "publisher_doi_matched": 6,
-    "crossref_published_online_only": 1,
+    "publisher_doi_matched": 0,
+    "crossref_published_online_only": 0,
     "unconfirmed": 0
   },
-  "manual_review_required_count": 1,
-  "manual_review_required": [
-    {
-      "doi": "10.1080/01440365.2026.2772916",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect"
-      ]
-    }
-  ],
+  "manual_review_required_count": 0,
+  "manual_review_required": [],
   "ready_for_automatic_formal_introduction": false,
-  "errors": [
-    "journal total mismatch: manifest=166, report=145, daily=145",
-    "journal status count does not reconcile: 145 != 166",
-    "item 0: introduced DOI not marked for exclusion",
-    "item 1: introduced DOI not marked for exclusion",
-    "item 2: introduced DOI not marked for exclusion",
-    "item 3: introduced DOI not marked for exclusion",
-    "item 4: introduced DOI not marked for exclusion",
-    "item 5: introduced DOI not marked for exclusion",
-    "item 6: introduced DOI not marked for exclusion",
-    "introduced count inconsistent: expected=7 found=0",
-    "eligible candidate count inconsistent"
-  ],
+  "errors": [],
   "warnings": [
-    "some journals not successfully checked: checked=135 of 166",
-    "1 research candidates lack abstracts",
-    "1 eligible candidates require manual semantic verification"
+    "some journals not successfully checked: checked=160 of 166",
+    "1 research candidates lack abstracts"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

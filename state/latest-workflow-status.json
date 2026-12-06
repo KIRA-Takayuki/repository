@@ -1,16 +1,16 @@
 {
-  "fallback_outcome": "skipped",
-  "validate_outcome": "skipped",
-  "collect_outcome": "skipped",
-  "build_outcome": "skipped",
-  "quality_outcome": "failure",
+  "fallback_outcome": "success",
+  "validate_outcome": "success",
+  "collect_outcome": "success",
+  "build_outcome": "success",
+  "quality_outcome": "success",
   "artifact_outcome": "success",
-  "monitor_exit": "",
-  "run_collection": "",
-  "run_id": "47608820628",
+  "monitor_exit": "0",
+  "run_collection": "true",
+  "run_id": "47608956863",
   "run_attempt": "1",
-  "commit_sha": "43f517affc4b42472f36430e039e205de14e3bae",
-  "recorded_utc": "2026-12-06T04:33:53.864596+00:00",
-  "workflow_url": "https://github.com/KIRA-Takayuki/repository/actions/runs/47608820628",
-  "pipeline_success": false
+  "commit_sha": "b25357cceea2f4b840ffdbeef9257c63259276dd",
+  "recorded_utc": "2026-12-06T04:39:12.660559+00:00",
+  "workflow_url": "https://github.com/KIRA-Takayuki/repository/actions/runs/47608956863",
+  "pipeline_success": true
 }

@@ -1,18 +1,18 @@
 {
-  "candidate_count": 933,
+  "candidate_count": 1006,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-05T22:21:20.718293+00:00",
+  "checked_at_utc": "2026-12-06T04:39:06.204095+00:00",
   "counts": {
-    "checked": 135,
-    "failed": 1,
+    "checked": 160,
+    "failed": 6,
     "truncated": 0,
-    "unresolved": 9
+    "unresolved": 0
   },
   "daily_abstracts_missing": 1,
   "daily_candidate_count": 7,
   "daily_unverified_research_candidate_count": 7,
   "dry_run": false,
-  "first_observed_doi_count": 10,
+  "first_observed_doi_count": 73,
   "journal_status": {
     "J001": {
       "candidate_count": 4,
@@ -437,12 +437,16 @@
       "status": "checked"
     },
     "J084": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J085": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1966-6713/works?filter=from-pub-date%3A"
+      ],
+      "status": "failed"
     },
     "J086": {
       "candidate_count": 11,
@@ -672,12 +676,17 @@
       "status": "checked"
     },
     "J129": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2803-9653/works?filter=from-pub-date%3A",
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2606-4596/works?filter=from-pub-date%3A"
+      ],
+      "status": "failed"
     },
     "J130": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J131": {
       "candidate_count": 0,
@@ -690,8 +699,12 @@
       "status": "checked"
     },
     "J133": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2105-0937/works?filter=from-pub-date%3A",
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2101-8790/works?filter=from-pub-date%3A"
+      ],
+      "status": "failed"
     },
     "J134": {
       "candidate_count": 11,
@@ -699,8 +712,9 @@
       "status": "checked"
     },
     "J135": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J136": {
       "candidate_count": 0,
@@ -713,12 +727,14 @@
       "status": "checked"
     },
     "J138": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J139": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J140": {
       "candidate_count": 0,
@@ -726,8 +742,9 @@
       "status": "checked"
     },
     "J141": {
-      "detail": "Crossref: no exact title match; OpenAlex: no exact title match",
-      "status": "unresolved"
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
     },
     "J142": {
       "candidate_count": 0,
@@ -748,20 +765,134 @@
       "candidate_count": 2,
       "errors": [],
       "status": "checked"
+    },
+    "J146": {
+      "candidate_count": 7,
+      "errors": [],
+      "status": "checked"
+    },
+    "J147": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J148": {
+      "candidate_count": 11,
+      "errors": [],
+      "status": "checked"
+    },
+    "J149": {
+      "candidate_count": 7,
+      "errors": [],
+      "status": "checked"
+    },
+    "J150": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J151": {
+      "candidate_count": 29,
+      "errors": [],
+      "status": "checked"
+    },
+    "J152": {
+      "candidate_count": 4,
+      "errors": [],
+      "status": "checked"
+    },
+    "J153": {
+      "candidate_count": 4,
+      "errors": [],
+      "status": "checked"
+    },
+    "J154": {
+      "candidate_count": 3,
+      "errors": [],
+      "status": "checked"
+    },
+    "J155": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J156": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J157": {
+      "candidate_count": 6,
+      "errors": [],
+      "status": "checked"
+    },
+    "J158": {
+      "candidate_count": 2,
+      "errors": [],
+      "status": "checked"
+    },
+    "J159": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J160": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J161": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J162": {
+      "candidate_count": 0,
+      "errors": [],
+      "status": "checked"
+    },
+    "J163": {
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2754-2130/works?filter=from-pub-date%3A",
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/0023-933X/works?filter=from-pub-date%3A"
+      ],
+      "status": "failed"
+    },
+    "J164": {
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A"
+      ],
+      "status": "checked"
+    },
+    "J165": {
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-pub-date%3A"
+      ],
+      "status": "checked"
+    },
+    "J166": {
+      "candidate_count": 0,
+      "errors": [
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A"
+      ],
+      "status": "failed"
     }
   },
-  "journal_total": 145,
+  "journal_total": 166,
   "mail_sent": false,
   "major_publishers": {
-    "checked": 89,
+    "checked": 102,
     "failed": 0,
-    "total": 89,
+    "total": 102,
     "truncated": 0,
     "unresolved": 0
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 933,
+  "possible_new_count": 1006,
   "publisher_pages_verified": false,
   "window_end": "2026-12-06",
   "window_start": "2026-10-22"

@@ -1,16 +1,16 @@
 {
-  "already_introduced_count": 0,
+  "already_introduced_count": 7,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-05T22:21:20.718293+00:00",
+  "checked_at_utc": "2026-12-06T04:39:06.204095+00:00",
   "collected_on": "2026-12-06",
   "counts": {
-    "checked": 135,
-    "failed": 1,
+    "checked": 160,
+    "failed": 6,
     "truncated": 0,
-    "unresolved": 9
+    "unresolved": 0
   },
-  "eligible_candidate_count": 7,
+  "eligible_candidate_count": 0,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
@@ -21,7 +21,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Quynh Hoang",
@@ -59,7 +59,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Brian Hutler"
@@ -95,7 +95,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Minsoo Cho"
@@ -131,7 +131,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Shin Matsuzawa"
@@ -167,7 +167,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Rusong Huang"
@@ -203,7 +203,7 @@
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Jonathan Lewis"
@@ -240,7 +240,7 @@
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
-      "already_introduced": false,
+      "already_introduced": true,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Wei Xiao"
@@ -269,16 +269,16 @@
       "url": "https://doi.org/10.1080/01440365.2026.2772916"
     }
   ],
-  "journal_total": 145,
+  "journal_total": 166,
   "likely_nonresearch_count": 0,
   "major_publishers": {
-    "checked": 89,
+    "checked": 102,
     "failed": 0,
-    "total": 89,
+    "total": 102,
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 43,
+  "political_backlog_unverified_count": 37,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 6,
   "raw_candidate_count": 7,

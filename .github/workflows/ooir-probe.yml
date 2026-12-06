@@ -1,0 +1,24 @@
+name: OOIR Five Category Connectivity Probe
+on:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/ooir-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe OOIR category endpoints
+        run: python3 scripts/ooir_probe.py
+      - name: Upload raw response evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ooir-probe-results
+          path: ooir-probe-result.json
+          if-no-files-found: warn

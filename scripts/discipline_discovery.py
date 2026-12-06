@@ -97,11 +97,15 @@ def main():
                 try:
                     p = {"filter": f"from_publication_date:{SINCE},to_publication_date:{TODAY},primary_topic.subfield.id:{sid}",
                          "sort": "publication_date:desc", "per_page": 100, "page": page}
+                    if label == "Ethics": p["search"] = "ethics OR moral OR normative"
                     res = request_json("https://api.openalex.org/works", p)
                     batch = res.get("results", [])
                     count += len(batch)
                     for w in batch:
                         doi = norm(w.get("doi"))
+                        # Keep journal research output; avoid repositories, dissertations and book chapters.
+                        if w.get("type") != "article": continue
+                        if not ((w.get("primary_location") or {}).get("source") or {}).get("display_name"): continue
                         if not doi or not doi.startswith("10.") or doi in introduced: continue
                         source = ((w.get("primary_location") or {}).get("source") or {})
                         if "mdpi" in str(source.get("host_organization_name", "")).lower(): continue

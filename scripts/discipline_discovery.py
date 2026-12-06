@@ -74,7 +74,8 @@ def parse_categories():
             matches = [x for x in results.get("results", []) if x.get("display_name", "").casefold() in {v.casefold() for v in target_names}]
             if not matches and label == "Ethics":
                 # OpenAlex often groups normative ethics under Philosophy; flag overlap.
-                matches = [x for x in results.get("results", []) if x.get("display_name", "").casefold() == "philosophy"]
+                backup = request_json("https://api.openalex.org/subfields", {"search": "Philosophy", "per_page": 100})
+                matches = [x for x in backup.get("results", []) if x.get("display_name", "").casefold() == "philosophy"]
             tax[label] = [{"id": str(x.get("id", "")).rsplit("/", 1)[-1], "name": x.get("display_name")} for x in matches]
         except Exception as exc:
             tax[label] = [{"error": str(exc)[:160]}]
@@ -114,8 +115,11 @@ def main():
                     errors.append(f"subfield {sid} page {page}: {str(exc)[:150]}")
                     break
         stats[label] = {"taxonomy": subfields, "raw_records_scanned": count, "errors": errors}
-    # Crossref metadata verification for at most 30 candidates; limited to avoid rate/budget impacts.
-    for doi in list(candidates)[:30]:
+    # Crossref sampling across all five areas rather than just the first category.
+    chosen = []
+    for label in CATEGORIES:
+        chosen.extend([doi for doi, value in candidates.items() if label in value["categories"]][:6])
+    for doi in list(dict.fromkeys(chosen))[:30]:
         try:
             msg = request_json("https://api.crossref.org/works/" + doi).get("message", {})
             candidates[doi]["crossref"] = {

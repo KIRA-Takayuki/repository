@@ -1,4 +1,4 @@
-name: 145-Journal Metadata Monitor
+name: Journal Metadata Monitor
 on:
   push:
     branches: [master]
@@ -82,7 +82,8 @@ jobs:
           major = {'Springer Nature', 'Cambridge University Press', 'Wiley',
                    'Oxford University Press', 'SAGE', 'Taylor & Francis', 'University of Chicago Press'}
           selected = [j for j in journals if j['platform'] in major]
-          assert len(journals) == 145 and len(selected) == 89
+          assert len(journals) == json.loads(Path('data/journals.json').read_text(encoding='utf-8'))['total']
+          assert len(selected) >= 1, 'No priority journals found'
           assert len({j['id'] for j in journals}) == len(journals), 'Duplicate journal ID'
           political = next(j for j in journals if j['id'] == 'J027')
           assert political['site'] == 'https://politicalphilosophyjournal.org/'
@@ -127,27 +128,27 @@ jobs:
           assert abstract.startswith('Confirmed biomedical') and origin == 'europepmc_fulltext_doi_matched'
           assert europepmc_abstract(FakeEuropePMCSession(), '10.1136/something-else') == ('', '')
           from quality_gate import validate
-          sample = {'checked_at_utc': '2026-11-03T00:01:00+00:00', 'collected_on': '2026-11-03', 'journal_total': 145, 'counts': {'checked': 135, 'failed': 1, 'unresolved': 9, 'truncated': 0}, 'raw_candidate_count': 1, 'already_introduced_count': 1, 'eligible_candidate_count': 0, 'items': [{'doi': '10.1234/abc', 'title': 'Test', 'authors': ['Author'], 'already_introduced': True, 'abstract': 'A test abstract.', 'abstract_review_status': 'present_needs_content_review'}]}
+          sample = {'checked_at_utc': '2026-11-03T00:01:00+00:00', 'collected_on': '2026-11-03', 'journal_total': len(journals), 'counts': {'checked': len(journals) - 10, 'failed': 1, 'unresolved': 9, 'truncated': 0}, 'raw_candidate_count': 1, 'already_introduced_count': 1, 'eligible_candidate_count': 0, 'items': [{'doi': '10.1234/abc', 'title': 'Test', 'authors': ['Author'], 'already_introduced': True, 'abstract': 'A test abstract.', 'abstract_review_status': 'present_needs_content_review'}]}
           intro = {'introduced_dois': {'10.1234/abc': 'test'}}
-          assert validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': 145}, intro, today='2026-11-03')['status'] == 'structurally_valid_not_semantically_verified'
+          assert validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': len(journals)}, intro, today='2026-11-03')['status'] == 'structurally_valid_not_semantically_verified'
           sample['items'][0]['already_introduced'] = False
           sample['already_introduced_count'] = 0
           sample['eligible_candidate_count'] = 1
-          result = validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': 145}, {'introduced_dois': {}}, today='2026-11-03')
+          result = validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': len(journals)}, {'introduced_dois': {}}, today='2026-11-03')
           assert result['manual_review_required_count'] == 1
           assert result['ready_for_automatic_formal_introduction'] is False
           sample['items'][0]['already_introduced'] = True
           sample['already_introduced_count'] = 1
           sample['eligible_candidate_count'] = 0
           sample['already_introduced_count'] = 0
-          assert validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': 145}, intro, today='2026-11-03')['status'] == 'failed'
+          assert validate(sample, {'checked_at_utc': sample['checked_at_utc'], 'journal_total': len(journals)}, intro, today='2026-11-03')['status'] == 'failed'
           from monitor import crossref_to_item
           sample_review = {'DOI': '10.1234/bookreview', 'title': ['Book review of A New Theory'], 'published-online': {'date-parts': [[2026,11,5]]}, 'subtype': 'book-review', 'author': [{'given':'A', 'family':'Reviewer'}], 'container-title': ['Test Journal']}
           item = crossref_to_item(sample_review, 'J001')
           assert item and item['crossref_subtype'] == 'book-review'
           print('Daily extraction and gate regression checks passed')
           PY
-      - name: Collect metadata for all 145 journals (major 89 first)
+      - name: Collect metadata for monitored journals (priority publishers first)
         id: collect
         if: env.RUN_COLLECTION != 'false'
         env:

@@ -33,13 +33,18 @@ def validate(daily, report, introduced, today=None):
         errors.append(f"stale collection: checked_jst={checked_jst} collected_on={daily.get('collected_on')} today={today}")
     if report.get("checked_at_utc") != daily.get("checked_at_utc"):
         errors.append("daily/report collection timestamps do not match")
-    if report.get("journal_total") != 145 or daily.get("journal_total") != 145:
-        errors.append("source journal manifest must contain exactly 145 entries; do not label it as 135")
+    manifest = load("data/journals.json")
+    journal_total = len(manifest["journals"])
+    if manifest.get("total") != journal_total:
+        errors.append(f"journal manifest total mismatch: declared={manifest.get('total')} actual={journal_total}")
+    if report.get("journal_total") != journal_total or daily.get("journal_total") != journal_total:
+        errors.append(f"journal total mismatch: manifest={journal_total}, report={report.get('journal_total')}, daily={daily.get('journal_total')}")
     counts = daily.get("counts", {})
-    if sum(counts.get(k, 0) for k in ("checked", "failed", "unresolved", "truncated")) != 145:
-        errors.append("journal status count does not reconcile to 145")
-    if counts.get("checked") != 135:
-        warnings.append(f"operational 135-journal target not met: checked={counts.get('checked')}")
+    status_total = sum(counts.get(k, 0) for k in ("checked", "failed", "unresolved", "truncated"))
+    if status_total != journal_total:
+        errors.append(f"journal status count does not reconcile: {status_total} != {journal_total}")
+    if counts.get("checked", 0) < journal_total:
+        warnings.append(f"some journals not successfully checked: checked={counts.get('checked', 0)} of {journal_total}")
     items = daily.get("items", [])
     if daily.get("raw_candidate_count") != len(items):
         errors.append("raw candidate count differs from items length")

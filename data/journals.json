@@ -1,8 +1,8 @@
 {
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
-  "total": 171,
-  "note": "171 journals reconciled against user list on 2026-12-06; stable J001-J166 IDs retained; J167-J171 added; identifiers verified from journal/publisher records.",
+  "total": 176,
+  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history.",
   "journals": [
     {
       "id": "J001",
@@ -181,7 +181,7 @@
     },
     {
       "id": "J013",
-      "category": "法哲学・法社会学",
+      "category": "法学一般（ローレビュー等）",
       "journal": "European Law Open",
       "site": "https://www.cambridge.org/core/journals/european-law-open",
       "domain": "www.cambridge.org",
@@ -196,7 +196,7 @@
     },
     {
       "id": "J014",
-      "category": "法哲学・法社会学",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Cambridge Yearbook of European Legal Studies",
       "site": "https://www.cambridge.org/core/journals/cambridge-yearbook-of-european-legal-studies",
       "domain": "www.cambridge.org",
@@ -225,7 +225,7 @@
     },
     {
       "id": "J016",
-      "category": "法哲学・法社会学",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Hague Journal on the Rule of Law",
       "site": "https://link.springer.com/journal/40803",
       "domain": "link.springer.com",
@@ -239,7 +239,7 @@
     },
     {
       "id": "J017",
-      "category": "法哲学・法社会学",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Current Legal Problems",
       "site": "https://academic.oup.com/clp",
       "domain": "academic.oup.com",
@@ -268,7 +268,7 @@
     },
     {
       "id": "J019",
-      "category": "法哲学・法社会学",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Legal Studies",
       "site": "https://www.cambridge.org/core/journals/legal-studies",
       "domain": "www.cambridge.org",
@@ -929,7 +929,7 @@
     },
     {
       "id": "J065",
-      "category": "倫理学",
+      "category": "政治哲学",
       "journal": "Ethics & International Affairs",
       "site": "https://www.cambridge.org/core/journals/ethics-and-international-affairs",
       "domain": "www.cambridge.org",
@@ -943,7 +943,7 @@
     },
     {
       "id": "J066",
-      "category": "倫理学",
+      "category": "政治哲学",
       "journal": "Journal of Global Ethics",
       "site": "https://www.tandfonline.com/journals/rjge20",
       "domain": "www.tandfonline.com",
@@ -1573,7 +1573,7 @@
     },
     {
       "id": "J110",
-      "category": "哲学一般",
+      "category": "倫理学",
       "journal": "Feminist Philosophy Quarterly",
       "site": "https://ojs.lib.uwo.ca/index.php/fpq",
       "domain": "ojs.lib.uwo.ca",
@@ -1587,7 +1587,7 @@
     },
     {
       "id": "J111",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Harvard Law Review",
       "site": "https://harvardlawreview.org/",
       "domain": "harvardlawreview.org",
@@ -1601,7 +1601,7 @@
     },
     {
       "id": "J112",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Yale Law Journal",
       "site": "https://www.yalelawjournal.org/",
       "domain": "www.yalelawjournal.org",
@@ -1615,7 +1615,7 @@
     },
     {
       "id": "J113",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Columbia Law Review",
       "site": "https://columbialawreview.org/",
       "domain": "columbialawreview.org",
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "J114",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Stanford Law Review",
       "site": "https://www.stanfordlawreview.org/",
       "domain": "www.stanfordlawreview.org",
@@ -1643,7 +1643,7 @@
     },
     {
       "id": "J115",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "California Law Review",
       "site": "https://www.californialawreview.org/",
       "domain": "www.californialawreview.org",
@@ -1657,7 +1657,7 @@
     },
     {
       "id": "J116",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "University of Pennsylvania Law Review",
       "site": "https://pennlawreview.com/",
       "domain": "pennlawreview.com",
@@ -1671,7 +1671,7 @@
     },
     {
       "id": "J117",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Texas Law Review",
       "site": "https://texaslawreview.org/",
       "domain": "texaslawreview.org",
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "J118",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Duke Law Journal",
       "site": "https://dlj.law.duke.edu/",
       "domain": "dlj.law.duke.edu",
@@ -1699,7 +1699,7 @@
     },
     {
       "id": "J119",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Michigan Law Review",
       "site": "https://michiganlawreview.org/",
       "domain": "michiganlawreview.org",
@@ -1713,7 +1713,7 @@
     },
     {
       "id": "J120",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "The Modern Law Review",
       "site": "https://onlinelibrary.wiley.com/journal/14682230",
       "domain": "onlinelibrary.wiley.com",
@@ -1728,7 +1728,7 @@
     },
     {
       "id": "J121",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "The Cambridge Law Journal",
       "site": "https://www.cambridge.org/core/journals/cambridge-law-journal",
       "domain": "www.cambridge.org",
@@ -1743,7 +1743,7 @@
     },
     {
       "id": "J122",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "New York University Law Review",
       "site": "https://www.nyulawreview.org/",
       "domain": "www.nyulawreview.org",
@@ -1757,7 +1757,7 @@
     },
     {
       "id": "J123",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Virginia Law Review",
       "site": "https://virginialawreview.org/",
       "domain": "virginialawreview.org",
@@ -1771,7 +1771,7 @@
     },
     {
       "id": "J124",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "International Journal of Constitutional Law (I-CON)",
       "site": "https://academic.oup.com/icon",
       "domain": "academic.oup.com",
@@ -1785,7 +1785,7 @@
     },
     {
       "id": "J125",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "International Journal of Law in Context",
       "site": "https://www.cambridge.org/core/journals/international-journal-of-law-in-context",
       "domain": "www.cambridge.org",
@@ -1799,7 +1799,7 @@
     },
     {
       "id": "J126",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "German Law Journal",
       "site": "https://www.cambridge.org/core/journals/german-law-journal",
       "domain": "www.cambridge.org",
@@ -1813,7 +1813,7 @@
     },
     {
       "id": "J127",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "Journal of Japanese Law",
       "site": "https://www.zjapanr.de/index.php/zjapanr",
       "domain": "www.zjapanr.de",
@@ -2200,7 +2200,7 @@
     },
     {
       "id": "J154",
-      "category": "倫理学",
+      "category": "政治哲学",
       "journal": "Behavioural Public Policy",
       "site": "https://www.cambridge.org/core/journals/behavioural-public-policy",
       "domain": "www.cambridge.org",
@@ -2320,7 +2320,7 @@
     },
     {
       "id": "J162",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "University of Chicago Law Review",
       "site": "https://lawreview.uchicago.edu/",
       "domain": "lawreview.uchicago.edu",
@@ -2335,7 +2335,7 @@
     },
     {
       "id": "J163",
-      "category": "ローレビュー",
+      "category": "法学一般（ローレビュー等）",
       "journal": "The Law Quarterly Review",
       "site": "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223",
       "domain": "www.sweetandmaxwell.co.uk",
@@ -2457,6 +2457,76 @@
       "domain": "www.degruyterbrill.com",
       "platform": "De Gruyter",
       "issn": "2365-9858",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J172",
+      "category": "哲学一般",
+      "journal": "Social Epistemology",
+      "site": "https://www.tandfonline.com/journals/tsep20",
+      "domain": "www.tandfonline.com",
+      "platform": "Taylor & Francis",
+      "issn": "1464-5297",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J173",
+      "category": "哲学一般",
+      "journal": "Philosophy of Science",
+      "site": "https://www.cambridge.org/core/journals/philosophy-of-science",
+      "domain": "www.cambridge.org",
+      "platform": "Cambridge University Press",
+      "issn": "1539-767X",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J174",
+      "category": "哲学一般",
+      "journal": "The British Journal for the Philosophy of Science (BJPS)",
+      "site": "https://www.journals.uchicago.edu/toc/bjps/current",
+      "domain": "www.journals.uchicago.edu",
+      "platform": "University of Chicago Press",
+      "issn": "1464-3537",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J175",
+      "category": "哲学一般",
+      "journal": "Journal for the Theory of Social Behaviour",
+      "site": "https://onlinelibrary.wiley.com/journal/14685914",
+      "domain": "onlinelibrary.wiley.com",
+      "platform": "Wiley",
+      "issn": "1468-5914",
+      "openalex_id": null,
+      "source_method": "publisher+ISSN",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null
+    },
+    {
+      "id": "J176",
+      "category": "哲学一般",
+      "journal": "Journal of Social Ontology",
+      "site": "https://journalofsocialontology.org/index.php/jso",
+      "domain": "journalofsocialontology.org",
+      "platform": "University of Vienna / International Social Ontology Society",
+      "issn": "2196-9663",
       "openalex_id": null,
       "source_method": "publisher+ISSN",
       "last_check": null,

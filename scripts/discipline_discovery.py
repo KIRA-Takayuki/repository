@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Five-discipline discovery via free OpenAlex/Crossref and OOIR's documented API.
+
+This is discovery, not a publication verifier or automatic introduction ledger writer.
+No email sending, paid APIs, or OpenAI API use.
+"""
+import datetime as dt
+import json
+import os
+import re
+import time
+from pathlib import Path
+from urllib.parse import urlencode
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+STATE.mkdir(exist_ok=True)
+UA = "ScholarlyDiscovery/1.0 (GitHub KIRA-Takayuki/repository; respectful noncommercial metadata checks)"
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": UA, "Accept": "application/json"})
+TODAY = dt.datetime.now(dt.timezone.utc).date()
+SINCE = TODAY - dt.timedelta(days=45)
+CATEGORIES = {
+    "Ethics": ["Ethics", "Philosophy"],
+    "Philosophy": ["Philosophy"],
+    "History & Philosophy of Science": ["History and Philosophy of Science"],
+    "Law": ["Law"],
+    "Political Science": ["Political Science and International Relations", "Political Science"],
+}
+OOIR_FIELDS = {
+    "Ethics": ("Philosophy & Religion", "Ethics"),
+    "Philosophy": ("Philosophy & Religion", "Philosophy"),
+    "History & Philosophy of Science": ("History & Philosophy of Science", "History & Philosophy of Science"),
+    "Law": ("Social Sciences", "Law"),
+    "Political Science": ("Social Sciences", "Political Science"),
+}
+
+def norm(doi):
+    return re.sub(r"^doi:\s*", "", re.sub(r"^https?://(?:dx\.)?doi\.org/", "", (doi or "").strip(), flags=re.I), flags=re.I).lower().strip().rstrip(".,;")
+
+def request_json(url, params=None):
+    err = None
+    for tries in range(3):
+        try:
+            r = SESSION.get(url, params=params, timeout=25)
+            if r.status_code in (403, 401):
+                raise PermissionError("HTTP %s" % r.status_code)
+            if r.status_code == 429 or r.status_code >= 500:
+                raise requests.HTTPError("HTTP %s" % r.status_code)
+            r.raise_for_status()
+            return r.json()
+        except Exception as exc:
+            err = exc
+            if isinstance(exc, PermissionError):
+                break
+            time.sleep(1.5*(tries+1))
+    raise RuntimeError(str(err))
+
+def abstracts(inverted):
+    if not isinstance(inverted, dict): return ""
+    pairs = [(pos, word) for word, positions in inverted.items() for pos in positions]
+    return " ".join(word for _, word in sorted(pairs))[:18000]
+
+def authors(work):
+    return [a.get("author", {}).get("display_name", "") for a in (work.get("authorships") or []) if a.get("author", {}).get("display_name")][:20]
+
+def parse_categories():
+    # Search taxonomy, match *exact* subfield name; never silently widen categories.
+    tax = {}
+    for label, target_names in CATEGORIES.items():
+        try:
+            results = request_json("https://api.openalex.org/subfields", {"search": target_names[0], "per_page": 100})
+            matches = [x for x in results.get("results", []) if x.get("display_name", "").casefold() in {v.casefold() for v in target_names}]
+            if not matches and label == "Ethics":
+                # OpenAlex often groups normative ethics under Philosophy; flag overlap.
+                matches = [x for x in results.get("results", []) if x.get("display_name", "").casefold() == "philosophy"]
+            tax[label] = [{"id": str(x.get("id", "")).rsplit("/", 1)[-1], "name": x.get("display_name")} for x in matches]
+        except Exception as exc:
+            tax[label] = [{"error": str(exc)[:160]}]
+    return tax
+
+def main():
+    ledger = json.loads((STATE / "introduced-dois.json").read_text(encoding="utf-8")).get("introduced_dois", {})
+    introduced = {norm(x) for x in (ledger.keys() if isinstance(ledger, dict) else ledger)}
+    taxonomy = parse_categories()
+    candidates = {}
+    stats = {}
+    for label, subfields in taxonomy.items():
+        ids = [x["id"] for x in subfields if "id" in x]
+        count = 0
+        errors = []
+        # OpenAlex: separate subfield requests to avoid wide queries.
+        for sid in ids[:2]:
+            for page in range(1, 3):
+                try:
+                    p = {"filter": f"from_publication_date:{SINCE},to_publication_date:{TODAY},primary_topic.subfield.id:{sid}",
+                         "sort": "publication_date:desc", "per_page": 100, "page": page}
+                    res = request_json("https://api.openalex.org/works", p)
+                    batch = res.get("results", [])
+                    count += len(batch)
+                    for w in batch:
+                        doi = norm(w.get("doi"))
+                        if not doi or not doi.startswith("10.") or doi in introduced: continue
+                        source = ((w.get("primary_location") or {}).get("source") or {})
+                        if "mdpi" in str(source.get("host_organization_name", "")).lower(): continue
+                        rec = candidates.setdefault(doi, {"doi": doi, "title": w.get("title"), "authors": authors(w),
+                            "journal": source.get("display_name"), "publication_date_openalex": w.get("publication_date"),
+                            "abstract": abstracts(w.get("abstract_inverted_index")), "openalex_id": w.get("id"),
+                            "categories": [], "crossref": {}, "source": "OpenAlex", "review_status": "candidate_unverified"})
+                        if label not in rec["categories"]: rec["categories"].append(label)
+                    if len(batch) < 100: break
+                except Exception as exc:
+                    errors.append(f"subfield {sid} page {page}: {str(exc)[:150]}")
+                    break
+        stats[label] = {"taxonomy": subfields, "raw_records_scanned": count, "errors": errors}
+    # Crossref metadata verification for at most 30 candidates; limited to avoid rate/budget impacts.
+    for doi in list(candidates)[:30]:
+        try:
+            msg = request_json("https://api.crossref.org/works/" + doi).get("message", {})
+            candidates[doi]["crossref"] = {
+                "title": (msg.get("title") or [""])[0], "type": msg.get("type"),
+                "published_online": msg.get("published-online", {}).get("date-parts"),
+                "published": msg.get("published", {}).get("date-parts"),
+                "abstract": re.sub(r"<[^>]+>", " ", msg.get("abstract") or "")[:12000],
+            }
+        except Exception as exc:
+            candidates[doi]["crossref_error"] = str(exc)[:160]
+    # OOIR official API: caller MUST provide a legitimate contact email. No placeholders.
+    ooir_status = {}
+    contact = os.environ.get("OOIR_CONTACT_EMAIL", "").strip()
+    if contact and "@" in contact:
+        for label, (field, category) in OOIR_FIELDS.items():
+            try:
+                res = request_json("https://ooir.org/api.php", {
+                    "type":"paper-trends", "day": str(TODAY), "field":field,
+                    "category":category, "email":contact,
+                })
+                ooir_status[label] = {"status":"ok", "response_type":type(res).__name__,
+                                      "item_count":len(res) if isinstance(res, list) else None}
+            except Exception as exc:
+                ooir_status[label] = {"status":"failed", "error":str(exc)[:200]}
+    else:
+        ooir_status = {"status": "not_attempted_contact_email_required",
+                       "documentation": "https://ooir.org/about.php?section=api"}
+    report = {"collected_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
+              "window_start":str(SINCE), "window_end":str(TODAY), "categories":stats,
+              "ooir_api":ooir_status, "candidate_count":len(candidates),
+              "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),
+              "note":"Candidate metadata only. Not formally introduced; verify original paper and prior conversations."}
+    (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(json.dumps({"candidate_count":len(candidates),"categories":stats,"ooir_api":ooir_status},ensure_ascii=False))
+    # Output even on limited API failures so errors remain visible.
+if __name__ == "__main__":
+    main()

@@ -33,7 +33,7 @@ jobs:
           git add state/latest-disciplinary-candidates.json
           if ! git diff --cached --quiet; then
             git commit -m "Update five-discipline discovery candidates"
-            git pull --rebase origin master
+            git pull --rebase -X theirs origin master
             git push origin HEAD:master
           fi
       - name: Save results for diagnostics

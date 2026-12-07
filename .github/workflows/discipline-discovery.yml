@@ -48,4 +48,17 @@ jobs:
           path: state/latest-disciplinary-candidates.json
           if-no-files-found: warn
 
+      - name: Signal incomplete OpenAlex scan after preserving results
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, datetime as dt
+          from pathlib import Path
+          p = Path('state/latest-disciplinary-candidates.json')
+          data = json.loads(p.read_text())
+          today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+          assert data.get('window_end') == str(today), 'Stale discovery output'
+          assert data.get('openalex_complete') is True, 'OpenAlex scan incomplete; inspect saved diagnostics'
+          PY
+
 # Trigger initial test of five-discipline collector.

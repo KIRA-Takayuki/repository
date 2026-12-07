@@ -293,10 +293,13 @@ def build():
     report = load("latest-report.json")
     source = load("latest-candidates.json")
     now = dt.datetime.now(JST).date()
-    start, end = (now - dt.timedelta(days=1)).isoformat(), now.isoformat()
+    start, end = (now - dt.timedelta(days=7)).isoformat(), now.isoformat()
     fetched_on = dt.datetime.fromisoformat(report["checked_at_utc"].replace("Z", "+00:00")).astimezone(JST).date().isoformat()
     current = fetched_on == end and source.get("collected_on") == end
-    data = [a for a in source.get("items", []) if start <= a.get("date", "") <= end]
+    ledger_path = STATE / "introduced-dois.json"
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    known = {d.lower().removeprefix("https://doi.org/") for d in ledger.get("introduced_dois", {})}
+    data = [a for a in source.get("items", []) if start <= (a.get("date") or "") <= end and (a.get("doi") or "").lower().removeprefix("https://doi.org/") not in known]
     data.sort(key=lambda a: (a.get("date", ""), a.get("doi", "")))
     session = requests.Session()
     session.headers.update({"User-Agent": "JournalDigest-Metadata/1.1 (academic monitoring; contact: " + os.getenv("CROSSREF_MAILTO", "journal-monitor@example.org") + ")"})

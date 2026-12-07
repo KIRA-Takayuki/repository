@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-07T23:40:17.470626+00:00",
+  "collected_at_utc": "2026-12-07T23:50:03.865332+00:00",
   "window_start": "2026-12-01",
   "window_end": "2026-12-08",
   "categories": {
@@ -70,8 +70,26 @@
     }
   },
   "ooir_api": {
-    "status": "not_attempted_contact_email_required",
-    "documentation": "https://ooir.org/about.php?section=api"
+    "Ethics": {
+      "status": "failed",
+      "error": "HTTP 403"
+    },
+    "Philosophy": {
+      "status": "failed",
+      "error": "HTTP 403"
+    },
+    "History & Philosophy of Science": {
+      "status": "failed",
+      "error": "HTTP 403"
+    },
+    "Law": {
+      "status": "failed",
+      "error": "HTTP 403"
+    },
+    "Political Science": {
+      "status": "failed",
+      "error": "HTTP 403"
+    }
   },
   "candidate_count": 466,
   "candidates": [

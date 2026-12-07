@@ -48,7 +48,8 @@ def request_json(url, params=None):
                 raise PermissionError("HTTP %s" % r.status_code)
             if r.status_code == 429 or r.status_code >= 500:
                 raise requests.HTTPError("HTTP %s" % r.status_code)
-            r.raise_for_status()
+            if not r.ok:
+                raise RuntimeError("HTTP %s" % r.status_code)
             return r.json()
         except Exception as exc:
             err = exc
@@ -81,6 +82,71 @@ def parse_categories():
             tax[label] = [{"error": str(exc)[:160]}]
     return tax
 
+def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
+    """Basic paging is permitted without a key; split date windows above 10k."""
+    key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    params = {"filter": f"from_publication_date:{lo},to_publication_date:{hi},primary_topic.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
+              "sort": "publication_date:desc", "per_page": 100}
+    if label == "Ethics":
+        params["search"] = "ethics OR moral OR bioethics OR normative"
+    if key:
+        params["api_key"] = key
+    def fetch(extra):
+        return request_json("https://api.openalex.org/works", {**params, **extra})
+    first = fetch({"page": 1})
+    expected = (first.get("meta") or {}).get("count")
+    if not isinstance(expected, int) or expected < 0:
+        raise RuntimeError("Missing/invalid meta.count")
+    if expected > 10000 and not key:
+        if lo >= hi:
+            raise RuntimeError(f"Single-day result exceeds basic paging limit: {lo} ({expected})")
+        mid = lo + (hi-lo)//2
+        yield from openalex_pages(sid, label, diagnostics, lo, mid)
+        yield from openalex_pages(sid, label, diagnostics, mid+dt.timedelta(days=1), hi)
+        return
+    diag = {"from": str(lo), "to": str(hi), "expected": expected,
+            "unique": 0, "pages": 0, "mode": "cursor" if key and expected > 10000 else "basic"}
+    diagnostics.append(diag)
+    seen = set()
+    cursor_mode = diag["mode"] == "cursor"
+    res = fetch({"cursor": "*"}) if cursor_mode else first
+    cursor_seen = set()
+    page = 1
+    while True:
+        diag["pages"] += 1
+        batch = res.get("results")
+        if not isinstance(batch, list):
+            raise RuntimeError("Missing/invalid results")
+        fresh = []
+        for w in batch:
+            wid = w.get("id")
+            if not wid:
+                raise RuntimeError("Missing OpenAlex work ID")
+            if wid not in seen:
+                seen.add(wid)
+                fresh.append(w)
+        diag["unique"] = len(seen)
+        yield fresh
+        if cursor_mode:
+            cursor = (res.get("meta") or {}).get("next_cursor")
+            if not cursor:
+                break
+            if cursor in cursor_seen:
+                raise RuntimeError("Repeated cursor")
+            cursor_seen.add(cursor)
+            time.sleep(0.3)
+            res = fetch({"cursor": cursor})
+        else:
+            if page * 100 >= expected:
+                break
+            if not batch:
+                raise RuntimeError("Empty page before expected count")
+            page += 1
+            time.sleep(0.3)
+            res = fetch({"page": page})
+    if len(seen) != expected:
+        raise RuntimeError(f"Unique results {len(seen)} != API count {expected}; incomplete scan")
+
 def main():
     ledger = json.loads((STATE / "introduced-dois.json").read_text(encoding="utf-8")).get("introduced_dois", {})
     introduced = {norm(x) for x in (ledger.keys() if isinstance(ledger, dict) else ledger)}
@@ -100,23 +166,10 @@ def main():
         errors = [x['error'] for x in subfields if 'error' in x]
         if not ids: errors.append('No matching taxonomy')
         complete = bool(ids)
-        # OpenAlex: separate subfield requests to avoid wide queries.
+        diagnostics = []
         for sid in ids:
-            cursor = '*'
-            seen_cursors = set()
-            while cursor:
-                if cursor in seen_cursors:
-                    errors.append('Repeated cursor; incomplete scan')
-                    break
-                seen_cursors.add(cursor)
-                try:
-                    p = {"filter": f"from_publication_date:{SINCE},to_publication_date:{TODAY},primary_topic.subfield.id:{sid}",
-                         "sort": "publication_date:desc", "per_page": 100, "cursor": cursor}
-                    if label == "Ethics": p["search"] = "ethics OR moral OR bioethics OR normative"
-                    key = os.environ.get("OPENALEX_API_KEY", "").strip()
-                    if key: p["api_key"] = key
-                    res = request_json("https://api.openalex.org/works", p)
-                    batch = res.get("results", [])
+            try:
+                for batch in openalex_pages(sid, label, diagnostics):
                     count += len(batch)
                     for w in batch:
                         doi = norm(w.get("doi"))
@@ -131,13 +184,10 @@ def main():
                             "abstract": abstracts(w.get("abstract_inverted_index")), "openalex_id": w.get("id"),
                             "categories": [], "crossref": {}, "source": "OpenAlex", "review_status": "candidate_unverified"})
                         if label not in rec["categories"]: rec["categories"].append(label)
-                    cursor = (res.get("meta") or {}).get("next_cursor")
-                    if not batch: break
-                    time.sleep(0.15)
-                except Exception as exc:
-                    errors.append(f"subfield {sid}: {str(exc)[:150]}")
-                    break
-        stats[label] = {"taxonomy": subfields, "raw_records_scanned": count, "complete": complete and not errors, "errors": errors}
+            except Exception as exc:
+                errors.append(f"subfield {sid}: {str(exc)[:150]}")
+        stats[label] = {"taxonomy": subfields, "raw_records_scanned": count,
+                        "queries": diagnostics, "complete": complete and not errors, "errors": errors}
     # Crossref enrichment is bounded per run; unprocessed candidates persist.
     chosen = []
     for label in CATEGORIES:
@@ -172,7 +222,7 @@ def main():
                        "documentation": "https://ooir.org/about.php?section=api"}
     report = {"collected_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
               "window_start":str(SINCE), "window_end":str(TODAY), "categories":stats,
-              "ooir_api":ooir_status, "candidate_count":len(candidates),
+              "ooir_api":ooir_status, "openalex_complete":all(x["complete"] for x in stats.values()), "candidate_count":len(candidates),
               "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),
               "note":"Candidate metadata only. Not formally introduced; verify original paper and prior conversations."}
     (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

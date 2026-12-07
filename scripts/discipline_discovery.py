@@ -19,8 +19,8 @@ STATE.mkdir(exist_ok=True)
 UA = "ScholarlyDiscovery/1.0 (GitHub KIRA-Takayuki/repository; respectful noncommercial metadata checks)"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept": "application/json"})
-TODAY = dt.datetime.now(dt.timezone.utc).date()
-SINCE = TODAY - dt.timedelta(days=45)
+TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+SINCE = TODAY - dt.timedelta(days=7)
 CATEGORIES = {
     "Ethics": ["Ethics", "Philosophy"],
     "Philosophy": ["Philosophy"],
@@ -31,7 +31,7 @@ CATEGORIES = {
 OOIR_FIELDS = {
     "Ethics": ("Philosophy & Religion", "Ethics"),
     "Philosophy": ("Philosophy & Religion", "Philosophy"),
-    "History & Philosophy of Science": ("History & Philosophy of Science", "History & Philosophy of Science"),
+    "History & Philosophy of Science": ("Arts & Humanities", "History & Philosophy of Science"),
     "Law": ("Social Sciences", "Law"),
     "Political Science": ("Social Sciences", "Political Science"),
 }
@@ -87,24 +87,41 @@ def main():
     taxonomy = parse_categories()
     candidates = {}
     stats = {}
+    previous_path = STATE / 'latest-disciplinary-candidates.json'
+    if previous_path.exists():
+        previous = json.loads(previous_path.read_text(encoding='utf-8'))
+        for rec in previous.get('candidates', []):
+            doi = norm(rec.get('doi'))
+            if doi and doi not in introduced and rec.get('publication_date_openalex', '') >= str(TODAY - dt.timedelta(days=45)):
+                candidates[doi] = rec
     for label, subfields in taxonomy.items():
         ids = [x["id"] for x in subfields if "id" in x]
         count = 0
-        errors = []
+        errors = [x['error'] for x in subfields if 'error' in x]
+        if not ids: errors.append('No matching taxonomy')
+        complete = bool(ids)
         # OpenAlex: separate subfield requests to avoid wide queries.
-        for sid in ids[:2]:
-            for page in range(1, 3):
+        for sid in ids:
+            cursor = '*'
+            seen_cursors = set()
+            while cursor:
+                if cursor in seen_cursors:
+                    errors.append('Repeated cursor; incomplete scan')
+                    break
+                seen_cursors.add(cursor)
                 try:
                     p = {"filter": f"from_publication_date:{SINCE},to_publication_date:{TODAY},primary_topic.subfield.id:{sid}",
-                         "sort": "publication_date:desc", "per_page": 100, "page": page}
-                    if label == "Ethics": p["search"] = "ethics OR moral OR normative"
+                         "sort": "publication_date:desc", "per_page": 100, "cursor": cursor}
+                    if label == "Ethics": p["search"] = "ethics OR moral OR bioethics OR normative"
+                    key = os.environ.get("OPENALEX_API_KEY", "").strip()
+                    if key: p["api_key"] = key
                     res = request_json("https://api.openalex.org/works", p)
                     batch = res.get("results", [])
                     count += len(batch)
                     for w in batch:
                         doi = norm(w.get("doi"))
                         # Keep journal research output; avoid repositories, dissertations and book chapters.
-                        if w.get("type") != "article": continue
+                        if w.get("type") not in ("article", "review"): continue
                         if not ((w.get("primary_location") or {}).get("source") or {}).get("display_name"): continue
                         if not doi or not doi.startswith("10.") or doi in introduced: continue
                         source = ((w.get("primary_location") or {}).get("source") or {})
@@ -114,16 +131,18 @@ def main():
                             "abstract": abstracts(w.get("abstract_inverted_index")), "openalex_id": w.get("id"),
                             "categories": [], "crossref": {}, "source": "OpenAlex", "review_status": "candidate_unverified"})
                         if label not in rec["categories"]: rec["categories"].append(label)
-                    if len(batch) < 100: break
+                    cursor = (res.get("meta") or {}).get("next_cursor")
+                    if not batch: break
+                    time.sleep(0.15)
                 except Exception as exc:
-                    errors.append(f"subfield {sid} page {page}: {str(exc)[:150]}")
+                    errors.append(f"subfield {sid}: {str(exc)[:150]}")
                     break
-        stats[label] = {"taxonomy": subfields, "raw_records_scanned": count, "errors": errors}
-    # Crossref sampling across all five areas rather than just the first category.
+        stats[label] = {"taxonomy": subfields, "raw_records_scanned": count, "complete": complete and not errors, "errors": errors}
+    # Crossref enrichment is bounded per run; unprocessed candidates persist.
     chosen = []
     for label in CATEGORIES:
-        chosen.extend([doi for doi, value in candidates.items() if label in value["categories"]][:6])
-    for doi in list(dict.fromkeys(chosen))[:30]:
+        chosen.extend([doi for doi, value in candidates.items() if label in value["categories"] and not value.get("crossref")][:20])
+    for doi in list(dict.fromkeys(chosen))[:100]:
         try:
             msg = request_json("https://api.crossref.org/works/" + doi).get("message", {})
             candidates[doi]["crossref"] = {

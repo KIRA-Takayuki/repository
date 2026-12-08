@@ -50,6 +50,28 @@ jobs:
             state/latest-disciplinary-audit.json
           if-no-files-found: warn
 
+      - name: Publish bounded maintenance checkpoint
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          p = Path('state/latest-disciplinary-audit.json')
+          d = json.loads(p.read_text()) if p.exists() else {}
+          checkpoint = {
+              'run_id': os.environ['GITHUB_RUN_ID'],
+              'head_sha': os.environ['GITHUB_SHA'],
+              'collected_at_utc': d.get('collected_at_utc'),
+              'candidate_count': d.get('candidate_count'),
+              'checks': d.get('checks', {}),
+              'passed': d.get('passed', False),
+              'audit_path': str(p),
+          }
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('## Maintenance checkpoint\n\n```json\n' + json.dumps(checkpoint, indent=2) + '\n```\n')
+          print(json.dumps(checkpoint))
+          PY
+
       - name: Gate all sources after preserving results
         if: always()
         run: |

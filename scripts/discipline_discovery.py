@@ -188,8 +188,8 @@ def crossref_independent(candidates, introduced):
                 params = {"query.bibliographic": term, "filter": f"from-pub-date:{SINCE},until-pub-date:{TODAY},type:journal-article", "rows": 1000, "cursor": "*"}
                 mail = os.environ.get("CROSSREF_MAILTO", "").strip()
                 if mail: params["mailto"] = mail
-                # Bibliographic relevance queries are intentionally bounded; record coverage honestly.
-                for page in range(3):
+                cursors = set()
+                while True:
                     msg = request_json("https://api.crossref.org/works", params)["message"]
                     diag["total_results"] = msg["total-results"]
                     batch = msg["items"]
@@ -202,7 +202,8 @@ def crossref_independent(candidates, introduced):
                         diag["complete"] = True
                         break
                     cursor = msg.get("next-cursor")
-                    if not cursor: raise RuntimeError("Missing Crossref cursor")
+                    if not cursor or cursor in cursors: raise RuntimeError("Missing/repeated Crossref cursor")
+                    cursors.add(cursor)
                     params["cursor"] = cursor
                     time.sleep(0.3)
             except Exception as exc:
@@ -230,7 +231,7 @@ def reconcile_journals(candidates, introduced):
     daily_dois = set()
     for w in daily["items"]:
         doi = norm(w.get("doi"))
-        if w.get("already_introduced") or doi in introduced: continue
+        if not doi: continue
         if not doi.startswith("10.") or doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")): continue
         daily_dois.add(doi)
         old = candidates.get(doi, {})
@@ -244,6 +245,7 @@ def reconcile_journals(candidates, introduced):
         if "倫理" in category: labels.append("Ethics")
         if "哲学" in category: labels.append("Philosophy")
         if "政治" in category: labels.append("Political Science")
+        if doi in introduced: continue
         merge_candidate(candidates, introduced, doi, {"title": w.get("title"), "authors": w.get("authors"), "journal": w.get("journal"), "publication_date_openalex": w.get("date"), "abstract": w.get("abstract"), "journal_id": w.get("journal_id")}, "Journal-monitor", labels)
         counts[category] = counts.get(category, 0) + 1
     # Compare only the journal scan's publication window and monitored journal names.

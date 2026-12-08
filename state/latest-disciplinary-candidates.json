@@ -134,9 +134,9 @@
         "10.1007/s43681-026-01553-x",
         "10.1007/s43681-026-01537-x",
         "10.1007/s10982-026-09600-8",
+        "10.3790/rth.2026.451716",
         "10.1080/00048402.2026.2669932",
-        "10.1111/1468-2230.70093",
-        "10.3790/rth.2026.451716"
+        "10.1111/1468-2230.70093"
       ],
       "both": []
     },
@@ -146,7 +146,7 @@
       "both": 0
     }
   },
-  "collected_at_utc": "2026-12-08T00:43:29.168093+00:00",
+  "collected_at_utc": "2026-12-08T00:55:34.505624+00:00",
   "window_start": "2026-11-24",
   "window_end": "2026-12-08",
   "categories": {
@@ -287,7 +287,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Next-generation binders for advanced sodium-ion batteries: mechanisms, strategies and application",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            14
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -947,7 +965,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     \n                     \n                      This is the annual summary of the\n                       International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations \n                      ; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid. Members from these 6 task forces assessed the certainty of the evidence using Grading of Recommendations Assessment, Development, and Evaluation criteria, and their statements include consensus treatment recommendations. Highlights from task force discussions and insights into how decisions regarding treatment recommendations were made are provided in the Justification and Evidence-to-Decision Framework Highlights sections. The task forces also listed priority knowledge gaps for further research.\n                     \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1187,7 +1217,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Spatiotemporal Recognition of Kannada Sign Language via Curvilinear-CNN-LSTM Hybrid Modelling for Educational Accessibility",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " This paper presents a real-time Kannada Sign Language (KSL) translation system based on a curvilinear feature representation and a hybrid CNN–LSTM architecture. The system offers sign-to-text translation which provides deaf students better access to educational materials which they need for their learning. The system shows good technical abilities yet needs user testing to confirm its real-world performance in classroom environments. The new system captures the geometric characteristics of peak curvature and area of closure of regions, and it does so while the spatial meaning of hand signs is still intact. The CNN component extracts spatial representations, while the LSTM captures temporal dependencies among gesture frames to show how gestures develop over time. The system was trained and evaluated using a newly created and self-curated KSL dataset (S-KSLD), which contains more than 5,000 annotated samples of numerals (0 to 9) and 36 Kannada consonants. The system operated with 30% less computing power, yet it achieved 94.6% average recognition accuracy, thus outperforming the legacy edge-based methods. The system's capability to function in various lighting environments and with different signer types makes it an effective assistive tool for use in engineering classrooms and laboratories. The system will not only help to enhance accessibility and inclusivity but also provide a non-bottlenecked solution in terms of accommodating the deaf in Science, Technology, Engineering, and Mathematics (STEM) education which is an important contribution to the just cause of equitable teaching and faculty development in the long run. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1209,7 +1251,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Statistical and One-Class SVM-Based Anomaly Detection in Free-Space Optical Satellite–Terrestrial Communication",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " In modern communication systems, interest in Free Space Optical (FSO) communication technologies is rapidly increasing in order to ensure high data transmission rates, wide bandwidth, and resistance to electromagnetic interference. Although data transmission via laser beams between satellite and ground-based monitoring systems offers high efficiency, the occurrence of anomalies due to atmospheric effects, technical failures, and security threats is inevitable. This paper proposes statistical and machine learning methods based on artificial intelligence technologies for detecting anomalies arising during data transmission between satellite and terrestrial systems in free-space optical networks. A normal behavior profile is constructed based on parameters such as signal strength, latency, packet loss, and data integrity, and deviations from this profile are identified as anomalies. The proposed approach aims to enhance the security and reliability of the system. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1234,7 +1288,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Securing Healthcare Cloud Data with Blockchain Based Hybrid Key Encryption",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " The Cloud Storage System (CSS) plays a crucial role in modern healthcare by facilitating efficient data storage and sharing. However, the sensitive nature of medical data necessitates robust security measures to ensure privacy and integrity. In this context, a Secure Healthcare Framework with Hybrid Key Encryption (SecHC-HKE) is proposed to address the security and privacy challenges associated with storing medical data in the cloud. Our framework focuses on securing multimedia cloud data through a combination of hybrid encryption and session-based authentication techniques, ensuring that only authorized users can access and modify the data. In an attempt to overcome the privacy threats posed by traditional Attribute-Based Encryption (ABE) schemes, the proposed framework obscures access policies by replacing them with meaningless identifiers and a two-stage reverse mapping mechanism with biometrics is proposed. Such an approach ties the reconstruction process of the access policy to either the biometric identity or device fingerprint of user so that only a user whose context is authorized can reconstruct the original access policy to realize decryption. To overcome this limitation and ensure transparent, tamper-proof, and auditable transactions, the framework is enhanced with a Blockchain integration layer, forming the SecHC-BHKE model. Moreover, it also includes key-splitting, digital signature, secure hash verification, multi-level authentication and real-time intrusion detection which has been included to thwart the possibility of unauthorized access and the alteration of data. The Trusted Party (TP) organizes transmission of keys, enforcement of policies, and verification of access. Experimental results indicate that SecHC-HKE has a much lower computational overhead and achieves 85–90% lower latency compared to other frameworks, which makes it very appropriate in secured sharing of healthcare data over the cloud. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1256,7 +1322,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "ArcFace ConvNeXt Framework for Automatic Cocoon Quality Grading in Sericulture",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Cocoon quality grading is vital to sericulture income. In practice it still depends on subjective visual inspection. Classical machine learning with colour and texture features has limited accuracy. Our best LightGBM baseline reaches 0.785 test accuracy and 0.783 macro F1. We propose an ArcFace ConvNeXt framework that learns discriminative cocoon embeddings. Focal loss with class weights and augmentation focuses learning on hard and minority samples. Experiments use 752 RGB cocoons labelled as High, Medium or Low, split into 525 train, 111 validation and 116 test images. Threefold online augmentation increases training size to 1,575 images while preserving class balance. The proposed model attains 0.928 validation accuracy, 0.922 test accuracy and 0.923 macro F1, with per class F1 up to 0.962. Robustness tests under blur, illumination shifts and occlusions keep accuracy at 0.922, dropping to 0.905 for darker images, showing suitability for real sericulture workflows. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1278,7 +1356,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Operationalizing Blockchain Analytics: From Table to Real-Time Insights",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Public blockchain networks generate terabyte-scale ledger data, with UTXO-based systems such as Bitcoin and account-based architectures such as Ethereum and Solana processing tens of millions of transactions daily. The emergence of Layer-2 rollups and EIP-4844 blob batching introduces complex inter-layer fee dependencies, requiring scalable analytics capable of operating within block-propagation windows.\nThis study proposes a Shared-Bottom Multi-Task Learning (MTL) framework with hard parameter sharing and residual hybridization for simultaneous fee forecasting and transaction output regression under high-frequency, non-stationary conditions. The pipeline integrates MEV-aware preprocessing, explicit Layer-1/Layer-2 rollup and blob feature ingestion, ADWIN-based change-point detection with sliding-window adaptation, and domain-aligned cross-protocol representation learning.\nTemporal dependencies are modeled using a Temporal Fusion Transformer augmented with Time2Vec embeddings and Fourier frequency components to capture periodicity and burst-driven mempool dynamics. The framework is benchmarked against Informer, Auto former, and LTM-inspired transformer architectures to ensure alignment with contemporary long-sequence forecasting standards.\nEvaluated on 42.3 million Ethereum and Solana transactions (≈1.8 TB structured data), the proposed approach achieves a 12.3% RMSE reduction over Informer, a 2.4% MAE improvement over Transformer baselines, and a coefficient of determination for output regression, while maintaining computational scalability of and sub-millisecond inference latency (0.82 ms per transaction).\nOverall, the framework delivers cross-layer, real-time blockchain analytics within block-propagation windows, enabling operational financial intelligence in high-throughput distributed ledger environments. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1304,7 +1394,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Enhancing the Classification Accuracy by Using Multi-resolution Proximity Graph Classifier",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " In this paper, Multi-Resolution Proximity Graph Classifier (MRPGC) is proposed to enhance the classification accuracy. Its performance is compared against conventional classification algorithms. The MRPGC operates with various dynamic proximity graphs. Each of these graphs is built according to different sets of KNN parameters and noise threshold measures for assessment of robustness and accuracy in the classification. The study utilized several datasets (Kidney disease, Heart disease, HIV, Loan approvals, Breast Cancer, adult income) from different typical domains and preprocessed all datasets to be compatible within the research environment. Stratified k-fold cross-validation is applied to fairly and rigorously compare the performance of MRPGC against well-known classifiers such as Random Forest, Logistic Regression, K-Nearest Neighbors, and Decision Tree. Stratified k-fold cross-validation shows that MRPGC gives better accuracy, precision, recall, and F1-score in various datasets. The results show that in most cases, MRPGC is better than baseline models and is comparable to or occasionally exceeds the performance of benchmark algorithms. An extensive comparative study along with graphs of mean accuracy and standard deviation for all datasets would help one understand the overall performance and robustness of the proposed MRPGC. The results show that MRPGC has a competitive and flexible classification approach with special importance in cases where data relationships turn out to be very complex or data densities start to vary. The robust characteristics witnessed across various datasets further prove that MRPGC can be very useful in any real-world application. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1327,7 +1429,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Optimizing Smart Agriculture with IoT-Driven Crop Recommendation, Monitoring and Resource Management System for Sustainable Cultivated Practices",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Agricultural systems that provide precise recommendations for crops require immediate development since they represent key elements to enhance Smart Agriculture IoT system resource effectiveness. Such systems require complete measurement of several agricultural indicators along with temperature, humidity, and soil moisture values together with rainfall data to generate decisions that improve agricultural production while reducing unnecessary resource consumption. The challenge stems from the demanding quality of agricultural data together with the need for solid models that can manage shifting environmental patterns for making precise real-time resource optimization predictions. The performance of existing models is restricted in real-world implementation because these models fail to utilize IoT data and optimization methods at their maximum capabilities. The paper develops a novel deep learning solution called Sparse Temporal-Spatial Gated Neural Integrator (STaSG-Net) which unites with CapBull Adaptive Search (CapBAS) to run efficient temporal decay factor calculations. The proposed work shows its main achievement as integrating spatio-temporal learning with adaptive optimization through a robust framework designed specifically for agriculture crop recommendation and resource optimization. The predictive model effectively reveals IoT sensor data dependencies which allows accurate prediction capabilities that support improved decision systems. The proposed work introduces a groundbreaking combination between temporal-spatial learning framework and adaptive optimization mechanism to yield live adjustments in dynamic environments. The implementation with Kaggle Smart Agriculture IoT dataset revealed that the proposed method reached better results than both conventional machine learning and state-of-the-art deep learning models while obtaining notable advancements in accuracy rates, precision levels, recall measures, F1 scores, specificity rates and MCC scores and AUC scores. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1349,7 +1463,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Towards an Explainable AI-powered Approach for Recognizing Educational Credentials",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Image classification is a key application of Convolutional Neural Networks (CNNs), which can be designed for binary and multiclass classification tasks. Although multiclass CNN models have been widely applied in healthcare and agriculture, their application in educational document identification remains limited. Educational institutions frequently modify document templates to prevent fraudulent credentials, creating challenges in automated recognition and classification of academic documents. To address this issue, a customized CNN model was developed to classify five categories of educational credentials: Handwritten, Computerized, Non-CBCS, Choice-Based Credit System (CBCS), and Degree Certificate. The first four categories represent marks cards, while the fifth represents degree certificates. The important features extracted by the CNN model were visualized using the explainable AI technique, Gradient-weighted Class Activation Mapping (GRAD-CAM). The model performance was optimized through fine-tuning of hyperparameters, including batch size, learning rate, and epochs, along with an analysis of different activation functions, regularization methods, data selection strategies, and data augmentation techniques. The proposed model was further compared with pre-trained CNN architectures and evaluated using other datasets to assess its generalization capability. Five-fold cross-validation on a balanced dataset of 2,500 samples (500 samples per class) achieved an average accuracy of 99.46%, demonstrating the effectiveness of the proposed approach for educational credential classification. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1373,7 +1499,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Domain-Independent Hindi Sentiment Analysis with MuRIL and Adjective-Level Bilinear Fusion",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " MuRIL BERT, a multilingual language model specifically designed for Indian languages, has achieved superior performance over competitive mBERT. However, its application in sentiment analysis, particularly in multi-domain and low-resource contexts like Hindi, remains largely unexplored. A key limitation of existing models is their reliance on domain-specific training, which restricts generalizability across diverse and dynamic sentiment landscapes. With this limitation, we propose a new MuRIL-Bilinear fusion framework for sentiment analysis that augments MuRIL’s contextual strength with linguistic priors, most notably adjectives, which serve as primary sentiment indicators in Hindi. We utilize the HindiMD corpus, a balanced multi-domain sentiment dataset designed specifically for socially relevant domains such as crime, drugs, and governance. Given the domain sensitivity and expressive variation in such content, the integration of adjective-level sentiment signals becomes crucial for robust sentiment inference. We introduce a bilinear fusion mechanism that combines MuRIL's CLS embeddings with aggregated adjective embeddings, effectively capturing the interplay between sentence level semantics and local sentiment cues. Experimental results indicate that our model yields notable performance gains, highlighting its domain independence, thereby establishing MuRIL's efficacy in sentiment analysis. This study underscores that pairing explicit linguistic cues with pretrained contextual representations is key to achieving domain-independent sentiment modeling in low-resource languages such as Hindi. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1395,7 +1533,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "A Cryptographically Accountable AI Framework for Drift-Resilient Intrusion Detection and Trust Validated Mitigation in Cloud Services",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Elastic, multi-tenant cloud infrastructures are characterized by continuous workload migration, container orchestration, and cross-service API interactions that expand the attack surface in the face of increasing amounts of data samples. In these systems, there exist high dimensional streams of telemetry data, comprising network, system, virtual machine, and container level signals. The statistical characteristics of the data change constantly. Most current intrusion detection architectures are unable to provide a solution to this issue as most use static feature selection and shallow correlation analysis, along with post-hoc remediation techniques. Additionally, many graph based detection algorithms do not effectively model relationships between the various components in a distributed cloud environment; and most reinforcement learning based mitigation architectures require stable parameters which is difficult to achieve when dealing with adversarially induced changes in the security problem space. Further, all previous uses of blockchain technology have been limited to utilizing generic consensus mechanisms that add delay and consume excessive amounts of energy without taking into account the need for adaptive security reliability guarantees, thus creating separate pipelines for detection, mitigation and trust Validation in Process. This paper presents a blockchain-integrated AI-driven threat intelligence architecture consisting of an advanced multi-stage processing pipeline and five analytically coupled security modules. Before being sent through the detection module, the data set undergoes Temporal Aware Stability Feature Screening (TASFS) to reduce the number of redundant telemetry features while preserving the discriminative capabilities of those features that signal attacks; Graph-Hyperedge Dependency Network (GHDN), to model dependencies among features generated from different sources, Energy Preserving Contrastive Subspace Filtering (EPCSF), to preserve the energy properties of the subspace; Meta-Adaptive Drift Resilient Feature Selection (MADRFS), to identify relevant features that continue to be relevant despite changes in the underlying distribution of the data; and Quantum Inspired Adaptive Reinforcement Feature Selection (QIAFRS), to identify relevant features that can adaptively adjust to changing conditions in the security problem space. The number of redundant features is reduced to near 90–95%. After TASFS and QIAFRS, the remaining features are subjected to CE-DFA for causal entropy based compression, after which they are then passed to HGTA IDS which uses spectral hypergraph attention to model the relationships between features at different levels of abstraction in order to perform propagation aware detection of threats. Once the decision has been made to contain a detected threat, ARCO Mitigator will perform SLA compliant containment through constrained reinforcement learning. TB DAGC will then validate the mitigation decision made by ARCO Mitigator, through trust weighted blockchain consensus. Finally, the last module ZK AIS, will enable privacy preserving validation of mitigation decisions, through zero knowledge attestation. Experimental results show dimensionality reduction above 95%, AUC of greater than 0.98, containment latency of less than two seconds, consensus finality of less than one second, and validation of proofs in less than 50ms, thus converting cloud security into a scalable, accountable and privacy preserving defensive ecosystem. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1417,7 +1567,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Mitigating Side Channel Attacks in AWAREQRNG-HCA Using a BFE-MA-DNN Model for Secure DDI Interaction Storage",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " The Internet of Things (IoT) has emerged as a vital platform across various disciplines, including Drug-Drug Interaction (DDI) monitoring. Traditionally, DDI classification was performed and shared with physicians without incorporating security mechanisms. To address this limitation, a secure DDI storage framework is proposed, incorporating a Quantum Random Number Generated key-based Hill Cipher Algorithm (QRNG-HCA) and a Backward Feature Eliminated-Maxout Activated Deep Neural Network (BFE-MA-DNN). In this framework, patients equipped with sensor units are treated as network nodes, which are organized into clusters using Squared Chamfer Distance-based Fuzzy C-Means clustering (SCD-FCM). Cluster Heads (CHs) are then selected via the TriGen Distributed Mud Ring Algorithm (TD-MRA). Each CH is equipped with a BFE-MA-DNN classifier that distinguishes between trusted and compromised nodes based on radiation and node features. Sensor data from the trusted nodes are collected, pre-processed, and forwarded to a decision controller along with the encrypted data. Within the decision controller, DDI outcomes are classified using a ResNet-50 model, and further encrypted using QRNG-HCA before being stored on a blockchain. To access and monitor the results, users must register with a unique ID and keystroke, authenticate their identity, and can then adjust medication dosages as required. This system was implemented in Python, and experimental results demonstrate its superiority over existing models. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1439,7 +1601,19 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Privacy-preserving Federated Multimodal Deep Learning Framework for Cardiovascular Diagnosis: An AGMS-U-Net Segmentation and XAttn-FuseNet Powered Approach",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " This study addresses the critical need for accurate and privacy-preserving cardiovascular disease diagnosis, a pressing concern for society given the global burden of heart-related illnesses. Existing diagnostic approaches often suffer from limited generalizability, insufficient integration of multimodal data, and vulnerability to noise and missing modalities, which hinder their clinical applicability and robustness. To overcome these challenges, we propose a novel deep learning framework that leverages advanced segmentation and feature extraction techniques across multiple data modalities. Our approach employs an Attention-Guided Multi-Scale U-Net (AGMS-U-Net) for precise segmentation, Residual-YOLO-VGG for robust ECG image feature extraction, and an Attention Hybrid ResNet-VGG MRI 3D Network (ResVGG-MRI3DNet) for comprehensive MRI volume analysis. Additionally, Electronic Health Record (EHR) data is processed using an Attention-Enhanced Multi-Layer Perceptron (Attn-MLP-EHRNet), while cross-modal augmentation and label refinement are performed via the CVTS-AugRefiner module to enhance data quality and consistency. Extensive experiments demonstrate that our model achieves a remarkable accuracy of 99.32%, significantly outperforming existing state-of-the-art methods. These results highlight the effectiveness of our integrated multimodal approach in delivering reliable, explainable, and scalable cardiovascular diagnosis, paving the way for improved patient outcomes and clinical decision support. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1461,7 +1635,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Corrigendum: Evaluation of diet quality and eating behaviour patterns in adults: a cross-sectional study",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1478,7 +1670,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Blockchain Adoption to Combat Deceptive Counterfeits in the Presence of Vertically Brand-Differentiation Competition",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1502,7 +1712,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Enhanced cost efficiency through reaction volume optimisation of the Investigator® Argus X-12 QS kit",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Background: Deoxyribonucleic acid (DNA) analysis relies on genetic markers such as X-chromosome short tandem repeats (STRs) for human identification. Commercial STR kits remain essential for accurate genotyping yet incur high reagent costs. Reducing reagent volumes offers a direct means of improving laboratory cost-efficiency. The Investigator® Argus X-12 quality sensor (QS) kit was therefore examined to determine whether substantial volume reduction could be achieved without loss of performance.\nAim: This study aimed to evaluate whether the Investigator® Argus X-12 QS kit can maintain reliability and accuracy in X-STR profiling with reduced reagent volumes.\nSetting: This was a prospective, observational laboratory-based study conducted in the Department of Haematology and Cell Biology, School of Pathology at the Faculty of Health Sciences, University of the Free State, Bloemfontein, South Africa.\nMethods: The kit was first optimised with control DNA to identify the lowest functional reagent volume. Initial optimisation with control DNA was followed by validation on 100 archived DNA samples stored on Flinders Technology Associates cards. Amplification efficiency and profile accuracy were assessed against full-volume reactions.\nResults: The kit was successfully optimised to use 25% of the manufacturer’s recommended reagent volumes, without compromising amplification efficiency or the accuracy of X-chromosome STR profiling.\nConclusion: The study optimised the use of the Investigator® Argus X-12 QS Kit for X-chromosome STR analysis, achieving cost-effective genotyping with reduced reagent volumes while maintaining accuracy.\nContribution: This approach offers a practical route to more cost-effective DNA testing, particularly valuable in resource-limited research and forensic settings. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1524,7 +1752,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Melt filtration in the mechanical recycling of PA66 industrial waste yarn: an industrial case study",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Mechanical recycling of polyamide 66 (PA66) industrial waste yarn is constrained by particulate contamination and accumulated molecular degradation, but their respective contributions to recycled-yarn quality remain insufficiently distinguished. This industrial case study compared 30 and 20 µm nominal melt-filtration conditions using optical contaminant analysis, inorganic elemental measurements, gel permeation chromatography, hydrolysis-released bis(hexamethylene)triamine (BHMT) analysis, and final yarn-performance testing. Contrary to the assumption that fewer particles necessarily indicate better filtration, 20 µm filtration increased the total detected particle count from 237 to 275 while reducing the proportion of particles ≥20 µm from 21.10% to 4.36% and lowering the estimated lower-bound total contaminant area by 49.7%. These changes coincided with an increase in yarn tenacity from 7.8 to 8.5 g/d and a reduction in detected long-length yarn defects from six to two events over 1.44 million meters of inspected yarn per condition. However, both recycled materials exhibited similarly reduced molecular weights and elevated BHMT-related signals relative to virgin PA66, indicating that improved particulate cleanliness did not restore molecular integrity. The findings suggest that the upper tail of the residual particle-size distribution may be more informative for recycled-yarn quality than total particle count alone, while particulate removal and molecular degradation require separate process-control strategies. Independent industrial replication is necessary to establish the generality of these associations. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1546,7 +1792,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Strategi Pengembangan Manajemen Diklat Dalam Meningkatkan Daya Saing Lembaga Pendidikan",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Daya saing institusi pendidikan sangat bergantung pada mutu sumber daya manusia yang dikelolanya, sehingga tata kelola pendidikan dan pelatihan (diklat) perlu dirancang melampaui sekadar rutinitas administratif. Tulisan ini mengkaji kerangka konseptual pengelolaan diklat, rumusan strategi pengembangannya untuk mendongkrak daya saing lembaga, serta berbagai hambatan yang menyertainya di lapangan. Kajian disusun melalui penelaahan kepustakaan (literature review) dengan membandingkan dan menyintesis beragam temuan dari artikel jurnal, buku referensi, dan laporan riset terdahulu. Hasil telaah memperlihatkan bahwa pengelolaan diklat yang efektif beroperasi sebagai satu rangkaian utuh yang bermula dari perencanaan berbasis kesenjangan kompetensi, pengorganisasian sumber daya, pelaksanaan yang kontekstual, evaluasi menyeluruh, sampai pengendalian mutu. Agar berdampak nyata pada keunggulan kompetitif lembaga, pengelola perlu memadukan pemetaan kebutuhan secara mendalam, penyelarasan program dengan arah strategis institusi, penguatan kapasitas instruktur dan sarana digital, kolaborasi dengan dunia usaha maupun komunitas, serta siklus perbaikan berkelanjutan. Di sisi lain, upaya tersebut kerap tersendat oleh keterbatasan alokasi anggaran, laju perubahan teknologi dan tuntutan pasar kerja yang cepat, keragaman latar belakang pegawai, serta sempitnya ruang waktu dan komitmen peserta. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1568,7 +1832,25 @@
         "History & Philosophy of Science",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Pelatihan dan Pengembangan Sumber Daya Manusia dalam Lembaga Pendidikan Islam",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " Persoalan rendahnya prestasi belajar siswa di sekolah berbasis Islam sering kali memunculkan anggapan bahwa para guru kurang menguasai kelas, minim gagasan baru, dan terpaku pada cara mengajar yang monoton. Situasi semacam ini mendorong pengelola madrasah maupun pesantren untuk menyiapkan aparatur yang terampil serta berdaya saing tinggi. Artikel ini disusun melalui telaah pustaka kualitatif guna menelusuri pijakan teoretis, sasaran utama, tahapan penyelenggaraan, serta manfaat pembinaan kapasitas pegawai di lingkungan pendidikan keislaman. Kegiatan pelatihan diarahkan untuk memoles keterampilan teknis sesuai tuntutan jabatan saat ini, sementara pengembangan berfokus pada perluasan wawasan, daya cipta, dan kesiapan memikul amanah yang lebih luas pada masa depan. Apabila dikelola mulai dari pemetaan kebutuhan, penyusunan kurikulum diklat, hingga penilaian dampak pascapelatihan, agenda pembinaan tersebut mampu mempertajam nalar pengambilan keputusan, kecakapan mengurai masalah, etos kerja, ketahanan menghadapi tekanan psikologis, kepuasan karier, kemandirian, dan rasa percaya diri guru maupun staf administrasi. Tata kelola pembinaan yang tertib pada akhirnya melahirkan sumber daya aparatur yang bermutu. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1729,7 +2011,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "A comparative analysis of three grounded theory approaches: using Bereday's framework",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     This article aims to assist researchers in selecting a Grounded Theory (GT) approach that is congruent with their research context by offering a comparative analysis of the classic, systematic and constructivist approaches. Utilizing George Bereday's model, the study outlines the commonalities and divergences between these approaches, addressing the challenge that the diversity of existing GT approaches complicates the selection process – a decision that fundamentally shapes the coherence and rigor of research outcomes. \n                   \n                   \n                     Design/methodology/approach \n                     This study employs Bereday's four-stage framework – description, interpretation, juxtaposition and comparison – to systematically synthesize the 3 GT approaches. By applying this structured methodological lens, the research moves beyond superficial comparison to investigate the underlying reasons for the divergence between these approaches, providing a transparent and replicable process for comparative methodological analysis. \n                   \n                   \n                     Findings \n                     The analysis reveals that disparities between classic, systematic and constructivist GT are not merely methodological but are deeply rooted in the distinct philosophical positions and academic origins of their founders. These differences – spanning ontological and epistemological assumptions, the researcher's role and the nature of the phenomenon under study – inform, rather than dictate, the suitability of each approach for a given research context. In other words, no single criterion is decisive; congruence emerges from the interaction of several contextual and philosophical considerations, including the research question, the study design, access to the field, the complexity of the data and the demands of theoretical sampling. \n                   \n                   \n                     Research limitations/implications \n                     This study invites a reconsideration of the fragmented conceptualization of GT by presenting these approaches as a spectrum of ontological commitments, shifting the academic discourse away from “correctness” toward the question of which approach is more congruent with a specific phenomenon and research context. While contributing to methodological transparency, this work is limited by its reliance on conceptual analysis rather than empirical testing of datasets. Furthermore, the generalized nature of this comparison may not fully capture all discipline-specific nuances or the idiosyncratic variations within each approach, and the evolving role of CAQDAS in shaping systematic GT remains outside the primary scope of this study. \n                   \n                   \n                     Practical implications \n                     This study provides a decision-making framework that assists practitioners in moving beyond a “one-size-fits-all” application of GT. By intentionally aligning the selected approach with the nature of their data and intended research impact, researchers can reduce arbitrariness in their choices, ensuring that their methodological decisions are strategically rooted in appropriate ontological and epistemological foundations. This congruence helps reduce inconsistency and can contribute to the coherence, rigor and overall quality of the research. \n                   \n                   \n                     Originality/value \n                     By reconfiguring the relationship between these three approaches, this study addresses a pivotal question: under what specific criteria should a particular GT approach be selected? While comparative discussions of the GT approaches exist, a replicable, evidence-based selection framework remains lacking; this study addresses that gap by applying a structured comparative methodology to synthesize the three primary approaches of GT and to offer a context-sensitive framework for methodological alignment. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1752,7 +2052,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "The effects of revenue diversification and cost efficiency on financial performance of state universities with legal entities in Indonesia",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     This study examined the effects of revenue diversification and cost efficiency on the financial performance of State Universities with Legal Entities (Perguruan Tinggi Negeri Berbadan Hukum – PTN-BH) in Indonesia, particularly in the context of increased financial autonomy and reduced government funding. \n                   \n                   \n                     Design/methodology/approach \n                     This study employed panel data regression analysis to examine contemporaneous and one-period-lagged associations between revenue diversification, cost efficiency, and financial performance among Indonesian PTN-BH institutions. Financial performance was measured using two complementary indicators: Surplus on Assets (SOA) and Operating Surplus Margin (OSM). \n                   \n                   \n                     Findings \n                     Revenue diversification was positively and significantly associated with financial performance in the contemporaneous models. However, its lagged coefficients, although positive, were statistically insignificant, leaving the persistence of this association inconclusive. Cost efficiency was positively and significantly associated with financial performance in both contemporaneous and lagged models, indicating greater consistency across model specifications than revenue diversification. \n                   \n                   \n                     Research limitations/implications \n                     This study was limited to PTN-BH institutions in Indonesia. Future research could extend the analysis to other countries and incorporate qualitative measures of diversification and governance capacity. \n                   \n                   \n                     Practical implications \n                     The results suggest that financial autonomy policies should not rely solely on revenue diversification strategies. Given that the persistence of the diversification association remains inconclusive, self-generated income should be treated as a supplement to, rather than a substitute for, public funding. Accordingly, a predictable base allocation of public funding should be retained, while commercial engagement should be institutionalized through long-term partnerships rather than pursued opportunistically. Implementation should also be differentiated across PTN-Satker, Perguruan Tinggi Negeri Badan Layanan Umum (PTN-BLU), and PTN-BH according to their governance readiness. \n                   \n                   \n                     Originality/value \n                     This study contributes to the higher education literature by showing that the positive association between cost efficiency and financial performance is more consistent across contemporaneous and lagged specifications than that between revenue diversification and financial performance. It also provides evidence from a developing higher education system using multidimensional performance measures. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1774,7 +2092,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Reference-dependent value construction in consumer adoption of drone delivery services: a prospect theory perspective",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     This study examines consumer adoption of drone delivery services (DDS) as a reference-dependent value construction process. \n                   \n                   \n                     Design/methodology/approach \n                     Drawing on prospect theory, this study develops a “comparison–value–intention” framework. An exploratory sequential mixed-methods design was employed. The qualitative phase involved grounded theory analysis of interviews with 45 DDS users, followed by a survey-based quantitative study with 572 respondents. \n                   \n                   \n                     Findings \n                     Consumers evaluate DDS through three comparison mechanisms: comparing dissatisfaction with conventional delivery against perceived DDS superiority, weighing DDS superiority against DDS limitations and balancing social concerns with optimistic expectations. Dissatisfaction with conventional delivery, perceived DDS superiority and optimistic expectations positively influence perceived value, whereas DDS limitations and social concerns negatively influence perceived value. Perceived value significantly increases intention to use DDS. \n                   \n                   \n                     Research limitations/implications \n                     The study focuses on Chinese consumers and emerging DDS contexts, which may limit cross-cultural generalizability. Future research may examine longitudinal adoption processes, actual usage behavior and comparative differences across regulatory and technological environments. \n                   \n                   \n                     Practical implications \n                     The findings suggest that DDS providers may benefit from improving operational reliability, privacy protection and service convenience while strengthening communication regarding safety and governance. They also suggest the potential value of managing consumer expectations through credible communication about technological development and service improvement. These implications should be interpreted in light of the Chinese empirical context. \n                   \n                   \n                     Originality/value \n                     This study extends DDS adoption research from factor identification to reference-dependent value construction and operationalizes prospect theory in the context of intelligent logistics services. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1797,7 +2133,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "How corporate social responsibility shapes customer citizenship behavior: a self-congruence theory perspective",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     Drawing on self-congruence theory, the study aims to examine how customers’ perceptions of banks’ corporate social responsibility (CSR) influence customer citizenship behavior. The authors further test an identity-based mechanism (self-brand connection) and an agency-based mechanism (perceived customer effectiveness) and examine collectivism as an individual-level boundary condition. \n                   \n                   \n                     Design/methodology/approach \n                     Using a multistage sampling approach, the authors collected data from Pakistani banking customers. The authors then used variance-based partial least squares structural equation modeling (PLS-SEM) to test the hypothesized relationships. \n                   \n                   \n                     Findings \n                     The findings show that customer perceptions of CSR are positively associated with customer citizenship behavior. The mediating role of self-brand connection was supported, whereas perceived customer effectiveness did not exhibit a significant mediating effect. Similarly, collectivism did not significantly moderate the relationship between CSR perceptions and customer citizenship behavior. \n                   \n                   \n                     Originality/value \n                     The study extends prior research by examining the relationship between CSR and customer citizenship behavior in a regulated, trust-intensive service context (retail banking) within an understudied emerging market (Pakistan). By examining the mediating roles of self-brand connection and perceived customer effectiveness, the study highlights the importance of self-brand connection while demonstrating that relationships established in product and retail settings may not necessarily generalize to banking. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1823,7 +2177,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Ethical decision-making (EDM) in accounting practice: a structuration theory–informed qualitative analysis of professional accountants",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     This study aims to examine how professional accountants in Sri Lanka interpret and make sense of the influence of ethics education and professional codes of ethics on their ethical decision-making (EDM) practices and experience the structural and professional challenges that shape these practices. \n                   \n                   \n                     Design/methodology/approach \n                     This study adopted a qualitative research methodology, drawing on semi-structured interviews with 40 professional accountants in Sri Lanka. Guided by Giddens’ (1984) structuration theory, the analysis examined how ethics education, professional codes of ethics and broader institutional conditions influence ethical sense-making, ethical agency and EDM practices. \n                   \n                   \n                     Findings \n                     The findings of this study reveal that ethics education serves as an interpretive resource for recognising and evaluating ethical issues, while a theory–practice tension constrains the translation of ethical knowledge into action. Professional codes function as normative interpretive frameworks that support ethical judgement, yet limited engagement with the Code restricts their influence in practice. EDM is further shaped by fragmented educational structures, weak enforcement of ethical standards and political influences that weaken professional autonomy and accountability. Overall, these findings suggest that accountants’ EDM is enabled and constrained through the interplay of signification, legitimation and domination structures. \n                   \n                   \n                     Originality/value \n                     Using a structuration theory lens, this study develops a structuration-based EDM model that positions ethical sense-making and ethical agency at the centre of ethical conduct. This study extends accounting ethics research by demonstrating how ethics education, professional codes and institutional structures interact to shape and reproduce ethical practice over time. It further contributes qualitative insights from a developing-country context that remains underrepresented in accounting ethics research and offers implications for educators, professional bodies, regulators and policymakers. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1845,7 +2217,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Oral health, nutrition and longevity: a scoping review of centenarians through the lens of ecosocial theory",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " \n                     Purpose \n                     This study aims to examine the existing scientific evidence on the relationship between oral health, nutrition and longevity in people aged 100 years or older, using Ecosocial Theory as a guiding framework. \n                   \n                   \n                     Design/methodology/approach \n                     This scoping review followed the Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. Fourteen peer-reviewed articles published between 1997 and 2024 were included, focusing on centenarian populations and addressing intersections between oral health and nutrition. \n                   \n                   \n                     Findings \n                     The evidence highlights a consistent association between poor oral health, particularly chewing and biting difficulties, and reduced dietary intake over the life course. This was linked to diminished quality of life, reduced consumption of fruits and vegetables and potential impacts on longevity. In the analysis, key elements of ecosocial theory were identified: cumulative interaction (60.0%), embodiment (40.0%), agency (33.3%) and pathways of embodiment (6.6%). \n                   \n                   \n                     Research limitations/implications \n                     The review focused solely on centenarians; including nonagenarians might have offered comparative insights. \n                   \n                   \n                     Practical implications \n                     Findings suggest that access to long-term oral healthcare and supportive public policies around nutrition and aging may be crucial in achieving healthy longevity, with implications for international policy, geriatric care and community-based aging supports. \n                   \n                   \n                     Social implications \n                     Findings suggest that access to long-term oral healthcare and supportive public policies around nutrition and aging may be crucial in achieving healthy longevity, with implications for international policy, geriatric care and community-based aging supports. \n                   \n                   \n                     Originality/value \n                     To the best of the authors’ knowledge, this is the first review to interpret oral health and nutrition in centenarians through an ecosocial lens, offering a broader view of how structural, social and biological factors accumulate over time to affect aging and longevity. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1869,7 +2259,19 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Development and Validation of a Scale to Measure Perfectionism Based on Self-determination Theory",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -1889,7 +2291,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Gender Equity in Public Transport Investment for Ageing Societies: A Theory of Change for Ex Ante Appraisal in Italy",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "abstract": " A bus that runs more often can still be out of reach for someone who struggles to get to the stop. This article develops a gender-sensitive Theory of Change for appraising public transport investments in Italy before they are implemented. A directed acyclic graph (DAG) traces how service frequency and physical access to stops may shape perceived accessibility and, in turn, independent travel. The article sets out how the Age-It telephone survey of 1,560 adults aged 65 and over could be used to examine whether waiting problems and difficulty reaching stops occur together and how they vary by gender and place of residence. An illustrative appraisal compares three options: adding departures, improving pedestrian access and combining the two measures. It identifies the evidence and assumptions needed to assess who could benefit from each option and who might still face barriers. This brings the gender equality objectives of Sustainable Development Goal 5 into the appraisal of accessible transport under target 11.2. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3522,7 +3942,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Phronesis (Practical Wisdom) as a Measure of Moral Excellence: A Comparative Study of Business and Non-Business Students at a Joint-Venture University in China",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3637,7 +4075,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Beyond AI disclosure: The selective verification burden",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Scholarly journal policies increasingly require disclosure of generative AI use. Structured declarations specify which tasks were delegated to AI, but they do not show what authors actually verified after that delegation. When heightened scrutiny of a manuscript’s reliability is triggered mainly by AI disclosure, authors who disclose may face additional demands to provide evidence of oversight, while other manuscripts may receive a tacit presumption of adequate verification. We term this asymmetry the selective verification burden. We propose it as a conceptual mechanism whose prevalence in editorial practice remains to be established empirically. It can turn transparency into a basis for uneven scrutiny and make non-disclosure strategically advantageous. We argue that journals should retain the requirement to disclose substantive AI use, but supplement it with a brief, universal, risk-proportionate Verification-and-Limits Statement for every manuscript. In it, authors should specify which elements material to the main claims were verified, how, what remains uncertain, and who performed or independently confirmed the key checks. Its purpose is not to certify that the article is error-free, but to make the grounds for authorial confidence available for evaluation. This approach shifts the basis of trust from the text’s technological provenance to accountable epistemic work. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3658,7 +4114,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Who benefits from community-based learning? Research ethics and governance in student engagement with forced migrant communities",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Educational programmes increasingly encourage students to engage directly with community members through assessed and non-assessed service learning and experiential learning activities, collectively referred to as community-based learning. While many such activities incorporate a research component, they often receive limited institutional oversight and guidance, potentially giving rise to research ethics concerns, particularly when vulnerable groups are involved. This article examines these concerns and proposes corresponding measures through a case study of community-based learning involving forced migrant communities in Hong Kong. Drawing on ongoing field observations and interviews with 10 representatives of a protection claimant-led organisation, the findings identify ethical concerns relating to exploitation and harm, particularly where reciprocal benefits are limited and engagement lacks sensitivity. We argue that these patterns reflect shortcomings in the institutional oversight and guidance available to students. We call for a review of existing systems to strengthen institutions’ roles as partners and coordinators, gatekeepers, and educators. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3679,7 +4153,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "The Ethics of Debate in Sanskrit Literature and Its Implications for Contemporary Discourse",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3698,7 +4190,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Values, parental wishes, and guidelines: Neonatal nurses’ attitudes toward resuscitation at the border of viability",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " \n                     Background \n                     Decision-making at the border of viability (22–24 weeks’ gestation) involves weighing infant outcomes, parental autonomy, guidelines, and law. While physicians’ perspectives are well studied, neonatal intensive care unit (NICU) nurses’ ethical reasoning remains underexplored. \n                   \n                   \n                     Aim \n                     To examine NICU nurses’ attitudes toward resuscitation at 22–24 weeks’ gestation, factors influencing decision-making, and alignment with guidelines. \n                   \n                   \n                     Participants and research context \n                     In this cross-sectional study (May–June 2022), 158 NICU nurses from Israeli hospitals, recruited by non-probability sampling, completed questionnaires on resuscitation preferences, ethical orientations, and perceived legal and guideline obligations across gestational ages. \n                   \n                   \n                     Ethical Considerations \n                     The study was approved by the Research Ethics Committee of the Faculty of Social Welfare and Health Sciences, University of Haifa (Approval #412/21). Questionnaires were completed online via a secured institutional link. \n                   \n                   \n                     Results \n                     \n                      At 22–23 weeks, anticipated quality of life and long-term morbidity were not significantly associated with resuscitation preferences (p &gt; .05), whereas endorsement of the intrinsic value of life was associated with greater support for resuscitation at all gestational ages (Z = 3.63–4.65, p ≤ .0003). Professional experience correlated with support at 23 + 3 weeks (r = .273, p = .0005) and 24 + 2 weeks (r = .181, p = .0233), but not significantly at 22 weeks. Parental wishes were associated with preferences at all gestational ages, but the gap between full-treatment and comfort-care scenarios narrowed descriptively with advancing gestation (2.2, 1.9, and 1.3 points). Guideline interpretations varied (χ\n                       2 \n                      (5) = 16.77, p = .005); medico-legal, economic, and physician-influence factors were not significantly associated with judgments (p &gt; .05).\n                     \n                   \n                   \n                     Conclusions \n                     NICU nurses’ preferences at the border of viability were associated with personal values at all gestational ages, while responsiveness to parental wishes declined from 22 to 24 weeks. Nurses’ perspectives should inform guideline development and early discussions with parents, particularly at 22 weeks. \n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3720,7 +4230,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Ethical relational judgement in the therapeutic use of self in mental health nursing",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " The therapeutic use of self is central to mental health nursing practice, with its ethical considerations often approached by applying professional boundaries and codes that guide the nurse during an interaction. In complex or uncertain situations, however, these boundaries and codes do not delineate a single, ethically defensible response. This discursive paper draws on the notions of relational ethics and relational autonomy, together with literature regarding professional boundaries, power, authenticity, and self-disclosure, to examine how and when nurses exercise ethical relational judgement. The paper proposes an integrative practice framework to guide nurses’ ethical relational judgement. This framework aims to help nurses to justify their therapeutic use of self in light of the patient’s needs, preferences, and experiences. The proposed framework is organised around five interdependent ethical considerations: therapeutic purpose, prioritising patients’ interests, power and autonomy, relational proportionality, and reflexivity and accountability. These considerations recognise that relational actions acquire ethical significance through their purpose, relational effects, context, and consequences for the patient. The framework does not replace boundary requirements, professional codes, or legal obligations. Rather, it provides a structure for exercising reasoning and judgement in complex relational interactions. \n                   The framework locates ethical responsibility in nurses’ capacity to use themselves responsively while remaining accountable for how this affects another person. It has potential applications in nursing education, clinical supervision, and discussions about professional capability and service support. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3740,7 +4268,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "A conversation on the future of development ethics: moving beyond the 2015 Sustainable Development Goals and the Paris Climate Agreement",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3760,7 +4306,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Self-determination after territorial loss: freedom of association and the migration rights of climate-displaced peoples",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3779,7 +4343,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Artificial intelligence for examination reforms: a review of current trends and future direction",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3803,7 +4385,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Synthetic companions and the erosion of relational self-determination: a care ethics perspective on emotional AI",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3822,7 +4422,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Beyond technophobia: a critical examination of AI anxiety among post-secondary students",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3843,7 +4461,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "THE ROLE OF ISLAMIC SPIRITUALITY AND ETHICS IN ENHANCING EMPLOYEE PERFORMANCE: A SYSTEMATIC LITERATURE REVIEW",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This systematic literature review synthesizes empirical findings regarding the influence of Islamic Work Ethics (IWE) and workplace spirituality on employee performance. Using the PRISMA 2020 framework, 17 peer-reviewed empirical studies published between 2016 and 2025 were examined using a two-tiered qualitative and quantitative extraction approach. The results reveal substantial growth in the literature after 2020, with a notable concentration of studies in Southeast Asia. Drawing on Resource-Based View, Social Exchange, and Conservation of Resources theories, the analysis shows that IWE affects employee performance primarily through psychological, relational, and behavioral mediating mechanisms rather than through direct effects alone. Additionally, IWE functions as a protective coping mechanism against organizational stress and cronyism. In summary, faith-based ethics constitute strategic intangible assets that strengthen institutional resilience. Managers are advised to integrate IWE into formal talent selection and leadership development frameworks to enhance long-term workplace productivity and promote an ethical organizational climate. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -3864,7 +4500,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "ÉTICA TEMPORAL NO CONTROLE EXTERNO DA INTELIGÊNCIA ARTIFICIAL: COERÊNCIA DE GOVERNANÇA E O PROBLEMA DAS ANOMALIAS NORMATIVAS DE LONGA LATÊNCIA NAS POLÍTICAS PÚBLICAS",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Este artigo investiga as condições sob as quais as políticas públicas e o controle externo podem incorporar uma ética temporalmente reflexiva na adoção de sistemas de inteligência artificial pelo Estado. Parte-se de um problema pouco tratado na literatura de governança de IA: os arcabouços correntes de avaliação de risco, entre eles o Dual Use Research of Concern (DURC) e as exigências de explicabilidade, identificam apenas danos reconhecíveis no presente e permanecem estruturalmente incapazes de detectar anomalias cujo caráter danoso só se torna legível em escala de tempo institucional. Nomeia-se esse fenômeno de miopia normativa temporal. Adotando a grounded theory construtivista sobre um corpus documental que reúne fontes jurídico-históricas, documentos de política e regulação de IA e a produção teórica precedente dos autores, o estudo gera uma teoria substantiva que articula quatro mecanismos de aprisionamento normativo e propõe o índice de coerência de governança, a distância entre fazer certo, demonstrar certo e parecer certo, como indicador antecedente do risco. A lição histórica do partus sequitur ventrem, doutrina internamente coerente e juridicamente impecável em seu tempo, cujo horror só foi legível de fora da instituição que a produziu, funciona como caso paradigmático. Conclui-se que o controle externo, para cumprir sua função de guardião de resultados de longo prazo, precisa estender o DURC para além do dano de curto prazo e adotar a coerência de governança como sinal de alerta, sob pena de a transformação da indústria de IA codificar, na infraestrutura do Estado, injustiças que as gerações futuras identificarão como falhas da mesma natureza. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4050,7 +4704,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "The Role of Mentalization in the Relationship Between Moral Emotions and Aggressive Behavior",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Objective: This study examined whether the capacity for mentalization mediates the relationship between moral emotions (shame and guilt), as well as the externalization mechanism, and the severity of aggressive behavior directed both at others and at oneself.\r\nMethod: The study included 101 participants from the general population (62 women, 39 men) aged 18 to 30 (M = 23.01, SD = 2.15). The Mentalization Scale (MentS), the Test of Self-Conscious Affect-3 (TOSCA-3), and the ,,Inwentarz Psychologicznego Syndromu Agresjii” (IPSA) were used. Analyses included Spearman’s rho correlations, linear regression, and mediation models based on bootstrapping (5,000 resamples).\r\nResults: The results showed a significant negative association between mentalization capacity and the severity of aggression directed both outward and inward. Guilt was positively associated with mentalization capacity and negatively associated with interpersonal aggression. Shame was positively related to self-directed aggression. The externalization mechanism correlated positively with aggression and negatively with mentalization. Mediation analyses revealed partial mediation by mentalization in the relationship between guilt and overall aggression, and full mediation in the relationship between the externalization mechanism and aggression.\r\nConclusion: The findings point to the important role of mentalizing abilities in regulating aggressive behavior and in processing moral emotions. Mentalization may serve as an important protective factor limiting both interpersonal aggression and self-directed aggression. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4070,7 +4742,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Teacher’s Strategies for Fostering Students' Moral Character in the Digital Era: A Case Study",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This study aims to describe the strategies IRE and GC teachers use to cultivate students’ ethical character in the digital age, analyze the factors that support or hinder their implementation, and explore teachers’ perceptions of the resulting changes in students’ behavior. This qualitative case study was conducted at Sarolangun Public Junior High School No. 26, Jambi Province. Purposive sampling was used to select three participants: two Islamic Religious Education instructors and one guidance and counseling educator. Partially structured interviews combined with detached observations were used to gather information, and temporal, methodological, and source triangulation were used to validate the findings. The interactive framework, comprising data condensation, data presentation, and conclusion formulation using open coding, was used to examine the data. Ten strategy categories (teacher role modeling, fostering positive behavior, advice and guidance, integration of moral values into Islamic Religious Education, religious activities, individualized approach, group guidance, use of technology and digital media, positive reinforcement, and monitoring and evaluation) were identified from thirty-five codes. Supporting factors included collaboration among teachers, counselors, homeroom teachers, and the school; parental cooperation and consistent guidance, whereas barriers included social media and the internet, online games, digital content that conflicts with school values, outside influences, and students’ diverse personalities. Participants indicated improvements in discipline, politeness, respect, responsibility, and emotional control, but change was slow and inconsistent. According to the study’s findings, character education in the digital era works best when implemented consistently and combines preventive, responsive, and maintenance techniques, with technology as a supportive medium that still needs teachers’ guidance. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4132,7 +4822,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Moral and Religious Impact of Parental Discipline on Christian Students in Secondary Schools in Taraba State, Nigeria",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This study is an investigation into “Impact of parental discipline on the moral and religious mood\nof Christian students in secondary schools in Taraba State, Nigeria.”. The importance of parental\ndiscipline in Taraba state has created severe and protracted concern that has left part of the\nChristian population in need of urgent attention. The main objective of the study is to ascertain\nthe impact of parental discipline on the moral and religious mood of Christian students in\nsecondary schools in Taraba State, Nigeria. A survey research design method was adopted for this\nstudy, with a population of 150,950 Christian students in the state and a sample size of 930\nChristian students. A structured questionnaire was used, with a descriptive data analysis using\nmean and independent t-test. The major findings of the study are: the study disclosed that poor\nparental discipline has negative impacts on religious and moral life of Christian students with a\nmean score of 3.1. Parental discipline makes Christian students display honesty, and respect for\nothers with a mean score of 3.0. Parental discipline has both strengthened and weakened the bond\nbetween parents and their wards. The following recommendations are made: Christian students\nshould develop critical thinking skills, learn from their parents so as to be responsible people in\nthe society in near future. Parents should not relent in their effort to encourage their wards in\nkeeping their emotions in check and allow them to express this emotion both verbally and nonverbally. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4191,7 +4899,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "An exploratory study linking individual aesthetic and musical sensitivity to moral elevation",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Abstract \n                   \n                    Moral elevation—the emotion elicited by witnessing acts of moral virtue—offers a concrete psychological expression of the long-posited link between aesthetic and moral domains. Yet its empirical antecedents remain underexplored. We conducted a study with university students (\n                     N \n                     = 257), addressing two theoretically distinct questions through separate analytic approaches. Specifically, we examined whether elevation in response to an altruistic act is associated with (a) domain-general aesthetic motivation (Desire for Aesthetics Scale; DFAS) and (b) domain-specific sensitivity to musical reward (extended Barcelona Music Reward Questionnaire; eBMRQ). Results showed that DFAS was significantly associated with State Moral Elevation Scale (SMES) scores. In a complementary set of analyses, overall music reward sensitivity and three facets—Absorption, Emotional Evocation, and Social Reward—emerged as significant predictors of elevation. These findings indicate that aesthetic and musical sensitivity are psychological dispositions associated with individual differences in moral emotional responsiveness, supporting accounts in which aesthetic experience functions as a motivational catalyst for recognizing and responding to moral goodness.\n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4413,7 +5139,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Entre didactisme moral et plaisir de lecture, l’inattendu comme métronome dans Le Monde de Narnia de C.S. Lewis",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Cet article propose de relire la série de livres jeunesse de C.S. Lewis : Le Monde de Narnia sous l’angle de l’inattendu. Celui-ci est à replacer dans une conception chrétienne de la finalité et de son influence sur la construction de l’intrigue. Ainsi, l’inattendu doit être appréhendé non comme suspens affectant le récit mais comme surprise inscrite dans le moment. Au-delà de son fonctionnement, la surprise resémantise le récit et débloque une autre lecture. Enfin, l’article cherche à dépasser l’inattendu comme surprise et ouvre l’analyse vers un renversement du signe, lequel disperse sa signification dans le mystère. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4473,7 +5217,25 @@
       "categories": [
         "Ethics"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "First impressions: The relative importance of what we say, how we say it, and how we act for perceptions of warmth, competence, and moral character.",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4498,7 +5260,25 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Moral responsibility of a society and individual to history: Postconflict philosophy of responsibility.",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4523,7 +5303,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Uncertainty about deaths: lessons from the COVID-19 pandemic",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4544,7 +5341,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Visual warrant and the human face: scientific images of the past and the limits of what they can show",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4566,7 +5380,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "“Whether the filariae carried watches”. A re-examination of the discovery, reception, and historical understanding of Patrick Manson’s studies on Wuchereria bancrofti microfilarial periodicity",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": " Abstract \n                   \n                    Lymphatic filariasis is an important mosquito-borne disease of the tropics caused by the parasitic worm\n                     Wuchereria bancrofti. \n                    The discovery of the parasite, its life cycle, and biology during the late nineteenth century was controversial with competing claims of priority and disputed assertions regarding its transmission. In particular, the discovery in the peripheral blood of infected patients of diurnal periodicity by parasite larval stages (microfilariae) was a historically important development, demonstrating for the first-time circadian rhythm by a parasite intended to facilitate transmission to the next host in the life cycle. However, the contemporary response of the British scientific community to this discovery by Patrick Manson has been historically characterised in wholly negative terms. Disbelief was apparently expressed that parasites could demonstrate rhythmic behaviour in order to be available for ingestion by the mosquito intermediate host during its nocturnal feeding periods. However, such a response is questionable in light of contemporary knowledge on biological rhythms in humans and animals, suggesting that a re-examination of this historically important breakthrough would be beneficial. This study presents a detailed chronological overview of this discovery, examines contemporary reports of the responses of the British scientific community to its announcement, and describes how later historical interpretations of this research have presented a distorted negative account in contrast to the general positive responses conveyed in contemporary sources.\n                   "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4588,7 +5419,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "At the limits of structural description: biological materiality between reductionism and reification",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": " Abstract \n                   Biological inquiry often proceeds through research strategies that seem to pull in different directions. Reductive inquiry isolates and decomposes its objects under restricted conditions, while research on biological organization stabilizes features sufficiently for them to become objects of inquiry, a practice discussed in terms of reification. Both strategies are productive, but each can involve a characteristic epistemic risk. Decontextualization arises when a property or relation established under restricted conditions is treated as unchanged in a biological context in which it varies. Unconditional stabilization arises when a feature stabilized for inquiry is treated as stable independently of the processes and conditions that maintain or transform it. The two risks are distinct, but each can create conditions for the other. This article argues that the investigation of material properties offers a middle path that can address both risks without simply compensating one research strategy with the other. Here, material properties are understood as physical properties that can sometimes enter inquiry before the relevant biological structure is fully specified. This can leave relevant aspects of biological organization open to further inquiry, while variation across conditions and over time can indicate where context becomes significant. Recent autonomist and revised mechanist work provides theoretical resources for this proposal. Two contemporary empirical examples, tautomerism and biomolecular condensates, show how such material entry addresses the two risks in reverse order: from instability toward context and from contextualization toward variability. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4610,7 +5458,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Once upon a time in emergentism",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4632,7 +5497,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "“Mitochondrial medicine”: what reality behind a field-derived concept?",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4653,7 +5535,24 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "How to evolve canalization? Genealogy of a conceptual problem",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4675,7 +5574,25 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "El metabolismo social como categoría crítica para el análisis de la reproducción material de la vida desde la filosofía de la liberación de Enrique Dussel",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " The article analyzes social metabolism as a critical category for understanding the material reproduction of life in Latin American territories, articulating contributions from ecological economics and Enrique Dussel's philosophy of liberation to interpret the socioeconomic, ecological, and political dynamics of contemporary productive models. The research was developed from a qualitative, critical, and interpretative transdisciplinary approach, through organizational case studies in peasant associations in Magdalena, Caquetá, and Huila. Historical-structural reconstruction, documentary review, interviews, and territorial observation were employed, using social metabolism as a category that integrates material and energy flows with power relations, territorial appropriation, and economic rationalities. The results show that, in all three departments, the configuration of social metabolism is determined by a pattern of productive specialization oriented toward agro-exports, the intensive appropriation of nature, and dependence on external markets, in response to which the associations develop strategies of productive diversification, agroforestry systems, economic cooperation, and short marketing circuits. It is concluded that social metabolism reveals an extractive rationality that produces metabolic rift and socio-environmental inequality; however, peasant associations configure alternative productive rationalities oriented toward the expanded reproduction of life, food sovereignty, and socio-environmental justice. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4778,7 +5695,25 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Thinking with Freire: Reasserting the Potential of a Freirean Philosophy in Coach Education",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4820,7 +5755,25 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Defining pharmaceutical care for the next decade: an enduring philosophy in an evolving profession",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4864,7 +5817,25 @@
         "Philosophy",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Between philosophy and practice: a qualitative study of career motivations and training adequacy among Australian counselling psychologists",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4907,7 +5878,25 @@
         "Ethics",
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "La objeción de conciencia en el contexto de la bioética",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This essay presents the theoretical framework on the nature of conscientious objection, corresponding to Chapter I of a broader study on conscientious objection in the context of bioethics. It addresses the conceptual approach to the phenomenon, its definition and historical evolution from classical Greece to modernity, its distinctive characteristics, its differentiation from the right of resistance and civil disobedience, its recognition in international declarations and covenants, its treatment in comparative law, and a final reflection on its elements of analysis today. The text argues that conscientious objection is not equivalent to mere disobedience to the law, but rather the exercise of a right grounded in the primacy of individual conscience over a specific legal duty, without implying the rejection of the legal order as a whole or the pursuit of political change. It concludes that its normative recognition, still uneven in comparative law, constitutes a requirement derived from the dignity of the human person, particularly relevant in the contemporary bioethical field. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -4989,7 +5978,25 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "A Portrait of the Architect as an &lt;em&gt;Intellectuel Engagé&lt;/em&gt;: Paolo Portoghesi, the Mass Media and the Political Echoes of Postmodern Architecture",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5010,7 +6017,19 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Introducing a Political Cartography of News Sharing: Capturing Story, Outlet and Content Level of News Circulation on Twitter",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5032,7 +6051,25 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "ACTIVISM! The Political Dimension of Heritage in the Post-Communist World",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5060,7 +6097,25 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Exile as civic horizon: refugee-led organizing and political innovation in the Syrian Canteen",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Abstract \n                   The Syrian Canteen of Montreuil was a refugee-led collective created by Syrian refugees living in France. It initially focused on shared meals but grew to include other forms of organizing. These included yearly festivals where refugees or people facing war and displacement gathered to speak about their experiences. The festival led to a new group focused on international solidarity called the People’s Want collective. The Syrian Canteen has since become a permanent organizing space called Darna. These groups provide a bounded case study to examine how civic organization continues over time in situations of ongoing exile where integration into host-country political activity or return to countries of origin does not structure political life. Their activities occur without institutional integration or permanent territorial belonging. The case is used to develop an analytic concept called ‘exile as civic horizon’ contributing to discussions of refugee agency, refugee organizing, and political life in exile. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5081,7 +6136,19 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Trust but Verify: AI Models for Coding Political Content in Social Media",
+        "type": "journal-article",
+        "published_online": null,
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5103,7 +6170,25 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "YANGI O‘ZBEKISTONDA XOTIN-QIZLAR IJTIMOIY-SIYOSIY FAOLLIGINI OSHIRISH MEXANIZMLARI",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Mazkur maqolada Yangi O‘zbekistonda xotin-qizlarning ijtimoiy-siyosiy faolligini oshirishning nazariy-metodologik asoslari, huquqiy-institutsional shart-sharoitlari hamda tashkiliy mexanizmlari ijtimoiy-falsafiy nuqtayi nazardan tahlil qilingan. Xotin-qizlarning davlat va jamiyat boshqaruvidagi ishtiroki, siyosiy qarorlar qabul qilish jarayonlariga jalb etilishi, fuqarolik jamiyati institutlaridagi faolligi va ijtimoiy yetakchilik salohiyatini ro‘yobga chiqarishga ta’sir etuvchi omillar ochib berilgan. Shuningdek, gender tenglikni ta’minlashga qaratilgan milliy qonunchilik va strategik hujjatlarning mazmuni, mavjud institutsional imkoniyatlar hamda amaliyotda uchrashi mumkin bo‘lgan ijtimoiy-madaniy to‘siqlar o‘zaro bog‘liqlikda o‘rganilgan. Tadqiqot natijasida xotin-qizlarning ijtimoiy-siyosiy faolligini oshirishning institutsional, huquqiy, ta’limiy, iqtisodiy va ma’naviy mexanizmlarini o‘zaro muvofiqlashtirishga qaratilgan ilmiy-amaliy takliflar ishlab chiqilgan. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5124,7 +6209,25 @@
         "Philosophy",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Discursive Strategies of Ideological Manipulation in Arabic–English Political Translation and the Role of Institutional Influence",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": ""
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5145,7 +6248,25 @@
         "Political Science",
         "History & Philosophy of Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Picture Politics: Using Pictures to Explore Young Children’s Familiarity with Political Actors and Institutions",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " The study examines lower Norwegian primary school children’s familiarity with political actors, institutions and processes at different levels of political government, using photo-elicitation. Data were collected through group interviews with 36 children (20 second graders and 16 fourth graders). Participants were shown pictures of political actors and institutions at local, national, and international levels of political governance. The article demonstrates which political levels, as well as which dimensions of politics (actors, institutions, and processes), children are most familiar with. Clear differences between age groups’ political knowledge and understanding are identified, contributing to a more nuanced understanding of progression in children’s structural political understanding and comprehension. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5209,7 +6330,25 @@
         "Political Science",
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Third-Party Diplomacy and Maritime Sovereignty: The Legal and Political Implications of the French Notification to Türkiyes",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This research note extends the qualitative, document-based analysis of the July 2024 Kasos maritime incident by examining subsequent diplomatic developments in the Eastern Mediterranean through late 2026. Specifically, it analyzes the reported issuance of a note verbale by the French government to Türkiye regarding seabed bathymetric surveys conducted by French-flagged vessels for the Great Sea Interconnector (GSI). This note applies core principles of public international law and international jurisprudence to evaluate whether third-party diplomatic communications can establish or alter sovereign rights in contested maritime zones. It demonstrates that under public international law, unilateral third-party communications remain legally incapable of compromising a coastal state’s jurisdiction, reinforcing that even an explicit request for permission by an external actor cannot generate legal obligations or imply any concession of sovereignty.\nKeywords: Note Verbale; Public International Law; UNCLOS; Sovereign Rights; Great Sea Interconnector; Res Inter Alios Acta; Eastern Mediterranean. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5528,7 +6667,25 @@
         "Law",
         "Political Science"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "From Regime Change to Democratic Consolidation: Assessing Post-Authoritarian Governance in The Gambia",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Electoral regime change in Africa is rare, and its aftermath is under-studied. The Gambia removed Yahya Jammeh through the ballot box in 2016 and, nearly a decade later, has neither consolidated nor reversed its transition. This article asks why liberalisation has proved durable in some domains and fragile in others. It proposes an anchoring test: a political gain is consolidated only if its reversal would require the consent of an actor the executive does not control, such as a court, a legislative supermajority or an external guarantor. Applying the test to constitutional and electoral reform, transitional justice, security-sector reform, media freedom and civil society, the study combines 15 semi-structured interviews conducted in The Gambia between November 2025 and January 2026 with document analysis updated to November 2026. It finds that gains secured through courts or externally underwritten institutions have held or advanced, whereas gains resting on executive restraint remain reversible, and that reforms binding domestic officeholders stall or are diluted. The 1997 Constitution’s amendment thresholds compound the problem by turning reform into a supermajority veto game, lost in 2020 and again in 2025. The article offers a domain-disaggregated test of consolidation and an explanation of uneven reform, ahead of the December 2026 presidential election. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -5999,7 +7156,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "De la participación al control: el diseño institucional como herramienta de erosión democrática",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Abstract \n                   While scholarship on democratic backsliding has documented the shrinking of civic space by contemporary authoritarianisms, it often overlooks how institutions originally designed to facilitate civil society participation can be transformed into instruments of authoritarian control. This article examines how authoritarian governments use institutional design to dismantle participatory policymaking, drawing on a case study of Brazil’s National Environmental Council (CONAMA) during Jair Bolsonaro’s government (2019-2022). Through documentary analysis and semi-structured interviews, we trace a sequence of incremental informal and formal reforms that gradually reduced civil society representation, restricted procedural rights, and reallocated agenda-setting authority to the executive branch. These seemingly technical adjustments demonstrate how law constitutes a crucial instrument of power and control by enabling the reorientation of participatory institutions towards authoritarian rule. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6020,7 +7195,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "A Pilot Study Examining a Novel Implementation Strategy of a Law Enforcement Intervention to Improve Health Among People Who Use Drugs: Lessons Learned in Appalachian Kentucky",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Abstract \n                   Appalachia has been hard hit by the substance use crisis and is at high risk of an infectious disease outbreak. Behavioral health and law enforcement are the frontline response, yet they often work at cross purposes. We piloted a structural intervention to improve their interface in Eastern Kentucky. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6051,7 +7244,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Historical Evolution and Legal Analysis of the Trade Union Movement in the Republic of Kazakhstan",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " There have been substantial changes in the trade union movement in Kazakhstan since the beginning of the 20th century, mirroring transitions in the country’s socio-political environment and the shift from Soviet to independent rule. This study assesses how normative regulation of trade unions in Kazakhstan has altered in order to protect workers’ rights and comply with international standards of the world of work. The methods used include analysis, synthesis and historical-comparative legal studies approach. Legislation, the Constitution of Kazakhstan, the Labour Code, and other legal acts of Kazakhstan have been studied. In addition, the study analyzes the ILO’s evaluation of those acts. Overall, there has been a retreat of trade unions in regulating labor relations since Soviet times. Restrictions on trade unions with regard to resolution of labor disputes and termination of employment contracts have increased. It has also been shown that the enforcement of ILO recommendations remains inadequate. The most reasonable conclusion that can be drawn from the current study is the need for trade unions to be granted greater autonomy in the country, while legislative procedures for trade union registration should be simplified. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6075,7 +7286,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "ПОНЯТИЕ И СУЩНОСТЬ ПРАВА НА НЕПРИКОСНОВЕННОСТЬ ЧАСТНОЙ ЖИЗНИ КАК ОБЪЕКТА УГОЛОВНО-ПРАВОВОЙ ОХРАНЫ В РЕСПУБЛИКЕ УЗБЕКИСТАН",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " В статье исследуются теоретические и нормативно-правовые основы уголовно-правовой охраны права на неприкосновенность частной жизни в Республике Узбекистан. Раскрываются содержание данного права, его соотношение с личной и семейной тайной, защитой персональных данных и тайной коммуникаций. Особое внимание уделяется определению объекта уголовно-правовой охраны, анализу статьи 1411 Уголовного кодекса Республики Узбекистан и соотношению уголовно-правовых и иных правовых средств защиты частной жизни. Рассматриваются проблемы охраны личной сферы в условиях цифровизации общественных отношений, в том числе незаконного сбора и распространения информации, электронного копирования сведений и нарушения конфиденциальности коммуникаций. На основе формально-юридического, системного и сравнительно-правового методов сформулированы авторское определение права на неприкосновенность частной жизни как объекта уголовно-правовой охраны и предложения по совершенствованию законодательства и правоприменительной практики. Обоснована необходимость разграничения конституционного права как субъективного юридического блага и общественных отношений, выступающих непосредственным объектом уголовно-правовой охраны. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6095,7 +7324,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "From Balance to Stewardship: Psychological Resources and Community-Based Tourism Commitment in Shaping Destination Stewardship Behavior",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This study focuses on the relationships between work–life balance, work engagement, psychological resources, and commitment to community-based tourism and destination stewardship behavior among tourist stakeholders in Indonesia. Drawing on Job Demands–Resources (JD–R) Theory and positive organizational behavior, it provides a framework that links pleasant work–life environments to sustainability-related actions through motivational, psychological, and community-centric pathways. A cross-sectional survey was conducted on 545 participants, comprising homestay managers and tourism awareness group (Pokdarwis) participants, in the Special Region of Yogyakarta and Semarang, Indonesia, using a purposive sampling method. The data analysis was performed using partial least squares structural equation modeling. The results show that work–life balance is positively associated with job engagement, which is positively associated with workplace thriving, psychological capital, and commitment to community tourism. Destination stewardship actions (environmental protection, involvement in the community, and advocacy of sustainable tourism practices) are positively associated with success in professional settings, psychological capital, and commitment to community-focused tourism. This study extends the application of JD–R Theory beyond typical employee outcomes by emphasizing other psychological and community-based mechanisms associated with destination stewardship. The findings emphasize the significance of positive working conditions, mental development, and community engagement in improving responsible tourist management and long-term destination sustainability. These associations should not be taken as deterministic causal effects. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6124,7 +7371,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Justice Without Borders: The Enforcement Gap in India's Legal Response to NRI Matrimonial Disputes",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " Indian women married to non-resident Indians (NRIs) face compounded problems because remedies prove futile in cases of desertion by husbands, concealment of existing marriages, unilateral foreign divorces and removal of children abroad. The article argues that the problem is not the absence of substantive law but its cross-border enforcement. Remedies are available under Indian statutes, but their effectiveness is limited by territorial restrictions. The article examines jurisdiction, service of summons, enforcement of decrees and cross-border custody, and identifies as major roadblocks the delays in service, the lack of reciprocal enforcement arrangements with countries such as the United States, Canada and Australia, and India’s failure to accede to the 1980 Hague Child Abduction Convention. It examines the judicial responses in Neerja Saraph v. Jayant V. Saraph, Y. Narasimha Rao v. Y. Venkata Lakshmi and Satya v. Teja Singh, together with the NRI Marriage Bill, 2019 and the Law Commission’s 287th Report (2024). It argues that concerns of federalism and sovereignty are legitimate but do not justify decades of legislative inaction. It suggests comprehensive legislation for NRIs and OCIs, mandatory registration of marriages, electronic service, reciprocal enforcement agreements, institutional coordination, legal aid and a fresh look at Hague accession based on current reform proposals. It concludes that the persistent gap between women’s legal rights and their enforceability is a function of a lack of adequate institutional and political commitment rather than of insurmountable legal barriers. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6145,7 +7410,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "Balancing Property Rights and Security of Tenure: A Critical Analysis of Quit-Notices and Tenant Protection in Cameroon",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " This study addresses the persistent friction between a landlord’s constitutional property rights and a tenant’s statutory security of tenure within Cameroon’s urban rental markets. The problem stems from systemic failures in the eviction process, in which landlords frequently bypass due process through extrajudicial and hostile evictions, such as cutting utilities or locking doors, while tenants often exploit weak enforcement mechanisms to default on rent or hold over properties unlawfully. The study details the mutual rights and obligations of both parties, emphasising the absolute prohibition of extrajudicial “self-help” practices by landlords. It also explores modern penal interventions, notably the criminal liability of landlords for invasion of residence (section 299 of the Penal Code) and of tenants for renting fraud (section 322-1). The primary objective of the study is to analyse critically the legal efficacy of quit notices and tenant protection laws, evaluating how effectively Cameroonian law balances these opposing interests. Employing a qualitative doctrinal methodology, the study examines statutory frameworks such as the Recovery of Premises Ordinance, Cap. 193 of the Laws of Nigeria 1948, and regional OHADA instruments. It identifies procedural gaps that breed long-drawn litigation and leave tenants vulnerable to arbitrary displacement, and it proposes a balanced reform model, comprising specialised rent tribunals, a national residential tenancy statute and the registration of all leases, designed to expedite legitimate property recovery while firmly upholding tenant protections. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"
@@ -6165,7 +7448,25 @@
       "categories": [
         "Law"
       ],
-      "crossref": {},
+      "crossref": {
+        "title": "The Use of Comparative Law in Making the Labour Code of Vietnam",
+        "type": "journal-article",
+        "published_online": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "published": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "abstract": " The introduction of the 2019 Labour Code marked a significant legislative milestone in Vietnam, showcasing successes in feasibility, appropriateness and modernity. The use of the comparative law method during its drafting process was a major contributing factor to these achievements. This article analyses the role and necessity of using the comparative law method, as well as its practical application in the various stages and specific aspects of developing the 2019 Labour Code. On the basis of that analysis, it evaluates the application and use of the results of legal comparison in certain provisions of the Labour Code. The article also highlights the need to continue using this method in the implementation and ongoing improvement of the 2019 Labour Code in Vietnam. "
+      },
       "review_status": "candidate_unverified",
       "sources": [
         "Crossref-independent"

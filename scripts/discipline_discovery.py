@@ -145,6 +145,115 @@ def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
     if len(seen) != expected:
         raise RuntimeError(f"Unique results {len(seen)} != API count {expected}; incomplete scan")
 
+
+def merge_candidate(candidates, introduced, doi, record, source, labels=()):
+    doi = norm(doi)
+    if not doi.startswith("10.") or doi in introduced or doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")):
+        return False
+    if "mdpi" in str(record.get("publisher", "")).lower():
+        return False
+    rec = candidates.setdefault(doi, {"doi": doi, "categories": [], "crossref": {}, "review_status": "candidate_unverified"})
+    origins = rec.setdefault("sources", [rec["source"]] if rec.get("source") else [])
+    if source not in origins: origins.append(source)
+    for k, v in record.items():
+        if v and not rec.get(k): rec[k] = v
+    for label in labels:
+        if label not in rec["categories"]: rec["categories"].append(label)
+    rec.setdefault("source", source)
+    return True
+
+def crossref_record(w):
+    date = (w.get("published-online") or w.get("published") or {}).get("date-parts", [[]])[0]
+    date = "-".join(str(v).zfill(2) for v in date) if len(date) == 3 else ""
+    return {"title": (w.get("title") or [""])[0], "journal": (w.get("container-title") or [""])[0],
+            "authors": [" ".join(filter(None, (a.get("given"), a.get("family")))) for a in w.get("author", [])],
+            "publisher": w.get("publisher"), "publication_date_openalex": date,
+            "abstract": re.sub(r"<[^>]+>", " ", w.get("abstract") or "")}
+
+def crossref_independent(candidates, introduced):
+    # Independent bibliographic searches: Crossref has no dependable current subject taxonomy.
+    # Search topic terms without relying on OpenAlex DOIs.
+    terms = {"Ethics": ["ethics", "moral philosophy", "bioethics", "normative ethics"],
+             "Philosophy": ["philosophy", "epistemology", "metaphysics", "political philosophy"],
+             "History & Philosophy of Science": ["philosophy of science", "history of science"],
+             "Law": ["law", "jurisprudence", "legal theory"],
+             "Political Science": ["political science", "political theory", "political institutions"]}
+    status = {}
+    for label, queries in terms.items():
+        results = []
+        for term in queries:
+            seen = set()
+            diag = {"query": term, "count": 0, "complete": False}
+            try:
+                params = {"query.bibliographic": term, "filter": f"from-pub-date:{SINCE},until-pub-date:{TODAY},type:journal-article", "rows": 1000, "cursor": "*"}
+                mail = os.environ.get("CROSSREF_MAILTO", "").strip()
+                if mail: params["mailto"] = mail
+                # Bibliographic relevance queries are intentionally bounded; record coverage honestly.
+                for page in range(3):
+                    msg = request_json("https://api.crossref.org/works", params)["message"]
+                    diag["total_results"] = msg["total-results"]
+                    batch = msg["items"]
+                    for w in batch:
+                        doi = norm(w.get("DOI"))
+                        if doi: seen.add(doi)
+                        if w.get("type") == "journal-article":
+                            merge_candidate(candidates, introduced, doi, crossref_record(w), "Crossref-independent", [label])
+                    if len(batch) < params["rows"] or len(seen) >= msg["total-results"]:
+                        diag["complete"] = True
+                        break
+                    cursor = msg.get("next-cursor")
+                    if not cursor: raise RuntimeError("Missing Crossref cursor")
+                    params["cursor"] = cursor
+                    time.sleep(0.3)
+            except Exception as exc:
+                diag["error"] = str(exc)
+            diag["count"] = len(seen)
+            results.append(diag)
+        status[label] = results
+    return status
+
+def ooir_items(payload):
+    if isinstance(payload, list):
+        return [x for x in payload if isinstance(x, dict)]
+    if isinstance(payload, dict):
+        for k in ("papers", "items", "results", "data", "works"):
+            if k in payload: return ooir_items(payload[k])
+        if any(k in payload for k in ("doi", "DOI")): return [payload]
+    raise ValueError("Unrecognized OOIR response schema")
+
+def reconcile_journals(candidates, introduced):
+    daily = json.loads((STATE / "latest-daily.json").read_text(encoding="utf-8"))
+    manifest = json.loads((ROOT / "data/journals.json").read_text(encoding="utf-8"))
+    journals = {j["id"]: j for j in manifest["journals"]}
+    counts = {}
+    differences = {"journal_only": [], "discipline_only": [], "both": []}
+    daily_dois = set()
+    for w in daily["items"]:
+        doi = norm(w.get("doi"))
+        if w.get("already_introduced") or doi in introduced: continue
+        if not doi.startswith("10.") or doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")): continue
+        daily_dois.add(doi)
+        old = candidates.get(doi, {})
+        origins = old.get("sources", [old.get("source")])
+        match = any(x in ("OpenAlex", "Crossref-independent", "OOIR") for x in origins)
+        differences["both" if match else "journal_only"].append(doi)
+        journal = journals.get(w.get("journal_id"), {})
+        category = journal.get("category", "")
+        labels = []
+        if "法" in category: labels.append("Law")
+        if "倫理" in category: labels.append("Ethics")
+        if "哲学" in category: labels.append("Philosophy")
+        if "政治" in category: labels.append("Political Science")
+        merge_candidate(candidates, introduced, doi, {"title": w.get("title"), "authors": w.get("authors"), "journal": w.get("journal"), "publication_date_openalex": w.get("date"), "abstract": w.get("abstract"), "journal_id": w.get("journal_id")}, "Journal-monitor", labels)
+        counts[category] = counts.get(category, 0) + 1
+    # Compare only the journal scan's publication window and monitored journal names.
+    names = {j["journal"].casefold().strip() for j in journals.values()}
+    lo, hi = daily.get("window_start_jst", ""), daily.get("window_end_jst", "")
+    for doi, w in candidates.items():
+        if doi not in daily_dois and str(w.get("journal") or "").casefold().strip() in names and lo <= (w.get("publication_date_openalex") or "") <= hi:
+            differences["discipline_only"].append(doi)
+    return {"journal_total": len(journals), "collected_on": daily.get("collected_on"), "fresh": daily.get("collected_on") == str(TODAY), "journal_scan_counts": daily.get("counts"), "category_counts": counts, "differences": differences, "counts": {k: len(v) for k,v in differences.items()}}
+
 def main():
     ledger = json.loads((STATE / "introduced-dois.json").read_text(encoding="utf-8")).get("introduced_dois", {})
     introduced = {norm(x) for x in (ledger.keys() if isinstance(ledger, dict) else ledger)}
@@ -156,7 +265,7 @@ def main():
         previous = json.loads(previous_path.read_text(encoding='utf-8'))
         for rec in previous.get('candidates', []):
             doi = norm(rec.get('doi'))
-            if doi and not doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")) and doi not in introduced and rec.get('publication_date_openalex', '') >= str(TODAY - dt.timedelta(days=45)):
+            if doi and not doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")) and doi not in introduced and (rec.get('publication_date_openalex') or '') >= str(TODAY - dt.timedelta(days=45)):
                 candidates[doi] = rec
     for label, subfields in taxonomy.items():
         ids = [x["id"] for x in subfields if "id" in x]
@@ -182,10 +291,13 @@ def main():
                             "abstract": abstracts(w.get("abstract_inverted_index")), "openalex_id": w.get("id"),
                             "categories": [], "crossref": {}, "source": "OpenAlex", "review_status": "candidate_unverified"})
                         if label not in rec["categories"]: rec["categories"].append(label)
+                        origins = rec.setdefault("sources", [rec["source"]] if rec.get("source") else [])
+                        if "OpenAlex" not in origins: origins.append("OpenAlex")
             except Exception as exc:
                 errors.append(f"subfield {sid}: {str(exc)[:150]}")
         stats[label] = {"taxonomy": subfields, "raw_records_scanned": count,
                         "queries": diagnostics, "complete": complete and not errors, "errors": errors}
+    crossref_status = crossref_independent(candidates, introduced)
     # Crossref enrichment is bounded per run; unprocessed candidates persist.
     chosen = []
     for label in CATEGORIES:
@@ -211,14 +323,20 @@ def main():
                     "type":"paper-trends", "day": str(TODAY), "field":field,
                     "category":category, "email":contact,
                 })
-                ooir_status[label] = {"status":"ok", "response_type":type(res).__name__,
-                                      "item_count":len(res) if isinstance(res, list) else None}
+                rows = ooir_items(res)
+                merged = 0
+                for row in rows:
+                    doi = row.get("doi") or row.get("DOI")
+                    if isinstance(doi, str) and merge_candidate(candidates, introduced, doi, {"title": row.get("title"), "journal": row.get("journal"), "publication_date_openalex": row.get("publication_date") or row.get("date")}, "OOIR", [label]):
+                        merged += 1
+                ooir_status[label] = {"status":"ok", "item_count":len(rows), "merged_count":merged}
             except Exception as exc:
                 ooir_status[label] = {"status":"failed", "error":str(exc)[:200]}
     else:
         ooir_status = {"status": "not_attempted_contact_email_required",
                        "documentation": "https://ooir.org/about.php?section=api"}
-    report = {"collected_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
+    reconciliation = reconcile_journals(candidates, introduced)
+    report = {"crossref_independent": crossref_status, "journal_reconciliation": reconciliation, "collected_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
               "window_start":str(SINCE), "window_end":str(TODAY), "categories":stats,
               "ooir_api":ooir_status, "openalex_complete":all(x["complete"] for x in stats.values()), "candidate_count":len(candidates),
               "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),

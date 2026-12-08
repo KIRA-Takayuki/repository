@@ -20,7 +20,7 @@ UA = "ScholarlyDiscovery/1.0 (GitHub KIRA-Takayuki/repository; respectful noncom
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept": "application/json"})
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
-SINCE = TODAY - dt.timedelta(days=7)
+SINCE = TODAY - dt.timedelta(days=14)
 CATEGORIES = {
     "Ethics": ["Ethics", "Philosophy"],
     "Philosophy": ["Philosophy"],
@@ -85,10 +85,8 @@ def parse_categories():
 def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
     """Basic paging is permitted without a key; split date windows above 10k."""
     key = os.environ.get("OPENALEX_API_KEY", "").strip()
-    params = {"filter": f"from_publication_date:{lo},to_publication_date:{hi},primary_topic.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
+    params = {"filter": f"from_publication_date:{lo},to_publication_date:{hi},topics.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
               "sort": "publication_date:desc", "per_page": 100}
-    if label == "Ethics":
-        params["search"] = "ethics OR moral OR bioethics OR normative"
     if key:
         params["api_key"] = key
     def fetch(extra):
@@ -158,7 +156,7 @@ def main():
         previous = json.loads(previous_path.read_text(encoding='utf-8'))
         for rec in previous.get('candidates', []):
             doi = norm(rec.get('doi'))
-            if doi and doi not in introduced and rec.get('publication_date_openalex', '') >= str(TODAY - dt.timedelta(days=45)):
+            if doi and not doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")) and doi not in introduced and rec.get('publication_date_openalex', '') >= str(TODAY - dt.timedelta(days=45)):
                 candidates[doi] = rec
     for label, subfields in taxonomy.items():
         ids = [x["id"] for x in subfields if "id" in x]
@@ -176,9 +174,9 @@ def main():
                         # Keep journal research output; avoid repositories, dissertations and book chapters.
                         if w.get("type") not in ("article", "review"): continue
                         if not ((w.get("primary_location") or {}).get("source") or {}).get("display_name"): continue
-                        if not doi or not doi.startswith("10.") or doi in introduced: continue
+                        if not doi or not doi.startswith("10.") or doi in introduced or doi.startswith(("10.3390/", "10.5281/zenodo.", "10.48550/arxiv.")): continue
                         source = ((w.get("primary_location") or {}).get("source") or {})
-                        if "mdpi" in str(source.get("host_organization_name", "")).lower(): continue
+                        if "mdpi" in str(source.get("host_organization_name", "")).lower() or source.get("type") != "journal": continue
                         rec = candidates.setdefault(doi, {"doi": doi, "title": w.get("title"), "authors": authors(w),
                             "journal": source.get("display_name"), "publication_date_openalex": w.get("publication_date"),
                             "abstract": abstracts(w.get("abstract_inverted_index")), "openalex_id": w.get("id"),

@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/latest-disciplinary-candidates.json
+          git add state/latest-disciplinary-candidates.json state/latest-disciplinary-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Update five-discipline discovery candidates"
             git pull --rebase -X theirs origin master
@@ -45,20 +45,23 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: five-discipline-discovery
-          path: state/latest-disciplinary-candidates.json
+          path: |
+            state/latest-disciplinary-candidates.json
+            state/latest-disciplinary-audit.json
           if-no-files-found: warn
 
-      - name: Signal incomplete OpenAlex scan after preserving results
+      - name: Gate all sources after preserving results
         if: always()
         run: |
           python3 - <<'PY'
           import json, datetime as dt
           from pathlib import Path
-          p = Path('state/latest-disciplinary-candidates.json')
+          p = Path('state/latest-disciplinary-audit.json')
           data = json.loads(p.read_text())
           today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
           assert data.get('window_end') == str(today), 'Stale discovery output'
-          assert data.get('openalex_complete') is True, 'OpenAlex scan incomplete; inspect saved diagnostics'
+          print(json.dumps(data['checks'], ensure_ascii=False))
+          assert data.get('passed') is True, 'Discovery audit failed; inspect compact audit JSON'
           PY
 
 # Trigger initial test of five-discipline collector.

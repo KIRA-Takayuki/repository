@@ -1,316 +1,6 @@
 {
-  "collected_on": "2026-12-07",
+  "collected_on": "2026-12-08",
   "items": [
-    {
-      "abstract": "Abstract Editorial policies increasingly require authors to disclose substantive uses of generative AI, but such requirements commonly focus on whether, where, and how a model was used. Even function-specific disclosure may locate a model in the research or writing process without showing how its outputs entered scholarly judgment, how they were evaluated, or whether contributors can reconstruct the relevant reasoning and defend resulting claims without treating those outputs as sufficient justification. Drawing on research ethics, AI disclosure policy, human–model interaction, and researcher formation, this article argues that disclosure documents model use, whereas responsible use requires claim-level authorial warrant: a contributor’s capacity to understand, justify, and defend claims within their contribution. The article distinguishes cognitive delegation, in which model outputs shape substantive choices, interpretations, or justifications, from routine delegation, which does not ordinarily bear on the substance of judgment. Its conceptual contribution is to link the epistemic role of outputs that shape judgment to the function-appropriate evaluation required to justify decisions and retain warrant for resulting claims. It then repurposes disclosure categories as a claim-sensitive ex ante heuristic, mapping six recurrent research functions to risks, forms of oversight, and formative questions for recognising cognitive delegation and selecting function-appropriate evaluation. The article contributes to the ethics of information technology by clarifying when AI-supported scholarship remains under responsible human judgment and when cognitive delegation threatens the epistemic basis of authorship.",
-      "authors": [
-        "Marcin Mirończuk"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s10676-026-09928-8",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Ethics and Information Technology",
-      "journal_id": "J064",
-      "origin": "crossref",
-      "title": "When disclosure rules are not enough: authorial warrant and judgment in ai-supported scholarship",
-      "url": "https://doi.org/10.1007/s10676-026-09928-8"
-    },
-    {
-      "abstract": "Abstract Political protests are almost always collective endeavours, in which many people come together to jointly express some claim or demand. The power of those protests lies, in part, in their collectivity. But this collectivity also means that we may end up protesting alongside others who, though they endorse the shared claim the protest is expressing, also make other claims which are deeply unjust or harmful during the protest. This paper explores whether protesting alongside such others makes one complicit in the promotion or expression of those unjust or harmful claims, and whether we therefore have a duty not to participate (or to cease ongoing participation) in such protests. I identify two moral risks involved in protest which may ground such a duty – that we inadvertently amplify those views, and that we are unable to engage in effective counterspeech in response to them – and submit that when these risks are especially high, protestors have a pro tanto duty not to participate. However, I also show that the resources provided by different organisational forms protestors may use can help mitigate these risks.",
-      "authors": [
-        "Alexander Bryan"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s10677-026-10586-4",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Ethical Theory and Moral Practice",
-      "journal_id": "J054",
-      "origin": "crossref",
-      "title": "Protesting Together",
-      "url": "https://doi.org/10.1007/s10677-026-10586-4"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Matthew McGrath"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s11098-026-02618-7",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "Weatherson on knowledge and inquiry",
-      "url": "https://doi.org/10.1007/s11098-026-02618-7"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Joe R. Nelson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s11098-026-02621-y",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "The recognition problem for theories of hedonic states",
-      "url": "https://doi.org/10.1007/s11098-026-02621-y"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Timothy Williamson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s11098-026-02644-5",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "Synopsis of Good as Usual: Anti-Exceptionalist Essays on Values, Norms, and Action",
-      "url": "https://doi.org/10.1007/s11098-026-02644-5"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Kenneth V. Iserson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s12152-026-09682-0",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Neuroethics",
-      "journal_id": "J078",
-      "origin": "crossref",
-      "title": "Against the Arrow",
-      "url": "https://doi.org/10.1007/s12152-026-09682-0"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Wendy R. Simon"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s13347-026-01211-4",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy &amp; Technology",
-      "journal_id": "J151",
-      "origin": "crossref",
-      "title": "From Natural Equality to Constitutional Legitimacy: Locke’s Political Anthropology and Algorithmic Governance",
-      "url": "https://doi.org/10.1007/s13347-026-01211-4"
-    },
-    {
-      "abstract": "Abstract The development and ubiquitous availability of large language model based systems (LLMs) poses a plurality of potentials and risks for education in schools and universities. In this paper, we provide an analysis and discussion of the overreliance concern as one specific risk: that students might fail to acquire important skills, or be inhibited in the acquisition of these skills, because they overly rely on LLMs. We use the distinction between local and global goals of education to guide our investigation. In our view, the harm of LLM overreliance is specifically that it severs the connection between local educational goals (e.g., successfully solving a specific kind of math problem) and global educational goals (e.g., acquiring general skills for mathematics). Based on this analysis, we sketch three possible responses to the overreliance concern: preserving both local and global goals while making minimal changes to educational practice (a conservative approach), changing global and local educational goals (a revisionary perspective), and preserving global educational goals while changing local goals (an in-between view). Since different types of responses have different benefits and weaknesses, we think that it is likely that an optimal response ultimately combines elements from all three types.",
-      "authors": [
-        "Leonard Dung",
-        "Dominik Balg"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s43681-026-01464-x",
-      "first_seen_jst": "2026-10-24",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "title": "Learning alone: language models, overreliance, and the goals of education",
-      "url": "https://doi.org/10.1007/s43681-026-01464-x"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Izak Tait"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1007/s43681-026-01465-w",
-      "first_seen_jst": "2026-10-24",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "title": "Digital mayflies: transient personhood of AI companions",
-      "url": "https://doi.org/10.1007/s43681-026-01465-w"
-    },
-    {
-      "abstract": "Abstract ‘Corrubedo’ is one of many stories Ben Judah tells in This is Europe: The Way We Live Now . It follows Graña, a fisherman from the titular Galician town who, faced with the erosion of his community, is forced to answer what Martha Nussbaum terms a ‘tragic question’ and joins the crew of Kunlun , a vessel sailing to Antarctica to poach Patagonian toothfish. Given the ubiquity of European law, in this article we interrogate its role in shaping the choices available to him and his everyday. We critically examine the Common Fisheries Policy and the IUU Regulation, highlighting their disconnect from the complex social and ecological contexts they seek to regulate, as well as the ensuing forms of alienation. These, we argue, hinting at the principle of subsidiarity, could be overcome through a reflexive law and policy that attends to the voices and lived experiences of those it most directly affects. We thereby hope to contribute to a collective inquiry into the law of the everyday in Europe, revealing the everyday as the site where the costs of governance accumulate and where ‘tragic questions’ are lived rather than resolved.",
-      "authors": [
-        "Anna D’Agostino",
-        "Lukas Sebastian Schaupp",
-        "Hubert Sitnik"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1017/elo.2026.10102",
-      "first_seen_jst": "2026-10-24",
-      "journal": "European Law Open",
-      "journal_id": "J013",
-      "origin": "crossref",
-      "title": "Against the tide: law, illegality and the everyday in Corrubedo",
-      "url": "https://doi.org/10.1017/elo.2026.10102"
-    },
-    {
-      "abstract": "Abstract Large language models produce assertion-shaped outputs that often bring their users to true belief. I argue for two conclusions of different strengths: that on the best current evidence, these systems do not transmit testimonial knowledge and that hearers are not now positioned to accord their outputs testimonial uptake, which does not wait on the first. From Burge, Williamson, Goldberg, Faulkner, and Lackey, I derive a Tracking Minimum: a source transmits testimonial knowledge that p only if the truth of p , or the evidential support for p , figures in the explanation of its producing that assertion, and does so in virtue of the source’s own production process rather than of a proxy on which that process depends. It is this endogeneity requirement, not any modal profile, that the five accounts share and current systems fail. The argument engages Burge’s extension of his framework to computational sources, the interpretability literature, and the published case for AI testimony, whose dispute with mine turns on an empirically decidable question, for which an experiment is specified. The positive proposal places LLM outputs within an extended epistemology of instruments, with a result that has gone unremarked: a working barometer satisfies the condition these systems fail.",
-      "authors": [
-        "Abhinav Saxena"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1017/epi.2026.10160",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Episteme",
-      "journal_id": "J095",
-      "origin": "crossref",
-      "title": "Assertion without a Speaker: Testimony, Tracking, and Large Language Models",
-      "url": "https://doi.org/10.1017/epi.2026.10160"
-    },
-    {
-      "abstract": "Abstract There is a widespread belief that the excessive leniency of the justice system undermines its legitimacy as well as the confidence of the public. By comparing general and specific punitive attitudes in particular criminal cases within the population in France, this article sheds new light on this observed discrepancy. A mixed-research design combining focus groups and a questionnaire enables researchers to better grasp punitive attitudes by fostering reflexivity. The article delineates and weighs some factors contributing to these differing assessments by replacing them in a bigger picture. Both general and concrete punitive attitudes are nuanced. First, political orientation and experiences with the police (rather than courts) influence general views on punitiveness but not specific punitive attitudes. In contextualized situations, a more pragmatic, rather than ideological, reasoning enables individuals to distance themselves from certain media narratives or political statements. Second, the public’s concern to balance firmness with educational objectives—retribution and rehabilitation—also explains a more moderate punitivism in practice. Third, shared penal norms (gradation, individualization, and so on) are implemented in contextualized cases. Our findings yield evidence that the distrust of the judiciary is not as pronounced as implied by opinion polls. It would likely diminish if the public had a deeper understanding of judges’ actual practices.",
-      "authors": [
-        "Cécile Vigour",
-        "Virginie Gautron"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1017/lsi.2026.10170",
-      "first_seen_jst": "2026-12-07",
-      "journal": "Law &amp; Social Inquiry",
-      "journal_id": "J167",
-      "origin": "crossref",
-      "title": "Judging by the Facts: A Multi-Method Study of Public Attitudes to Sentencing and Criminal Justice in France",
-      "url": "https://doi.org/10.1017/lsi.2026.10170"
-    },
-    {
-      "abstract": "Abstract Focusing on the UK-Mauritius Chagos Agreement, this article maps the normative effects of advisory opinions of the International Court of Justice (“ICJ”). At a time when the advisory function of international courts is resorted to more frequently than ever before, a better understanding of the effects of advisory opinions is needed. ICJ advisory opinions are formally non-binding. As this article argues, however, their normative effects cannot be captured by their non-binding character, or the common understanding that they merely constitute “advice” to the requesting body. Rather, their normativity, as judicial pronouncements that state the law, can be felt across the international legal order, within and outwith the UN system, and in different judicial and non-judicial fora.",
-      "authors": [
-        "Eleni Methymaki"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1017/s0008197326101780",
-      "first_seen_jst": "2026-10-24",
-      "journal": "The Cambridge Law Journal",
-      "journal_id": "J121",
-      "origin": "crossref",
-      "title": "THE NORMATIVE EFFECTS OF ADVISORY OPINIONS OF THE INTERNATIONAL COURT OF JUSTICE: THE UK-MAURITIUS CHAGOS DEAL",
-      "url": "https://doi.org/10.1017/s0008197326101780"
-    },
-    {
-      "abstract": "Abstract The 2026 war in Iran is thus far the high-water mark of the interventionism of the second Trump administration. This essay argues that the war in Iran is profoundly unjust and even worse than the 2003 invasion of Iraq. Like the Iraq War, it fails to meet the main criteria of just war theory and lacks any plausible humanitarian justification. But it is also symptomatic of backsliding toward an autocratic way of war, rendering it wrong in ways that go beyond violations of the principles of jus ad bellum and jus in bello. The war in Iran is undemocratic, abdicates any sense of humanitarian or reparative responsibilities, and is highly revisionist of the prevailing international order. In these respects, it is even worse than the 2003 Iraq War.",
-      "authors": [
-        "James Pattison"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1017/s0892679426100501",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Ethics &amp; International Affairs",
-      "journal_id": "J065",
-      "origin": "crossref",
-      "title": "The Ethics of Intervention in Iran and the Autocratic Way of War",
-      "url": "https://doi.org/10.1017/s0892679426100501"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Chelsea Roff",
-        "Scott Y. H. Kim"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1080/15265161.2026.2741287",
-      "first_seen_jst": "2026-10-24",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "title": "What Is a Terminal Disease? Hidden Expansion of Medically Assisted Death in the United States",
-      "url": "https://doi.org/10.1080/15265161.2026.2741287"
-    },
-    {
-      "abstract": "Abstract This paper presents a puzzle for theories of causation. On the one hand, it is plausible that events involving impure sets do not have the same causal profile as events involving their individual members. On the other hand, our best theories of causation predict that these events have the same causal profile. Our goal is to develop this dilemma in more detail and to discuss possible responses. In the end, we argue that there is no easy way out.",
-      "authors": [
-        "Torfinn Thomesen Huvenes",
-        "Bram Vaassen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1093/analys/anag080",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "title": "A Puzzle about Causation and Impure Sets",
-      "url": "https://doi.org/10.1093/analys/anag080"
-    },
-    {
-      "abstract": "Abstract What constitutes a full ground for a general fact? Assuming its instances merely partially ground it, some argue that the fact consequently lacks a full ground (i.e., the instances constitute an incompletable partial ground). Others argue that a totality fact must therefore be added to complete the ground. I demonstrate that this debate rests on an ambiguity regarding the very concept of a general fact. Once disambiguated, we see that on one interpretation, the shared initial assumption is false, so both derived views are mistaken. On the other interpretation, the assumption holds, but both views remain viable.",
-      "authors": [
-        "Davood Hosseini"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1093/analys/anag081",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "title": "(Absolute) Generality and (Partial) Grounding",
-      "url": "https://doi.org/10.1093/analys/anag081"
-    },
-    {
-      "abstract": "Abstract While an indeterministic coin was in the air, you declined to bet that it would land heads. The coin landed heads. Morgenbesser intuited that if you had bet heads, you would have won. Goodsell (2022) argues, through a thought experiment involving infinitely many coins, that Morgenbesser’s intuition is mistaken. Crucially, he assumes the Substitution principle, according to which necessarily equivalent propositions have the same counterfactual consequences. I argue that Goodsell’s argument proves too much, by analysing a closely related thought experiment. My conclusion is two-fold. Goodsell’s original thought experiment fails to put pressure on Morgenbesser’s intuition. Yet my thought experiment, inspired by his, may succeed in proving Substitution false.",
-      "authors": [
-        "Jingyi Wang"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1093/analys/anag083",
-      "first_seen_jst": "2026-10-25",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "title": "Morgenbesser’s Intuition, Infinitely Many Coins, and Substitution",
-      "url": "https://doi.org/10.1093/analys/anag083"
-    },
-    {
-      "abstract": "ABSTRACT Lottocracy is a novel political arrangement that replaces elected politicians with ordinary citizens selected at random. It is unlike any political system that currently exists, so it is natural to have anxiety about how it would work in practice. To mollify these concerns, many lottocrats point to the successful performance of mini‐publics as evidence that lottocracy would work well, if tried. This inference resembles a claim about external validity, I argue, and develop a framework for evaluating it by relying on work from the social sciences and philosophy of science about when such claims are warranted. With this framework in hand, I show that mini‐publics teach us little about how lottocracy would work in practice, although the strength of this conclusion depends on which specific version of lottocracy is under consideration. Mini‐publics, however, do provide evidence about the abilities of ordinary citizens more generally, undermining some of the strongest claims about their lack of political competence. The framework developed here applies to a broader class of arguments in political philosophy: arguments that use the performance of existing institutions to predict how similar but untried institutions would perform.",
-      "authors": [
-        "Brian Kogelmann"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1111/papa.70037",
-      "first_seen_jst": "2026-10-25",
-      "journal": "Philosophy &amp; Public Affairs",
-      "journal_id": "J026",
-      "origin": "crossref",
-      "title": "What Do Mini‐Publics Prove?",
-      "url": "https://doi.org/10.1111/papa.70037"
-    },
-    {
-      "abstract": "How does political humour influence affective polarisation? In today’s media landscape, humour is increasingly used to ridicule political opponents, potentially deepening partisan divides. At the same time, humour may mitigate polarisation by evoking positive emotions and softening reactions to political critique. To date, it remains unclear whether intergroup political humour affects polarisation differently from equivalent non-humorous content. We address this question using a survey experiment in Great Britain ( n = 2011 ) with a 2×3 factorial design varying in message tone (humorous or non-humorous) and target (in-group, out-group or non-political). We find that serious in-group criticism increases affective polarisation, as measured by trait-based evaluations. Notably, this effect is significantly attenuated when the same messages are delivered humorously. Humour, therefore, reduces polarisation in situations that would otherwise provoke defensive reactions among group members. Mediation analyses provide suggestive evidence that this effect operates through increased message discounting and reduced negative emotional responses.",
-      "authors": [
-        "Yara Sleiman",
-        "Maria Grasso",
-        "Charles Pattie",
-        "Laura Serra",
-        "Carlo Hofer"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-23",
-      "doi": "10.1177/00323217261496123",
-      "first_seen_jst": "2026-10-24",
-      "journal": "Political Studies",
-      "journal_id": "J032",
-      "origin": "crossref",
-      "title": "Polarising punchlines: The influence of intergroup humour on affective political polarisation",
-      "url": "https://doi.org/10.1177/00323217261496123"
-    },
     {
       "abstract": "Abstract While the concept of differential disruption has attracted growing attention in the ethics of technology, its normative dimensions remain underexplored. Current literature primarily uses differential disruption as a descriptive concept to highlight how Socially Disruptive Technologies (SDTs) impact diversely situated groups differentially, but rarely interrogates the normative implications of these differential impacts. Building on recent calls to bring to the fore the normative potential of differential disruption, this paper argues that assessments of SDTs must move beyond analyses of epistemic injustice alone, and consider how epistemic injustices are deeply entangled with concerns of wellbeing and human flourishing. The paper shows that epistemic injustices generated by SDTs may constrain people’s access to resources and opportunities necessary for flourishing. It further argues that SDT development and assessment practices often rely on generalised assumptions about wellbeing that risk epistemically excluding marginalised modes of flourishing. Consequently, it argues that ethical assessments of SDTs require a heterogeneous and context-sensitive evaluative framework. To this end, the paper argues for a capability-based approach to the ethical assessment of SDTs. By centring what people are actually able to be and do, as well as attending to people’s diverse conversion factors that shape whether SDTs can be converted into valuable capabilities and functionings, a capability-based framework equips ethicists of technology with the conceptual tools to critically assess when, how, and for whom SDTs may be disruptive, while being sensitive to heterogeneous interpretations and experiences of flourishing.",
       "authors": [
@@ -357,6 +47,24 @@
       "origin": "crossref",
       "title": "Meeting critical challenges in the age of intelligent artifacts",
       "url": "https://doi.org/10.1007/s00146-026-03389-9"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Xingxin Liu",
+        "Xiaodan Pan",
+        "Kevin H. Park",
+        "Martin Dresner"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-25",
+      "doi": "10.1007/s10551-026-06495-2",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "title": "Inequality in Workload Allocation Among Contractor Drivers: The Role of Residency Status, Language Proficiency, and Human Capital in Last-Mile Delivery",
+      "url": "https://doi.org/10.1007/s10551-026-06495-2"
     },
     {
       "abstract": "",
@@ -16208,9 +15916,322 @@
       "origin": "crossref",
       "title": "A Political Epistemology of Spatial Design: Reshaping Deliberative Spaces for Diverse Discourse",
       "url": "https://doi.org/10.1007/s11245-026-10530-2"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Adham El Shazly"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1080/00048402.2026.2669932",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "title": "Communicating Understanding",
+      "url": "https://doi.org/10.1080/00048402.2026.2669932"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Clare White"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1111/1468-2230.70093",
+      "first_seen_jst": "2026-12-08",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
+      "origin": "crossref",
+      "title": "HélèneTyrrell and ConallMallory (eds), Extrajudicial Communication Perspectives and Practice, Oxford, Bloomsbury Publishing, 2026, 304 pp, hb, £90.00",
+      "url": "https://doi.org/10.1111/1468-2230.70093"
+    },
+    {
+      "abstract": "ABSTRACT This paper examines the non‐invertibility objection to rich perceptual phenomenology. The objection claims that putative rich perceptual phenomenal properties are not apparently invertible and therefore are not genuinely phenomenal. I argue that this conclusion does not follow from richness as such. Its force depends on a concept‐incorporating model, on which the candidate phenomenal profile is individuated by the recognitional content from which inversion would have to detach it. Liberalism need not take that form. It can instead be formulated as an anti‐exhaustion thesis on which rich perceptual phenomenal profiles are not constituted by the corresponding recognitional contents. I then argue that facial‐expression perception supplies a structured domain of reference points, dimensions, anti‐directions, and orthogonal contrasts, providing the resources for a candidate content‐inversion model. The broader result is that failures of apparent inversion can reflect antecedent assumptions about how phenomenal profiles are individuated rather than a theory‐neutral fact about whether they are phenomenal.",
+      "authors": [
+        "Yavuz Recep Başoğlu"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1111/rati.70055",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Ratio",
+      "journal_id": "J093",
+      "origin": "crossref",
+      "title": "Is Rich Perceptual Phenomenology Apparently Invertible?",
+      "url": "https://doi.org/10.1111/rati.70055"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Wei Chen"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-06",
+      "doi": "10.1111/rati.70056",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Ratio",
+      "journal_id": "J093",
+      "origin": "crossref",
+      "title": "Standard for Spectators, Nonstandard for Participants Explaining Our Actions: A Critique of Common‐Sense Theorizing by PeterCarruthers, Cambridge: Cambridge University Press, 2025. 232 pp. £30.00 (hardback). ISBN: 978‐1‐009‐58576‐7.",
+      "url": "https://doi.org/10.1111/rati.70056"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Yan Huo",
+        "Hyemin Han",
+        "Shane McLoughlin",
+        "Eddy Fang",
+        "Kristján Kristjánsson"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s10551-026-06548-6",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "title": "Phronesis (Practical Wisdom) as a Measure of Moral Excellence: A Comparative Study of Business and Non-Business Students at a Joint-Venture University in China",
+      "url": "https://doi.org/10.1007/s10551-026-06548-6"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Julian Sheldon"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s10982-026-09600-8",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Law and Philosophy",
+      "journal_id": "J001",
+      "origin": "crossref",
+      "title": "Prison and Moral Persuasion",
+      "url": "https://doi.org/10.1007/s10982-026-09600-8"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Timothy Williamson"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s11098-026-02638-3",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "origin": "crossref",
+      "title": "Replies to Dreier, Clarke-Doane, and McGrath",
+      "url": "https://doi.org/10.1007/s11098-026-02638-3"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Víctor M. Verdejo"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s11098-026-02640-9",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "origin": "crossref",
+      "title": "Remembering together, a conversational account",
+      "url": "https://doi.org/10.1007/s11098-026-02640-9"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "David Builes",
+        "Jack Spencer"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s11098-026-02681-0",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "origin": "crossref",
+      "title": "Why the present glows",
+      "url": "https://doi.org/10.1007/s11098-026-02681-0"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Michael Reder"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s42048-026-00265-5",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Zeitschrift für Ethik und Moralphilosophie",
+      "journal_id": "J143",
+      "origin": "crossref",
+      "title": "Vulnerabilität, Recht und Politik: Anmerkungen zu einer auf Kinder und Jugendliche ausgerichteten Migrationsethik",
+      "url": "https://doi.org/10.1007/s42048-026-00265-5"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Baskaran Theerthagiri",
+        "Mahima V Guledgud",
+        "Sudeendra Bhat",
+        "Teja Nayudu",
+        "Veera Venkata satyanarayana Reddy Karri",
+        "Manimaran B"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s43681-026-01529-x",
+      "first_seen_jst": "2026-12-08",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "title": "Artificial intelligence for examination reforms: a review of current trends and future direction",
+      "url": "https://doi.org/10.1007/s43681-026-01529-x"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Rana Haidar",
+        "Yoon-Ji Kweon",
+        "Megan Boler"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s43681-026-01537-x",
+      "first_seen_jst": "2026-12-08",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "title": "Beyond technophobia: a critical examination of AI anxiety among post-secondary students",
+      "url": "https://doi.org/10.1007/s43681-026-01537-x"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "João Miguel Alves Ferreira"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1007/s43681-026-01553-x",
+      "first_seen_jst": "2026-12-08",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "title": "Synthetic companions and the erosion of relational self-determination: a care ethics perspective on emotional AI",
+      "url": "https://doi.org/10.1007/s43681-026-01553-x"
+    },
+    {
+      "abstract": "Abstract This case study examines Vertex Pharmaceuticals’ four original cystic fibrosis (CF) products: Kalydeco (2012), Orkambi (2015), Symdeko (2018), and Trikafta (2019), which expanded treatable CF patients from 4 percent to 90 percent of the US. CF population and generated $68.7 billion in cumulative sales through mid-2026. The study estimates the costs of clinical trials cited in FDA medical reviews at $124 million for all four products, before approximately $10 million in Orphan Drug Tax Credit subsidies. Research benefited from funding by the Cystic Fibrosis Foundation (CFF), the National Institutes of Health, and other charities and governments, as well as from CFF’s patient registries, which lowered recruitment and trial costs. The paper documents CFF’s direct payments to Aurora Biosciences and Vertex from 1999–2016 in exchange for royalty rights, which yielded CFF approximately $4 billion in royalty and monetization proceeds, with no pricing or access conditions attached. The study reviews executive compensation at CFF and Vertex, and the gap between documented trial costs and the R&D figures companies and commentators often cite publicly. The paper recommends that nonprofit R&D funding agreements include transparency and affordability obligations, and concludes with comments on rare disease pricing and reforming innovation incentives.",
+      "authors": [
+        "James Packard Love",
+        "Arianna Schouten",
+        "Claire Cassedy",
+        "Kathryn Ardizzone",
+        "Kavian Kulasabanathan",
+        "Luis Gil Abinader",
+        "Manon Ress"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1017/jme.2026.10320",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "title": "Vertex Cystic Fibrosis Products: A Research & Development Case Study",
+      "url": "https://doi.org/10.1017/jme.2026.10320"
+    },
+    {
+      "abstract": "Abstract Context Between 1953 and 1987, over one million individuals at Marine Corps Base Camp Lejeune were exposed to contaminated groundwater. The Camp Lejeune Justice Act (CLJA) of 2022, passed within the PACT Act, created a historic legal pathway for victims to seek compensation. This study examines the CLJA through the Policy Cycle framework to understand how its formulation and implementation affected Veterans’ behaviors and experiences. Methods Our qualitative study included semi-structured interviews with 22 veterans and 5 content experts. Data were analyzed using inductive thematic analysis and mapped onto the Policy Cycle stages of formulation, adoption, implementation, and evaluation, to identify systemic challenges and outcomes. Findings Including the CLJA in the PACT Act facilitated passage but introduced structural barriers, including the two-year filing window and jurisdictional limits. Implementation was hindered by fragmented cross-agency coordination, time and access restrictions, lost records, and veterans’ reliance on attorney-driven outreach over official channels. Veterans expressed confusion regarding how legal settlements offset disability benefits. Conclusions The CLJA is a landmark policy, yet its execution reveals a gap between legislative intent and lived experience. Effective justice for toxic exposure requires coordinated implementation, transparent communication, and formal evaluation mechanisms to address bureaucratic complexities that limited veterans’ access.",
+      "authors": [
+        "Julie Bobitt",
+        "Kelsey Berryman",
+        "Pooja Solanki",
+        "Julie K Johnson",
+        "Salva Balbale",
+        "Cassandra B Iroz",
+        "Stephanie Hayes",
+        "Chad Osteen",
+        "Frances Weaver"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1017/jme.2026.10330",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "title": "The Camp Lejeune Justice Act: A Policy Cycle Analysis of Veterans’ Experiences",
+      "url": "https://doi.org/10.1017/jme.2026.10330"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Stephen L. Esquith",
+        "Daniel Little"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1080/17449626.2026.2766916",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Journal of Global Ethics",
+      "journal_id": "J066",
+      "origin": "crossref",
+      "title": "A conversation on the future of development ethics: moving beyond the 2015 Sustainable Development Goals and the Paris Climate Agreement",
+      "url": "https://doi.org/10.1080/17449626.2026.2766916"
+    },
+    {
+      "abstract": "Abstract While scholarship on democratic backsliding has documented the shrinking of civic space by contemporary authoritarianisms, it often overlooks how institutions originally designed to facilitate civil society participation can be transformed into instruments of authoritarian control. This article examines how authoritarian governments use institutional design to dismantle participatory policymaking, drawing on a case study of Brazil’s National Environmental Council (CONAMA) during Jair Bolsonaro’s government (2019-2022). Through documentary analysis and semi-structured interviews, we trace a sequence of incremental informal and formal reforms that gradually reduced civil society representation, restricted procedural rights, and reallocated agenda-setting authority to the executive branch. These seemingly technical adjustments demonstrate how law constitutes a crucial instrument of power and control by enabling the reorientation of participatory institutions towards authoritarian rule.",
+      "authors": [
+        "Raquel Frazão Rosner",
+        "Raquel de Mattos Pimenta"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1093/icon/moag118",
+      "first_seen_jst": "2026-12-08",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "title": "De la participación al control: el diseño institucional como herramienta de erosión democrática",
+      "url": "https://doi.org/10.1093/icon/moag118"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Henrique Mendes"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.1093/pq/pqag097",
+      "first_seen_jst": "2026-12-08",
+      "journal": "The Philosophical Quarterly",
+      "journal_id": "J101",
+      "origin": "crossref",
+      "title": "Deflating Mental Representation",
+      "url": "https://doi.org/10.1093/pq/pqag097"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Athanasios Gromitsaris"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-07",
+      "doi": "10.3790/rth.2026.451716",
+      "first_seen_jst": "2026-12-08",
+      "journal": "Rechtstheorie",
+      "journal_id": "J140",
+      "origin": "crossref",
+      "title": "Between Case and Concept: Doctrine, Practice, and the Representation of Legal Knowledge",
+      "url": "https://doi.org/10.3790/rth.2026.451716"
     }
   ],
   "needs_publisher_verification": true,
-  "window_end": "2026-12-07",
-  "window_start": "2026-10-23"
+  "window_end": "2026-12-08",
+  "window_start": "2026-10-24"
 }

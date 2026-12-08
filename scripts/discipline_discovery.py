@@ -198,9 +198,11 @@ def crossref_independent(candidates, introduced):
                         if doi: seen.add(doi)
                         if w.get("type") == "journal-article":
                             merge_candidate(candidates, introduced, doi, crossref_record(w), "Crossref-independent", [label])
-                    if len(batch) < params["rows"] or len(seen) >= msg["total-results"]:
-                        diag["complete"] = True
+                    if len(seen) >= msg["total-results"]:
+                        diag["complete"] = len(seen) == msg["total-results"]
                         break
+                    if not batch:
+                        raise RuntimeError("Empty page before expected count")
                     cursor = msg.get("next-cursor")
                     if not cursor or cursor in cursors: raise RuntimeError("Missing/repeated Crossref cursor")
                     cursors.add(cursor)
@@ -344,7 +346,20 @@ def main():
               "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),
               "note":"Candidate metadata only. Not formally introduced; verify original paper and prior conversations."}
     (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({"candidate_count":len(candidates),"categories":stats,"ooir_api":ooir_status},ensure_ascii=False))
+    checks = {
+        "openalex": report["openalex_complete"],
+        "crossref": all(q["complete"] and q["count"] == q.get("total_results") for qs in crossref_status.values() for q in qs),
+        "ooir": all(ooir_status.get(label, {}).get("status") == "ok" for label in OOIR_FIELDS),
+        "journals": reconciliation["fresh"] and reconciliation["journal_scan_counts"].get("checked") == reconciliation["journal_total"] and not any(reconciliation["journal_scan_counts"].get(k) for k in ("failed","truncated","unresolved")),
+    }
+    summary = {
+        "collected_at_utc": report["collected_at_utc"], "window_end": str(TODAY),
+        "candidate_count": len(candidates), "checks": checks, "passed": all(checks.values()),
+        "openalex": stats, "crossref": crossref_status, "ooir": ooir_status,
+        "journals": {k:v for k,v in reconciliation.items() if k != "differences"},
+    }
+    (STATE/"latest-disciplinary-audit.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    print(json.dumps({"checks":checks,"candidate_count":len(candidates)},ensure_ascii=False))
     # Output even on limited API failures so errors remain visible.
 if __name__ == "__main__":
     main()

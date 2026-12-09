@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Five-discipline discovery via free OpenAlex/Crossref and OOIR's documented API.
+"""Five-discipline discovery via free OpenAlex/Crossref.
 
 This is discovery, not a publication verifier or automatic introduction ledger writer.
 No email sending, paid APIs, or OpenAI API use.
@@ -27,13 +27,6 @@ CATEGORIES = {
     "History & Philosophy of Science": ["History and Philosophy of Science"],
     "Law": ["Law"],
     "Political Science": ["Political Science and International Relations", "Political Science"],
-}
-OOIR_FIELDS = {
-    "Ethics": ("Philosophy & Religion", "Ethics"),
-    "Philosophy": ("Philosophy & Religion", "Philosophy"),
-    "History & Philosophy of Science": ("Arts & Humanities", "History & Philosophy of Science"),
-    "Law": ("Social Sciences", "Law"),
-    "Political Science": ("Social Sciences", "Political Science"),
 }
 
 def norm(doi):
@@ -215,15 +208,6 @@ def crossref_independent(candidates, introduced):
         status[label] = results
     return status
 
-def ooir_items(payload):
-    if isinstance(payload, list):
-        return [x for x in payload if isinstance(x, dict)]
-    if isinstance(payload, dict):
-        for k in ("papers", "items", "results", "data", "works"):
-            if k in payload: return ooir_items(payload[k])
-        if any(k in payload for k in ("doi", "DOI")): return [payload]
-    raise ValueError("Unrecognized OOIR response schema")
-
 def reconcile_journals(candidates, introduced):
     daily = json.loads((STATE / "latest-daily.json").read_text(encoding="utf-8"))
     manifest = json.loads((ROOT / "data/journals.json").read_text(encoding="utf-8"))
@@ -238,7 +222,7 @@ def reconcile_journals(candidates, introduced):
         daily_dois.add(doi)
         old = candidates.get(doi, {})
         origins = old.get("sources", [old.get("source")])
-        match = any(x in ("OpenAlex", "Crossref-independent", "OOIR") for x in origins)
+        match = any(x in ("OpenAlex", "Crossref-independent") for x in origins)
         differences["both" if match else "journal_only"].append(doi)
         journal = journals.get(w.get("journal_id"), {})
         category = journal.get("category", "")
@@ -317,45 +301,22 @@ def main():
             }
         except Exception as exc:
             candidates[doi]["crossref_error"] = str(exc)[:160]
-    # OOIR official API: caller MUST provide a legitimate contact email. No placeholders.
-    ooir_status = {}
-    contact = os.environ.get("OOIR_CONTACT_EMAIL", "").strip()
-    if contact and "@" in contact:
-        for label, (field, category) in OOIR_FIELDS.items():
-            try:
-                res = request_json("https://ooir.org/api.php", {
-                    "type":"paper-trends", "day": str(TODAY), "field":field,
-                    "category":category, "email":contact,
-                })
-                rows = ooir_items(res)
-                merged = 0
-                for row in rows:
-                    doi = row.get("doi") or row.get("DOI")
-                    if isinstance(doi, str) and merge_candidate(candidates, introduced, doi, {"title": row.get("title"), "journal": row.get("journal"), "publication_date_openalex": row.get("publication_date") or row.get("date")}, "OOIR", [label]):
-                        merged += 1
-                ooir_status[label] = {"status":"ok", "item_count":len(rows), "merged_count":merged}
-            except Exception as exc:
-                ooir_status[label] = {"status":"failed", "error":str(exc)[:200]}
-    else:
-        ooir_status = {"status": "not_attempted_contact_email_required",
-                       "documentation": "https://ooir.org/about.php?section=api"}
     reconciliation = reconcile_journals(candidates, introduced)
     report = {"crossref_independent": crossref_status, "journal_reconciliation": reconciliation, "collected_at_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
               "window_start":str(SINCE), "window_end":str(TODAY), "categories":stats,
-              "ooir_api":ooir_status, "openalex_complete":all(x["complete"] for x in stats.values()), "candidate_count":len(candidates),
+              "openalex_complete":all(x["complete"] for x in stats.values()), "candidate_count":len(candidates),
               "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),
               "note":"Candidate metadata only. Not formally introduced; verify original paper and prior conversations."}
     (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     checks = {
         "openalex": report["openalex_complete"],
         "crossref": all(q["complete"] and q["count"] == q.get("total_results") for qs in crossref_status.values() for q in qs),
-        "ooir": all(ooir_status.get(label, {}).get("status") == "ok" for label in OOIR_FIELDS),
         "journals": reconciliation["fresh"] and reconciliation["journal_scan_counts"].get("checked") == reconciliation["journal_total"] and not any(reconciliation["journal_scan_counts"].get(k) for k in ("failed","truncated","unresolved")),
     }
     summary = {
         "collected_at_utc": report["collected_at_utc"], "window_end": str(TODAY),
         "candidate_count": len(candidates), "checks": checks, "passed": all(checks.values()),
-        "openalex": stats, "crossref": crossref_status, "ooir": ooir_status,
+        "openalex": stats, "crossref": crossref_status,
         "journals": {k:v for k,v in reconciliation.items() if k != "differences"},
     }
     (STATE/"latest-disciplinary-audit.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")

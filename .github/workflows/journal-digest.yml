@@ -21,8 +21,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: journal-monitor-${{ github.event_name == 'push' && 'validation' || 'daily' }}
-  cancel-in-progress: ${{ github.event_name == 'push' }}
+  group: journal-monitor-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[test-full-collection]') && 'validation' || 'daily' }}
+  cancel-in-progress: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[test-full-collection]') }}
 jobs:
   digest:
     runs-on: ubuntu-latest
@@ -260,11 +260,17 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A state/
+          git add -A -- state/ ':(exclude)state/introduced-dois.json' ':(exclude)state/latest-disciplinary-*'
           if ! git diff --cached --quiet; then
             git commit -m 'Update journal monitoring status'
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            # Reapply only this run's generated files on the newest branch.
+            # Do not force push or touch the introduced DOI ledger.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+              sleep "$((attempt * 2))"
+            done
+            exit 1
           fi
       - name: Signal pipeline failure
         if: always() && (steps.validate.outcome == 'failure' || steps.collect.outcome == 'failure' || steps.build.outcome == 'failure' || steps.quality.outcome == 'failure' || (env.RUN_COLLECTION != 'false' && env.MONITOR_EXIT != '0'))

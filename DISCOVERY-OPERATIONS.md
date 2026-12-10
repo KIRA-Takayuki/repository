@@ -21,3 +21,9 @@ Context budget: never fetch `state/latest-disciplinary-candidates.json` through 
 - Acceptance: current-day pipeline run, five exact OpenAlex categories, exact Crossref counts, all active journals checked, all fail/truncation/unresolved counts zero, prior DOI ledger unchanged. Rerun discovery against a fresh journal scan after targeted repairs; never record success from a green structural validation alone.
 
 The journal backup run now requires the current manifest count to match checked titles and all failure counters to be zero before skipping a rescan. Report automatic coverage explicitly as 172 titles, not 176.
+
+## Verification follow-up — 2026-12-10 19:30 JST
+
+- Discovery run `48522888282`: Crossref passed, four OpenAlex categories passed. Ethics/Philosophy shared subfield 1211; a single date in the Ethics scan changed counts between pages while the later Philosophy scan passed. Reuse only fully validated scans for identical subfields, split an unstable date into disjoint filters, keep the exact-count gate, and use OpenAlex's supported 100 results/page. Seven paging regression tests pass.
+- Journal run `48523613600`: 172/172 checked, 0 failed/truncated/unresolved, quality tooling passed. Publishing failed due to a rebase conflict in the generated workflow-status file. Recovered the independently verified daily, report, and quality outputs from artifact `16394945560` (SHA-256 `4a1138b4e9b77e7167d125d4e48e3ae9fc8336fac7ee5e04e1d1dcf9cbc6ce7f`). Other output files remain in the artifact until the full rerun publishes them. Serialise actual journal scans and retry publication against the latest branch without changing the introduced DOI ledger.
+- Revalidate end-to-end at the current master SHA; do not count publisher-only journals or unverified article candidates as complete.

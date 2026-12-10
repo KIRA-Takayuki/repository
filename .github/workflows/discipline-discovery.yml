@@ -28,6 +28,7 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           python3 -m py_compile scripts/discipline_discovery.py
+          python3 -m unittest discover -s tests -p test_discipline_paging.py -q
           python3 scripts/discipline_discovery.py
       - name: Commit candidates only, preserve introduction ledger
         run: |

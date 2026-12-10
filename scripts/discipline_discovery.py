@@ -82,16 +82,18 @@ class OpenAlexScanMismatch(RuntimeError):
 def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
     """Scan stable ID order, splitting/retrying instead of accepting partial pages."""
     key = os.environ.get("OPENALEX_API_KEY", "").strip()
-    page_size = 200
+    page_size = 100
     fields = "id,doi,type,title,authorships,primary_location,publication_date,abstract_inverted_index"
 
-    def scan(start, end):
+    def scan(start, end, partitions=()):
         params = {
             "filter": f"from_publication_date:{start},to_publication_date:{end},topics.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
             # Publication date is shared by many works. Sort by the unique ID
             # so offset pagination has a stable tie-break even without a key.
             "sort": "openalex:asc", "per_page": page_size, "select": fields,
         }
+        if partitions:
+            params["filter"] += "," + ",".join(partitions)
         if key:
             params["api_key"] = key
 
@@ -100,13 +102,15 @@ def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
 
         def halves():
             mid = start + (end - start) // 2
-            yield from scan(start, mid)
-            yield from scan(mid + dt.timedelta(days=1), end)
+            yield from scan(start, mid, partitions)
+            yield from scan(mid + dt.timedelta(days=1), end, partitions)
 
         for attempt in range(1, 4):
             diag = {"from": str(start), "to": str(end), "unique": 0, "pages": 0,
                     "mode": "cursor" if key else "basic", "attempt": attempt,
                     "complete": False}
+            if partitions:
+                diag["filters"] = list(partitions)
             diagnostics.append(diag)
             try:
                 page, cursor = 1, "*"
@@ -163,6 +167,14 @@ def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
                     diag["split"] = "pagination or index changed"
                     yield from halves()
                     return
+                # Split a moving single date into exhaustive disjoint buckets.
+                facets = ("has_doi", "is_oa", "has_abstract")
+                if attempt == 3 and len(partitions) < len(facets):
+                    facet = facets[len(partitions)]
+                    diag["split"] = facet
+                    for value in ("true", "false"):
+                        yield from scan(start, end, (*partitions, f"{facet}:{value}"))
+                    return
                 if attempt == 3:
                     raise
                 time.sleep(attempt)
@@ -175,7 +187,14 @@ def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
                     yield records[offset:offset + page_size]
                 return
 
-    yield from scan(lo, hi)
+    seen_across_partitions = set()
+    for batch in scan(lo, hi):
+        for work in batch:
+            wid = work["id"]
+            if wid in seen_across_partitions:
+                raise OpenAlexScanMismatch("A work appeared in more than one partition")
+            seen_across_partitions.add(wid)
+        yield batch
 
 
 def merge_candidate(candidates, introduced, doi, record, source, labels=()):
@@ -279,7 +298,7 @@ def reconcile_journals(candidates, introduced):
     for doi, w in candidates.items():
         if doi not in daily_dois and str(w.get("journal") or "").casefold().strip() in names and lo <= (w.get("publication_date_openalex") or "") <= hi:
             differences["discipline_only"].append(doi)
-    return {"journal_total": len(journals), "collected_on": daily.get("collected_on"), "fresh": daily.get("collected_on") == str(TODAY), "journal_scan_counts": daily.get("counts"), "category_counts": counts, "differences": differences, "counts": {k: len(v) for k,v in differences.items()}}
+    return {"journal_total": len(journals), "publisher_only_ids": [j["id"] for j in manifest.get("publisher_only_journals", [])], "scanned_journal_total": daily.get("journal_total"), "collected_on": daily.get("collected_on"), "fresh": daily.get("collected_on") == str(TODAY), "journal_scan_counts": daily.get("counts") or {}, "category_counts": counts, "differences": differences, "counts": {k: len(v) for k,v in differences.items()}}
 
 def main():
     ledger = json.loads((STATE / "introduced-dois.json").read_text(encoding="utf-8")).get("introduced_dois", {})
@@ -287,6 +306,7 @@ def main():
     taxonomy = parse_categories()
     candidates = {}
     stats = {}
+    subfield_cache = {}
     previous_path = STATE / 'latest-disciplinary-candidates.json'
     if previous_path.exists():
         previous = json.loads(previous_path.read_text(encoding='utf-8'))
@@ -303,7 +323,22 @@ def main():
         diagnostics = []
         for sid in ids:
             try:
-                for batch in openalex_pages(sid, label, diagnostics):
+                # Ethics and Philosophy may map to the same subfield. Both
+                # labels must use the same fully verified query result.
+                if sid not in subfield_cache:
+                    source_diagnostics = []
+                    try:
+                        try:
+                            batches = list(openalex_pages(sid, label, source_diagnostics))
+                        except OpenAlexScanMismatch:
+                            batches = list(openalex_pages(sid, label, source_diagnostics))
+                    finally:
+                        diagnostics.extend(source_diagnostics)
+                    subfield_cache[sid] = (batches, source_diagnostics)
+                else:
+                    batches, source_diagnostics = subfield_cache[sid]
+                    diagnostics.extend(dict(entry, reused_subfield=sid) for entry in source_diagnostics)
+                for batch in batches:
                     count += len(batch)
                     for w in batch:
                         doi = norm(w.get("doi"))
@@ -346,11 +381,11 @@ def main():
               "openalex_complete":all(x["complete"] for x in stats.values()), "candidate_count":len(candidates),
               "candidates":sorted(candidates.values(), key=lambda c:(c.get("publication_date_openalex") or ""), reverse=True),
               "note":"Candidate metadata only. Not formally introduced; verify original paper and prior conversations."}
-    (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    (STATE/"latest-disciplinary-candidates.json").write_text(json.dumps(report,ensure_ascii=False,separators=(',', ':'))+"\n",encoding="utf-8")
     checks = {
         "openalex": report["openalex_complete"],
         "crossref": all(q["complete"] and q["count"] == q.get("total_results") for qs in crossref_status.values() for q in qs),
-        "journals": reconciliation["fresh"] and reconciliation["journal_scan_counts"].get("checked") == reconciliation["journal_total"] and not any(reconciliation["journal_scan_counts"].get(k) for k in ("failed","truncated","unresolved")),
+        "journals": reconciliation["fresh"] and reconciliation["scanned_journal_total"] == reconciliation["journal_total"] and reconciliation["journal_scan_counts"].get("checked") == reconciliation["journal_total"] and not any(reconciliation["journal_scan_counts"].get(k) for k in ("failed","truncated","unresolved")),
     }
     summary = {
         "collected_at_utc": report["collected_at_utc"], "window_end": str(TODAY),

@@ -24,15 +24,15 @@ class PagingTest(unittest.TestCase):
         return rows, diag, request.call_args_list
 
     def test_stable_sort_and_exact_basic_count(self):
-        ids, diag, calls = self.run_scan([response(201, range(200)), response(201, [200])])
-        self.assertEqual(len(ids), 201)
+        ids, diag, calls = self.run_scan([response(101, range(100)), response(101, [100])])
+        self.assertEqual(len(ids), 101)
         self.assertTrue(diag[0]["complete"])
         self.assertEqual([c.args[1]["page"] for c in calls], [1, 2])
         self.assertTrue(all(c.args[1]["sort"] == "openalex:asc" for c in calls))
 
     def test_repeated_id_splits_without_releasing_partial_rows(self):
         ids, diag, calls = self.run_scan([
-            response(201, range(200)), response(201, [199]),
+            response(101, range(100)), response(101, [99]),
             response(1, [300]), response(1, [301]),
         ], LAST)
         self.assertEqual(ids, ["https://openalex.org/W300", "https://openalex.org/W301"])
@@ -42,7 +42,7 @@ class PagingTest(unittest.TestCase):
 
     def test_single_day_retries_if_count_changes(self):
         ids, diag, _ = self.run_scan([
-            response(201, range(200)), response(202, [200, 201]), response(1, [250]),
+            response(101, range(100)), response(102, [100, 101]), response(1, [250]),
         ])
         self.assertEqual(ids, ["https://openalex.org/W250"])
         self.assertIn("count changed", diag[0]["error"])
@@ -50,7 +50,17 @@ class PagingTest(unittest.TestCase):
 
     def test_never_passes_persistent_single_day_shortfall(self):
         with self.assertRaises(discovery.OpenAlexScanMismatch):
-            self.run_scan([response(3, [1, 2])] * 3)
+            self.run_scan([response(3, [1, 2])] * 12)
+
+    def test_single_day_splits_into_disjoint_doi_buckets(self):
+        ids, diag, calls = self.run_scan([
+            response(3, [1, 2]), response(4, [1, 2]), response(3, [1, 2]),
+            response(2, [3, 4]), response(1, [2]),
+        ])
+        self.assertEqual(ids, ["https://openalex.org/W3", "https://openalex.org/W4", "https://openalex.org/W2"])
+        self.assertEqual(diag[2]["split"], "has_doi")
+        self.assertTrue(calls[3].args[1]["filter"].endswith("has_doi:true"))
+        self.assertTrue(calls[4].args[1]["filter"].endswith("has_doi:false"))
 
     def test_optional_key_uses_cursor_and_finishes_on_empty_page(self):
         ids, diag, calls = self.run_scan([response(2, [1, 2], "after"), response(2, [])], key="mock-key")

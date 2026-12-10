@@ -1,242 +1,19 @@
 {
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 1,
-  "checked_at_utc": "2026-12-09T01:22:34.336434+00:00",
-  "collected_on": "2026-12-09",
+  "book_review_candidate_count": 0,
+  "checked_at_utc": "2026-12-10T05:46:33.827550+00:00",
+  "collected_on": "2026-12-10",
   "counts": {
     "checked": 170,
     "failed": 6,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 38,
+  "eligible_candidate_count": 45,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "Kant is often portrayed as the “all-destroyer” of metaphysics, echoing Mendelssohn’s famous dictum ( Morning Hours , 1785). But this familiar image is at best one-sided. While Kant’s critical project undoubtedly aims to restrict and transform traditional metaphysics, metaphysical questions run deep throughout his philosophy across both the pre-critical and critical periods, shaping its structures and assumptions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11229-026-05902-5"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Lorenzo Spagnesi"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1007/s11229-026-05902-5",
-      "first_seen_jst": "2026-12-03",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05902-5",
-      "publisher_online_date": "2026-12-02",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11229-026-05902-5"
-      ],
-      "requires_manual_verification": false,
-      "title": "Essences, dispositions, and laws in Kant: introduction to the topical collection",
-      "url": "https://doi.org/10.1007/s11229-026-05902-5"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0887536726101160/resource/name/firstPage-pdf-S0887536726101160a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10116"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Kirsty Ironside",
-        "Josh Wilburn"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1017/hyp.2026.10116",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10116",
-      "publisher_online_date": "2026-12-02",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10116"
-      ],
-      "requires_manual_verification": true,
-      "title": "Feminizing the City: Plato on Women, Masculinity, and Thumos – CORRIGENDUM",
-      "url": "https://doi.org/10.1017/hyp.2026.10116"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0266267126100947/resource/name/firstPage-pdf-S0266267126100947a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0266267126100947"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Kenny Easwaran"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1017/s0266267126100947",
-      "first_seen_jst": "2026-12-02",
-      "journal": "Economics and Philosophy",
-      "journal_id": "J029",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0266267126100947",
-      "publisher_online_date": "2026-12-02",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0266267126100947"
-      ],
-      "requires_manual_verification": true,
-      "title": "Generalizations of risk-weighted expected utility – ERRATUM",
-      "url": "https://doi.org/10.1017/s0266267126100947"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/icon/moag119",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Joseph Weiler"
-      ],
-      "crossref_online_date": "2026-12-02",
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1093/icon/moag119",
-      "first_seen_jst": "2026-12-04",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/icon/moag119"
-      ],
-      "requires_manual_verification": true,
-      "title": "Una reflexión a veintidós años de “Towards Juristocracy,” de Ran Hirschl",
-      "url": "https://doi.org/10.1093/icon/moag119"
-    },
-    {
-      "abstract": "ABSTRACT The phrase, “normative power,” became central in contemporary philosophical discussion after the work of Joseph Raz. In the broadest sense, a normative power is an ability to change or prevent a change to the normative situation: what reasons or duties people have. However, under the heading of “normative powers,” philosophical attention has been devoted to a special category of powers to change the normative situation, of which the powers to promise, to command, and to consent are paradigms. This article surveys different ways of defining normative powers, understood in this narrower way, as well as different approaches to justifying them.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phc3.70146",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70146",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70146"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Niko Kolodny"
-      ],
-      "crossref_online_date": "2026-12-02",
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1111/phc3.70146",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy Compass",
-      "journal_id": "J146",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phc3.70146",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70146",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70146"
-      ],
-      "requires_manual_verification": true,
-      "title": "Normative Powers",
-      "url": "https://doi.org/10.1111/phc3.70146"
-    },
-    {
-      "abstract": "ABSTRACT It is common practice to think that facts about our social location—that is, facts about our race, gender, class, and so forth—justify us in increasing or decreasing confidence in our beliefs. However, it is also natural to think (as many epistemologists have) that my appreciation of the fact that I believe something—combined with an appreciation of some feature about myself as an epistemic agent—should not affect my confidence in whatever it is that I believe. In this paper, I vindicate the former practice against the latter thought by arguing for the view that facts about marginalized people's social locations provide higher‐order evidential support for some of their first‐order attitudes. If my contentions are correct, then facts about marginalized people's social locations enjoy the same kind of normative epistemic upshot that any other kind of higher‐order evidential fact (e.g., the fact of one's exposure to a condition like hypoxia) enjoys.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70175",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70175",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70175"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Genae Matthews"
-      ],
-      "crossref_online_date": "2026-12-02",
-      "crossref_subtype": "",
-      "date": "2026-12-02",
-      "doi": "10.1111/phpr.70175",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70175",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70175",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70175"
-      ],
-      "requires_manual_verification": true,
-      "title": "Social Location as Higher‐Order Evidence",
-      "url": "https://doi.org/10.1111/phpr.70175"
-    },
     {
       "abstract": "Abstract The U.S. Department of Health and Human Services recently downgraded the vaccine recommendations for several childhood vaccines from routine to a matter of shared clinical decision‐making without new evidence about safety or efficacy. The chair of the Advisory Committee on Immunization Practices, an advisory body for the Centers for Disease Control and Prevention within HHS, stated that the rationale for this change was restoring “individual autonomy” to “the first order” of vaccine policy. This appeal to autonomy is confused. It conflates freedom from institutional influence with the capacity for rational self‐governance. It inappropriately imports a value that governs clinical encounters into population‐level policymaking. And it presupposes a conception of parental authority that pediatric ethics has long rejected. Moreover, it seems to question the authority of a democratic public to govern its own health institutions. We discuss each of these issues and close with recommendations for rebuilding childhood vaccination infrastructure through state‐level action .",
       "abstract_attempts": [
@@ -763,46 +540,6 @@
       "url": "https://doi.org/10.1080/15265161.2026.2769187"
     },
     {
-      "abstract": "The present study compares mastery of phronesis (i.e. practical wisdom) between business school students and students in other schools at a joint-venture university in China. We inquired whether business students’ practical wisdom was more evident or less evident compared with the non-business students. Our question was motivated by the existing research in the business ethics literature that does not provide a ‘happy reading’ about business students, whose qualities are often associated with dishonesty, greed, corruption, and selfishness, more so than those of non-business students. We utilised the Short Phronesis Measure (SPM), which was recently developed and validated; it assesses moral functioning holistically, different from most conventional measures that focus only on individual traits or virtue/vice constructs. We collected data from 653 participants (business students, n = 289; non-business students, n = 364). Our Bayesian analysis of the data showed that business students’ phronesis mastery was not significantly different from that of non-business students in all domains. The finding suggests that business students are not inferior in phronetic moral functioning in general. This serves as an important reminder for business school educators that business students have the same potential as other students to achieve moral excellence.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06548-6"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Yan Huo",
-        "Hyemin Han",
-        "Shane McLoughlin",
-        "Eddy Fang",
-        "Kristján Kristjánsson"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1007/s10551-026-06548-6",
-      "first_seen_jst": "2026-12-08",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06548-6",
-      "publisher_online_date": "2026-12-07",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06548-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "Phronesis (Practical Wisdom) as a Measure of Moral Excellence: A Comparative Study of Business and Non-Business Students at a Joint-Venture University in China",
-      "url": "https://doi.org/10.1007/s10551-026-06548-6"
-    },
-    {
       "abstract": "Many thanks to Jamie Dreier, Justin Clarke-Doane, and Sarah McGrath for their very stimulating responses to the book, and to Farbod Akhlaghi for his detailed and helpful comments on an earlier version of my contribution to this symposium.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1007/s11098-026-02638-3"
@@ -839,178 +576,22 @@
       "url": "https://doi.org/10.1007/s11098-026-02638-3"
     },
     {
-      "abstract": "This article is the result of extended conversations between Stephen L. Esquith and Daniel Little on the general topic of “the future of development ethics”. It is presented here as an open-ended conversation concerning complex topics that have mattered to each of us for many years, motivated by the violence of economic and political inequality and what we perceive to be some of the obstacles to lessening that violence and inequality. We are in general agreement that there should be a priority on greater global economic equality, human rights and democratic participation, and on the institutional and other structural obstacles to achieving those outcomes. We have relied on case studies of which we have prior knowledge (some of it firsthand). The ethics of the development ethics we propose is not an application of ethical theory to existing global inequality. It is one part of an ethical imaginary (a conception of the future that is both somewhat detailed and not yet realized) that enables us to envision diverse paths to citizen engagement in a process of global institutional reconstruction.",
+      "abstract": "ABSTRACT Social media platforms shape who gets influence over whom, and often in ways that undermine our capacities to relate as political equals. This article argues that social media platforms bear a wide‐scope obligation: they must either refrain from hosting political speech altogether, or, if they continue to host it, avoid designing their platforms in ways that undermine political equality. I defend this obligation against the backdrop of an equal influence view of political equality, which holds that outcomes must be equally causally sensitive to citizens' political speech (how citizens persuade others to support their preferred political outcomes) and grounded in a relational ideal of equal co‐authorship. Against redistributive reforms that merely equalize opportunity for political influence, I develop a two‐tiered proposal – a visibility floor paired with a bridging‐recommender system that optimizes for receptiveness – that operationalizes what relations of political equality require, but what the digital public sphere currently lacks: genuine awareness of, and receptiveness to, the views of our fellow citizens with whom we author political life.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/17449626.2026.2766916",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Stephen L. Esquith",
-        "Daniel Little"
-      ],
-      "crossref_online_date": "2026-12-07",
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1080/17449626.2026.2766916",
-      "first_seen_jst": "2026-12-08",
-      "journal": "Journal of Global Ethics",
-      "journal_id": "J066",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/17449626.2026.2766916"
-      ],
-      "requires_manual_verification": true,
-      "title": "A conversation on the future of development ethics: moving beyond the 2015 Sustainable Development Goals and the Paris Climate Agreement",
-      "url": "https://doi.org/10.1080/17449626.2026.2766916"
-    },
-    {
-      "abstract": "Algorithmic regulation, which involves the use of algorithmic systems for regulatory tasks and purposes, is increasingly prevalent across diverse regulatory domains. To date, however, insufficient attention has been paid to algorithmic systems in environmental regulation. This gap is significant given the novel features of environmental problems and legal and regulatory frameworks, which problematise the direct transposition of algorithmic regulation insights derived from other non‐isomorphic regulatory domains. In this article, we use code‐driven and data‐driven ideal types of algorithmic regulation as frames to analyse the features of environmental regulatory rules and problems they tend to foreground or problematise. We show that code‐driven systems draw attention to the nature of environmental regulatory rules, including the abundance of open‐textured, discretionary and principles‐based provisions that are not readily amenable to algorithmic processing. In contrast, data‐driven systems bring to the fore the complexity of identifying patterns and predicting outcomes based on environmental and regulatory data – a complexity which, in some contexts, can be rendered more tractable by well‐calibrated algorithmic systems. We argue that algorithmic environmental regulation warrants further analysis as a distinctive locus of inquiry, taking into account different types of algorithmic systems and domain‐sensitive features of environmental regulatory problems, rules and implementation approaches.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70092",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70092",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70092"
+        "publisher:https://doi.org/10.1002/japp.70151"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Anna Huggins",
-        "Cameron Holley",
-        "Darren Sinclair"
-      ],
-      "crossref_online_date": "2026-12-07",
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1111/1468-2230.70092",
-      "first_seen_jst": "2026-12-09",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70092",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70092",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70092"
-      ],
-      "requires_manual_verification": true,
-      "title": "Contextualising Algorithmic Environmental Regulation",
-      "url": "https://doi.org/10.1111/1468-2230.70092"
-    },
-    {
-      "abstract": "ABSTRACT At this historical conjuncture, artificial intelligence (AI) is extolled as the ultimate next stage of human transformation. The significance of ‘digitality’ and workings of AI, as a mediation of cultural, economic and political power, are examined closely in this analysis of today's digital networks and the intelligent artifices linked to them. This study first explores why many fields of human agency—both individual and collective—and sets of social structure—on all levels of aggregation—continue to embed and envelop individual action in virtual structures built out of bits. Second, it also explores how AI is at the same time turning more subjects into objects as well as new objects into subjects through such artifices. While digitality enables virtuality, it is anchored fully in materiality: electrical grids, dense electronic hardware, fibre optical networks and complex software infrastructures all congeal in massive, occluded artifices to sustain new applications of machine intelligence as milieux. Mobilising such knowledge actuates productive power in code constructs, recasts digital technologies as robust environments, and transforms data into extraordinary riches. Third, this analysis probes how generative pre‐trained transformers (GPTs) do far more than understand and apply human language with the AI they accrue from large language models (LLMs). Within these domains, such AI constructs create new human and machine sociologies at the communicative interfaces between users and devices.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70141",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70141",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70141"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Timothy W. Luke"
-      ],
-      "crossref_online_date": "2026-12-07",
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1111/theo.70141",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70141",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70141",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70141"
-      ],
-      "requires_manual_verification": true,
-      "title": "Digitality and Power: Technology as Ontology, Code as Epistemology, Data as Axiology",
-      "url": "https://doi.org/10.1111/theo.70141"
-    },
-    {
-      "abstract": "ABSTRACT From a young age, we ask questions to learn about the world, make informed decisions and act on purpose. Mental imagery plays a crucial role in human cognition, enabling us to simulate possibilities, evaluate options and foster creativity. At the core of many of these processes lie inquisitive contents. For instance, when imagining the outcomes of two choices, the underlying inquiry into which scenario should be preferred drives the decision‐making process. This paper examines the issue of whether mental imagery can play an inquisitive function and suggests three non‐linguistic ways in which it may do that.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70142",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70142",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70142"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Silvana Pani"
-      ],
-      "crossref_online_date": "2026-12-07",
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1111/theo.70142",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70142",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70142",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70142"
-      ],
-      "requires_manual_verification": true,
-      "title": "Inquisitive Mental Imagery: On Inquisitive Content Without Language",
-      "url": "https://doi.org/10.1111/theo.70142"
-    },
-    {
-      "abstract": "ABSTRACT Proportionality has been largely neglected by theorists working on the morality of migration. Javier Hidalgo's work is an important exception, as he argues that proportionality plays a distinct role in the justification for resistance to unjust border regimes. Building on this claim, the aim of this article is to offer a comprehensive account of proportionality assessments at the border. This account includes both an analysis and a critique of Hidalgo's argument based on the current literature on proportionate self‐defense on which his theory relies. It also applies the proportionality requirement to the practically even more important field of migration law enforcement. What may legitimately be done to enforce reasonably just migration schemes? What are the moral limits that migration agents must adhere to at the border? Proportionality is essential in answering these questions and giving a normative assessment of the practical problems related to border controls.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1002/japp.70152"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Adis Selimi"
+        "Kyle van Oosterum"
       ],
       "crossref_online_date": "2026-12-08",
       "crossref_subtype": "",
       "date": "2026-12-08",
-      "doi": "10.1002/japp.70152",
-      "first_seen_jst": "2026-12-09",
+      "doi": "10.1002/japp.70151",
+      "first_seen_jst": "2026-12-10",
       "journal": "Journal of Applied Philosophy",
       "journal_id": "J053",
       "origin": "crossref",
@@ -1023,270 +604,11 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1002/japp.70152"
+        "https://doi.org/10.1002/japp.70151"
       ],
       "requires_manual_verification": true,
-      "title": "Proportionality at the Border",
-      "url": "https://doi.org/10.1002/japp.70152"
-    },
-    {
-      "abstract": "Bankins, S., & Formosa, P. (2023). The ethical implications of artificial intelligence (AI) for meaningful work. Journal of Business Ethics, 185 (4), 725–740. Article Google Scholar García-Ruiz, P., & Rocchi, M. (2026). Can work be meaningful under algorithmic management? A MacIntyrean perspective. Business Ethics Quarterly, 36 (1), 3–30. Article Google Scholar Lysova, E. I., Tosti-Kharas, J., Michaelson, C., Fletcher, L., Bailey, C., & McGhee, P. (2023). Ethics and the future of meaningful work: Introduction to the special issue. Journal of Business Ethics, 185 (4), 713–723. Article Google Scholar MacIntyre, A. C. (2007). After virtue: A study in moral theory (3rd ed.). University of Notre Dame Press. Google Scholar Michaelson, C., Pratt, M. G., Grant, A. M., & Dunn, C. P. (2014). Meaningful work: Connecting business ethics and organization studies. Journal of Business Ethics, 121 (1), 77–90. Article Google Scholar Michaelson, C. W., & Tosti-Kharas, J. (2025). The meaning and purpose of work: An interdisciplinary framework for considering what work is for . Routledge, Taylor & Francis Group. Google Scholar Mortimer, S. A. (2023). What makes work meaningful? Journal of Business Ethics, 185 (4), 835–845. Article Google Scholar Wrzesniewski, A., & Dutton, J. E. (2001). Crafting a job: Revisioning employees as active crafters of their work. Academy of Management Review, 26 (2), 179. Article Google Scholar Wrzesniewski, A., McCauley, C., Rozin, P., & Schwartz, B. (1997). Jobs, careers, and callings: People’s relations to their work. Journal of Research in Personality, 31 (1), 21–33. Article Google Scholar Download references",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06515-1"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Marta Rocchi"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s10551-026-06515-1",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06515-1",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06515-1"
-      ],
-      "requires_manual_verification": true,
-      "title": "Review of Is Your Work Worth It? How To Think About Meaningful Work by Christopher Wong Michaelson and Jennifer Tosti-Kharas",
-      "url": "https://doi.org/10.1007/s10551-026-06515-1"
-    },
-    {
-      "abstract": "Although whistleblowing is essential for exposing unethical behavior and is rapidly evolving and attracting significant attention across various fields, it has not been comprehensively reviewed from a multidisciplinary perspective. This paper offers an extensive overview of whistleblowing literature and its evolution over time, conducted through a bibliometric analysis of 2553 peer-reviewed documents published between 1980 and 2023. The study’s objective is fourfold: to uncover the intellectual structure underpinning whistleblowing, to trace the evolution of its knowledge clusters over time, to identify recent emerging research areas, and to propose directions for future research. Our results describe the knowledge clusters reflecting the central role of ethics and the growing scope of whistleblowing research, evolving from the micro level (whistleblower) to macro level of analysis (society), encompassing democracy, regulation, and public opinion. Recent emergent niche areas (2021–2023) highlight the complexity of ethical decision-making models, incorporating innovative philosophical, psychological, organizational, and sociological concepts into whistleblowing studies that help us lay the foundations of areas for future research. The paper concludes with a multilevel research agenda informed by a multidisciplinary perspective to guide future studies in the field. Moving forward, whistleblowing research should prioritize developing comprehensive multilevel theoretical models that encompass all the relevant variables and effects, proposing a nested structure of whistleblowing behaviors, and incorporating ideas and insights from other disciplines and professions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06556-6"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Nadia Smaili",
-        "Elisabet Garriga",
-        "Paulina Arroyo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s10551-026-06556-6",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06556-6",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06556-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "Whistleblowing Deconstructed: A Comprehensive Review and the Road Ahead",
-      "url": "https://doi.org/10.1007/s10551-026-06556-6"
-    },
-    {
-      "abstract": "Selective downscaling is central to post-growth supply chains, yet its potential ecological benefits raise questions about how burdens are redistributed across stakeholders. We ask how supply-chain decision-makers anticipate changes in stakeholder interests when considering selective downscaling, and under what conditions they constitute those consequences as normative claims and adjudicate and justify competing claims. Using an abductive sequential qualitative design, we analyzed open-ended written responses from 58 screened supply-chain decision-makers in Study B and 11 returning participants in the focused follow-up, Study C. The evidence concerns written managerial accounts under the study’s prompts, rather than verified organizational decisions, ecological effects, or just outcomes. The studies do not estimate the natural prevalence of ethical reasoning; they examine the grounds, resistance, and boundaries that become visible when participants receive a fair opportunity to justify competing claims. We develop a process model of bounded normative adjudication. In this model, consequences become normative claims when decision-makers connect them to severity, vulnerability, protected interests, or commitments; attribute responsibility through causation, benefit, foreseeability, or capacity; adjudicate burdens through fairness, proportionality, and non-sacrifice limits; and legitimate action through voice, transparency, and repair. These protections remain bounded by an organizational-viability floor, while some participants retain instrumental closure. The study contributes to degrowth and supply-chain research by theorizing selective downscaling as stakeholder value reconfiguration and an organizational just-transition problem; to business ethics literature by conceptualizing normative problematization as situated justificatory work; and to stakeholder theory by distinguishing stakeholder salience from claim-worthiness.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s10551-026-06557-5"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Shivinder Nijjer",
-        "Puneet Kaur",
-        "Amandeep Dhir",
-        "Naeem Ashraf"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s10551-026-06557-5",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Journal of Business Ethics",
-      "journal_id": "J057",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06557-5",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s10551-026-06557-5"
-      ],
-      "requires_manual_verification": false,
-      "title": "Selective Downscaling for Degrowth: Abductive Exploration of Stakeholder Consequences to Normative Claims",
-      "url": "https://doi.org/10.1007/s10551-026-06557-5"
-    },
-    {
-      "abstract": "Abstract Human practical reasoning is local : it relies on a background that it does not itself justify. Drawing on G. E. M. Anscombe’s Intention , I identify two parts of this background, an axiological ground and a ground of capacity, and ask what secures the background, these grounds included, against radical doubt, under which Anscombe’s question “Why?” would no longer apply to us. Bringing Intention into dialogue with Ludwig Wittgenstein’s On Certainty , I argue that what stands fast here are everyday certainties concerning goodness, capacity, and action, which I call practical hinges : paradigmatically, that living is good , that I can affect the world , and that I move my hands . These hinges characterize the human form of rationality rather than rational agency as such , and so keep “Why?” our question, one specific to that form. Relying on them, we sometimes have practical knowledge of our moral actions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s12136-026-00718-x"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Erim Bakkal"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s12136-026-00718-x",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Acta Analytica",
-      "journal_id": "J099",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00718-x",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s12136-026-00718-x"
-      ],
-      "requires_manual_verification": false,
-      "title": "Practical Hinges: A Hinge Account of Human Practical Rationality",
-      "url": "https://doi.org/10.1007/s12136-026-00718-x"
-    },
-    {
-      "abstract": "Abstract Article 27 of the European Union (EU) Artificial Intelligence (AI) Act requires certain deployers of “high-risk” AI systems to carry out a “fundamental rights impact assessment” (FRIA) before deployment. Given that many medical AI tools are likely to be placed in the “high-risk” category, there is a need for specific methodologies for carrying out a FRIA in the medical and health care context. Yet while FRIA frameworks and templates have been proposed for general use and in other domains, none has been directly targeted towards the particular challenges that medical AI systems pose to fundamental rights. This paper identifies the ALIGNER FRIA approach, focused on the use of AI in law enforcement, as the basis for a FRIA methodology adapted to target medical AI, which we call ALIGNER-MED. After explaining how the original ALIGNER approach identifies the categories of rights from the Charter of Fundamental Rights of the EU that are most relevant to its domain, we identify those most relevant to or likely to be affected by AI in medicine. Specifically, we argue that four categories of fundamental rights, overlapping partially with the ALIGNER categories, are particularly relevant to medical AI. We then interpret these categories of rights in light of health care and AI-specific instruments (namely, the Oviedo Convention and the Council of Europe’s Framework Convention on Artificial Intelligence) and translate them into a set of guiding challenges and a FRIA template.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01551-z"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jonathan Adams",
-        "Søren Holm"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s43681-026-01551-z",
-      "first_seen_jst": "2026-12-09",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01551-z",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01551-z"
-      ],
-      "requires_manual_verification": false,
-      "title": "Aligning the ALIGNER fundamental rights impact assessment with the challenges of medical artificial intelligence: introducing ALIGNER-MED",
-      "url": "https://doi.org/10.1007/s43681-026-01551-z"
-    },
-    {
-      "abstract": "The rapid adoption of artificial intelligence (AI) in accounting has intensified concerns about the future employability of accounting graduates and raises ethical questions about how the costs of technological transition are distributed. Drawing on Social Cognitive Theory and the Transactional Model of Stress and Coping, this study examines whether AI literacy is associated with anticipatory career threat perception (CTP) indirectly through AI anxiety, and evaluates two competing perspectives on the literacy–anxiety relationship: the resource-buffer perspective and the keen-insight perspective. Cross-sectional survey data were collected from 209 Sharia Accounting students at an Indonesian state Islamic university and analyzed using partial least squares structural equation modeling (PLS-SEM). AI literacy was positively associated with AI anxiety (β = 0.528, p < 0.001), a pattern consistent with the keen-insight rather than the resource-buffer perspective. AI anxiety was positively associated with CTP (β = 0.676, p < 0.001). The indirect association between AI literacy and CTP through AI anxiety was significant (β = 0.357, p < 0.001), whereas the direct association was not (β = 0.035, p = 0.605 ), a pattern consistent with indirect-only statistical mediation. These conclusions were unchanged when prior AI training or academic year was included as a control variable. Because the data are cross-sectional and self-reported, the findings indicate associations rather than causal or temporal effects. The study contributes by modeling AI anxiety and career threat perception as separate, though closely related, constructs and by extending this evidence to Sharia accounting students in Islamic higher education. Read through a distributive-justice lens, the findings caution against treating students’ AI-related anxiety solely as an individual deficit to be reassured away and invite attention to institutional responsibilities for a fair transition, although the study does not measure actual labor-market outcomes or the distribution of automation-related harm.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01581-7"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Alvita Tyas Dwi Aryani",
-        "Imam Ghozali"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s43681-026-01581-7",
-      "first_seen_jst": "2026-12-09",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01581-7",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01581-7"
-      ],
-      "requires_manual_verification": false,
-      "title": "AI literacy, AI anxiety, and career-threat perception among sharia accounting students: an indirect-only mediation model and its distributive-justice considerations",
-      "url": "https://doi.org/10.1007/s43681-026-01581-7"
-    },
-    {
-      "abstract": "Repeated decisions can distribute persistent burdens unevenly even when an institution satisfies selected fairness criteria at each decision occasion. This paper develops cumulative fairness as an institutional standard for evaluating the distribution, justification, and repair of those burdens. Its contribution is a synthesis of temporal evaluation, intersectional diagnosis, and enforceable remedial responsibility, rather than the discovery that decisions have delayed effects. The framework separates recorded outcomes from normative valuation, replaces an underspecified harm score with a multidimensional ledger and an optional transparent aggregation rule, and states three conditional propositions with proofs. These results distinguish persistent burden from cumulative exposure, construct marginal parity alongside intersectional concentration, and identify when unequal effective repair produces unequal outstanding burden. Intersectional residuals are treated as comparator-dependent descriptions, not evidence of causal amplification. A tiered audit specifies minimum records, escalation conditions, and proportionate alternatives when person-level linkage is unavailable. A substantive normative floor, combined with a prospective threshold-revision procedure, identifies when cumulative inequality warrants institutional intervention. The paper offers analytical examples and governance proposals; it does not report empirical validation or establish a universal metric of justice.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s43681-026-01582-6"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Connor Nitchals"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-08",
-      "doi": "10.1007/s43681-026-01582-6",
-      "first_seen_jst": "2026-12-09",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01582-6",
-      "publisher_online_date": "2026-12-08",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s43681-026-01582-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "Cumulative fairness and the accumulation of unequal harm in repeated AI decisions",
-      "url": "https://doi.org/10.1007/s43681-026-01582-6"
+      "title": "Reform or Exit: What Political Equality Demands of Social Media",
+      "url": "https://doi.org/10.1002/japp.70151"
     },
     {
       "abstract": "No abstract is available for this article.",
@@ -1326,16 +648,15 @@
       "url": "https://doi.org/10.1111/papq.70032"
     },
     {
-      "abstract": "",
+      "abstract": "Medical advances have expanded the range of available treatments for patients with incurable cancer, enabling healthcare professionals to do more than ever before to slow down disease progression. However, this development also involves complicated judgements as to whether and when continuing treatment can be considered good care and whether and when further treatment becomes overtreatment that does more harm than good. Central to this tension are medical futility judgements, which mark the limit of medicine and the acknowledgement that, despite great progress and innovation, boundaries remain as to what medicine can and should do. The debates about medical futility therefore raise difficult questions for medical decision-making at the end of life. Existing literature has largely focused on the conditions under which healthcare professionals can be justified in refusing to provide medically futile treatment. In this paper, we reverse the question and ask when, if ever, it would be morally permissible to provide medically futile treatment to a patient who desires it. We argue that while patients do not have a claim-right to demand medically futile treatment, there are situations in which it would be morally permissible for healthcare professionals to provide it. It is key to our argument that refusing patients futile treatment solely on the basis that it will bring them no medical benefit or harm risks being objectionably paternalistic. However, when the provision of futile treatment imposes significant opportunity costs for other patients, considerations of distributive justice render such treatment morally impermissible.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1136/jme-2026-112353",
         "publisher:https://jme.bmj.com/content/early/2026/12/07/jme-2026-112353.info",
         "publisher:https://jme.bmj.com/content/early/2026/12/08/jme-2026-112353.info",
-        "openalex_doi",
-        "europepmc_doi"
+        "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -1368,39 +689,959 @@
       "url": "https://doi.org/10.1136/jme-2026-112353"
     },
     {
-      "abstract": "Abstract Can rights be grounds of duties that are not owed to the rights holders? Normally, the duties of a person, A , that follow from a right of another person, B , are duties that A owes to B . Thus, if a right of B serves as a ground of A ’s duty, d , A wrongs B in case A does not fulfill d . But when it comes to human rights and climate change mitigation duties, things appear to be different. It seems that a right of B can serve as a ground of d without A wronging B by breaching d . Put as a more definite claim: in addition to human rights constituting a certain normative relationship between rights holders and duty bearers, and human rights being mere aspirational principles (manifesto rights), human rights also give rise and lend weight to duties that are not strictly correlative. But once mitigation duties have been established, a case can be made for rights against particular duty bearers, namely actors with the authority to make collectively binding decisions, to fulfill their duties in a certain way, within a certain period of time.",
+      "abstract": "Abstract Efficiency-focused sustainability strategies have struggled to deliver the transformative environmental impacts initially envisioned. Rather than reducing production and consumption, they often reinforce growth. Sufficiency strategies have been proposed as a necessary alternative. However, research on sufficiency-oriented business remains limited and shaped by two dominant assumptions. First, that sufficiency in business is primarily external and consumer-facing rather than internal and production-focused. And second, that sufficiency-oriented business is compatible with efficiency-driven and growth-oriented models. This paper challenges these assumptions by positioning sufficiency-oriented business as both an ethical and strategic imperative for firms to operate within planetary boundaries––extending business ethics discussions beyond instrumental logics for sustainability and toward intrinsic responsibilities. Drawing on an integrative literature review and five illustrative case companies, this paper develops a triple-layered framework that links (I) normative and organizational structures, (II) production processes and operative strategies, and (III) relationships with society, employees, and customers. The findings highlight that sufficiency-oriented business demand not only new business strategies but also reconfigured organizational structures and stronger societal embeddedness, offering a foundation for realigning business success with ecological and social well-being rather than unlimited economic growth.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1515/mopp-2025-0073"
+        "publisher:https://doi.org/10.1007/s10551-026-06523-1"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Christian Hiebaum"
+        "Emma Johnson",
+        "Oksana Mont"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1007/s10551-026-06523-1",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06523-1",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06523-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "Is it Enough? An Integrated Conceptualization & Empirical Exploration of Sufficiency-Oriented Business",
+      "url": "https://doi.org/10.1007/s10551-026-06523-1"
+    },
+    {
+      "abstract": "Scholars have written about the extractive, technosolutionist architecture that underpins current AI development. Drawing on rhetorical methods and the critical works of science fiction and fantasy writer Ursula K. Le Guin, this article analyzes four public essays by industry figureheads. These essays cast AI development as a pathway toward radical, utopian societal transformations. Across these essays, I identify five themes that typify a general AI adoption narrative: the inevitability of progress, the rupture of linear time, the winnowing of social life, the diminishment of bodily liberation, and the total control of life. Analyzed alongside Le Guin’s writing, this narrative offers readers a world of happiness and prosperity at the cost of freedom. This article pays attention to what ideas the AI adoption narrative abandons, and draws from them to recommend a counterstory to AI adoption rhetoric: a “lamplighting” story that is maintained within communities and reminds people of their responsibilities to each other and the more-than-human earth. Into this argument is woven the author’s personal experience of seeking and failing to maintain his own family story, illustrating the article’s ideas about story’s fragility and power.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01475-8"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ryan Eichberger"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1007/s43681-026-01475-8",
+      "first_seen_jst": "2026-12-10",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01475-8",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01475-8"
+      ],
+      "requires_manual_verification": false,
+      "title": "And the lamplighter remains, dreaming: on AI adoption narratives and the shaping of resistance stories",
+      "url": "https://doi.org/10.1007/s43681-026-01475-8"
+    },
+    {
+      "abstract": "When learners are asked to explain their generative artificial intelligence (GenAI) use, what should teachers explain about their own? This thought paper proposes reciprocal GenAI transparency through the with-line: one or two sentences attached to a piece of work that describe the assistance received, its purpose, and its extent. A learner might explain how GenAI helped organise an essay, while a teacher explains how it helped phrase assessment criteria. We develop this practice through Writing-With, drawing on sociocultural accounts of mediation, academic and digital literacies, reflective practice, and feedback scholarship. Its relational, reflexive, recursive, and re-forming principles connect disclosure to the people and tools involved, writers’ decisions, subsequent revision, and changes to teaching. Published research on disclosure and stigma informs the proposal, and classroom examples illustrate its use without constituting evidence of effectiveness. We explain a six-stage assignment cycle and proportionate responses to unclear or inappropriate use. With-lines offer a practical starting point for discussing GenAI use, provided that teachers clarify task expectations, protect privacy, and remain accountable for their own materials. Their effects on learning and trust require empirical evaluation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01586-2"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Thanh Thao Le",
+        "Trut Thuy Pham"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1007/s43681-026-01586-2",
+      "first_seen_jst": "2026-12-10",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01586-2",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01586-2"
+      ],
+      "requires_manual_verification": false,
+      "title": "Writing-with: a practical approach to reciprocal GenAI transparency in higher education",
+      "url": "https://doi.org/10.1007/s43681-026-01586-2"
+    },
+    {
+      "abstract": "This article develops synthetic intellectual work (SIW) as a conceptual category for analysing how scientific and academic labour may be reorganised in AI-mediated knowledge systems. The novelty claimed is not the discovery of synthesis as a human capacity. Rather, SIW integrates insights from interdisciplinarity, interactional expertise, knowledge brokering, distributed cognition, epistemic fluency, systems thinking, public scholarship, and emerging work on AI-related meta-skills into a framework centred on the coordination of distributed epistemic activity. The article uses a purposive, semi-systematic conceptual synthesis of five foundational literatures, supplemented by targeted comparison with neighbouring constructs and recent peer-reviewed work on AI for science. It recasts procedural and synthetic work as ideal-typical poles on a continuum rather than as a machine-human binary. Contemporary AI can participate in tasks across this continuum, including ideation and synthesis, while human and institutional actors retain responsibility for problem formulation, evidential justification, verification, excluded alternatives, and consequences. The article therefore advances a conditional thesis: where the costs of generating, retrieving, and organising candidate outputs fall faster than the costs of verifying and justifying them, the epistemic demand for synthesis and coordination can rise, although technical depth may become more, not less, indispensable in high-stakes or specialised domains. A further distinction is drawn between SIW as a descriptive function and responsible SIW as a normatively constrained form of that function. The paper concludes with observable indicators and a research agenda for empirical testing across disciplines, institutions, teams, and human-AI research arrangements.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01589-z"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Selman Er"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1007/s43681-026-01589-z",
+      "first_seen_jst": "2026-12-10",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01589-z",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01589-z"
+      ],
+      "requires_manual_verification": false,
+      "title": "Synthetic intellectual work in AI-mediated knowledge systems: expertise, accountability, and the reconfiguration of scientific labour",
+      "url": "https://doi.org/10.1007/s43681-026-01589-z"
+    },
+    {
+      "abstract": "When a corporation authorizes a consequential use of artificial intelligence, which internal body must justify that decision? Technical expertise and operational control may be dispersed, but the corporation still decides whether the use may proceed. This conceptual article argues that responsibility for justifying authorization follows final authority over the relevant decision; delegating technical assessment or implementation does not transfer it. The resulting concept, the governing locus, is not a new category of responsibility-bearer but a criterion for identifying who must adopt the corporation’s reasons for permitting a defined use, reasons addressed to the people it materially affects. The article compares this criterion with decision rights, formal and real authority, accountability, and governance duties, and specifies how it applies when authority is divided or when formal and effective authority diverge. Contractualism supplies the standard of justification, stakeholder theory identifies whose interests count, and vulnerability affects the weight of their complaints. A defensible authorization must address purpose legitimacy, residual-risk acceptability, distribution of benefits and burdens, and contestation and remedy. A stakeholder-impact threshold with explicit criteria identifies uses requiring such authorization and reopens it when the system or its use materially changes. Recruitment and consumer-credit examples test the account, including cases of vendor opacity, continuous updating, unapproved changes of use, and unforeseeable harm. The obligation is ethical: it can help organize compliance with legal duties but neither replaces them nor settles questions reserved to public authorities. Whether it improves decisions, and at what cost, remains to be established empirically.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01592-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bamdad Shams"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1007/s43681-026-01592-4",
+      "first_seen_jst": "2026-12-10",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01592-4",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01592-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Authorization responsibility in organizational AI governance: an authority-based account",
+      "url": "https://doi.org/10.1007/s43681-026-01592-4"
+    },
+    {
+      "abstract": "Abstract Scholarship on EU migration and asylum law is largely critical in orientation, yet it has rarely drawn on civil society actors’ legal mobilisation – which has been studied elsewhere – as material for that critique. This article asks what EU legal mobilisation can reveal about the assumptions and conceptions underpinning EU migration and asylum law, and what those conceptions enable and preclude. To that end, it builds on the concept of framing, as developed mainly in socio-legal and social movement studies, to advance a ‘solidarity framings’ approach. Coupling the framing lens with the way civil society actors express their solidarity projects through EU law, the approach shows how EU law both enables those framings and provides the terrain on which the conceptions of solidarity embedded in it are contested. The article puts forward solidarity framings as a point of entry for a critical inquiry into EU migration and asylum law, attentive to the competing meanings of solidarity held in its ‘legal stock’. In doing so, it also addresses a gap in the EU legal mobilisation literature, which has attended less to how actors frame the law they mobilise and how their interpretations relate to its dominant readings. The argument is developed through an analysis of direct actions before the Court of Justice of the European Union and European Citizens’ Initiatives, drawing its examples from four civil society actors and alliances: Stop Border Violence, We are a Welcoming Europe, Front-LEX and Not on Our Border Watch.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/elo.2026.10118"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Veronica Corcodel"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/elo.2026.10118",
+      "first_seen_jst": "2026-12-10",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10118",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/elo.2026.10118"
+      ],
+      "requires_manual_verification": false,
+      "title": "Solidarity Framings: Legal Mobilisation and the Contested Meanings of Solidarity in EU Migration and Asylum Law",
+      "url": "https://doi.org/10.1017/elo.2026.10118"
+    },
+    {
+      "abstract": "Abstract This paper introduces epistemic disobedience: a public and principled violation of epistemic norms aimed at correcting the epistemic environment. The concept is grounded in the assumption about epistemic dependence and modeled on the concept of civil disobedience. The main idea is that a system of norms robust enough to manage epistemic dependence in a community is also one in which distortions, once they settle in, reproduce themselves through ordinary compliance. When that happens, disruption and disobedience may be the only ways to address failures that compliance cannot. I develop the account through the #MeToo movement’s demand to “believe women” as an example.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/epi.2026.10143"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sahar Heydari Fard"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/epi.2026.10143",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/epi.2026.10143",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/epi.2026.10143"
+      ],
+      "requires_manual_verification": false,
+      "title": "Epistemic Disobedience",
+      "url": "https://doi.org/10.1017/epi.2026.10143"
+    },
+    {
+      "abstract": "Abstract The concept of experiential knowledge (EK) has gained considerable traction in healthcare studies and patient and public involvement initiatives, promising to restore the balance of power between patients and healthcare professionals. However, this paper argues that, viewed from the perspective of social epistemology, it is fundamentally unsound. Drawing on Sellars’ critique of the “myth of the epistemic given,” it contends that EK embodies a failed attempt to reconcile two requirements: (1) grounding justification in the immediacy and infallibility of first-person experience and (2) claiming a normative authority that can only be socially attributed. This tension accounts for EK’s ambiguous relationship with professional knowledge and expertise: are they distinct but complementary, or do they challenge each other? Neither option is viable, for the same reason: an epistemic standing that is constitutively immune to outside challenge cannot be exercised but only conferred. Social epistemology should therefore refrain from importing the concept of EK. The analysis nonetheless yields a criterion, answerability, that applies to EK and alternative frameworks such as standpoint. It distinguishes self-correcting peer practices from echo chambers and suggests why reflexive versions of standpoint theory, whatever their own unresolved difficulties, are better placed than EK to address epistemic injustices in healthcare. What EK legitimately sought to secure is not a distinctive kind of knowledge, but a standing in the normative space of reasons.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/epi.2026.10168"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Aude Bandini"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/epi.2026.10168",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/epi.2026.10168",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/epi.2026.10168"
+      ],
+      "requires_manual_verification": false,
+      "title": "Experiential Knowledge: A New Tool for Social Epistemology?",
+      "url": "https://doi.org/10.1017/epi.2026.10168"
+    },
+    {
+      "abstract": "Abstract Reason-giving is a core element of modern constitutional democracies. Yet, today’s widespread reason-giving obligations are neither universal nor timeless. They are the product of a long historical development in which the realm of reasons has gradually expanded across ever broader domains of governmental activity. To understand this remarkable rise of reason-giving, this Article analyzes reason-giving obligations in three legal systems: Austria, Germany, and the United States. It reconstructs the historical and doctrinal development and identifies the institutional dynamics and normative concerns that have driven this development. While there are striking convergences, a key structural divergence remains: in the United States, regulations are firmly placed within the realm of reasons; in Austria and Germany, they generally are not. After examining the foundations of this fault line, the Article considers whether this transatlantic gap should be narrowed. There are compelling arguments for extending reason-giving obligations for regulations in Austria and Germany, but doing so also carries risks.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/glj.2026.10262"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lorenz Dopplinger"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/glj.2026.10262",
+      "first_seen_jst": "2026-12-10",
+      "journal": "German Law Journal",
+      "journal_id": "J126",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/glj.2026.10262",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/glj.2026.10262"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Rise of Reason-Giving: A Comparative Study of Austria, Germany, and the United States",
+      "url": "https://doi.org/10.1017/glj.2026.10262"
+    },
+    {
+      "abstract": "Abstract This Article considers the United Kingdom’s recent decision to implement certain components of the Model Law on Recognition and Enforcement of Insolvency-Related Judgments and the Model Law on Enterprise Group Insolvency due to the desire to maintain the Gibbs rule. The Gibbs rule prevents the discharge of debt controlled by English law through foreign insolvency proceedings that lack the United Kingdom’s consent. The United States, in recent judicial decisions, berated the Gibbs rule for opposing the United States’ statutory intent of universalism pursuant to Chapter 15 of the U.S. Bankruptcy Code. I argue that, given the United States’ refusal of the United Kingdom’s predominant barrier to the incorporation of the New Model Laws, the United States should take the lead with adopting the New Model Laws. This will have two predominant impacts on the global stage of cross-border insolvency: (1) it will re-emphasize to the remainder of the world that the United States is still pursuing universalism as its cross-border insolvency policy contrary to territorialism-oriented judicial decisions over the past decade, and (2) other countries will follow the United States’ lead due to its sheer presence as an economic powerhouse which will serve to heighten corporate efficiency for businesses operating internationally.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/glj.2026.10266"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Edoardo Muzzi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/glj.2026.10266",
+      "first_seen_jst": "2026-12-10",
+      "journal": "German Law Journal",
+      "journal_id": "J126",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/glj.2026.10266",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/glj.2026.10266"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Denial of\n                    Gibbs\n                    : Paving a Road to the New Model Laws",
+      "url": "https://doi.org/10.1017/glj.2026.10266"
+    },
+    {
+      "abstract": "Abstract This case study examines the development of Merck’s Keytruda (pembrolizumab), first approved by the FDA in 2014 and now one of the world’s best-selling drugs, generating $31.7 billion in sales in 2025 and $179 billion in cumulative sales through mid-2026. The study traces Keytruda’s development to decades of research on monoclonal antibodies, immune checkpoints, and cancer immunology, much of it supported by governments, universities, and charities rather than Merck. We estimate that the cost of the five trials cited in the FDA medical review for Keytruda’s initial approval at $79.5 million before approval, or $55.4 million after an estimated $24.1 million Orphan Drug Tax Credit subsidy. Additionally, we examine Keytruda’s expansion to 44 FDA-approved indications across 19 cancer types, including 17 approved orphan indications, and the use of accelerated approvals and post-approval trials. We conclude with an analysis of Keytruda’s pricing, international access, patent strategies, and recommendations concerning transparency and the funding of post-approval clinical trials.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10322"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "James Packard Love",
+        "Arianna Schouten",
+        "Claire Cassedy",
+        "Kathryn Ardizzone",
+        "Kavian Kulasabanathan",
+        "Luis Gil Abinader",
+        "Manon Ress"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/jme.2026.10322",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10322",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10322"
+      ],
+      "requires_manual_verification": false,
+      "title": "Keytruda: A Village, Orphans, and a Best-Selling Drug",
+      "url": "https://doi.org/10.1017/jme.2026.10322"
+    },
+    {
+      "abstract": "Abstract The authors discuss a proposed state regulation that would have mandated transgender-related care be reviewed by a “medical ethicist.” While the requirement was dropped after a notice and comment period, the authors note that similar rules may be proposed in the future. The authors describe the history of what they call ethics “triggers” and “mandates.” Through comparison and contrast to other ethics triggers and mandates, reference to professional guidelines for healthcare ethics consultants, and articulation of the downstream implications of a medical ethicist review requirement, the authors explain why similar rules or regulations should be resisted in the future. They further argue that healthcare ethics consultants are not appropriately positioned to resolve societally contested or politicized moral issues in their clinical ethics work.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10329"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hilary Mabel",
+        "Jacob Moses",
+        "Laura Guidry-Grimes",
+        "Theodore E Schall"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/jme.2026.10329",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10329",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10329"
+      ],
+      "requires_manual_verification": false,
+      "title": "What a Proposed Gender-Affirming Care Restriction Can Teach Us About the Scope of Clinical Ethics Work",
+      "url": "https://doi.org/10.1017/jme.2026.10329"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921626101431/resource/name/firstPage-pdf-S0023921626101431a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/lsr.2026.10143"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "David Garland"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/lsr.2026.10143",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Law &amp; Society Review",
+      "journal_id": "J020",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10143",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/lsr.2026.10143"
+      ],
+      "requires_manual_verification": true,
+      "title": "The shifting foundations of America’s penal state",
+      "url": "https://doi.org/10.1017/lsr.2026.10143"
+    },
+    {
+      "abstract": "Abstract Manchak and Weatherall formulate the black hole information paradox as a failure of predictability in black hole evaporation spacetimes, diagnosed by non-global hyperbolicity. I offer a strategy for resolving this paradox. I argue that failures of predictability in black hole evaporation are not well diagnosed by non-global hyperbolicity. I then consider two weakenings of global hyperbolicity: prediction and retrodiction friendliness, the failure of which could ground a new paradox. However, deidealized black hole evaporation models can be prediction and retrodiction friendly. Therefore the information paradox cannot be based on failures of global hyperbolicity, nor on either retrodiction or prediction unfriendliness.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10288"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Dominic John Ryder"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/psa.2026.10288",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10288",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10288"
+      ],
+      "requires_manual_verification": false,
+      "title": "Is Black Hole Evaporation Prediction Friendly?",
+      "url": "https://doi.org/10.1017/psa.2026.10288"
+    },
+    {
+      "abstract": "Abstract De Melo-Martín (2024) claims (1) prohibitions against undermining public trust and using objectionable values can be reduced to concerns about epistemic distortion and value imposition; and (2) these four concerns largely map onto the desiderata given by Holman and Wilholt (2022) for solving the New Demarcation Problem. Contra (1) we show each concern provides independent considerations and contra (2) we argue that while there is a relationship, it is not identity. Rather, de Melo-Martín identifies obligations that cannot be compromised; whereas Holman and Wilholt identify aspirations that may be traded off in considering alternative ideals for values in science.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10307"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bennett Holman",
+        "T.Y. Branch"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/psa.2026.10307",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10307",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10307"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Moral Terrain of the New Demarcation Problem: A Response to de Melo-Martín",
+      "url": "https://doi.org/10.1017/psa.2026.10307"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101442/resource/name/firstPage-pdf-S0034670526101442a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101442"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Brian Berkey"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s0034670526101442",
+      "first_seen_jst": "2026-12-10",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101442",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101442"
+      ],
+      "requires_manual_verification": true,
+      "title": "Andrew Lister: Justice and Reciprocity (Oxford: Oxford University Press, 2024. Pp i, 304.)",
+      "url": "https://doi.org/10.1017/s0034670526101442"
+    },
+    {
+      "abstract": "Abstract Ordinary people assume that pain is a natural experiential category that includes both sensory and emotional experiences. Yet for various reasons, it can be difficult to make sense of how such disparate experiences could have something in common, i.e., how they could both, at times, be painful. Here, I first briefly offer an account of sensory pain according to which sensory pains are unified in terms of what I call “experienced negative valence.” I then offer an account of emotional pain, describing two distinct kinds of painful emotional phenomena: (1) negative emotional episodes and (2) negative affective perspectives. Finally, I argue that experienced negative valence can account for the painfulness of both painful sensory and painful emotional experiences. However, in the case of emotional experiences deemed painful, it is not sensations, but the experience of entertaining certain thoughts – thoughts about what matters most to us – that hurts.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100533"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jennifer Hawkins"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s0953820826100533",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100533",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100533"
+      ],
+      "requires_manual_verification": false,
+      "title": "What Emotional Pain Is and What’s Painful About It",
+      "url": "https://doi.org/10.1017/s0953820826100533"
+    },
+    {
+      "abstract": "Abstract This paper investigates what pleasure is and what makes an experience pleasurable. I assess three dominant approaches: (i) Ryle’s dispositional view, identifying pleasure with behavioural tendencies; (ii) Feldman’s attitudinal view, treating pleasure as a propositional attitude; and (iii) a feelings-based view, informed by Arnold and Aydede, distinguishing pleasure from mere sensation. I argue that Ryle misses the immediacy of first-person awareness, and Feldman evacuates pleasure of its distinctive feel. Turning to the internalism–externalism debate, I note that internalists locate pleasantness within experience, while externalists tie it to desire or endorsement. Each captures something important: internalism aligns with neuroscientific distinctions between ‘liking’ and ‘wanting’, and externalism reflects our sense that pleasure involves affirmation. I propose a hybrid account: pleasure is a distinctive feeling we apprehend as desirable – a felt, evaluative ‘welcoming’ of experience. In rational agents this appears as an intuitive judgement of intrinsic value, without reducing pleasure to sensation or attitude.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100545"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Katarzyna de Lazari-Radek"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s0953820826100545",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100545",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100545"
+      ],
+      "requires_manual_verification": false,
+      "title": "On the Notion of Pleasure",
+      "url": "https://doi.org/10.1017/s0953820826100545"
+    },
+    {
+      "abstract": "Abstract A principal party who can order someone at will to deliver a message for her wields power over that person. Consequently, she bears a moral burden to appreciate that recipients often resent an unwelcome messenger, for reasons we must dissect. The principal’s burden also includes assessing how the properties of her message – its content, medium, circumstances of delivery, and likely impact – interact to determine the ethics of commissioning a messenger. In contrast to the principal, her messenger might seem like a lowly pawn who bears no responsibility for an objectionable commission: ‘Don’t shoot the messenger!’ But, that impression would be mistaken. He is accountable for his commission, even though he is only sometimes well-informed about its contours. He can be compared to two other agents who take instructions from principals: the conscientious soldier and the defence lawyer.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100636"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Kimberley Brownlee"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s0953820826100636",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100636",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100636"
+      ],
+      "requires_manual_verification": false,
+      "title": "How to Send a Message",
+      "url": "https://doi.org/10.1017/s0953820826100636"
+    },
+    {
+      "abstract": "Abstract This special issue develops the concept of judicial agency, building on the pioneering work of Mustafa Emirbayer and Anne Mische, as a heuristic for understanding the varied ways in which the judges – through the interplay between habit, imagination and judgment – engage with different structural environments, simultaneously reproducing and transforming them. Moving beyond the normative limitations of judicial activism and the predominant focus on resistance, we consider judicial agency as analytically more capacious. What distinguishes judicial agency from the broader study of judicial behaviour is its dual analytical anchor in relationality and context. Drawing on relational sociology, the contributions move relational analysis beyond asking whether judges are embedded in networks that facilitate or constrain particular behaviours. They always are. Actors, perceptions, vulnerabilities, capacities and possibilities for action that make particular forms of agency conceivable are all relationally produced. At the same time, context is more than just the background against which judicial agency unfolds: it is constitutive of the forms that agency can take and of the meanings attached to them. How do judges exercise agency under conditions of illiberal pressure? Contributions examine judicial agency across different gradients of illiberalism, from emerging threats and democratic backsliding to autocratic legalism, wartime pressure and contested rule-of-law restoration.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100779"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Agnieszka Kubal",
+        "Pola Cebulak"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s1744552326100779",
+      "first_seen_jst": "2026-12-10",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100779",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100779"
+      ],
+      "requires_manual_verification": false,
+      "title": "Conceptualising judicial agency across a spectrum of illiberalism",
+      "url": "https://doi.org/10.1017/s1744552326100779"
+    },
+    {
+      "abstract": "Abstract This article reconstructs the mobilisation of legal professionals around constitutionalising safeguards for the integrity and independence of the German Federal Constitutional Court. The 2024 changes to both the Basic Law and the Law on the Federal Constitutional Court were brought forward not only by political forces, but also by an unexpectedly fast and successful solidarity and mobilisation of legal professionals’ associations. On the basis of qualitative, document- and interview-based research, the article argues that this form of preventive collective action was spurred by the engagement of legal professionals in social practices of comparison and reflection on similarities between legal systems. This engagement helped build the capacity to recognise and react to potential threats to the rule of law. The article contributes to ongoing discussions on the rule-of-law backsliding and judicial agency by analysing the relational conditions of anticipatory defences of the rule of law – that is, the preventive strategies in times of stability but with emerging threats of illiberalism.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100780"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Birgit Apitzsch",
+        "Zeynep Bozkurt"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s1744552326100780",
+      "first_seen_jst": "2026-12-10",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100780",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100780"
+      ],
+      "requires_manual_verification": false,
+      "title": "Capacity-building through comparison? How legal professionals mobilised for the resilience of the German Federal Constitutional Court",
+      "url": "https://doi.org/10.1017/s1744552326100780"
+    },
+    {
+      "abstract": "Abstract This article examines judicial agency during Poland’s post-illiberal transition, focusing on contested reforms concerning judges appointed after the 2018 politicisation of the National Council of the Judiciary. Drawing on twenty-three interviews with pre- and post-2018 judges, it conceptualises judicial agency as a function of relational status perception: judges’ understandings of their own legitimacy are shaped not only by law but also by relationships with peers, political institutions, judicial associations, media and the wider public. The findings reveal contrasting patterns. Pre-2018 judges’ status security is associated with continued proactive mobilisation, while post-2018 judges experience relationally produced status vulnerability, which encourages pragmatic restraint and acceptance of individual status verification. Moving beyond a binary opposition between liberal resistance and illiberal entrenchment, the article demonstrates that judicial agency is adaptable to changing political circumstances and ranges from collective mobilisation to strategic non-action.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100834"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Aleksandra Dzięgielewska"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1017/s1744552326100834",
+      "first_seen_jst": "2026-12-10",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100834",
+      "publisher_online_date": "2026-12-09",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100834"
+      ],
+      "requires_manual_verification": false,
+      "title": "Judicial agency in Poland’s post-illiberal transition: relationality of judges’ status perception and responses to status reform",
+      "url": "https://doi.org/10.1017/s1744552326100834"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/analys/anag102",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Robert Noggle"
       ],
       "crossref_online_date": "2026-12-09",
       "crossref_subtype": "",
       "date": "2026-12-09",
-      "doi": "10.1515/mopp-2025-0073",
-      "first_seen_jst": "2026-12-09",
-      "journal": "Moral Philosophy and Politics",
-      "journal_id": "J041",
+      "doi": "10.1093/analys/anag102",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Analysis",
+      "journal_id": "J097",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": false,
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1515/mopp-2025-0073"
+        "https://doi.org/10.1093/analys/anag102"
       ],
       "requires_manual_verification": true,
-      "title": "Rights and Overflowing Duties: Qualifying the Human Rights Approach in Climate Ethics and Climate Law",
-      "url": "https://doi.org/10.1515/mopp-2025-0073"
+      "title": "On Mental (and Bodily) Interferences",
+      "url": "https://doi.org/10.1093/analys/anag102"
+    },
+    {
+      "abstract": "Abstract “Who are the target consumers of empirical constitutional studies (ECS)?” This question, alluded to but left unanswered in Mila Versteeg’s Foreword, guides my inquiry in this Afterword, as it raises fundamental issues concerning ECS’s scientific character with broader implications for the future of the constitutional project. Drawing on the dual distinction between information and knowledge, on the one hand, and between knowledge and action, on the other, I argue that ECS has established itself as an epistemic enterprise in an unusual way: by applying social scientific methods to test the soundness of received propositions in constitutional discourse, which are not grounded in epistemic objects but instead largely reflect choices among normative visions. This distinctive position accounts for ECS’s characteristically tentative prescriptions and ambivalence about its target consumers. Through a thought experiment, I further suggest that constitutional orders established strictly on the ECS model would move toward a landscape of constitutional sunset. In the ECS world, constitutions would have expiration dates to allow for periodic replacement based on up-to-date empirical information and knowledge, and thus would no longer serve as enduring guides for political action. Whether to abandon the current, imperfect constitutional project in favor of an ECS-inspired laboratory-like sunset constitutionalism is a question to be answered through political action, not scientific knowledge.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag135"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ming-Sung Kuo"
+      ],
+      "crossref_online_date": "2026-12-09",
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1093/icon/moag135",
+      "first_seen_jst": "2026-12-10",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag135"
+      ],
+      "requires_manual_verification": true,
+      "title": "Knowledge, action, and sunsetting constitutionalism in the world of empirical constitutional studies: Afterword to the Foreword by Mila Versteeg",
+      "url": "https://doi.org/10.1093/icon/moag135"
+    },
+    {
+      "abstract": "ABSTRACT My aim in this article is to introduce and motivate a surprisingly neglected view of epistemic excellence. Contemporary virtue epistemology typically understands such excellence either as a species of competence (most prominently in Sosa 2007, 2010, 2015, 2021) or as a species of moral virtue (most prominently in Zagzebski 1996, 2020). I suggest instead that epistemic excellence is a distinctively epistemic species of a more abstract category of virtue in general—a category I seek to explicate. On this view, epistemic excellence differs from competence in disposing its possessor not only to succeed when making epistemic attempts—for example, when judging on whether P—but also to make such attempts in the first place on relevant occasions. It differs, in turn, from moral virtue in what counts as an attempt and as success. These differences, I argue, give the proposed account important advantages over its established rivals. Unlike Sosa's competence‐based view, it can easily explain why not making epistemic attempts can itself constitute shortcomings of epistemic excellence. And, unlike Zagzebski‐style responsibilism, it offers a virtue‐based account of epistemic excellence that avoids concerns about collapsing the distinction between epistemic and moral normativity.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/nous.70082",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70082",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70082"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "David Horst"
+      ],
+      "crossref_online_date": "2026-12-09",
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1111/nous.70082",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Noûs",
+      "journal_id": "J086",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/nous.70082",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70082",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70082"
+      ],
+      "requires_manual_verification": true,
+      "title": "Epistemic Excellence",
+      "url": "https://doi.org/10.1111/nous.70082"
+    },
+    {
+      "abstract": "ABSTRACT Although perceptual experiences can have a wide variety of contents, there are also important limitations on the experiential contents that can occur. This observation has resulted in the development of two important debates regarding “experiential structures” and “laws of appearance.” However, although these two debates appear to cover similar subject matter, they have been conducted separately in the context of distinct research questions. The goal of this article is to connect these debates by developing a conceptual framework that characterizes experiential structures and laws of appearance as two types of a broader category of “structural experiential aspects.” It is argued that recognizing the relationship between debates about experiential structures and laws of appearance can initiate a fruitful, theoretical project of investigations into the structural aspects of perceptual experiences. In particular, the article shows how a developed framework can help to specify key concepts that are relevant to debates concerning the structural aspects of experiences, especially those regarding the invariant character of structural aspects and their modally specific or amodal status.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/phpr.70182",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70182",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70182"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Błażej Skrzypulec"
+      ],
+      "crossref_online_date": "2026-12-09",
+      "crossref_subtype": "",
+      "date": "2026-12-09",
+      "doi": "10.1111/phpr.70182",
+      "first_seen_jst": "2026-12-10",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/phpr.70182",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70182",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70182"
+      ],
+      "requires_manual_verification": true,
+      "title": "Experiential Structures and Laws of Appearance",
+      "url": "https://doi.org/10.1111/phpr.70182"
     },
     {
       "abstract": "",
@@ -1451,13 +1692,13 @@
   },
   "political_backlog_unverified_count": 35,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 11,
-  "raw_candidate_count": 38,
-  "research_candidate_abstracts_available": 30,
-  "research_candidate_abstracts_missing": 7,
+  "publisher_first_online_in_window_verified_count": 23,
+  "raw_candidate_count": 45,
+  "research_candidate_abstracts_available": 39,
+  "research_candidate_abstracts_missing": 6,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 37,
+  "research_candidate_unverified_count": 45,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-09",
-  "window_start_jst": "2026-12-02"
+  "window_end_jst": "2026-12-10",
+  "window_start_jst": "2026-12-03"
 }

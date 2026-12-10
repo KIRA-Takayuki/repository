@@ -1,7 +1,7 @@
 {
-  "collected_at_utc": "2026-12-10T10:07:42.210254+00:00",
+  "collected_at_utc": "2026-12-10T10:23:38.766784+00:00",
   "window_end": "2026-12-10",
-  "candidate_count": 44049,
+  "candidate_count": 45382,
   "checks": {
     "openalex": false,
     "crossref": true,
@@ -16,20 +16,146 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2072,
+      "raw_records_scanned": 812,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "expected": 2080,
-          "unique": 2072,
-          "pages": 21,
-          "mode": "basic"
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2099,
+          "error": "API count changed from 2099 to 2089",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-12-03",
+          "unique": 600,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1603,
+          "error": "API count changed from 1603 to 1605",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-11-29",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 469,
+          "error": "API count changed from 469 to 468",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-11-27",
+          "unique": 347,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 347
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-11-29",
+          "unique": 121,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 121
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "unique": 600,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1135,
+          "error": "API count changed from 1135 to 1136",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 746,
+          "error": "API count changed from 746 to 751",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 342,
+          "error": "API count changed from 342 to 343"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 344,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": true,
+          "expected": 344
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 407,
+          "error": "API count changed from 407 to 408"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 411,
+          "error": "API count changed from 411 to 410"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 400,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 414,
+          "error": "API count changed from 414 to 415"
         }
       ],
       "complete": false,
       "errors": [
-        "subfield 1211: Unique results 2072 != API count 2080; incomplete scan"
+        "subfield 1211: API count changed from 414 to 415"
       ]
     },
     "Philosophy": {
@@ -39,21 +165,87 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2070,
+      "raw_records_scanned": 2307,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "expected": 2078,
-          "unique": 2070,
-          "pages": 21,
-          "mode": "basic"
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2257,
+          "error": "API count changed from 2257 to 2279",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-12-03",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1628,
+          "error": "API count changed from 1628 to 1629",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-11-29",
+          "unique": 469,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 469
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "unique": 200,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1162,
+          "error": "API count changed from 1162 to 1165",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-01",
+          "unique": 764,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 764
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "unique": 401,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 401
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-10",
+          "unique": 673,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 673
         }
       ],
-      "complete": false,
-      "errors": [
-        "subfield 1211: Unique results 2070 != API count 2078; incomplete scan"
-      ]
+      "complete": true,
+      "errors": []
     },
     "History & Philosophy of Science": {
       "taxonomy": [
@@ -62,21 +254,21 @@
           "name": "History and Philosophy of Science"
         }
       ],
-      "raw_records_scanned": 1318,
+      "raw_records_scanned": 1441,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "expected": 1324,
-          "unique": 1318,
-          "pages": 14,
-          "mode": "basic"
+          "unique": 1441,
+          "pages": 8,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 1441
         }
       ],
-      "complete": false,
-      "errors": [
-        "subfield 1207: Unique results 1318 != API count 1324; incomplete scan"
-      ]
+      "complete": true,
+      "errors": []
     },
     "Law": {
       "taxonomy": [
@@ -85,21 +277,42 @@
           "name": "Law"
         }
       ],
-      "raw_records_scanned": 9272,
+      "raw_records_scanned": 10272,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "expected": 9415,
-          "unique": 9272,
-          "pages": 95,
-          "mode": "basic"
+          "unique": 0,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 10272,
+          "split": "basic paging limit"
+        },
+        {
+          "from": "2026-11-26",
+          "to": "2026-12-03",
+          "unique": 7216,
+          "pages": 37,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 7216
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-10",
+          "unique": 3056,
+          "pages": 16,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 3056
         }
       ],
-      "complete": false,
-      "errors": [
-        "subfield 3308: Unique results 9272 != API count 9415; incomplete scan"
-      ]
+      "complete": true,
+      "errors": []
     },
     "Political Science": {
       "taxonomy": [
@@ -108,30 +321,30 @@
           "name": "Political Science and International Relations"
         }
       ],
-      "raw_records_scanned": 8014,
+      "raw_records_scanned": 8979,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "expected": 8109,
-          "unique": 8014,
-          "pages": 82,
-          "mode": "basic"
+          "unique": 8979,
+          "pages": 45,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 8979
         }
       ],
-      "complete": false,
-      "errors": [
-        "subfield 3320: Unique results 8014 != API count 8109; incomplete scan"
-      ]
+      "complete": true,
+      "errors": []
     }
   },
   "crossref": {
     "Ethics": [
       {
         "query": "ethics",
-        "count": 591,
+        "count": 592,
         "complete": true,
-        "total_results": 591
+        "total_results": 592
       },
       {
         "query": "moral philosophy",
@@ -147,9 +360,9 @@
       },
       {
         "query": "normative ethics",
-        "count": 704,
+        "count": 706,
         "complete": true,
-        "total_results": 704
+        "total_results": 706
       }
     ],
     "Philosophy": [
@@ -173,31 +386,31 @@
       },
       {
         "query": "political philosophy",
-        "count": 1728,
+        "count": 1729,
         "complete": true,
-        "total_results": 1728
+        "total_results": 1729
       }
     ],
     "History & Philosophy of Science": [
       {
         "query": "philosophy of science",
-        "count": 19000,
+        "count": 19035,
         "complete": true,
-        "total_results": 19000
+        "total_results": 19035
       },
       {
         "query": "history of science",
-        "count": 20148,
+        "count": 20188,
         "complete": true,
-        "total_results": 20148
+        "total_results": 20188
       }
     ],
     "Law": [
       {
         "query": "law",
-        "count": 2837,
+        "count": 2839,
         "complete": true,
-        "total_results": 2837
+        "total_results": 2839
       },
       {
         "query": "jurisprudence",
@@ -207,29 +420,29 @@
       },
       {
         "query": "legal theory",
-        "count": 4019,
+        "count": 4024,
         "complete": true,
-        "total_results": 4019
+        "total_results": 4024
       }
     ],
     "Political Science": [
       {
         "query": "political science",
-        "count": 19693,
+        "count": 19732,
         "complete": true,
-        "total_results": 19693
+        "total_results": 19732
       },
       {
         "query": "political theory",
-        "count": 3614,
+        "count": 3618,
         "complete": true,
-        "total_results": 3614
+        "total_results": 3618
       },
       {
         "query": "political institutions",
-        "count": 1821,
+        "count": 1822,
         "complete": true,
-        "total_results": 1821
+        "total_results": 1822
       }
     ]
   },
@@ -251,9 +464,9 @@
       "法学一般（ローレビュー等）": 7
     },
     "counts": {
-      "journal_only": 18,
-      "discipline_only": 1,
-      "both": 27
+      "journal_only": 12,
+      "discipline_only": 2,
+      "both": 33
     }
   }
 }

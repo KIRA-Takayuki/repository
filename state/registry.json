@@ -1482,9 +1482,10 @@
     ],
     "name": "Journal of Japanese Law",
     "notes": [
-      "Confirmed online and print ISSNs in the ISSN International Centre catalogue; Yale print ISSN also confirmed by publisher. 2026-10-21"
+      "Confirmed online and print ISSNs in the ISSN International Centre catalogue; Yale print ISSN also confirmed by publisher. 2026-10-21",
+      "OpenAlex sources matched both ISSNs (ZJapanR publisher archive): verified 2026-12-10."
     ],
-    "openalex_id": null,
+    "openalex_id": "S4306535602",
     "status": "identified"
   },
   "J128": {
@@ -1973,11 +1974,13 @@
   "J166": {
     "issn": "1868-7067",
     "issns": [
-      "1868-7067"
+      "1868-7067",
+      "0022-6882"
     ],
     "name": "JuristenZeitung (JZ)",
     "notes": [
-      "ISSN supplied/checked during 2026-12-06 reconciliation"
+      "ISSN supplied/checked during 2026-12-06 reconciliation",
+      "Print ISSN 0022-6882 verified on Mohr Siebeck current issue and registered in Crossref: 2026-12-10."
     ],
     "openalex_id": null,
     "status": "identified"

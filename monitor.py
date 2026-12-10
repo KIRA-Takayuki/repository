@@ -56,8 +56,9 @@ def get(session: requests.Session, url: str, params: dict | None = None) -> dict
                 raise requests.HTTPError(f'HTTP {response.status_code}: {url}')
             response.raise_for_status()
             return response.json()
-        except (requests.RequestException, ValueError):
-            if n == 3:
+        except (requests.RequestException, ValueError) as exc:
+            status = getattr(getattr(exc, 'response', None), 'status_code', None)
+            if n == 3 or (status is not None and 400 <= status < 500 and status != 429):
                 raise
             time.sleep(2 ** n)
     raise RuntimeError('unreachable')
@@ -162,18 +163,34 @@ def crossref_candidates(session: requests.Session, issn: str, start: dt.date, en
 
 
 def openalex_candidates(session: requests.Session, source_id: str, start: dt.date, end: dt.date):
-    works = []
-    page = 1
-    for _ in range(8):
-        params={'filter': f'primary_location.source.id:{source_id},from_publication_date:{start.isoformat()},to_publication_date:{end.isoformat()}',
-            'per_page': 100, 'page': page}
-        if os.getenv('OPENALEX_API_KEY'): params['api_key']=os.getenv('OPENALEX_API_KEY')
+    works, ids = [], set()
+    expected = None
+    for page in range(1, 9):
+        params = {
+            'filter': f'primary_location.source.id:{source_id},from_publication_date:{start.isoformat()},to_publication_date:{end.isoformat()}',
+            'sort': 'openalex:asc', 'per_page': 200, 'page': page,
+        }
+        if os.getenv('OPENALEX_API_KEY'):
+            params['api_key'] = os.getenv('OPENALEX_API_KEY')
         js = get(session, 'https://api.openalex.org/works', params)
-        chunk = js.get('results', [])
-        works += chunk
-        if len(chunk) < 100:
+        count = (js.get('meta') or {}).get('count')
+        chunk = js.get('results')
+        if type(count) is not int or count < 0 or not isinstance(chunk, list):
+            raise ValueError('OpenAlex missing accurate count/results')
+        if expected is None:
+            expected = count
+        elif count != expected:
+            raise ValueError('OpenAlex count changed during paging')
+        for w in chunk:
+            wid = w.get('id')
+            if not wid or wid in ids:
+                raise ValueError('OpenAlex missing or repeated work ID')
+            ids.add(wid)
+        works.extend(chunk)
+        if len(ids) == expected:
             return works, False
-        page += 1
+        if len(ids) > expected or len(chunk) != 200:
+            raise ValueError(f'OpenAlex incomplete: {len(ids)} unique works versus {expected}')
     return works, True
 
 

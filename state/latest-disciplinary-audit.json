@@ -1,13 +1,13 @@
 {
-  "collected_at_utc": "2026-12-10T10:23:38.766784+00:00",
+  "collected_at_utc": "2026-12-10T10:39:59.941202+00:00",
   "window_end": "2026-12-10",
-  "candidate_count": 45382,
+  "candidate_count": 45386,
   "checks": {
-    "openalex": false,
+    "openalex": true,
     "crossref": true,
-    "journals": false
+    "journals": true
   },
-  "passed": false,
+  "passed": true,
   "openalex": {
     "Ethics": {
       "taxonomy": [
@@ -16,147 +16,21 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 812,
+      "raw_records_scanned": 2308,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 2099,
-          "error": "API count changed from 2099 to 2089",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-12-03",
-          "unique": 600,
-          "pages": 4,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 1603,
-          "error": "API count changed from 1603 to 1605",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-11-29",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 469,
-          "error": "API count changed from 469 to 468",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-11-27",
-          "unique": 347,
-          "pages": 2,
+          "unique": 2308,
+          "pages": 24,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 347
-        },
-        {
-          "from": "2026-11-28",
-          "to": "2026-11-29",
-          "unique": 121,
-          "pages": 1,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": true,
-          "expected": 121
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-03",
-          "unique": 600,
-          "pages": 4,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 1135,
-          "error": "API count changed from 1135 to 1136",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 746,
-          "error": "API count changed from 746 to 751",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-11-30",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 342,
-          "error": "API count changed from 342 to 343"
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-11-30",
-          "unique": 344,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 2,
-          "complete": true,
-          "expected": 344
-        },
-        {
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 407,
-          "error": "API count changed from 407 to 408"
-        },
-        {
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 2,
-          "complete": false,
-          "expected": 411,
-          "error": "API count changed from 411 to 410"
-        },
-        {
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "unique": 400,
-          "pages": 3,
-          "mode": "basic",
-          "attempt": 3,
-          "complete": false,
-          "expected": 414,
-          "error": "API count changed from 414 to 415"
+          "expected": 2308
         }
       ],
-      "complete": false,
-      "errors": [
-        "subfield 1211: API count changed from 414 to 415"
-      ]
+      "complete": true,
+      "errors": []
     },
     "Philosophy": {
       "taxonomy": [
@@ -165,83 +39,18 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2307,
+      "raw_records_scanned": 2308,
       "queries": [
         {
           "from": "2026-11-26",
           "to": "2026-12-10",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 2257,
-          "error": "API count changed from 2257 to 2279",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-12-03",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 1628,
-          "error": "API count changed from 1628 to 1629",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-26",
-          "to": "2026-11-29",
-          "unique": 469,
-          "pages": 3,
+          "unique": 2308,
+          "pages": 24,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 469
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-03",
-          "unique": 200,
-          "pages": 2,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": false,
-          "expected": 1162,
-          "error": "API count changed from 1162 to 1165",
-          "split": "pagination or index changed"
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "unique": 764,
-          "pages": 4,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": true,
-          "expected": 764
-        },
-        {
-          "from": "2026-12-02",
-          "to": "2026-12-03",
-          "unique": 401,
-          "pages": 3,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": true,
-          "expected": 401
-        },
-        {
-          "from": "2026-12-04",
-          "to": "2026-12-10",
-          "unique": 673,
-          "pages": 4,
-          "mode": "basic",
-          "attempt": 1,
-          "complete": true,
-          "expected": 673
+          "expected": 2308,
+          "reused_subfield": "1211"
         }
       ],
       "complete": true,
@@ -260,7 +69,7 @@
           "from": "2026-11-26",
           "to": "2026-12-10",
           "unique": 1441,
-          "pages": 8,
+          "pages": 15,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
@@ -294,7 +103,7 @@
           "from": "2026-11-26",
           "to": "2026-12-03",
           "unique": 7216,
-          "pages": 37,
+          "pages": 73,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
@@ -304,7 +113,7 @@
           "from": "2026-12-04",
           "to": "2026-12-10",
           "unique": 3056,
-          "pages": 16,
+          "pages": 31,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
@@ -327,7 +136,7 @@
           "from": "2026-11-26",
           "to": "2026-12-10",
           "unique": 8979,
-          "pages": 45,
+          "pages": 90,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
@@ -394,9 +203,9 @@
     "History & Philosophy of Science": [
       {
         "query": "philosophy of science",
-        "count": 19035,
+        "count": 19039,
         "complete": true,
-        "total_results": 19035
+        "total_results": 19039
       },
       {
         "query": "history of science",
@@ -447,26 +256,33 @@
     ]
   },
   "journals": {
-    "journal_total": 176,
+    "journal_total": 172,
+    "publisher_only_ids": [
+      "J085",
+      "J129",
+      "J133",
+      "J163"
+    ],
+    "scanned_journal_total": 172,
     "collected_on": "2026-12-10",
     "fresh": true,
     "journal_scan_counts": {
-      "checked": 170,
-      "failed": 6,
+      "checked": 172,
+      "failed": 0,
       "truncated": 0,
       "unresolved": 0
     },
     "category_counts": {
-      "倫理学": 18,
-      "哲学一般": 11,
-      "政治哲学": 3,
-      "法哲学・法社会学": 6,
+      "倫理学": 19,
+      "哲学一般": 17,
+      "政治哲学": 13,
+      "法哲学・法社会学": 7,
       "法学一般（ローレビュー等）": 7
     },
     "counts": {
-      "journal_only": 12,
-      "discipline_only": 2,
-      "both": 33
+      "journal_only": 17,
+      "discipline_only": 0,
+      "both": 46
     }
   }
 }

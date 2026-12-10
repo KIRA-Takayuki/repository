@@ -75,68 +75,107 @@ def parse_categories():
             tax[label] = [{"error": str(exc)[:160]}]
     return tax
 
+class OpenAlexScanMismatch(RuntimeError):
+    """The records returned do not establish complete coverage of a window."""
+
+
 def openalex_pages(sid, label, diagnostics, lo=SINCE, hi=TODAY):
-    """Basic paging is permitted without a key; split date windows above 10k."""
+    """Scan stable ID order, splitting/retrying instead of accepting partial pages."""
     key = os.environ.get("OPENALEX_API_KEY", "").strip()
-    params = {"filter": f"from_publication_date:{lo},to_publication_date:{hi},topics.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
-              "sort": "publication_date:desc", "per_page": 100}
-    if key:
-        params["api_key"] = key
-    def fetch(extra):
-        return request_json("https://api.openalex.org/works", {**params, **extra})
-    first = fetch({"page": 1})
-    expected = (first.get("meta") or {}).get("count")
-    if not isinstance(expected, int) or expected < 0:
-        raise RuntimeError("Missing/invalid meta.count")
-    if expected > 10000 and not key:
-        if lo >= hi:
-            raise RuntimeError(f"Single-day result exceeds basic paging limit: {lo} ({expected})")
-        mid = lo + (hi-lo)//2
-        yield from openalex_pages(sid, label, diagnostics, lo, mid)
-        yield from openalex_pages(sid, label, diagnostics, mid+dt.timedelta(days=1), hi)
-        return
-    diag = {"from": str(lo), "to": str(hi), "expected": expected,
-            "unique": 0, "pages": 0, "mode": "cursor" if key and expected > 10000 else "basic"}
-    diagnostics.append(diag)
-    seen = set()
-    cursor_mode = diag["mode"] == "cursor"
-    res = fetch({"cursor": "*"}) if cursor_mode else first
-    cursor_seen = set()
-    page = 1
-    while True:
-        diag["pages"] += 1
-        batch = res.get("results")
-        if not isinstance(batch, list):
-            raise RuntimeError("Missing/invalid results")
-        fresh = []
-        for w in batch:
-            wid = w.get("id")
-            if not wid:
-                raise RuntimeError("Missing OpenAlex work ID")
-            if wid not in seen:
-                seen.add(wid)
-                fresh.append(w)
-        diag["unique"] = len(seen)
-        yield fresh
-        if cursor_mode:
-            cursor = (res.get("meta") or {}).get("next_cursor")
-            if not cursor:
-                break
-            if cursor in cursor_seen:
-                raise RuntimeError("Repeated cursor")
-            cursor_seen.add(cursor)
-            time.sleep(0.3)
-            res = fetch({"cursor": cursor})
-        else:
-            if page * 100 >= expected:
-                break
-            if not batch:
-                raise RuntimeError("Empty page before expected count")
-            page += 1
-            time.sleep(0.3)
-            res = fetch({"page": page})
-    if len(seen) != expected:
-        raise RuntimeError(f"Unique results {len(seen)} != API count {expected}; incomplete scan")
+    page_size = 200
+    fields = "id,doi,type,title,authorships,primary_location,publication_date,abstract_inverted_index"
+
+    def scan(start, end):
+        params = {
+            "filter": f"from_publication_date:{start},to_publication_date:{end},topics.subfield.id:{sid},type:article|review,primary_location.source.type:journal",
+            # Publication date is shared by many works. Sort by the unique ID
+            # so offset pagination has a stable tie-break even without a key.
+            "sort": "openalex:asc", "per_page": page_size, "select": fields,
+        }
+        if key:
+            params["api_key"] = key
+
+        def fetch(**paging):
+            return request_json("https://api.openalex.org/works", {**params, **paging})
+
+        def halves():
+            mid = start + (end - start) // 2
+            yield from scan(start, mid)
+            yield from scan(mid + dt.timedelta(days=1), end)
+
+        for attempt in range(1, 4):
+            diag = {"from": str(start), "to": str(end), "unique": 0, "pages": 0,
+                    "mode": "cursor" if key else "basic", "attempt": attempt,
+                    "complete": False}
+            diagnostics.append(diag)
+            try:
+                page, cursor = 1, "*"
+                cursors, seen, records = set(), set(), []
+                while True:
+                    res = fetch(cursor=cursor) if key else fetch(page=page)
+                    diag["pages"] += 1
+                    meta = res.get("meta") or {}
+                    count = meta.get("count")
+                    if type(count) is not int or count < 0:
+                        raise OpenAlexScanMismatch("Missing/invalid meta.count")
+                    if page == 1:
+                        expected = count
+                        diag["expected"] = expected
+                        if not key and expected > 10000:
+                            if start == end:
+                                raise RuntimeError(f"Single-day result exceeds basic paging limit: {start} ({expected})")
+                            diag["split"] = "basic paging limit"
+                            break
+                    elif count != expected:
+                        raise OpenAlexScanMismatch(f"API count changed from {expected} to {count}")
+                    batch = res.get("results")
+                    if not isinstance(batch, list):
+                        raise OpenAlexScanMismatch("Missing/invalid results")
+                    for w in batch:
+                        wid = w.get("id")
+                        if not wid or wid in seen:
+                            raise OpenAlexScanMismatch("Missing or repeated OpenAlex work ID")
+                        seen.add(wid)
+                    records.extend(batch)
+                    diag["unique"] = len(seen)
+                    if len(seen) > expected:
+                        raise OpenAlexScanMismatch(f"Unique results {len(seen)} > API count {expected}")
+                    if key:
+                        nxt = meta.get("next_cursor")
+                        if not nxt:
+                            break
+                        if nxt in cursors or not batch:
+                            raise OpenAlexScanMismatch("Repeated cursor or empty nonterminal page")
+                        cursors.add(nxt)
+                        cursor = nxt
+                    else:
+                        if page * page_size >= expected:
+                            break
+                        if len(batch) != page_size:
+                            raise OpenAlexScanMismatch("Short basic page before the last page")
+                    page += 1
+                    time.sleep(0.3)
+                if not diag.get("split") and len(seen) != expected:
+                    raise OpenAlexScanMismatch(f"Unique results {len(seen)} != API count {expected}")
+            except OpenAlexScanMismatch as exc:
+                diag["error"] = str(exc)
+                if start < end:
+                    diag["split"] = "pagination or index changed"
+                    yield from halves()
+                    return
+                if attempt == 3:
+                    raise
+                time.sleep(attempt)
+            else:
+                if diag.get("split"):
+                    yield from halves()
+                    return
+                diag["complete"] = True
+                for offset in range(0, len(records), page_size):
+                    yield records[offset:offset + page_size]
+                return
+
+    yield from scan(lo, hi)
 
 
 def merge_candidate(candidates, introduced, doi, record, source, labels=()):

@@ -59,7 +59,10 @@ jobs:
               gate = json.loads(Path('state/latest-quality-gate.json').read_text(encoding='utf-8'))
               valid = (info.get('collected_on') == today and info.get('fresh_today_jst') is True
                        and gate.get('checked_on_jst') == today
-                       and gate.get('status') == 'structurally_valid_not_semantically_verified')
+                       and gate.get('status') == 'structurally_valid_not_semantically_verified'
+                       and info.get('journal_total') == json.loads(Path('data/journals.json').read_text(encoding='utf-8'))['total']
+                       and (info.get('counts') or {}).get('checked') == info.get('journal_total')
+                       and not any((info.get('counts') or {}).get(k) for k in ('failed', 'unresolved', 'truncated')))
           except (OSError, ValueError, TypeError):
               pass
           if valid:

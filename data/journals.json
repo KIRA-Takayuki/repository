@@ -1,8 +1,8 @@
 {
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
-  "total": 176,
-  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history.",
+  "total": 172,
+  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history. 2026-12-10: 172 journals in automated DOI monitoring; four journals lacking verifiable current DOI feeds are preserved separately under publisher_only_journals, with original IDs and official URLs. The four do not count as successful automatic scans.",
   "journals": [
     {
       "id": "J001",
@@ -1211,20 +1211,6 @@
       "last_new_doi": null
     },
     {
-      "id": "J085",
-      "category": "法史学・法制史",
-      "journal": "Revue d’histoire des facultés de droit et de la culture juridique",
-      "site": "https://univ-droit.fr/recherche/portail-de-la-recherche/revue-d-histoire-des-facultes-de-droit-de-la-culture-juridique",
-      "domain": "univ-droit.fr",
-      "platform": "Other",
-      "issn": "1966-6713",
-      "openalex_id": null,
-      "source_method": "crossref+openalex+publisher",
-      "last_check": null,
-      "check_status": "not_checked",
-      "last_new_doi": null
-    },
-    {
       "id": "J086",
       "category": "哲学一般",
       "journal": "Noûs",
@@ -1840,20 +1826,6 @@
       "last_new_doi": null
     },
     {
-      "id": "J129",
-      "category": "フランス語",
-      "journal": "Droit & Philosophie",
-      "site": "https://www.droitphilosophie.com/",
-      "domain": "www.droitphilosophie.com",
-      "platform": "Other",
-      "issn": "2803-9653",
-      "openalex_id": null,
-      "source_method": "crossref+openalex+publisher",
-      "last_check": null,
-      "check_status": "not_checked",
-      "last_new_doi": null
-    },
-    {
       "id": "J130",
       "category": "フランス語",
       "journal": "Revue française d’éthique appliquée",
@@ -1889,20 +1861,6 @@
       "domain": "www.conseil-constitutionnel.fr",
       "platform": "Other",
       "issn": "2647-6614",
-      "openalex_id": null,
-      "source_method": "crossref+openalex+publisher",
-      "last_check": null,
-      "check_status": "not_checked",
-      "last_new_doi": null
-    },
-    {
-      "id": "J133",
-      "category": "フランス語",
-      "journal": "Jus Politicum",
-      "site": "https://juspoliticum.com/",
-      "domain": "juspoliticum.com",
-      "platform": "Other",
-      "issn": "2105-0937",
       "openalex_id": null,
       "source_method": "crossref+openalex+publisher",
       "last_check": null,
@@ -2334,21 +2292,6 @@
       "abbrev": "U. Chi. L. Rev."
     },
     {
-      "id": "J163",
-      "category": "法学一般（ローレビュー等）",
-      "journal": "The Law Quarterly Review",
-      "site": "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223",
-      "domain": "www.sweetandmaxwell.co.uk",
-      "platform": "Other",
-      "issn": "2754-2130",
-      "openalex_id": null,
-      "source_method": "crossref+openalex+publisher",
-      "last_check": null,
-      "check_status": "not_checked",
-      "last_new_doi": null,
-      "abbrev": "Law Q. Rev."
-    },
-    {
       "id": "J164",
       "category": "フランス語",
       "journal": "Archives de philosophie du droit",
@@ -2532,6 +2475,69 @@
       "last_check": null,
       "check_status": "not_checked",
       "last_new_doi": null
+    }
+  ],
+  "publisher_only_journals": [
+    {
+      "id": "J085",
+      "category": "法史学・法制史",
+      "journal": "Revue d’histoire des facultés de droit et de la culture juridique",
+      "site": "https://univ-droit.fr/recherche/portail-de-la-recherche/revue-d-histoire-des-facultes-de-droit-de-la-culture-juridique",
+      "domain": "univ-droit.fr",
+      "platform": "Other",
+      "issn": "1966-6713",
+      "openalex_id": null,
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "automatic_exclusion": "Crossref journal endpoint returns 404; matching OpenAlex title has no ISSN and ends in 2020, while the publisher lists volume 43 (2026)."
+    },
+    {
+      "id": "J129",
+      "category": "フランス語",
+      "journal": "Droit & Philosophie",
+      "site": "https://www.droitphilosophie.com/",
+      "domain": "www.droitphilosophie.com",
+      "platform": "Other",
+      "issn": "2803-9653",
+      "openalex_id": null,
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "automatic_exclusion": "Both Crossref journal endpoints return 404, no OpenAlex source matches the ISSNs, and sampled publisher volume/article pages lack DOI and exact article publication-date metadata."
+    },
+    {
+      "id": "J133",
+      "category": "フランス語",
+      "journal": "Jus Politicum",
+      "site": "https://juspoliticum.com/",
+      "domain": "juspoliticum.com",
+      "platform": "Other",
+      "issn": "2105-0937",
+      "openalex_id": null,
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "automatic_exclusion": "Both Crossref journal endpoints return 404, no OpenAlex source matches the ISSNs, and publisher issue pages provide public tables of contents without dependable DOI and exact article dating."
+    },
+    {
+      "id": "J163",
+      "category": "法学一般（ローレビュー等）",
+      "journal": "The Law Quarterly Review",
+      "site": "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223",
+      "domain": "www.sweetandmaxwell.co.uk",
+      "platform": "Other",
+      "issn": "2754-2130",
+      "openalex_id": null,
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "abbrev": "Law Q. Rev.",
+      "automatic_exclusion": "Both Crossref journal endpoints return 404. Matched OpenAlex print source ends in 2021; publisher subscription page is not a current article feed."
     }
   ]
 }

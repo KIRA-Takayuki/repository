@@ -1,21 +1,21 @@
 {
-  "candidate_count": 1092,
+  "candidate_count": 1077,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-10T10:37:45.265124+00:00",
+  "checked_at_utc": "2026-12-10T23:08:49.778528+00:00",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "daily_abstracts_missing": 7,
-  "daily_candidate_count": 63,
-  "daily_unverified_research_candidate_count": 63,
+  "daily_abstracts_missing": 8,
+  "daily_candidate_count": 62,
+  "daily_unverified_research_candidate_count": 62,
   "dry_run": false,
-  "first_observed_doi_count": 18,
+  "first_observed_doi_count": 29,
   "journal_status": {
     "J001": {
-      "candidate_count": 4,
+      "candidate_count": 5,
       "errors": [],
       "status": "checked"
     },
@@ -112,12 +112,12 @@
       "status": "checked"
     },
     "J020": {
-      "candidate_count": 7,
+      "candidate_count": 9,
       "errors": [],
       "status": "checked"
     },
     "J021": {
-      "candidate_count": 7,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -127,7 +127,7 @@
       "status": "checked"
     },
     "J023": {
-      "candidate_count": 122,
+      "candidate_count": 117,
       "errors": [],
       "status": "checked"
     },
@@ -172,7 +172,7 @@
       "status": "checked"
     },
     "J032": {
-      "candidate_count": 8,
+      "candidate_count": 7,
       "errors": [],
       "status": "checked"
     },
@@ -257,7 +257,7 @@
       "status": "checked"
     },
     "J048": {
-      "candidate_count": 5,
+      "candidate_count": 4,
       "errors": [],
       "status": "checked"
     },
@@ -277,7 +277,7 @@
       "status": "checked"
     },
     "J052": {
-      "candidate_count": 10,
+      "candidate_count": 9,
       "errors": [],
       "status": "checked"
     },
@@ -332,12 +332,12 @@
       "status": "checked"
     },
     "J063": {
-      "candidate_count": 17,
+      "candidate_count": 16,
       "errors": [],
       "status": "checked"
     },
     "J064": {
-      "candidate_count": 7,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -352,7 +352,7 @@
       "status": "checked"
     },
     "J067": {
-      "candidate_count": 17,
+      "candidate_count": 19,
       "errors": [],
       "status": "checked"
     },
@@ -447,7 +447,7 @@
       "status": "checked"
     },
     "J087": {
-      "candidate_count": 45,
+      "candidate_count": 44,
       "errors": [],
       "status": "checked"
     },
@@ -457,7 +457,7 @@
       "status": "checked"
     },
     "J089": {
-      "candidate_count": 6,
+      "candidate_count": 7,
       "errors": [],
       "status": "checked"
     },
@@ -482,12 +482,12 @@
       "status": "checked"
     },
     "J094": {
-      "candidate_count": 14,
+      "candidate_count": 15,
       "errors": [],
       "status": "checked"
     },
     "J095": {
-      "candidate_count": 13,
+      "candidate_count": 10,
       "errors": [],
       "status": "checked"
     },
@@ -619,12 +619,12 @@
       "status": "checked"
     },
     "J120": {
-      "candidate_count": 17,
+      "candidate_count": 19,
       "errors": [],
       "status": "checked"
     },
     "J121": {
-      "candidate_count": 6,
+      "candidate_count": 4,
       "errors": [],
       "status": "checked"
     },
@@ -769,7 +769,7 @@
       "status": "checked"
     },
     "J151": {
-      "candidate_count": 28,
+      "candidate_count": 27,
       "errors": [],
       "status": "checked"
     },
@@ -799,7 +799,7 @@
       "status": "checked"
     },
     "J157": {
-      "candidate_count": 7,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -875,12 +875,12 @@
       "status": "checked"
     },
     "J172": {
-      "candidate_count": 6,
+      "candidate_count": 5,
       "errors": [],
       "status": "checked"
     },
     "J173": {
-      "candidate_count": 13,
+      "candidate_count": 11,
       "errors": [],
       "status": "checked"
     },
@@ -890,7 +890,7 @@
       "status": "checked"
     },
     "J175": {
-      "candidate_count": 8,
+      "candidate_count": 6,
       "errors": [],
       "status": "checked"
     },
@@ -911,8 +911,8 @@
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 1092,
+  "possible_new_count": 1077,
   "publisher_pages_verified": false,
-  "window_end": "2026-12-10",
-  "window_start": "2026-10-26"
+  "window_end": "2026-12-11",
+  "window_start": "2026-10-27"
 }

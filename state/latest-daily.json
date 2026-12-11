@@ -2,93 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-11T07:42:54.094058+00:00",
-  "collected_on": "2026-12-11",
+  "checked_at_utc": "2026-12-11T23:06:20.661103+00:00",
+  "collected_on": "2026-12-12",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 22,
+  "eligible_candidate_count": 40,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2769161",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Stephanie R. Morain",
-        "Matthew W. Semler",
-        "Jonathan D. Casey"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1080/15265161.2026.2769161",
-      "first_seen_jst": "2026-12-05",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2769161"
-      ],
-      "requires_manual_verification": true,
-      "title": "Response to Open Peer Commentaries on “A Framework of Institutional Obligations for Pragmatic Clinical Trials”",
-      "url": "https://doi.org/10.1080/15265161.2026.2769161"
-    },
-    {
-      "abstract": "Our recent Target Article, \"Ethics of Antibiotic Course Duration: Shorter is Better\" (Johnson et al. 2026), received many thoughtful commentaries. We wish to thank the authors of all Open Peer Commentaries received, and address some key points raised across commentaries. We begin by briefly reiterating our argument, before focusing on 1) how structural factors may affect the scope of applicability of our argument; 2) the implications of our argument for the responsibilities borne by agents other than prescribing clinicians; and 3) clarifying our position on the quality of evidence in favor of \"shorter is better\". We conclude by highlighting some other important considerations raised in particular commentaries.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2769187",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tess Johnson",
-        "Euzebiusz Jamrozik"
-      ],
-      "crossref_online_date": "2026-12-04",
-      "crossref_subtype": "",
-      "date": "2026-12-04",
-      "doi": "10.1080/15265161.2026.2769187",
-      "first_seen_jst": "2026-12-05",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2769187"
-      ],
-      "requires_manual_verification": true,
-      "title": "Ethical Antibiotic Course Duration: Response to Open Peer Commentaries",
-      "url": "https://doi.org/10.1080/15265161.2026.2769187"
-    },
     {
       "abstract": "Many thanks to Jamie Dreier, Justin Clarke-Doane, and Sarah McGrath for their very stimulating responses to the book, and to Farbod Akhlaghi for his detailed and helpful comments on an earlier version of my contribution to this symposium.",
       "abstract_attempts": [
@@ -308,6 +233,41 @@
       "url": "https://doi.org/10.1515/mopp-2026-0095"
     },
     {
+      "abstract": "ABSTRACT Many forms of unpaid domestic work are co‐shaped, beyond the satisfaction of physical and psychological needs, by social norms of ‘respectability’. What we do, and how much we do, depends on what counts as ‘enough’ according to the social norms around us, but these shift over time. I therefore discuss unpaid domestic work as partly shaped by (pure or impure) ‘domesticity arms races’ in which the desire not to fall behind ratchets up standards. I present different types of arguments for resisting these arms races. The strongest is a justice‐based argument that holds in structurally unjust societies: the domesticity arms race disadvantages certain groups, such as single mothers or migrant families, that are already disadvantaged. I discuss political and private strategies of resistance, and argue that the refusal of domesticity arms races provides important opportunities for building habits of non‐conformity and for forming ties of solidarity.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1002/japp.70150"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lisa Herzog"
+      ],
+      "crossref_online_date": "2026-12-10",
+      "crossref_subtype": "",
+      "date": "2026-12-10",
+      "doi": "10.1002/japp.70150",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1002/japp.70150"
+      ],
+      "requires_manual_verification": true,
+      "title": "Resisting the Domesticity Arms Race",
+      "url": "https://doi.org/10.1002/japp.70150"
+    },
+    {
       "abstract": "Abstract Criminal procedure exhibits a persistent tension: should adversarial participation be justified instrumentally, as a device for accurate fact-finding, or non-instrumentally, as an expression of autonomy? The tension is acute in guilty pleas, where respecting autonomy may undermine truth-seeking. The paper advances a hybrid framework: participation has final value as a manifestation of autonomy in virtue of its constitutive role in realising the trial’s objective, conceived as public accountability. This yields a criterion for ranking participatory norms by how far they sustain accountability, locating autonomy’s value in meaningful opportunities to answer the accusation. Applied to confrontation, remote participation and guilty pleas, the framework accords greater weight to participatory forms that preserve accusation-testing, physical presence where accountability is performed, or meaningful acceptance of responsibility, while treating formal or tactical choices as normatively diminished. More generally, it shows how procedural norms can acquire final value while remaining connected to the trial’s objective.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1007/s10982-026-09598-z"
@@ -381,17 +341,16 @@
       "url": "https://doi.org/10.1007/s11229-026-05883-5"
     },
     {
-      "abstract": "",
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921625100601/resource/name/firstPage-pdf-S0023921625100601a.jpg",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2025.10060",
-        "openalex_doi"
+        "publisher:https://doi.org/10.1017/lsr.2025.10060"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [],
-      "crossref_online_date": "2026-12-10",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-12-10",
       "doi": "10.1017/lsr.2025.10060",
@@ -400,13 +359,14 @@
       "journal_id": "J020",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_ReadTimeout",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2025.10060",
+      "publisher_online_date": "2026-12-10",
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/lsr.2025.10060"
       ],
@@ -415,17 +375,16 @@
       "url": "https://doi.org/10.1017/lsr.2025.10060"
     },
     {
-      "abstract": "",
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921625100613/resource/name/firstPage-pdf-S0023921625100613a.jpg",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2025.10061",
-        "openalex_doi"
+        "publisher:https://doi.org/10.1017/lsr.2025.10061"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [],
-      "crossref_online_date": "2026-12-10",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-12-10",
       "doi": "10.1017/lsr.2025.10061",
@@ -434,13 +393,14 @@
       "journal_id": "J020",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_ReadTimeout",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2025.10061",
+      "publisher_online_date": "2026-12-10",
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/lsr.2025.10061"
       ],
@@ -792,6 +752,190 @@
       "url": "https://doi.org/10.1136/jme-2026-112924"
     },
     {
+      "abstract": "Abstract In the context of escalating ecological crises and intensifying scrutiny of corporate animal uses, the growing field of Animal Organisation Studies (AOS) offers a critical rethinking of business ethics and organising through a multispecies lens. This article provides the first systematic review of 96 empirical studies published in Q1 journals that engage with nonhuman animals in organisational contexts while critically questioning human exceptionalism. While AOS has made important strides in recognising animals as subjects of organising, and organising as multispecies, our review reveals that most empirical work continues to be shaped by human-centred research aims, methods, and interpretations. By combining ideas of research practice shaped by care about animals with key observations from insightful articles, we suggest principles for future, more animal-inclusive empirical undertakings in the field. We complement this through autobiographical reflections that help illuminate some ethical dilemmas that arise when enacting these principles in practice. Our contributions lie in advancing an integrative framework for animal-inclusive research in AOS, in which animal-centredness, interdisciplinary collaboration, and species-individuality form the core commitments, which are fuelled by researcher attitudes of biocentric boldness and feral reflexivity . Our review uncovers what caring for animals as research subjects across different stages of the research process may mean in practice. Building on this, it offers a practical guide for newcomers to AOS who wish to design their research in an animal-inclusive way.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10551-026-06504-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lille Dumortier",
+        "Eline Jammaers",
+        "Astrid Huopalainen"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1007/s10551-026-06504-4",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06504-4",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06504-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Principles for Animal-Inclusive Research in Animal Organisation Studies",
+      "url": "https://doi.org/10.1007/s10551-026-06504-4"
+    },
+    {
+      "abstract": "Using a sample of corporate bonds issued by Chinese listed firms from 2007 to 2023, we find that audit opinion shopping does not lead to unfavorable issuance terms, including issuance amount, maturity, credit rating, and credit spread. However, audit opinion shopping is significantly associated with post-issuance credit rating downgrades and lower bond returns. Our findings are robust to alternative measures, instrumental variables, propensity score matching, and entropy balancing. Mechanism analyses reveal that limited investor attention drives delayed market reactions, with adverse consequences concentrated in firms with low analyst coverage and poor information environment. Further, signaled opinion shopping is partially priced through lower credit ratings at issuance, while unsignaled opinion shopping escapes detection and subsequently drives credit rating downgrades. Both types adversely affect post-issuance bond investment returns. Opinion shopping also distorts accounting information pricing and is associated with subsequent restatements and declining financial performance. These results suggest that while issuers benefit at issuance, bondholders bear the full costs through rating downgrades and investment losses. Our study characterizes opinion shopping as ethical misconduct arising from collusion between issuers and auditors that ultimately harms bondholders, offering important implications for strengthening auditor accountability and enhancing investor protection in public debt markets.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10551-026-06511-5"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Min Zhang",
+        "Liang Xiao"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1007/s10551-026-06511-5",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06511-5",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06511-5"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Unseen and the Seen: How Audit Opinion Shopping Affects Bond Risk Ex Post but Not at Issuance",
+      "url": "https://doi.org/10.1007/s10551-026-06511-5"
+    },
+    {
+      "abstract": "Argumentation from analogy plays a central role in a wide range of communicative activities, and the argumentation schemes proposed for it in the literature reflect a correspondingly wide range of conceptualizations of what an analogy is and what reasoning it licenses. This paper uses the argument classification framework of the Periodic Table of Arguments (PTA) to analyze these schemes, disentangling their complex inferential structure and representing them as constellations of atomic units of reasoning. It first surveys existing accounts, grouping them into four clusters according to the conceptualization of analogy embedded in their schemes: predictive, classificatory, structural, and paradigmatic. It then presents the PTA framework and uses it to reconstruct a representative scheme from each cluster and four concrete arguments, drawn from epidemiology, ethics, geology, and law. The analysis makes explicit two things that remain implicit in the schemes provided in the literature: (1) which type of argument carries the reasoning on the main level, and (2) which supporting arguments of other types (from sign, criterion, equality, cause, or definition) accompany it, and at which level. Only the structural conceptualization yields an argument that is analogical in the relational sense. The predictive conceptualization yields an argument from similarity, while the classificatory and paradigmatic conceptualizations yield an argument from equality or an argument from criterion supported by one (in these, the similarity of the cases is a reason for their equal standing, not the mechanism of the transfer). ‘Argumentation from analogy’ thus names a family of argumentative molecules rather than a single atom. This result pays off in argument evaluation: since each argument type comes with its own assessment questions, locating each type in the argumentation structure tells the evaluator which questions to ask where.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11245-026-10532-0"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jean H. M. Wagemans"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1007/s11245-026-10532-0",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10532-0",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11245-026-10532-0"
+      ],
+      "requires_manual_verification": false,
+      "title": "What Makes an Argument Analogical? Using the Periodic Table of Arguments (PTA) to Analyze Different Accounts of Argumentation from Analogy",
+      "url": "https://doi.org/10.1007/s11245-026-10532-0"
+    },
+    {
+      "abstract": "Abstract We live in a time of upheaval with profound implications for criminal law as a pre-eminent expression of state authority. As the rules-based international order frays and rule-of-law principles erode within self-professed liberal democracies, the constraints that liberalism placed on state criminalising power are under sustained threat, posing a particular challenge for those critical of liberal criminal law theory. Where should such critiques stand in the face of growing illiberalism, and have they themselves contributed to it? Situating these questions within a political economy framework and a longer historical trajectory, this paper explores case studies that illustrate the impact of social and political upheavals on the authority and operation of criminal law during the twenty-first century: the preventive turn in criminal law, the ‘war on terror’, the ‘war on drugs’, ‘crimmigration’, and human rights penality. We conclude by reflecting on future directions for criminal law theory, and in particular the relationship between its normative and positive strands.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11572-026-09821-x"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Nicola Lacey",
+        "Valeria Ruiz Pérez"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1007/s11572-026-09821-x",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Criminal Law and Philosophy",
+      "journal_id": "J008",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11572-026-09821-x",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11572-026-09821-x"
+      ],
+      "requires_manual_verification": false,
+      "title": "Rethinking the ‘Principles of Criminal Law’ in a Time of Upheaval",
+      "url": "https://doi.org/10.1007/s11572-026-09821-x"
+    },
+    {
+      "abstract": "Abstract As artificial intelligence (AI) assumes an increasingly consequential role in political life, the question of whether it should be formally granted the right to participate in democratic decision-making is moving from speculative inquiry to a pressing political concern: under which conditions should AI be granted voting rights? The article makes two original contributions. First, it offers a systematic account of the conditions for AI enfranchisement. At the ideal level, I distinguish between intrinsic conditions and instrumental conditions. I then move to the non-ideal level, where the conditions include material instantiation, the adequacy of legal regulation, and public consent. All the conditions examined, however, may conflict with one another and are themselves subject to persistent disagreement. The article’s second contribution addresses this problem. Rather than adjudicating among competing first-order justifications, it proposes two second-order sufficient conditions that require only a minimal normative commitment and remain valid regardless of which first-order justification one endorses. At the ideal level, AI enfranchisement is warranted whenever it better serves the very principle grounding a given distribution of voting rights. At the non-ideal level, it is warranted whenever it is approved through the ordinary democratic procedures available to the existing demos. In so doing, the article provides both political theorists and policymakers with a tractable standard for a question of rapidly growing practical urgency.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11948-026-00642-8"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Paul Saproza"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1007/s11948-026-00642-8",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Science and Engineering Ethics",
+      "journal_id": "J072",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11948-026-00642-8",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11948-026-00642-8"
+      ],
+      "requires_manual_verification": false,
+      "title": "Under Which Conditions Should AI Have Voting Rights?",
+      "url": "https://doi.org/10.1007/s11948-026-00642-8"
+    },
+    {
       "abstract": "In our pursuit of human and artificial consciousness, we have been inclined to search for the symmetry shared by minds and machines. In this perspective we contrast the capabilities and limitations of artificial intelligence against individuals with cognitive motor dissociation (CMD) . Individuals with CMD and artificial intelligence have an inverted relationship, mirroring each other with important distinctions. Individuals with CMD have intact (albeit) liminal consciousness that lacks a behavioral output. On the other hand, generative artificial intelligence yields elegant, inanimate behavioral output without verifiable evidence of an internal consciousness. The contrast between AI and CMD reveal a relationship to technology which might have remained opaque without resort to this comparison. While the question of AI consciousness remains unsettled, imagining this possibility reframes our relationship with technology and allows us to reflect on the value of human consciousness.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1007/s12152-026-09693-x"
@@ -827,6 +971,530 @@
       "requires_manual_verification": false,
       "title": "The Paradox of Cognitive Motor Dissociation and the Machine Intelligence Debate",
       "url": "https://doi.org/10.1007/s12152-026-09693-x"
+    },
+    {
+      "abstract": "Normative business ethics research has come under sustained criticism for not being useful to managers. Unsurprisingly, some business ethicists have responded defensively. In this article, we intervene in this debate by illuminating and challenging a key assumption that both these critics and defenders of business ethics share: that managerial usefulness ought to be a desideratum for business ethics theories. To do so, we first offer a reductio ad absurdum and argue that adopting this assumption results in implausible normative conservatism that risks ruling out important forms of moral progress. Second, we provide an analogical argument by considering parallels with other areas of applied ethics. In sum, we defend approaches to answering normative questions that do not adopt practitioner usefulness as a generic desideratum for normative theorizing. After addressing some objections, we conclude with suggestions about how the traditional conception of usefulness might be reconfigured to push business ethics research forward.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10116"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Vikram R. Bhargava",
+        "Matthew Caulfield"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/beq.2026.10116",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10116",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10116"
+      ],
+      "requires_manual_verification": false,
+      "title": "Good in Practice, Bad in Theory: On the Managerial Usefulness Desideratum",
+      "url": "https://doi.org/10.1017/beq.2026.10116"
+    },
+    {
+      "abstract": "Abstract Sludge, excessive frictions hindering people from achieving their goals, is described every day by consumers in reviews and complaints. Yet no validated measure captures the experience consumers describe. We develop and validate text classifiers for identifying the subjective experience of sludge in naturally occurring consumer complaint narratives submitted to the US Consumer Financial Protection Bureau ( n = 971). Using a systematic method, we trained fine-tuned RoBERTa (Robustly Optimised BERT [Bidirectional Encoder Representations from Transformers] Pre-training Approach) classifiers for two sludge types: process sludge (barriers to action) and informational sludge (barriers to knowing). The process sludge classifier achieved strong performance (Matthews Correlation Coefficient [MCC] = 0.80) and the informational sludge classifier moderate performance (MCC = 0.62), with frontier large language model classifiers producing convergent validation. Over one-third of complaints contained sludge. The RoBERTa classifiers offer a scalable, demand-side approach to sludge measurement, enabling policymakers to monitor the burden consumers actually experience, complementing traditional supply-side audits with the voice of the people who bear the friction.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/bpp.2026.10053"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alexandra Chesterfield",
+        "Alex Gillespie",
+        "Alexander Goddard",
+        "Dario Krpan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/bpp.2026.10053",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Behavioural Public Policy",
+      "journal_id": "J154",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/bpp.2026.10053",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/bpp.2026.10053"
+      ],
+      "requires_manual_verification": false,
+      "title": "Feeling the friction: developing and validating text classifiers for sludge in consumer complaints",
+      "url": "https://doi.org/10.1017/bpp.2026.10053"
+    },
+    {
+      "abstract": "Abstract This musing reflects on my portrait series of ianfu survivors in Indonesia—women forced into military sexual slavery by the Japanese army during World War II—and considers what it means to look ethically at survivors of sexual violence. In the years up to 2017, I created 52 portrait paintings, most of them while spending time with survivors in their homes, sharing in their memories, silences, and conversations. Over time, the relationship between painter and subject grew into one of care and kinship. Through these encounters, I distinguish portraiture as representation—which seeks to capture and define—from portraiture as witnessing: an ethical stance of remaining accountable to another person without claiming to fully know them. The rough, layered paintings resist the aesthetic smoothness often tied to objectifying women’s suffering. Instead, they insist on the women’s aging, endurance, and presence after decades of historical erasure. Drawing on feminist and phenomenological theories of the gaze (Haraway, hooks, Oliver, Levinas) and on Nussbaum’s disaggregated account of objectification, I argue that portraiture can become an ethical encounter where survivors do not merely become visible, but look back at the viewer.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/hyp.2026.10124"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Dewi Candraningrum"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/hyp.2026.10124",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Hypatia",
+      "journal_id": "J075",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10124",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/hyp.2026.10124"
+      ],
+      "requires_manual_verification": false,
+      "title": "They Looked Back at Me: Painting Ianfu Survivors in Indonesia",
+      "url": "https://doi.org/10.1017/hyp.2026.10124"
+    },
+    {
+      "abstract": "Melissa Lane’s book provides one of the richest and most original contributions to the study of Plato’s political philosophy in decades. Over 11 chapters, it develops a historically grounded and rigorous reconstruction of Plato’s vision of rule across three political dialogues—the Republic , Statesman , and Laws —arguing that in each of these works the principal role of a ruler is to foster the good of the ruled through an informed system of rule. Contrary to the prevalent caricature of the Platonic ruler as an all-knowing authoritarian, ideal rule on Lane’s view is constitutionally limited by its good-making purpose ( telos ) and its implementation in an ordered structure ( taxis ) designed to benefit the ruled.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101387"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Tushar Irani"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/s0034670526101387",
+      "first_seen_jst": "2026-12-12",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101387",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101387"
+      ],
+      "requires_manual_verification": false,
+      "title": "Power and Persuasion in\n                    Of Rule and Office",
+      "url": "https://doi.org/10.1017/s0034670526101387"
+    },
+    {
+      "abstract": "Friedrich Nietzsche laments the “bad conscience” we have with commanding. Even commanders demur, calling themselves “‘first servants of the people,’ or the ‘instruments of the commonweal.’” 1 A key insight of Melissa Lane’s Of Rule and Office is that within a constitutional order of offices an avowal of serving the ruled need not be an unrealistic disavowal of commanding. Her Plato investigates how, with and through a taxis or order of offices, it could be plausible for rule, understood as essentially including the capacity to issue commands, to be oriented to “the telos of the good of the ruled” (18n38, 22–23, 34, 54). Contrary to the caricature of Plato as solely concerned with “choosing the natural persons to serve as rulers” (22), Lane’s Plato—across the Laws, Statesman , and even the Republic —considers the “form of rule” (41). He explores how law, offices, education, and selection-procedures for officeholders, as well as the presence of non-officeholders who “safeguard” the offices, can combine to keep rulers directed to the good of the ruled (14–15, 22–23). This constitutionalist Plato acknowledges the virtual inescapability of rule as part (but not the whole) of politics and thinks through how to order and orient rule, especially via the accountability and delimitation of power that defines office (7, 26–27, 397–98, 403–4).",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101399"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Shalini Satkunanandan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/s0034670526101399",
+      "first_seen_jst": "2026-12-12",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101399",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101399"
+      ],
+      "requires_manual_verification": false,
+      "title": "Platonic Bureaucracy?",
+      "url": "https://doi.org/10.1017/s0034670526101399"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101454/resource/name/firstPage-pdf-S0034670526101454a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101454"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Michelle D. Deardorff"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/s0034670526101454",
+      "first_seen_jst": "2026-12-12",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101454",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101454"
+      ],
+      "requires_manual_verification": true,
+      "title": "Shannon L. Mariotti. Contemplative Democracy: Politics, Practice, and Pedagogy. (Oxford and New York: Oxford University Press, 2025. Pp. lv, 256.)",
+      "url": "https://doi.org/10.1017/s0034670526101454"
+    },
+    {
+      "abstract": "Abstract Although the Victorian era philosopher Henry Sidgwick’s best and best-known academic work was The Methods of Ethics , first published in 1874, that book ought not to be treated as a stand-alone work encapsulating all that is of enduring significance in Sidgwick’s philosophical perspective and life. Efforts to treat it as such have all too often concealed more than they have revealed about Sidgwick’s deepest philosophical commitments and reflections.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100570"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bart Schultz"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/s0953820826100570",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100570",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100570"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Methods of Ethics\n                    as Prolegomenon: The Long, Strange Trip of Henry Sidgwick",
+      "url": "https://doi.org/10.1017/s0953820826100570"
+    },
+    {
+      "abstract": "Abstract What we owe to future generations is a question over and above the question of how we might benefit them – owing is a strong normative relation, involving distinctive obligations that need not be founded upon questions of benefit. William MacAskill’s important book, What We Owe the Future , provides an accessible, compelling discussion of a wide range of issues that arise for thinking about the long term. However, it primarily discusses ways in which current generations might benefit those in the future, without arguing that such benefit is actually owed to members of future generations. Moreover, it offers a strikingly weakened reformulation of “longtermism” itself – weaker, even, than some traditional forms of long-term moral thought. A form of folk thinking about intergenerational obligations that might accord a stronger normative standing to long-term concerns, resource-sustainabilism, is briefly developed and offered as an alternative way of grounding “what we owe the future”.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100600"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Peter Railton"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1017/s0953820826100600",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100600",
+      "publisher_online_date": "2026-12-11",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100600"
+      ],
+      "requires_manual_verification": false,
+      "title": "What Do We Owe the Future?",
+      "url": "https://doi.org/10.1017/s0953820826100600"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2775339",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Zoe Lewczak",
+        "Arthur Caplan"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1080/15265161.2026.2775339",
+      "first_seen_jst": "2026-12-12",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2775339"
+      ],
+      "requires_manual_verification": true,
+      "title": "Who Gets to Age Well?",
+      "url": "https://doi.org/10.1080/15265161.2026.2775339"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/1535685x.2026.2709980",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Shulamit Almog",
+        "Gal Chen Kleiner"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1080/1535685x.2026.2709980",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Law &amp; Literature",
+      "journal_id": "J021",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/1535685x.2026.2709980"
+      ],
+      "requires_manual_verification": true,
+      "title": "“Futuristic Flashes”: Avidan, ELIZA, and Judicial Poetics in the Age of AI",
+      "url": "https://doi.org/10.1080/1535685x.2026.2709980"
+    },
+    {
+      "abstract": "Abstract Artificial intelligence (AI) is increasingly disruptive, prompting widespread calls for trustworthy AI and raising questions about the requirements for responsible use. In an influential argument, however, Mark Ryan argues that there is a fundamental problem for pursuing trustworthy AI. The problem is that AI does not seem like the type of thing that can be trusted, rendering questions about trustworthiness moot. Through a close examination of Ryan’s arguments, I argue that they confuse two questions, viz., an ontological question and a normative question. First, one can ask whether it is possible to trust AI. I show that it is. Second, although possible, I argue that it is unclear whether one should trust AI. In turn, I orient questions about trustworthy AI to the contextual requirements for warranted trust and argue that this should be our focus as AI proliferates across society.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/pq/pqag095"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Michael Pope"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1093/pq/pqag095",
+      "first_seen_jst": "2026-12-12",
+      "journal": "The Philosophical Quarterly",
+      "journal_id": "J101",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/pq/pqag095"
+      ],
+      "requires_manual_verification": true,
+      "title": "AI and the Limits of Trust",
+      "url": "https://doi.org/10.1093/pq/pqag095"
+    },
+    {
+      "abstract": "ABSTRACT Tony Lawson and the Cambridge Social Ontology Group defend a conception of the nature of social reality, commonly referred to as Social Positioning Theory, focused most especially on providing an account of the constitution of human communities. According to the theory, communities are constituted where persons (as well as other items) come to occupy social positions—packages of rights and obligations—thereby forming community components. Such a constitutive process is underpinned by a widespread ‘going along with’ these rights and obligations. Recently, Lawson has been interested in providing an account of the human person that might serve to explain why such a tendency towards generalised going along with is observed. To do so, Lawson draws on an account of human nature he has previously developed as part of a broader ethical theory he defends, Critical Ethical Naturalism (CEN). He argues that one possible explanation for this widespread going along with is that human persons have a ‘disposition to care’. According to Nietzsche, on the other hand, life is and always has been characterised by suffering. As people could not endure meaningless suffering, they created the ascetic ideal, which holds that if one suffers hard enough, a better world will be reached. From a Nietzschean perspective, CEN runs the risk of falling victim to that ascetic ideal.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/jtsb.70075",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70075",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70075"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Vasileios Lianos"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1111/jtsb.70075",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal for the Theory of Social Behaviour",
+      "journal_id": "J175",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/jtsb.70075",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70075",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70075"
+      ],
+      "requires_manual_verification": true,
+      "title": "Nietzsche and Cambridge Social Ontology: Critical Ethical Naturalism Through the Lens of the Ascetic Ideal",
+      "url": "https://doi.org/10.1111/jtsb.70075"
+    },
+    {
+      "abstract": "The tension between public health surveillance and individual privacy has intensified dramatically with the emergence of sophisticated digital monitoring technologies, yet the USA lacks a coherent national framework for governing the ethical collection and use of health data at scale. This paper argues that framing surveillance as a binary choice between public health and privacy is both unhelpful and inaccurate, and it proposes instead a tiered, consent-based framework that considers ethical obligation in terms of the data being collected. It grounds this framework in the value of privacy itself, which matters both instrumentally as protection from the harms that exposure enables and intrinsically as a person’s authority over information about their own body. Applying this account to three historical and contemporary case studies, namely, the HIV/AIDS name-based reporting debate, the National Wastewater Surveillance System and consumer health platforms, such as Apple Health and Fitbit, the paper identifies three distinct tiers of surveillance, each warranting a different level of ethical scrutiny and legal protection. Aggregated, anonymised, population-level monitoring carries the least ethical burden and merits expansion. Deidentified but individually generated data, such as biometric wearable data, requires opt-in consent mechanisms beyond what platform terms of service currently provide. Clearly identifiable, individual-level surveillance demands the most robust legal infrastructure, including formal public health emergency declarations, confidentiality protections, anti-discrimination assurances and independent oversight. The paper further argues that public trust is not merely a political consideration but an epidemiological prerequisite, as surveillance systems that erode institutional confidence ultimately undermine their own effectiveness. Attending to both values of privacy demonstrates that effective surveillance and meaningful privacy protection are mutually reinforcing rather than mutually exclusive goals.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2026-112187",
+        "publisher:https://jme.bmj.com/content/early/2026/12/10/jme-2026-112187.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/11/jme-2026-112187.info"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Akul Shrivastava",
+        "Abdeljabar Atef Alkhateeb",
+        "Mahesh Pujyam"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1136/jme-2026-112187",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2026-112187",
+        "https://jme.bmj.com/content/early/2026/12/10/jme-2026-112187.info",
+        "https://jme.bmj.com/content/early/2026/12/11/jme-2026-112187.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "Ethics of large-scale disease surveillance in the United States",
+      "url": "https://doi.org/10.1136/jme-2026-112187"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2026-112796",
+        "publisher:https://jme.bmj.com/content/early/2026/12/10/jme-2026-112796.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/11/jme-2026-112796.info",
+        "openalex_doi",
+        "europepmc_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sally Barker",
+        "Zoë Fritz",
+        "Alexander Ruck Keene"
+      ],
+      "crossref_online_date": "2026-12-11",
+      "crossref_subtype": "",
+      "date": "2026-12-11",
+      "doi": "10.1136/jme-2026-112796",
+      "first_seen_jst": "2026-12-12",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2026-112796",
+        "https://jme.bmj.com/content/early/2026/12/10/jme-2026-112796.info",
+        "https://jme.bmj.com/content/early/2026/12/11/jme-2026-112796.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "Assisted dying: in (further) defence of re-thinking the role of the doctor",
+      "url": "https://doi.org/10.1136/jme-2026-112796"
     }
   ],
   "journal_total": 172,
@@ -838,15 +1506,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 34,
+  "political_backlog_unverified_count": 36,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 5,
-  "raw_candidate_count": 22,
-  "research_candidate_abstracts_available": 11,
+  "publisher_first_online_in_window_verified_count": 20,
+  "raw_candidate_count": 40,
+  "research_candidate_abstracts_available": 29,
   "research_candidate_abstracts_missing": 11,
-  "research_candidate_suspect_abstracts": 0,
-  "research_candidate_unverified_count": 22,
+  "research_candidate_suspect_abstracts": 3,
+  "research_candidate_unverified_count": 40,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-11",
-  "window_start_jst": "2026-12-04"
+  "window_end_jst": "2026-12-12",
+  "window_start_jst": "2026-12-05"
 }

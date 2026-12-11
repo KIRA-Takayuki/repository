@@ -1,13 +1,13 @@
 {
-  "collected_at_utc": "2026-12-10T23:12:05.575692+00:00",
+  "collected_at_utc": "2026-12-11T11:16:02.012679+00:00",
   "window_end": "2026-12-11",
-  "candidate_count": 46457,
+  "candidate_count": 47569,
   "checks": {
-    "openalex": true,
+    "openalex": false,
     "crossref": true,
     "journals": true
   },
-  "passed": true,
+  "passed": false,
   "openalex": {
     "Ethics": {
       "taxonomy": [
@@ -16,17 +16,334 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2128,
+      "raw_records_scanned": 2171,
       "queries": [
         {
           "from": "2026-11-27",
           "to": "2026-12-11",
-          "unique": 2128,
-          "pages": 22,
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2173,
+          "error": "API count changed from 2173 to 2174",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1617,
+          "error": "API count changed from 1617 to 1618",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 639,
+          "error": "API count changed from 639 to 638",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 238,
+          "pages": 3,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 2128
+          "expected": 238
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-30",
+          "unique": 400,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 400
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 978,
+          "error": "API count changed from 978 to 979",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-02",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 660,
+          "error": "API count changed from 660 to 661",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 424,
+          "error": "API count changed from 424 to 423"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 423,
+          "error": "API count changed from 423 to 422"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 423,
+          "error": "API count changed from 423 to 424",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 224,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 224
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 171,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 171
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 28,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:false"
+          ],
+          "expected": 28
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-02",
+          "unique": 238,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 238
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-04",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 318,
+          "error": "API count changed from 318 to 317",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "unique": 164,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 164
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 153,
+          "error": "API count changed from 153 to 154"
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "unique": 154,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": true,
+          "expected": 154
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 557,
+          "error": "API count changed from 557 to 549",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-08",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 395,
+          "error": "API count changed from 395 to 394",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-06",
+          "unique": 125,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 125
+        },
+        {
+          "from": "2026-12-07",
+          "to": "2026-12-08",
+          "unique": 271,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 271
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 158,
+          "error": "API count changed from 158 to 157",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-10",
+          "unique": 157,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 157
+        },
+        {
+          "from": "2026-12-11",
+          "to": "2026-12-11",
+          "unique": 1,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 1
         }
       ],
       "complete": true,
@@ -39,17 +356,361 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2128,
+      "raw_records_scanned": 2171,
       "queries": [
         {
           "from": "2026-11-27",
           "to": "2026-12-11",
-          "unique": 2128,
-          "pages": 22,
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2173,
+          "error": "API count changed from 2173 to 2174",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1617,
+          "error": "API count changed from 1617 to 1618",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 639,
+          "error": "API count changed from 639 to 638",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 238,
+          "pages": 3,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 2128,
+          "expected": 238,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-30",
+          "unique": 400,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 400,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 978,
+          "error": "API count changed from 978 to 979",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-02",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 660,
+          "error": "API count changed from 660 to 661",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 424,
+          "error": "API count changed from 424 to 423",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 423,
+          "error": "API count changed from 423 to 422",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 423,
+          "error": "API count changed from 423 to 424",
+          "split": "has_doi",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 395,
+          "error": "API count changed from 395 to 396",
+          "split": "is_oa",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 224,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 224,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 171,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 171,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 28,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:false"
+          ],
+          "expected": 28,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-02",
+          "unique": 238,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 238,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-04",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 318,
+          "error": "API count changed from 318 to 317",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "unique": 164,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 164,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 153,
+          "error": "API count changed from 153 to 154",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "unique": 154,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": true,
+          "expected": 154,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 557,
+          "error": "API count changed from 557 to 549",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-08",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 395,
+          "error": "API count changed from 395 to 394",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-06",
+          "unique": 125,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 125,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-07",
+          "to": "2026-12-08",
+          "unique": 271,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 271,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 158,
+          "error": "API count changed from 158 to 157",
+          "split": "pagination or index changed",
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-10",
+          "unique": 157,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 157,
+          "reused_subfield": "1211"
+        },
+        {
+          "from": "2026-12-11",
+          "to": "2026-12-11",
+          "unique": 1,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 1,
           "reused_subfield": "1211"
         }
       ],
@@ -63,17 +724,560 @@
           "name": "History and Philosophy of Science"
         }
       ],
-      "raw_records_scanned": 1337,
+      "raw_records_scanned": 1359,
       "queries": [
         {
           "from": "2026-11-27",
           "to": "2026-12-11",
-          "unique": 1337,
-          "pages": 14,
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1359,
+          "error": "API count changed from 1359 to 1358",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1025,
+          "error": "API count changed from 1025 to 1023",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 394,
+          "pages": 4,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 1337
+          "expected": 394
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 631,
+          "error": "API count changed from 631 to 630",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-02",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 411,
+          "error": "API count changed from 411 to 412",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 315,
+          "error": "Missing or repeated OpenAlex work ID"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 314,
+          "error": "API count changed from 314 to 313"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 315,
+          "error": "API count changed from 315 to 314",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 285,
+          "error": "API count changed from 285 to 283"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 283,
+          "error": "API count changed from 283 to 285"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 285,
+          "error": "API count changed from 285 to 284",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 139,
+          "error": "API count changed from 139 to 138"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 139,
+          "error": "API count changed from 139 to 138"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 138,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 138
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 146,
+          "error": "API count changed from 146 to 145"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 146,
+          "error": "API count changed from 146 to 145"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 146,
+          "error": "API count changed from 146 to 147",
+          "split": "has_abstract"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 42,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false",
+            "has_abstract:true"
+          ],
+          "expected": 42
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false",
+            "has_abstract:false"
+          ],
+          "expected": 103,
+          "error": "API count changed from 103 to 105"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false",
+            "has_abstract:false"
+          ],
+          "expected": 103,
+          "error": "API count changed from 103 to 105"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false",
+            "has_abstract:false"
+          ],
+          "expected": 104,
+          "error": "API count changed from 104 to 105"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-11",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1358,
+          "error": "API count changed from 1358 to 1362",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1024,
+          "error": "API count changed from 1024 to 1025",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 394,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 394
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 629,
+          "error": "API count changed from 629 to 631",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-02",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 411,
+          "error": "API count changed from 411 to 412",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 315,
+          "error": "API count changed from 315 to 313"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 313,
+          "error": "API count changed from 313 to 316"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 316,
+          "error": "API count changed from 316 to 315",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 285,
+          "error": "API count changed from 285 to 284"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 286,
+          "error": "API count changed from 286 to 285"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 283,
+          "error": "API count changed from 283 to 284",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 139,
+          "error": "API count changed from 139 to 138"
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 138,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 138
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 146,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:true",
+            "is_oa:false"
+          ],
+          "expected": 146
+        },
+        {
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "unique": 30,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "filters": [
+            "has_doi:false"
+          ],
+          "expected": 30
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-02",
+          "unique": 97,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 97
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 218,
+          "error": "API count changed from 218 to 219",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "unique": 112,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 112
+        },
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "unique": 106,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 106
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 336,
+          "error": "API count changed from 336 to 338",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-12-05",
+          "to": "2026-12-08",
+          "unique": 244,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 244
+        },
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-11",
+          "unique": 92,
+          "pages": 1,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 92
         }
       ],
       "complete": true,
@@ -86,21 +1290,491 @@
           "name": "Law"
         }
       ],
-      "raw_records_scanned": 9543,
+      "raw_records_scanned": 0,
       "queries": [
         {
           "from": "2026-11-27",
           "to": "2026-12-11",
-          "unique": 9543,
-          "pages": 96,
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 9669,
+          "error": "API count changed from 9669 to 9655",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 7153,
+          "error": "API count changed from 7153 to 7151",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2955,
+          "error": "API count changed from 2955 to 2958",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 1036,
+          "pages": 11,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 9543
+          "expected": 1036
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1918,
+          "error": "API count changed from 1918 to 1921",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-29",
+          "unique": 357,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 357
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1562,
+          "error": "API count changed from 1562 to 1560"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 1562,
+          "error": "API count changed from 1562 to 1563"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 1563,
+          "error": "API count changed from 1563 to 1561",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1381,
+          "error": "API count changed from 1381 to 1384"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1382,
+          "error": "API count changed from 1382 to 1384"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1384,
+          "error": "API count changed from 1384 to 1385",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1180,
+          "error": "API count changed from 1180 to 1178"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1179,
+          "error": "API count changed from 1179 to 1178"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1179,
+          "error": "API count changed from 1179 to 1177",
+          "split": "has_abstract"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1170,
+          "error": "API count changed from 1170 to 1169"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1169,
+          "error": "API count changed from 1169 to 1170"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1170,
+          "error": "API count changed from 1170 to 1172"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 9660,
+          "error": "API count changed from 9660 to 9657",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 7151,
+          "error": "API count changed from 7151 to 7159",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2958,
+          "error": "API count changed from 2958 to 2955",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 1036,
+          "pages": 11,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 1036
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1917,
+          "error": "API count changed from 1917 to 1920",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-29",
+          "to": "2026-11-29",
+          "unique": 357,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": true,
+          "expected": 357
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 1563,
+          "error": "API count changed from 1563 to 1564"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 1562,
+          "error": "API count changed from 1562 to 1564"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 1563,
+          "error": "API count changed from 1563 to 1561",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1382,
+          "error": "API count changed from 1382 to 1385"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1385,
+          "error": "API count changed from 1385 to 1384"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 1384,
+          "error": "API count changed from 1384 to 1381",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1179,
+          "error": "API count changed from 1179 to 1178"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1179,
+          "error": "API count changed from 1179 to 1178"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 1178,
+          "error": "API count changed from 1178 to 1180",
+          "split": "has_abstract"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1169,
+          "error": "API count changed from 1169 to 1170"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1168,
+          "error": "API count changed from 1168 to 1171"
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 1171,
+          "error": "API count changed from 1171 to 1168"
         }
       ],
-      "complete": true,
-      "errors": []
+      "complete": false,
+      "errors": [
+        "subfield 3308: API count changed from 1171 to 1168"
+      ]
     },
     "Political Science": {
       "taxonomy": [
@@ -109,56 +1783,486 @@
           "name": "Political Science and International Relations"
         }
       ],
-      "raw_records_scanned": 8287,
+      "raw_records_scanned": 0,
       "queries": [
         {
           "from": "2026-11-27",
           "to": "2026-12-11",
-          "unique": 8287,
-          "pages": 83,
+          "unique": 100,
+          "pages": 2,
           "mode": "basic",
           "attempt": 1,
-          "complete": true,
-          "expected": 8287
+          "complete": false,
+          "expected": 8410,
+          "error": "API count changed from 8410 to 8419",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 6158,
+          "error": "API count changed from 6158 to 6162",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2683,
+          "error": "API count changed from 2683 to 2681",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 947,
+          "error": "API count changed from 947 to 946",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 570,
+          "error": "API count changed from 570 to 571"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 500,
+          "pages": 6,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 571,
+          "error": "API count changed from 571 to 570"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 570,
+          "error": "API count changed from 570 to 571",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 518,
+          "error": "API count changed from 518 to 517"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 518,
+          "error": "API count changed from 518 to 520"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 400,
+          "pages": 5,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 518,
+          "error": "API count changed from 518 to 519",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 445,
+          "error": "API count changed from 445 to 444"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 445,
+          "error": "API count changed from 445 to 446"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 445,
+          "error": "API count changed from 445 to 446",
+          "split": "has_abstract"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 434,
+          "error": "API count changed from 434 to 433"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 434,
+          "error": "API count changed from 434 to 433"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 433,
+          "error": "API count changed from 433 to 435"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-11",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 8443,
+          "error": "API count changed from 8443 to 8426",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-12-04",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 6156,
+          "error": "API count changed from 6156 to 6158",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-30",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 2681,
+          "error": "API count changed from 2681 to 2687",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-28",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 947,
+          "error": "API count changed from 947 to 946",
+          "split": "pagination or index changed"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "expected": 569,
+          "error": "API count changed from 569 to 571"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "expected": 569,
+          "error": "API count changed from 569 to 572"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 300,
+          "pages": 4,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "expected": 570,
+          "error": "API count changed from 570 to 571",
+          "split": "has_doi"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 519,
+          "error": "API count changed from 519 to 518"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 518,
+          "error": "API count changed from 518 to 519"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true"
+          ],
+          "expected": 518,
+          "error": "API count changed from 518 to 519",
+          "split": "is_oa"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 445,
+          "error": "API count changed from 445 to 446"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 446,
+          "error": "API count changed from 446 to 445"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true"
+          ],
+          "expected": 447,
+          "error": "API count changed from 447 to 445",
+          "split": "has_abstract"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 200,
+          "pages": 3,
+          "mode": "basic",
+          "attempt": 1,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 433,
+          "error": "API count changed from 433 to 434"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 2,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 433,
+          "error": "API count changed from 433 to 432"
+        },
+        {
+          "from": "2026-11-27",
+          "to": "2026-11-27",
+          "unique": 100,
+          "pages": 2,
+          "mode": "basic",
+          "attempt": 3,
+          "complete": false,
+          "filters": [
+            "has_doi:true",
+            "is_oa:true",
+            "has_abstract:true"
+          ],
+          "expected": 434,
+          "error": "API count changed from 434 to 433"
         }
       ],
-      "complete": true,
-      "errors": []
+      "complete": false,
+      "errors": [
+        "subfield 3320: API count changed from 434 to 433"
+      ]
     }
   },
   "crossref": {
     "Ethics": [
       {
         "query": "ethics",
-        "count": 587,
+        "count": 608,
         "complete": true,
-        "total_results": 587
+        "total_results": 608
       },
       {
         "query": "moral philosophy",
-        "count": 873,
+        "count": 896,
         "complete": true,
-        "total_results": 873
+        "total_results": 896
       },
       {
         "query": "bioethics",
-        "count": 77,
+        "count": 78,
         "complete": true,
-        "total_results": 77
+        "total_results": 78
       },
       {
         "query": "normative ethics",
-        "count": 699,
+        "count": 727,
         "complete": true,
-        "total_results": 699
+        "total_results": 727
       }
     ],
     "Philosophy": [
       {
         "query": "philosophy",
-        "count": 450,
+        "count": 465,
         "complete": true,
-        "total_results": 450
+        "total_results": 465
       },
       {
         "query": "epistemology",
@@ -174,63 +2278,63 @@
       },
       {
         "query": "political philosophy",
-        "count": 1734,
+        "count": 1789,
         "complete": true,
-        "total_results": 1734
+        "total_results": 1789
       }
     ],
     "History & Philosophy of Science": [
       {
         "query": "philosophy of science",
-        "count": 18964,
+        "count": 19741,
         "complete": true,
-        "total_results": 18964
+        "total_results": 19741
       },
       {
         "query": "history of science",
-        "count": 20081,
+        "count": 20921,
         "complete": true,
-        "total_results": 20081
+        "total_results": 20921
       }
     ],
     "Law": [
       {
         "query": "law",
-        "count": 2721,
+        "count": 2879,
         "complete": true,
-        "total_results": 2721
+        "total_results": 2879
       },
       {
         "query": "jurisprudence",
-        "count": 86,
+        "count": 87,
         "complete": true,
-        "total_results": 86
+        "total_results": 87
       },
       {
         "query": "legal theory",
-        "count": 3869,
+        "count": 3973,
         "complete": true,
-        "total_results": 3869
+        "total_results": 3973
       }
     ],
     "Political Science": [
       {
         "query": "political science",
-        "count": 19669,
+        "count": 20452,
         "complete": true,
-        "total_results": 19669
+        "total_results": 20452
       },
       {
         "query": "political theory",
-        "count": 3516,
+        "count": 3608,
         "complete": true,
-        "total_results": 3516
+        "total_results": 3608
       },
       {
         "query": "political institutions",
-        "count": 1813,
+        "count": 1870,
         "complete": true,
-        "total_results": 1813
+        "total_results": 1870
       }
     ]
   },
@@ -243,8 +2347,8 @@
       "J163"
     ],
     "scanned_journal_total": 172,
-    "collected_on": "2026-12-10",
-    "fresh": false,
+    "collected_on": "2026-12-11",
+    "fresh": true,
     "journal_scan_counts": {
       "checked": 172,
       "failed": 0,
@@ -252,16 +2356,16 @@
       "unresolved": 0
     },
     "category_counts": {
-      "倫理学": 19,
-      "哲学一般": 17,
-      "政治哲学": 13,
-      "法哲学・法社会学": 7,
-      "法学一般（ローレビュー等）": 7
+      "倫理学": 5,
+      "哲学一般": 8,
+      "政治哲学": 3,
+      "法哲学・法社会学": 4,
+      "法学一般（ローレビュー等）": 2
     },
     "counts": {
-      "journal_only": 17,
-      "discipline_only": 4,
-      "both": 46
+      "journal_only": 6,
+      "discipline_only": 8,
+      "both": 16
     }
   }
 }

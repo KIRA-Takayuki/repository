@@ -1,18 +1,18 @@
 {
-  "candidate_count": 1076,
+  "candidate_count": 1079,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-11T23:06:20.661103+00:00",
+  "checked_at_utc": "2026-12-12T07:44:58.154962+00:00",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "daily_abstracts_missing": 11,
-  "daily_candidate_count": 40,
-  "daily_unverified_research_candidate_count": 40,
+  "daily_abstracts_missing": 10,
+  "daily_candidate_count": 18,
+  "daily_unverified_research_candidate_count": 17,
   "dry_run": false,
-  "first_observed_doi_count": 20,
+  "first_observed_doi_count": 3,
   "journal_status": {
     "J001": {
       "candidate_count": 5,
@@ -127,7 +127,7 @@
       "status": "checked"
     },
     "J023": {
-      "candidate_count": 113,
+      "candidate_count": 114,
       "errors": [],
       "status": "checked"
     },
@@ -227,7 +227,7 @@
       "status": "checked"
     },
     "J043": {
-      "candidate_count": 1,
+      "candidate_count": 2,
       "errors": [],
       "status": "checked"
     },
@@ -472,7 +472,7 @@
       "status": "checked"
     },
     "J092": {
-      "candidate_count": 9,
+      "candidate_count": 10,
       "errors": [],
       "status": "checked"
     },
@@ -911,7 +911,7 @@
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 1076,
+  "possible_new_count": 1079,
   "publisher_pages_verified": false,
   "window_end": "2026-12-12",
   "window_start": "2026-10-28"

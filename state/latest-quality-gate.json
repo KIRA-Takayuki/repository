@@ -1,15 +1,15 @@
 {
   "status": "structurally_valid_not_semantically_verified",
   "checked_on_jst": "2026-12-13",
-  "raw_candidates": 27,
+  "raw_candidates": 13,
   "already_introduced": 0,
-  "eligible_candidates": 27,
+  "eligible_candidates": 13,
   "publisher_date_evidence_counts": {
-    "publisher_doi_matched": 9,
-    "crossref_published_online_only": 18,
+    "publisher_doi_matched": 3,
+    "crossref_published_online_only": 10,
     "unconfirmed": 0
   },
-  "manual_review_required_count": 20,
+  "manual_review_required_count": 12,
   "manual_review_required": [
     {
       "doi": "10.1111/papq.70032",
@@ -56,12 +56,6 @@
       ]
     },
     {
-      "doi": "10.1080/0020174x.2026.2760948",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
       "doi": "10.1111/1468-2230.70083",
       "reasons": [
         "publisher first-online date not independently verified",
@@ -90,54 +84,10 @@
       ]
     },
     {
-      "doi": "10.1080/1535685x.2026.2709980",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1136/jme-2026-112796",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1177/09717218261513443",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect",
-        "book review requires bibliographic and content verification"
-      ]
-    },
-    {
-      "doi": "10.1093/pq/pqag096",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
       "doi": "10.1111/bioe.70216",
       "reasons": [
         "publisher first-online date not independently verified",
         "abstract absent or suspect"
-      ]
-    },
-    {
-      "doi": "10.1111/bioe.70223",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1111/jols.70100",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1111/phc3.70147",
-      "reasons": [
-        "publisher first-online date not independently verified"
       ]
     }
   ],
@@ -147,11 +97,11 @@
     "item 1: missing title or authors",
     "item 5: missing title or authors",
     "item 6: missing title or authors",
+    "item 8: missing title or authors",
     "item 9: missing title or authors",
-    "item 10: missing title or authors",
-    "item 23: missing title or authors",
+    "item 12: missing title or authors",
     "7 research candidates lack abstracts",
-    "20 eligible candidates require manual semantic verification"
+    "12 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

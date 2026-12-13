@@ -1,15 +1,15 @@
 {
   "status": "structurally_valid_not_semantically_verified",
-  "checked_on_jst": "2026-12-13",
-  "raw_candidates": 13,
+  "checked_on_jst": "2026-12-14",
+  "raw_candidates": 22,
   "already_introduced": 0,
-  "eligible_candidates": 13,
+  "eligible_candidates": 22,
   "publisher_date_evidence_counts": {
-    "publisher_doi_matched": 3,
-    "crossref_published_online_only": 10,
+    "publisher_doi_matched": 7,
+    "crossref_published_online_only": 15,
     "unconfirmed": 0
   },
-  "manual_review_required_count": 12,
+  "manual_review_required_count": 17,
   "manual_review_required": [
     {
       "doi": "10.1111/papq.70032",
@@ -89,6 +89,36 @@
         "publisher first-online date not independently verified",
         "abstract absent or suspect"
       ]
+    },
+    {
+      "doi": "10.1177/00905917261508043",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/00905917261513080",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/14647001261513570",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1515/mopp-2026-0007",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1515/mopp-2026-0018",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
     }
   ],
   "ready_for_automatic_formal_introduction": false,
@@ -101,7 +131,7 @@
     "item 9: missing title or authors",
     "item 12: missing title or authors",
     "7 research candidates lack abstracts",
-    "12 eligible candidates require manual semantic verification"
+    "17 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

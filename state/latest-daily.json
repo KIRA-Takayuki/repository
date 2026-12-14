@@ -2,7 +2,7 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-13T22:58:23.502901+00:00",
+  "checked_at_utc": "2026-12-14T05:44:28.502619+00:00",
   "collected_on": "2026-12-14",
   "counts": {
     "checked": 172,
@@ -10,7 +10,7 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 22,
+  "eligible_candidate_count": 16,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
@@ -492,324 +492,116 @@
       "url": "https://doi.org/10.1111/bioe.70216"
     },
     {
-      "abstract": "People sometimes report having mixed feelings about something, as if they were experimenting affective states with positive and negative valence simultaneously. But: are such mental states even possible? This paper will argue that they are possible, even if their actual occurrence and prevalence are non-settled empirical matters. Since positive and negative valence are underlid by distinct neural networks —and these networks have been shown to sometimes dissociate— there is room for states in which both networks are active to some degree in response to the same object. Such activation could give rise to genuine affective ambivalence.",
+      "abstract": "Abstract Professionals who fall from grace following misconduct can enter a liminal space characterised by tensions among their former, current, and possible future identities. Drawing on the accounts of 70 white-collar inmates in a United States federal prison, we ask: How do individuals who have experienced catastrophic identity loss following professional misconduct seek to restore their identity? We make three theoretical contributions. First, we show that liminal identity is shaped by three accounts of the past: capability identity, character identity, and the process of identity loss. Second, we explain how catastrophic identity loss can produce a sense of perpetual liminality that is difficult to overcome. Third, we show how individuals seek to construct an intended identity through contribution identity, which centres on anticipated future value, and proximity identity, which centres on affiliations and stakeholder recognition. While these identities support individual efforts towards identity restoration, they do not necessarily demonstrate accountability or ethical transformation. Whether these efforts contribute to moral repair, forgiveness, and reintegration depends on stakeholder responses that lie beyond the scope of this study.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11245-026-10522-2"
+        "publisher:https://doi.org/10.1007/s10551-026-06562-8"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "William S. Harvey",
+        "Navdeep K. Arora",
+        "Graeme Currie",
+        "Dimitrios Spyridonidis"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s10551-026-06562-8",
+      "first_seen_jst": "2026-12-14",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06562-8",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06562-8"
+      ],
+      "requires_manual_verification": false,
+      "title": "Climbing Out of the Abyss: White-Collar Professionals Seeking to Restore Their Identity While in Prison",
+      "url": "https://doi.org/10.1007/s10551-026-06562-8"
+    },
+    {
+      "abstract": "Abstract Justice in AI ethics is frequently operationalized through general principles, fairness metrics, and distributive conceptions of justice that abstract normative judgment from the social and historical conditions in which injustice is produced. Feminist, decolonial, and relational approaches challenge these models by situating AI injustice within power relations, systems of oppression, and coloniality. However, idealized conceptions of justice remain influential. Building on these critiques, this paper argues that the moral epistemology of idealized justice rests on the fiction that moral judgment can be exercised from outside the social relations that shape it. From this imagined standpoint, historically situated moral understandings appear universal and impartial. The case of Prescription Drug Monitoring Programs illustrates how seemingly neutral risk scores can cast patients seeking pain relief as potential sources of risk and position physicians as gatekeepers responsible for controlling access to opioids. Rather than proposing a new framework, the paper draws on Margaret Urban Walker’s expressive-collaborative model of morality, to argue for a situated moral inquiry in which empirical investigation of sociotechnical arrangements provides the basis for critical and normative reflection.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s13347-026-01250-x"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alice Rangel Teixeira"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s13347-026-01250-x",
+      "first_seen_jst": "2026-12-14",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s13347-026-01250-x",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s13347-026-01250-x"
+      ],
+      "requires_manual_verification": false,
+      "title": "Sirens, Cyborgs, and AI’s Ideal Justice",
+      "url": "https://doi.org/10.1007/s13347-026-01250-x"
+    },
+    {
+      "abstract": "Adrienne de Ruiter’s recent paper in this journal provides empirical evidence that reactive attitudes directed towards AI companions are characterised by a certain ambivalence. While we welcome these findings, we argue that de Ruiter’s data do not settle the nature of the ambivalence her interviewees’ attitudes display. In particular, it is unclear whether interviewees retreat from more to less ‘participatory’ stances (in Strawson’s sense), or shift to a different sort of response altogether (redescribing the AI’s ‘behaviour’ as events rather than actions). We suggest that future empirical work should investigate how people regulate—or redescribe—the emotions and attitudes that AI companions provoke.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s13347-026-01254-7"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "publisher_doi_matched_page",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Aida Roige"
+        "Andrew P. Rebera",
+        "Fabio Tollon"
       ],
       "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1007/s11245-026-10522-2",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10522-2",
-      "publisher_online_date": "2026-12-13",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11245-026-10522-2"
-      ],
-      "requires_manual_verification": false,
-      "title": "On the Possibility of Mixed (Ambivalent) Affective States",
-      "url": "https://doi.org/10.1007/s11245-026-10522-2"
-    },
-    {
-      "abstract": "Abstract According to epistemological disjunctivism, in paradigmatic cases of perceptual knowledge one’s rational support for the known proposition is both factive and accessible by reflection alone. According to relationalism (a.k.a. naïve realism), the phenomenal character of perception is at least partially constituted by the perceived items. According to representationism, perceiving is representing the perceived items as being a certain way. Drawing on the works of Charles Travis, I argue that epistemological disjunctivism is only viable if combined with the anti-representationist form of relationalism, a.k.a. austere relationalism. This approach to epistemological disjunctivism motivates distinguishing two kinds of perceptual reasons: objectual and propositional.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11245-026-10529-9"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Paweł Jakub Zięba"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1007/s11245-026-10529-9",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10529-9",
-      "publisher_online_date": "2026-12-13",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11245-026-10529-9"
-      ],
-      "requires_manual_verification": false,
-      "title": "Epistemological Disjunctivism, the Veil of Perception, and the Silence of the Senses",
-      "url": "https://doi.org/10.1007/s11245-026-10529-9"
-    },
-    {
-      "abstract": "Abstract Over the past decade or so, whataboutism has come to figure frequently in public discourse. Against a backdrop of increased awareness of whataboutism, argumentation theorists have turned attention to better understanding it. This paper aims to do three things: To show how apparently competing accounts of whataboutism in the argumentation literature can be productively combined to explain how some real-world cases of whataboutisms are faulty yet effective. To examine these examples of whataboutism in public discourse using a framework that combines resources from those accounts. To show and discuss the ways that whataboutism, understood in terms of this framework, leverages and reinforces biases that contribute to social injustices. The paper begins by outlining the understandings of social justice and stereotype biases that inform my discussion. It continues with a discussion of scholarship by argumentation theorists on whataboutism, covering fallacies-based approaches and meta-argumentation approaches. Here it is suggested that what might initially seem to be competing argumentation theoretical approaches to whataboutism can be seen as complementary accounts. To demonstrate how these approaches might work in tandem, I focus on cases drawn from the (now former) United States Attorney General’s appearance before the US House Judiciary Committee in February 2026. I show how a framework that draws together resources from a meta-argumentative approach and from a fallacies-oriented approach can explain how fallacious whataboutisms are inferentially faulty and rhetorically compelling, their pull made more forceful by negative stereotype biases that contribute to and reinforce social injustice.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11245-026-10533-z"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tracy Bowell"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1007/s11245-026-10533-z",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10533-z",
-      "publisher_online_date": "2026-12-13",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11245-026-10533-z"
-      ],
-      "requires_manual_verification": false,
-      "title": "Whataboutism, Bias, and Social Injustice",
-      "url": "https://doi.org/10.1007/s11245-026-10533-z"
-    },
-    {
-      "abstract": "This article examines the relationship between the new technology of large language models and the framework of political virtue theory. Based on an interpretation of traditional ancient and medieval concepts confronted with contemporary thinking, it argues that political virtues are closely linked to linguistic dispositions applied in the context of public administration and deliberation. Although language models do not possess political virtues themselves and are not political agents, they can change the social conditions under which political virtues are realized. When applied as support tools, these technologies can reduce the linguistic isolation of marginalized groups, facilitate access to justice, promote public debate, and develop pluralistic political communities. The article shows that the responsible use of language models can support the application of political virtues, focusing in particular on justice, practical wisdom, and courage. It is important that the deployment of modern technologies supports human action rather than replaces it, enabling citizens to exercise their own practical judgment and participate more in democratic life.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11245-026-10537-9"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Miroslav Vacura"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1007/s11245-026-10537-9",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11245-026-10537-9",
-      "publisher_online_date": "2026-12-13",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11245-026-10537-9"
-      ],
-      "requires_manual_verification": false,
-      "title": "Unexpected Allies: Ancient Virtues and Large Language Models in Democratic Life",
-      "url": "https://doi.org/10.1007/s11245-026-10537-9"
-    },
-    {
-      "abstract": "Political Theory lacks a reception theory. However, does it need one? Methodological debates within the discipline have generated sophisticated and elaborate theories of how authors and speakers have translated their ideas into complex speech acts, but this focus has not been matched by the same degree of reciprocal attention to readers and listeners. The discipline evinces a curious dearth of explicit, systematic reflection on how theoretical texts and speech acts are received, interpreted, adopted, or rejected by their various (intended and unintended) audiences. The relative paucity of reception theory has become more evident and more important in recent decades as Political Theorists have become increasingly concerned to showcase subaltern or non-elite actors—new communities whose primary contribution to the material and political effects of theory may consist more in the reception and recirculation of ideas, rather than in textual production. Responding to these concerns, the article turns to cultural theorist Stuart Hall, whose account of encoding/decoding is offered as a key resource in building a Political Theoretical account of reception.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/00905917261508043"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Robert Nichols"
-      ],
-      "crossref_online_date": "2026-12-13",
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1177/00905917261508043",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Political Theory",
-      "journal_id": "J031",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/00905917261508043"
-      ],
-      "requires_manual_verification": true,
-      "title": "Does Political Theory Need Reception Theory?",
-      "url": "https://doi.org/10.1177/00905917261508043"
-    },
-    {
-      "abstract": "This essay analyzes the role of local democratic processes in exacerbating urban housing crises. It proposes the concept of a “right to the city” as a critical framework for addressing housing shortages and ensuring access to metropolitan areas and the benefits of density. We ground this right into a concern for autonomy, emphasizing that self-authorship requires a procedural right guaranteeing access to the opportunities provided by dense urban environments against exclusionary policies. Our analysis distinguishes this right from a range of interests that all fall under the umbrella of the “right to housing” with a focus on some defenses of a right to “affordable housing.” Through an analysis of California’s housing debates, the essay highlights the conflict between local resistance to densification and the broader need for housing availability. Consequently, taking our “right to the city” into account, local communities’ autonomy and the scope of their members’ property and voting rights should be balanced with the autonomy of non-residents, whose interests are usually disregarded. The essay concludes with recommendations for state-level policies that support urban density and counter exclusionary practices in local governance.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/00905917261513080"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Marc Goëtzmann",
-        "Nathanaël Colin-Jaeger"
-      ],
-      "crossref_online_date": "2026-12-13",
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1177/00905917261513080",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Political Theory",
-      "journal_id": "J031",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/00905917261513080"
-      ],
-      "requires_manual_verification": true,
-      "title": "Right to the City, Right to Den-City",
-      "url": "https://doi.org/10.1177/00905917261513080"
-    },
-    {
-      "abstract": "Contemporary debates on gender are often organised around two insufficient alternatives: either gender remains anchored in a supposedly stable biological sexual difference, or its independence from sex risks being understood as detachment from bodily materiality. This article reconstructs that problem through Catherine Malabou's early feminist writings, where Sylviane Agacinski's ‘biological anchorage’ is confronted with Judith Butler's account of gender as a ‘free-floating artifice’. I argue that Malabou's concept of plasticity displaces this opposition by allowing us to think a mobile ground: a ‘floating anchorage’ in which bodies matter without becoming destiny and gender remains transformable without becoming disembodied. The argument proceeds in four steps. First, I reconstruct Agacinski's biological anchorage and Butler's critique of any necessary or mimetic relation between sex and gender. Second, I develop plasticity as a theory of contingent grounding: forms acquire material and normative consistency through history but can also be reconfigured. Third, I argue that sex and gender should be understood neither as nature and culture nor as form and formlessness but as heterogeneous and historically co-implicated forms. Finally, I read Butler's theory of subjection and passionate attachment alongside Malabou's rereading of the Hegelian master–slave dialectic. This dialogue shows that gender's autonomy is heteronomous: transformation takes place through corporeal, psychic, affective and institutional conditions that subjects do not choose but can modify. Performativity and plasticity are therefore neither equivalent nor mutually exclusive. Performativity explains how normative reiteration produces identities, while plasticity foregrounds the sedimentation, resistance and material history of the forms thus produced. ‘Floating anchorage’ consequently names a feminist account of freedom as embodied modification, capable of affirming gender multiplicity without dematerialising bodies or converting their histories into fixed ontological limits. It also preserves the political usefulness of categories that name gendered violence while refusing to treat those categories as immutable descriptions of bodies.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/14647001261513570"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Patricia Irene Lara Folch"
-      ],
-      "crossref_online_date": "2026-12-13",
-      "crossref_subtype": "",
-      "date": "2026-12-13",
-      "doi": "10.1177/14647001261513570",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Feminist Theory",
-      "journal_id": "J074",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/14647001261513570"
-      ],
-      "requires_manual_verification": true,
-      "title": "Floating anchorage: The problem of ground and form between Malabou and Butler",
-      "url": "https://doi.org/10.1177/14647001261513570"
-    },
-    {
-      "abstract": "Abstract This article contributes to the philosophical discussion of justice in large-scale societal transformations. Central to this debate is the concept of legitimate expectations (LE), developed most prominently by scholars such as Lukas Meyer and Santiago Truccone (e.g. 2025) as a framework for analysing transitional losses in just societal transformations. This article argues that the LE framework obscures the normative structure of transitional justice, including questions concerning who bears responsibility for fostering just societal change and what ought to be done. It argues that the normative significance of expectations depends on prior – and often reasonably contested – principles of justice, and that legitimate expectations therefore cannot serve as the primary framework for analysing transitional justice. The focus on LE also tends to frame questions of transitional justice as questions about when individuals are entitled to compensation from the state for transitional costs. Instead, this article develops an alternative, forward-looking politics of adapting expectations. It argues that managing social change under conditions of normative disagreement requires recognising the shared responsibilities of states, citizens, firms, unions, and civil society for adapting social expectations.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1515/mopp-2026-0007"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Eric Brandstedt"
-      ],
-      "crossref_online_date": "2026-12-14",
       "crossref_subtype": "",
       "date": "2026-12-14",
-      "doi": "10.1515/mopp-2026-0007",
+      "doi": "10.1007/s13347-026-01254-7",
       "first_seen_jst": "2026-12-14",
-      "journal": "Moral Philosophy and Politics",
-      "journal_id": "J041",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s13347-026-01254-7",
+      "publisher_online_date": "2026-12-14",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1515/mopp-2026-0007"
+        "https://doi.org/10.1007/s13347-026-01254-7"
       ],
-      "requires_manual_verification": true,
-      "title": "The Politics of Adapting Expectations in Just Societal Transformations",
-      "url": "https://doi.org/10.1515/mopp-2026-0007"
-    },
-    {
-      "abstract": "Abstract How should societies make collective choices about societal transformations such as climate policy, AI regulation, or degrowth? I argue that such choices face a problem that goes beyond familiar challenges of uncertainty. Drawing on L.A. Paul’s work on transformative experiences (TEs), I show that societal transitions often change people so profoundly that those making choices today cannot reliably assign values to possible future states. This problem undermines individual rational choice. I argue that to a large part it carries over into collective choices over social transitions that generate TEs. TEs therefore generate a problem for assessing societal transitions in advance. I further explore three ways in which collective transformative choices are distinctive. Firstly, voluntariness is complicated by the nonunanimity of most collective choices since there is no unified agent choosing. Secondly, societal transformations are hard to justify by appeal to either ex-ante or ex-post preferences. Lastly, unlike many TEs, such as becoming a parent, societal transitions are generally unprecedented, which limits our ability to use testimony to make choices. By applying TEs, which are usually discussed in individual life choices to societal changes the paper diagnoses an additional difficulty in making collective decisions about how to best navigate societal transitions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1515/mopp-2026-0018"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gideon Frey"
-      ],
-      "crossref_online_date": "2026-12-14",
-      "crossref_subtype": "",
-      "date": "2026-12-14",
-      "doi": "10.1515/mopp-2026-0018",
-      "first_seen_jst": "2026-12-14",
-      "journal": "Moral Philosophy and Politics",
-      "journal_id": "J041",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1515/mopp-2026-0018"
-      ],
-      "requires_manual_verification": true,
-      "title": "Societal Transformations: Transformative Experiences and Making Collective Choices",
-      "url": "https://doi.org/10.1515/mopp-2026-0018"
+      "requires_manual_verification": false,
+      "title": "A Response to de Ruiter on Reactive Attitudes in Human-AI Encounters",
+      "url": "https://doi.org/10.1007/s13347-026-01254-7"
     }
   ],
   "journal_total": 172,
@@ -821,14 +613,14 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 34,
+  "political_backlog_unverified_count": 30,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 7,
-  "raw_candidate_count": 22,
-  "research_candidate_abstracts_available": 15,
+  "publisher_first_online_in_window_verified_count": 6,
+  "raw_candidate_count": 16,
+  "research_candidate_abstracts_available": 9,
   "research_candidate_abstracts_missing": 7,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 22,
+  "research_candidate_unverified_count": 16,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
   "window_end_jst": "2026-12-14",
   "window_start_jst": "2026-12-07"

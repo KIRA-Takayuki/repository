@@ -2,54 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-14T05:44:28.502619+00:00",
-  "collected_on": "2026-12-14",
+  "checked_at_utc": "2026-12-14T23:07:57.732540+00:00",
+  "collected_on": "2026-12-15",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 16,
+  "eligible_candidate_count": 34,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "Many thanks to Jamie Dreier, Justin Clarke-Doane, and Sarah McGrath for their very stimulating responses to the book, and to Farbod Akhlaghi for his detailed and helpful comments on an earlier version of my contribution to this symposium.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11098-026-02638-3"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Timothy Williamson"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-07",
-      "doi": "10.1007/s11098-026-02638-3",
-      "first_seen_jst": "2026-12-08",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11098-026-02638-3",
-      "publisher_online_date": "2026-12-07",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11098-026-02638-3"
-      ],
-      "requires_manual_verification": false,
-      "title": "Replies to Dreier, Clarke-Doane, and McGrath",
-      "url": "https://doi.org/10.1007/s11098-026-02638-3"
-    },
     {
       "abstract": "No abstract is available for this article.",
       "abstract_attempts": [
@@ -196,12 +160,13 @@
       "url": "https://doi.org/10.1177/01914537261513884"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921625100601/resource/name/firstPage-pdf-S0023921625100601a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2025.10060"
+        "publisher:https://doi.org/10.1017/lsr.2025.10060",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [],
@@ -230,12 +195,13 @@
       "url": "https://doi.org/10.1017/lsr.2025.10060"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921625100613/resource/name/firstPage-pdf-S0023921625100613a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2025.10061"
+        "publisher:https://doi.org/10.1017/lsr.2025.10061",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [],
@@ -492,6 +458,84 @@
       "url": "https://doi.org/10.1111/bioe.70216"
     },
     {
+      "abstract": "ABSTRACT ‘Woman’ appears unified as a single lexical item. Yet it also seems to refer to people in virtue of their social roles, identities, anatomical features, hormonal profiles, and more—suggesting considerable variation. How can the same term be both unified and variable? Contextualist proposals posit a stable meaning component alongside another that shifts with context. Polysemy proposals posit a few related meanings of ‘woman.’ I argue that ‘woman’ lacks several of the diagnostic patterns that standardly motivate these analyses. I instead propose that ‘woman’ is multidimensional . Unity arises because various dimensions are aggregated into a single composite judgment; variation arises because aggregation processes differ depending on both circumstantial and perspectival factors. Although a semantic proposal, multidimensionality plausibly carries implications for metaphysical, conceptual, and pragmatic theorizing.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/phpr.70179",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70179",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70179"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Isabel Herburger"
+      ],
+      "crossref_online_date": "2026-12-13",
+      "crossref_subtype": "",
+      "date": "2026-12-13",
+      "doi": "10.1111/phpr.70179",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/phpr.70179",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70179",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70179"
+      ],
+      "requires_manual_verification": true,
+      "title": "‘Woman’ Is Multidimensional",
+      "url": "https://doi.org/10.1111/phpr.70179"
+    },
+    {
+      "abstract": "Abstract This article introduces sufficiency ethics as an alternative foundation for reorienting human organizations, most importantly business, under conditions of ecological overshoot. We conceptualize sufficiency as a process of “just enough” involving an ongoing balancing between deficiency and excess and distinguish it from, while relating it to, sustainability. The article develops the metaethical foundations of sufficiency through a process ontology of finitude and an epistemology of thresholds and subsequently articulates sufficiency as an integrative normative framework encompassing virtue ethics, deontology, and utilitarianism. A central contribution is the argument that sufficiency requires attention to both the quantity and the quality of organizational action, evaluating practices in relation to matter-energy throughput, social value, and their contribution to human and ecological flourishing. By situating the contributions to this Special Issue within the emerging framework of sufficiency ethics, we illustrate how sufficiency offers a moral orientation for organizations operating amid the ecological crisis. The article concludes by outlining key research directions and posing ethical questions for scholars and practitioners seeking to align organizational action with ecological limits, ecological justice, and an understanding of enoughness.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10551-026-06533-z"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Pasi Heikkurinen",
+        "Maike Gossen",
+        "Nancy Bocken",
+        "Thomas Princen"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s10551-026-06533-z",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06533-z",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06533-z"
+      ],
+      "requires_manual_verification": false,
+      "title": "Sufficiency Ethics: Organizing for Enoughness",
+      "url": "https://doi.org/10.1007/s10551-026-06533-z"
+    },
+    {
       "abstract": "Abstract Professionals who fall from grace following misconduct can enter a liminal space characterised by tensions among their former, current, and possible future identities. Drawing on the accounts of 70 white-collar inmates in a United States federal prison, we ask: How do individuals who have experienced catastrophic identity loss following professional misconduct seek to restore their identity? We make three theoretical contributions. First, we show that liminal identity is shaped by three accounts of the past: capability identity, character identity, and the process of identity loss. Second, we explain how catastrophic identity loss can produce a sense of perpetual liminality that is difficult to overcome. Third, we show how individuals seek to construct an intended identity through contribution identity, which centres on anticipated future value, and proximity identity, which centres on affiliations and stakeholder recognition. While these identities support individual efforts towards identity restoration, they do not necessarily demonstrate accountability or ethical transformation. Whether these efforts contribute to moral repair, forgiveness, and reintegration depends on stakeholder responses that lie beyond the scope of this study.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1007/s10551-026-06562-8"
@@ -529,6 +573,79 @@
       "requires_manual_verification": false,
       "title": "Climbing Out of the Abyss: White-Collar Professionals Seeking to Restore Their Identity While in Prison",
       "url": "https://doi.org/10.1007/s10551-026-06562-8"
+    },
+    {
+      "abstract": "As laid out by Luck ( 2009 , 2018 , 2022 ), the gamer’s dilemma arises from the conflict between the following three intuitive claims: (a) virtual murder is permissible; (b) there is no morally relevant distinction between virtual murder and virtual child molestation; and (c) virtual child molestation is impermissible. This dilemma has received two main types of responses. Some authors aim to reject (b) by suggesting a relevant difference between virtual murder and virtual child molestation. Others aim to reject (a) or (c) by rejecting our intuitions about these types of acts. For reasons explained in the paper, previous responses to this dilemma face some notable difficulties. As such, I defend a new response here, arguing that the permissibility of virtual murder and virtual child molestation hinges on whether the relevant cases involve directing a sexual act at an inappropriate intentional object, where the impermissibility of this is in turn grounded in a virtue ethics framework. If we restrict our focus to cases that involve this, then (a) will be false because acts of both types will be impermissible. On the other hand, restricting our focus to cases that do not involve directing a sexual act at an inappropriate intentional object will render (c) false.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10676-026-09927-9"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Micah Summers"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s10676-026-09927-9",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Ethics and Information Technology",
+      "journal_id": "J064",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10676-026-09927-9",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10676-026-09927-9"
+      ],
+      "requires_manual_verification": false,
+      "title": "Inappropriate intentional objects: a new response to the gamer’s dilemma",
+      "url": "https://doi.org/10.1007/s10676-026-09927-9"
+    },
+    {
+      "abstract": "We present a short story inspired by—and paying tribute to—Graham Priest’s ‘Sylvan’s box’. In that story, Priest discovers an impossible object within a mysterious box: an object that occupies the box while leaving it empty. In the present story it is Priest himself who leaves behind a box. This box, too, appears paradoxical, though not in the same way. It seems to contain nothing. Yet it gradually becomes clear that the box is not simply empty, and that the nothing it contains raises difficult questions concerning existence, location, and the relation between parts and wholes. As our investigation proceeds, questions accrue, and philosophical curiosity gradually gives way to something closer to metaphysical unease.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11098-026-02617-8"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Claudio Calosi",
+        "Achille C. Varzi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s11098-026-02617-8",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11098-026-02617-8",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11098-026-02617-8"
+      ],
+      "requires_manual_verification": false,
+      "title": "Priest’s Box: a short story and a coda",
+      "url": "https://doi.org/10.1007/s11098-026-02617-8"
     },
     {
       "abstract": "Abstract Justice in AI ethics is frequently operationalized through general principles, fairness metrics, and distributive conceptions of justice that abstract normative judgment from the social and historical conditions in which injustice is produced. Feminist, decolonial, and relational approaches challenge these models by situating AI injustice within power relations, systems of oppression, and coloniality. However, idealized conceptions of justice remain influential. Building on these critiques, this paper argues that the moral epistemology of idealized justice rests on the fiction that moral judgment can be exercised from outside the social relations that shape it. From this imagined standpoint, historically situated moral understandings appear universal and impartial. The case of Prescription Drug Monitoring Programs illustrates how seemingly neutral risk scores can cast patients seeking pain relief as potential sources of risk and position physicians as gatekeepers responsible for controlling access to opioids. Rather than proposing a new framework, the paper draws on Margaret Urban Walker’s expressive-collaborative model of morality, to argue for a situated moral inquiry in which empirical investigation of sociotechnical arrangements provides the basis for critical and normative reflection.",
@@ -602,6 +719,560 @@
       "requires_manual_verification": false,
       "title": "A Response to de Ruiter on Reactive Attitudes in Human-AI Encounters",
       "url": "https://doi.org/10.1007/s13347-026-01254-7"
+    },
+    {
+      "abstract": "Generative artificial intelligence (AI) systems, from large language models and text-to-image and text-to-video generators to the retrieval-augmented and agentic systems built on them, can encode and amplify bias, producing outputs that misrepresent, stereotype, or discriminate against social groups. Existing surveys are largely organized by modality and treat bias as a property of a single model. This narrative review instead organizes recent, predominantly primary evidence by the mechanisms through which bias arises, covering (1) its sources, (2) its manifestations across text, image, video, retrieval, and multi-agent settings, including forms specific to, or distinctive of, generative systems, (3) evaluation metrics and benchmarks, and (4) mitigation strategies. It argues that bias in generative AI is a socio-technical problem, rooted not only in data and algorithmic choices but also in the feedback loops that couple models, data ecosystems, and users, and it makes this framing operational. The synthesis yields five propositions. Balanced data are not sufficient, and every bias measurement embeds a normative choice of reference distribution. Alignment can change the form of bias more than its amount. Bias is a property of the deployed system over time, and the most distinctively generative sources are the least observable from outside. These propositions ground practical guidance for auditing a generative system, with diagnostic questions, experiment templates, the audit capacities of each actor, and a reporting checklist. The review closes with the open challenges that remain: contested definitions, culturally parochial benchmarks, limited access for external auditors, and mitigation that reaches visible but not covert forms of bias.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01584-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Fedelucio Narducci",
+        "Leonardo Digirolamo",
+        "Andrea Lops",
+        "Domenico Lofù",
+        "Azzurra Ragone"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s43681-026-01584-4",
+      "first_seen_jst": "2026-12-15",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01584-4",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01584-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Bias in generative AI systems: sources, manifestations, evaluation, and mitigation",
+      "url": "https://doi.org/10.1007/s43681-026-01584-4"
+    },
+    {
+      "abstract": "Large language model (LLM) based autonomous agents are being deployed at a rapid pace, but they largely lack standardized, user-facing documentation. While recent work has proposed machine-to-machine trust infrastructure for agent ecosystems, no current standard provides a formal protocol for translating agent metadata into a human-comprehensible disclosure. This opacity undermines public trust and informed consent. We propose the “Agent White Paper Protocol,” a two-tiered documentation standard that addresses this gap: (1) a Technical White Paper, defined as a prescriptive, platform-agnostic JSON schema that serves as a machine-readable data model for disclosure and auditing, and (2) an Agent Identity Card, a standardized, scannable, one-page disclosure format for end users. The Identity Card’s design is grounded in the empirically validated “standardized disclosure pattern”—a cross-domain design paradigm with independent validation in food labeling (FDA Nutrition Facts), energy efficiency (EU Energy Labels), digital privacy (privacy nutrition labels), app store transparency (Apple Privacy Labels), cybersecurity (IoT security labels), and pharmaceutical risk communication (Drug Facts). We extract eleven design principles from this cross-domain survey and show how each maps to a specific design choice in the Identity Card. We further evaluate five alternative card designs—drawing from EU energy labels, Apple privacy labels, IoT security labels, pharmaceutical Drug Facts, and HCI progressive disclosure—and justify the chosen format as a principled synthesis of competing design goals. We validate the protocol through a proof-of-concept case study in which a browser extension renders Agent Identity Cards for three commercially deployed agents (Perplexity AI, Claude, and ChatGPT), demonstrating the schema’s expressiveness across architecturally diverse systems and revealing a structurally uneven documentation landscape: identity and purpose fields were consistently disclosed, while architecture and evaluation fields showed significant gaps, with an overall 11% non-disclosure rate across audited fields. This protocol addresses the need for a standardized user-facing disclosure mechanism for the next generation of autonomous AI systems.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01587-1"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rouzbeh Rezaei Sanjabi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s43681-026-01587-1",
+      "first_seen_jst": "2026-12-15",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01587-1",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01587-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "Agent white paper protocol",
+      "url": "https://doi.org/10.1007/s43681-026-01587-1"
+    },
+    {
+      "abstract": "Abstract Conversational and generative artificial intelligence (AI) increasingly mediates religious, spiritual, and meaning-making experience, yet the psychological outcomes reported at this intersection have not been synthesised. This scoping review, conducted according to Joanna Briggs Institute guidance and reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for scoping reviews, mapped that literature across six databases (2022–2026) and included 20 studies. The field is organised along two traditions that, in a citation analysis of the included studies, showed no cross-citation and no shared references. Twelve studies belong to a psychiatric literature on delusional and cognitive distortions associated with general-purpose chatbots, in which religious content appears incidentally, untethered to any named tradition; the remaining eight treat religiosity as a constitutive design feature, grounded in identifiable Christian, Buddhist, Taoist, and Islamic contexts. AI-mediated religious experience has therefore been approached largely as a by-product of concern about chatbot-associated psychosis rather than as an object of inquiry in its own right. This asymmetry has normative consequences: neither tradition is positioned to specify a standard of care for systems already offering spiritual counsel, ritual mediation, and consolation in mourning, where model sycophancy acquires distinctive gravity, algorithmic religious authority raises questions of legitimacy that consent-based frameworks handle poorly, and grief is monetised under conditions precluding consent. Commentaries, case reports, and viewpoints predominate; validated instrumentation is almost absent; and no study was identified from Africa or from Latin America beyond Brazil. Bridging these traditions, and extending empirical attention to underrepresented regions, is, we argue, a precondition for credible ethical governance.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01598-y"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Mariana Salles Kehl",
+        "Marcelo Alves Lima"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s43681-026-01598-y",
+      "first_seen_jst": "2026-12-15",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01598-y",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01598-y"
+      ],
+      "requires_manual_verification": false,
+      "title": "Human interaction with artificial intelligence in contexts of faith, religiosity, and spirituality: a scoping review of reported psychological outcomes",
+      "url": "https://doi.org/10.1007/s43681-026-01598-y"
+    },
+    {
+      "abstract": "Accountability for automated decisions requires evidence that institutions can use to answer questions, support challenges and inform remedies. This paper examines those requirements across deterministic rules, machine learning with human review, hybrid systems and agentic delegation. It synthesizes an event schema, evidence-sufficiency analysis and monitoring into a configuration-sensitive framework. A self-contained specification supports a comparison of six evidence obligations across four configuration families. Constructed retention contrasts expose the assumptions behind architecture-wide completeness claims. A bounded authorization construction specifies records and a procedure sufficient to recompute permission under a deterministic transfer-limit policy. A paired clean–corrupted test separates widening reconstruction deficits from absolute deterioration, and a delegation-record proposal targets partial evidence recovery. These analytical constructions and untested hypotheses replace a numerical architecture ranking. No deployment validation, runtime experiment or independent coding is reported. The resulting framework connects record availability to answerability, contestability and remedy: technical reconstruction can substantiate an institutional account, while access, legitimate authority and effective redress require additional arrangements.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01600-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Oleg Solozobov"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s43681-026-01600-7",
+      "first_seen_jst": "2026-12-15",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01600-7",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01600-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "Governed auditable decisioning under uncertainty: accountability evidence across architectures and ethical consequences of agentic delegation",
+      "url": "https://doi.org/10.1007/s43681-026-01600-7"
+    },
+    {
+      "abstract": "Contemporary criminal investigations are undergoing a profound transformation driven by the integration of digital infrastructures, biometric systems, and algorithmically assisted investigative practices. While traditional criminal procedure was historically grounded in individualized suspicion directed toward identifiable subjects, contemporary investigations increasingly rely on large-scale data acquisition, infrastructural access, and automated analytical processes capable of generating suspicion ex post through algorithmic filtering, biometric matching, and data-driven correlations. This article argues that European criminal investigations are progressively evolving from suspicion-led investigations toward infrastructure-led and algorithmically assisted models of surveillance. Through the case studies of encrypted platform investigations (EncroChat and Sky ECC) and facial recognition technologies within the European Union, the article demonstrates how suspicion is increasingly produced through the processing of digital and biometric infrastructures rather than preceding surveillance itself. The article develops the concept of “algorithmic suspicion” to describe investigative models in which suspicion emerges through automated analytical systems, interoperable databases, and AI-supported surveillance practices. It further examines the constitutional tensions generated by these developments, including concerns relating to opacity, explainability, proportionality, procedural fairness, and mass surveillance. Particular attention is devoted to the evolving case law of the European Court of Human Rights and the fragmented interaction between the AI Act, the Law Enforcement Directive, and the Prüm II framework. Ultimately, the article argues that the rise of algorithmic surveillance requires a broader rethinking of European criminal procedure and its safeguards.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01614-1"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Christian Pallante"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1007/s43681-026-01614-1",
+      "first_seen_jst": "2026-12-15",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01614-1",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01614-1"
+      ],
+      "requires_manual_verification": false,
+      "title": "From targeted suspicion to algorithmic surveillance: AI infrastructures and the transformation of European criminal investigations",
+      "url": "https://doi.org/10.1007/s43681-026-01614-1"
+    },
+    {
+      "abstract": "What are firms for? Though in some way connected to corporate purpose and theories of the firm, it is hard to get a sense of how the views in this space are meant to interact or be prioritized, which complicates their use within normative business ethics. Here, I suggest that a natural way of understanding the question of what firms are for is in terms of the “function” of firms. Leveraging the best work on the nature of functions from the philosophy of biology and engineering, I deliver a taxonomy of conceptions of functions, and I show how different management scholars can be recognized as pursuing different senses of the function of firms. Then, after discussing the normative significance of functions, I offer several lessons for business ethicists concerning the relevance of history and the question of who has the authority to determine the function of firms.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10114"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Kenneth Silver"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/beq.2026.10114",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10114",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10114"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Function of Firms",
+      "url": "https://doi.org/10.1017/beq.2026.10114"
+    },
+    {
+      "abstract": "Corporate moral agency (CMA) is a central issue in business ethics. Traditionally, scholars have addressed this issue by examining internal attributes that would enable corporations to act with normative autonomy. Recently, relational scholars have rooted CMA in the reactive attitudes that humans express toward corporations. Despite their differences, both approaches share the same logical structure: theoretical reflection establishes which entities possess the attributes required for moral agency, and moral practice should follow that verdict. This article proposes a radical shift. Drawing on a nonorthodox reading of Strawson, it argues that moral agency is not a property grounded in qualities that theory can unveil. Rather, moral agency is a local status that emerges when interacting agents mutually recognize each other as competent to express and receive moral reactive attitudes that generate deontic consequences. This approach is especially productive for corporations, where collective intentions and genuine emotions remain philosophically problematic.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10115"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "José María López de Pedro"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/beq.2026.10115",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10115",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10115"
+      ],
+      "requires_manual_verification": false,
+      "title": "Corporate Moral Agency as Mutual Recognition: A Nonorthodox Strawsonian Account",
+      "url": "https://doi.org/10.1017/beq.2026.10115"
+    },
+    {
+      "abstract": "Within normative business ethics, proponents of corporate moral responsibility argue that certain firms can be distinctly responsible agents. Although the focus in the literature is on individual firms, here I consider the relevance of corporate agency taken collectively. If corporations can be agents, they make a powerful constituency of society today. How should we understand their social standing relative to the rest of us, and how might this standing influence debates around their moral responsibility? I pursue the theoretically fecund, if cliché-sounding, idea that corporates are collectively privileged agents oppressing the rest of us (natural persons). Using the most recent tools from feminist and social philosophy to begin to make this case, I conclude by gesturing towards how its truth could have dramatic implications for understanding the moral role of corporations within society. Among others, it casts into doubt on the simple picture of moral repair after corporate wrongdoing often presumed.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10117"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Kenneth Silver"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/beq.2026.10117",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10117",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10117"
+      ],
+      "requires_manual_verification": false,
+      "title": "Corporate Oppression",
+      "url": "https://doi.org/10.1017/beq.2026.10117"
+    },
+    {
+      "abstract": "Abstract This study focuses on judicial decision-making at the Supreme Court of Canada (SCC) in cases based on the legal rights protected by the Canadian Charter of Rights and Freedoms. Specifically, we ask whether the SCC’s bench is tilted in favour of a particular partisan ideology, and why. We make a methodological contribution by measuring the relative explanatory weight of three levels of analysis (judges’ attributes, cases’ characteristics and the institutional environment) before estimating a comprehensive multilevel model combining covariates associated with the attitudinal, strategic, and neo-institutionalist theories of judicial decision-making. We find that the partisan identity of the government in place at the moment of nomination is correlated with a judge’s ruling behaviour but we also show that SCC judges’ decision-making process is overwhelmingly the result of cases’ characteristics. Accordingly, Canada is not protected against the politicization of its highest tribunal whilst in a better position than its American counterpart.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cls.2026.10066"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Emmanuelle Richez",
+        "Marc André Bodet",
+        "Tori Noble",
+        "Alec Hoy"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/cls.2026.10066",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
+      "journal_id": "J015",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cls.2026.10066",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cls.2026.10066"
+      ],
+      "requires_manual_verification": false,
+      "title": "Tilted Bench? Judicial Decision-Making at the Supreme Court of Canada in\n                    Charter\n                    Legal Rights Cases",
+      "url": "https://doi.org/10.1017/cls.2026.10066"
+    },
+    {
+      "abstract": "Abstract Cystic fibrosis transmembrane conductance regulator (CFTR) modulators have transformed the treatment of cystic fibrosis (CF), enabling many people to experience dramatic improvements in health and life expectancy. Yet access to these medicines remains profoundly unequal. Monopoly pricing, patent protection, and fragmented health systems have left many patients in low- and middle-income countries without access to treatments that are available in wealthier countries. This article, written by CF patients and parents involved in global access campaigns, traces the struggle to challenge this inequity. It examines how patient advocacy in the United Kingdom helped force action on access to Orkambi and Kaftrio, and how these lessons informed the global Right to Breathe campaign. It also considers the role of public and philanthropic investment in the development of CFTR modulators, and the significance of their subsequent recognition as essential medicines by the World Health Organization. Finally, it examines the emergence of affordable generic ETI (elexacaftor/tezacaftor/ivacafto) and the potential of collective action, legal mechanisms, and alternative procurement to challenge pharmaceutical monopolies. The experience of CF demonstrates that access to life-changing medicines is not inevitable, but a matter of policy, power, and political choice.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10295"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Gayle Pledger",
+        "Carmen Leitch",
+        "Tanya Kumar",
+        "Daniela Arosemena",
+        "Juan Martin Larrea"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/jme.2026.10295",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10295",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10295"
+      ],
+      "requires_manual_verification": false,
+      "title": "No Monopoly on Hope: The Global Struggle for CFTR Modulator Access",
+      "url": "https://doi.org/10.1017/jme.2026.10295"
+    },
+    {
+      "abstract": "Melissa Lane’s important book offers an extended discussion of offices and rule in Plato’s Republic , which compellingly refutes the notion that in this dialogue, in contrast with the Laws , Plato is unconcerned with proper constitutional issues such as accountability and legal limits to offices. According to Lane, the three political dialogues examined in her book, the Republic , the Statesman , and the Laws , complement each other by exploring different ways in which the notion (and reality) of political rule as having as its proper telos the good of the ruled can be established. Plato’s central concern with regard to the consideration of political rule is that there is no correspondence between a natural person and the role of the genuine ruler, who has as his or her proper telos the good of the ruled.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0034670526101417"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Cinzia Arruzza"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/s0034670526101417",
+      "first_seen_jst": "2026-12-15",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101417",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0034670526101417"
+      ],
+      "requires_manual_verification": false,
+      "title": "Misthos\n                    , Accountability, and Moral Corruption: The Case of Kingly Rulers in the\n                    Republic",
+      "url": "https://doi.org/10.1017/s0034670526101417"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0738248026102107/resource/name/firstPage-pdf-S0738248026102107a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0738248026102107"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jocelyn Hendrickson"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/s0738248026102107",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026102107",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0738248026102107"
+      ],
+      "requires_manual_verification": true,
+      "title": "Rosemary Admiral , Living Law: Women and Legality in Marinid Morocco. Syracuse, NY: Syracuse University Press, 2025. Pp. xix + 232. ＄64.95 Hardcover (ISBN 9780815611844).",
+      "url": "https://doi.org/10.1017/s0738248026102107"
+    },
+    {
+      "abstract": "Abstract This essay revisits and reassesses the arguments of my 2016 article “Robots and Respect,” published in Ethics & International Affairs , in light of technological, cultural, and political developments over the last decade. As the autonomy of “autonomous weapon systems” moves out of the weapon and into the system, it is, I argue, even more important that we consider what we owe each other when it comes to the use of AI in war.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0892679426100513"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Robert Sparrow"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/s0892679426100513",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Ethics &amp; International Affairs",
+      "journal_id": "J065",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0892679426100513",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0892679426100513"
+      ],
+      "requires_manual_verification": false,
+      "title": "Robots and Respect Revisited: From Autonomous Weapon Systems to Autonomous Military Operations",
+      "url": "https://doi.org/10.1017/s0892679426100513"
+    },
+    {
+      "abstract": "Abstract The resurgence of authoritarianism and populism has generated profound challenges for diplomacy and global governance. This essay argues that feminist foreign policy analysis (FFPA) provides critical insights into the gendered dynamics underpinning contemporary international relations and offers alternative pathways for navigating an increasingly fragmented global order. We conceptualize the rise of a “strongman complex” that goes beyond individual leaders and involves multilevel gendered games characterized by militarization, transactional deal-making, leader-centric diplomacy, and unilateralism. FFPA shows how these practices are sustained by hypermasculine political logics that equate strength with domination, coercion, and sovereign control while marginalizing cooperation, inclusion, and accountability. FFPA also underscores alternative diplomatic practices for security grounded in human and ecological well-being, prevention, and care. It highlights the role of feminist diplomatic coalitions and transnational networks in advancing gender equality, peacebuilding, climate justice, and democratic resilience despite growing geopolitical tensions. We conclude that the apparent rupture in the liberal international order presents not only a challenge but also an opportunity to rethink diplomacy and global governance on more inclusive, equitable, and sustainable foundations.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0892679426100525"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Karin Aggestam",
+        "Jacqui True"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/s0892679426100525",
+      "first_seen_jst": "2026-12-15",
+      "journal": "Ethics &amp; International Affairs",
+      "journal_id": "J065",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0892679426100525",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0892679426100525"
+      ],
+      "requires_manual_verification": false,
+      "title": "Beyond the Strongman Complex in Diplomacy: A Feminist Foreign Policy Analysis",
+      "url": "https://doi.org/10.1017/s0892679426100525"
+    },
+    {
+      "abstract": "Abstract This article investigates judicial agency under conditions of creeping autocratic legalism through a case study of Romania, drawing on semi-structured interviews with judges combined with documentary testimony and a set of illustrative corruption cases, including the Publitrans and Hexi Pharma proceedings linked to the Colectiv tragedy. It shows how pressure is exerted through informal means such as panel manipulation, disciplinary proceedings, procedural delays and reinterpretations of criminal and constitutional law. The article argues that under creeping autocratic legalism, judges adopt different approaches to decision-making, varying along a spectrum from principled defiance to strategic compliance, with avoidance and withdrawal featuring as in-between strategies that are often signs of pragmatic accommodation. By focusing on judicial decision-making in politically salient corruption cases, the article contributes to debates on judicial agency by shifting the focus from the substantive outcomes of rulings – whether judges decide ‘for’ or ‘against’ those in power – to their procedural choices, while demonstrating that dynamics of distortion often operate through process rather than overt institutional takeover.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100810"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Beáta Huszka",
+        "Agnieszka Kubal"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1017/s1744552326100810",
+      "first_seen_jst": "2026-12-15",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100810",
+      "publisher_online_date": "2026-12-14",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100810"
+      ],
+      "requires_manual_verification": false,
+      "title": "Judicial agency under creeping autocratic legalism: evidence from Romania",
+      "url": "https://doi.org/10.1017/s1744552326100810"
     }
   ],
   "journal_total": 172,
@@ -613,15 +1284,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 30,
+  "political_backlog_unverified_count": 31,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 6,
-  "raw_candidate_count": 16,
-  "research_candidate_abstracts_available": 9,
-  "research_candidate_abstracts_missing": 7,
-  "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 16,
+  "publisher_first_online_in_window_verified_count": 23,
+  "raw_candidate_count": 34,
+  "research_candidate_abstracts_available": 25,
+  "research_candidate_abstracts_missing": 9,
+  "research_candidate_suspect_abstracts": 1,
+  "research_candidate_unverified_count": 34,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-14",
-  "window_start_jst": "2026-12-07"
+  "window_end_jst": "2026-12-15",
+  "window_start_jst": "2026-12-08"
 }

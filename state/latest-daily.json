@@ -1,127 +1,19 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-16T07:47:43.559897+00:00",
-  "collected_on": "2026-12-16",
+  "book_review_abstracts_missing": 1,
+  "book_review_candidate_count": 1,
+  "checked_at_utc": "2026-12-16T22:46:16.588063+00:00",
+  "collected_on": "2026-12-17",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 22,
+  "eligible_candidate_count": 33,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/analys/anag102",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Robert Noggle"
-      ],
-      "crossref_online_date": "2026-12-09",
-      "crossref_subtype": "",
-      "date": "2026-12-09",
-      "doi": "10.1093/analys/anag102",
-      "first_seen_jst": "2026-12-10",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/analys/anag102"
-      ],
-      "requires_manual_verification": true,
-      "title": "On Mental (and Bodily) Interferences",
-      "url": "https://doi.org/10.1093/analys/anag102"
-    },
-    {
-      "abstract": "Happy belated birthday to Frank Michelman on his 90th birthday! I have known Frank for 40 years, and I am proud to call him my friend. Frank has been an important mentor to me over the years. We have agreed on many matters, disagreed on others, but Frank has always been highly respectful of my work and kind to me personally. So I am honored to be able to participate in this celebration of a major milestone in his life.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261502717"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gregory S. Alexander"
-      ],
-      "crossref_online_date": "2026-12-09",
-      "crossref_subtype": "",
-      "date": "2026-12-09",
-      "doi": "10.1177/01914537261502717",
-      "first_seen_jst": "2026-12-11",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261502717"
-      ],
-      "requires_manual_verification": true,
-      "title": "Michelman, South Africa, and Legitimacy",
-      "url": "https://doi.org/10.1177/01914537261502717"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261513884",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Alessandro Ferrara",
-        "Steven L. Winter"
-      ],
-      "crossref_online_date": "2026-12-09",
-      "crossref_subtype": "",
-      "date": "2026-12-09",
-      "doi": "10.1177/01914537261513884",
-      "first_seen_jst": "2026-12-11",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261513884"
-      ],
-      "requires_manual_verification": true,
-      "title": "Frank’s Republic: A Tribute to Frank Michelman on His 90th Birthday",
-      "url": "https://doi.org/10.1177/01914537261513884"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -227,82 +119,6 @@
       "requires_manual_verification": true,
       "title": "Christian Edward Mortensen",
       "url": "https://doi.org/10.1080/00048402.2026.2753686"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70083",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70083",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70083",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-10",
-      "crossref_subtype": "",
-      "date": "2026-12-10",
-      "doi": "10.1111/1468-2230.70083",
-      "first_seen_jst": "2026-12-11",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70083",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70083",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70083"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/1468-2230.70083"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70088",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70088",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70088",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-10",
-      "crossref_subtype": "",
-      "date": "2026-12-10",
-      "doi": "10.1111/1468-2230.70088",
-      "first_seen_jst": "2026-12-11",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70088",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70088",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70088"
-      ],
-      "requires_manual_verification": true,
-      "title": "THE MODERN LAW REVIEW",
-      "url": "https://doi.org/10.1111/1468-2230.70088"
     },
     {
       "abstract": "",
@@ -421,13 +237,13 @@
       "url": "https://doi.org/10.1111/bioe.70216"
     },
     {
-      "abstract": "",
+      "abstract": "Hume's dictum can be captured by the slogan that no necessary connections may obtain between distinct entities. Different formulations of this principle have yielded some unfortunate conclusions, including the counterintuitive result that shape properties are extrinsic to their bearers. This paper takes these concerns further by presenting a metaphysical framework in which violations of the principle radically multiply. Necessitists who hold that concreteness may be an accidental property face a dilemma: they must either deny that concreteness is intrinsic, or face a proliferation of counterexamples to Hume's dictum. I detail two such counterexamples, and draw on their commonalities to develop a counterexample schema using the notion of a concreteness-implying relation. The generality of the schema reveals a deep friction between the Humean principle and necessitism. Looking to reconcile this friction, I sketch some packages of views open to necessitists with a Humean spirit.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/0020174x.2026.2765789",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -758,6 +574,188 @@
       "url": "https://doi.org/10.1111/1467-8675.70099"
     },
     {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/00483931261515585",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Raphaël Künstler"
+      ],
+      "crossref_online_date": "2026-12-15",
+      "crossref_subtype": "",
+      "date": "2026-12-15",
+      "doi": "10.1177/00483931261515585",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Philosophy of the Social Sciences",
+      "journal_id": "J108",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/00483931261515585"
+      ],
+      "requires_manual_verification": true,
+      "title": "Book Review: Confronting Evil in History LittleDaniel. Confronting Evil in History. Cambridge University Press, 2022. 68 pp. ISBN: 978-1-009-10842-3 (pbk); 978-1-009-10426-5 (ebk).",
+      "url": "https://doi.org/10.1177/00483931261515585"
+    },
+    {
+      "abstract": "Abstract Gender‐affirming care for transgender and gender‐diverse (TGD) people and comparable treatments received by cisgender people are arbitrarily distinguished in health care. When seeking medical interventions to support gender affirmation, TGD patients face hurdles their cisgender counterparts do not. We call this pattern the “gender modality model,” which is a framework that organizes care around a hierarchical distinction between cisgender and TGD patients rather than around patients’ goals, needs, and equitable access to care. As an alternative, we propose the gender equity model, which directs clinicians and institutions to identify structural power relations, challenge discriminatory practices, and center TGD patients’ embodied knowledge. We argue that this approach can reduce the reinforcement of transnormativity, reduce TGD‐focused stigma and scrutiny, strengthen trust, and promote equitable gender‐affirming care .",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1002/hast.70052"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rebecca Sanaeikia",
+        "Don Operario",
+        "Tonia Poteat",
+        "Ash B. Alpert"
+      ],
+      "crossref_online_date": "2026-12-16",
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1002/hast.70052",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Hastings Center Report",
+      "journal_id": "J169",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1002/hast.70052"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Arbitrary Distinction in Gender‐Affirming Care for Cisgender and TGD People: Promoting Equity",
+      "url": "https://doi.org/10.1002/hast.70052"
+    },
+    {
+      "abstract": "How can an ethically problematic human resource (HR) decision keep shaping careers after the original intervention recedes? Drawing on 29 semi-structured interviews in three organizations in Iran, each with multiple units and specialized functions, this study develops an abductive process model of HR-mediated consequential normalization. Four transformations connect an initial decision to its later effects. A legitimate pressure, such as an urgent vacancy, can give managers discretion that comes to favor a particular outcome. HR decisions about opportunity, evidence, classification, and employee choice can then produce differences that matter later. An acting appointment, for example, gives an employee genuine experience. That fact alone does not establish whether access to the role was fair. Records can preserve that experience more fully than the path to the appointment, a mechanism termed provenance attenuation. Later decision-makers can use experience and other recorded attributes as administratively valid evidence in staffing, development, appraisal, compensation, classification, and other employment decisions. They need not repeat the original intervention, know its history, or endorse its rationale for its effects to persist. Blocked, corrected, and bounded cases point to four complementary safeguards: constraints set in advance, traceable decision histories, credible procedures for hearing objections, and independent review with authority to correct decisions. The model extends normalization theory from repeated conduct to the reuse of its consequences. It identifies HR systems as attribute-producing moral infrastructures: they help create the qualifications and status they later assess. Even accurate, administratively complete records can therefore be ethically incomplete.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10551-026-06567-3"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hossein Imani"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s10551-026-06567-3",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10551-026-06567-3",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10551-026-06567-3"
+      ],
+      "requires_manual_verification": false,
+      "title": "From Exception to Evidence: How Human Resource Systems Normalize the Consequences of Ethically Problematic Decisions",
+      "url": "https://doi.org/10.1007/s10551-026-06567-3"
+    },
+    {
+      "abstract": "According to the modal theory of luck, an event is lucky iff it occurs in the actual world but fails to occur in a wide class of closest possible worlds. A common objection to this view is that there are cases in which an event occurs in all closest worlds yet still seems intuitively lucky. In this paper, I examine three such counterexamples to the modal theory of luck—proposed by Lackey ( 2008 ), Hales ( 2016 ), and He ( 2026 ), respectively. I argue that, contra He’s position, the three counterexamples in fact exhibit a unified pattern and should not be treated separately. Moreover, I argue that proponents of the modal theory of luck can systematically refute all these counterexamples by appealing to some highly plausible assumptions concerning the relationship between luck and risk, as well as the normative significance of risk.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10670-026-01190-0"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Qichen Yan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s10670-026-01190-0",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Erkenntnis",
+      "journal_id": "J092",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10670-026-01190-0",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10670-026-01190-0"
+      ],
+      "requires_manual_verification": false,
+      "title": "In Defense of the Modal Theory of Luck",
+      "url": "https://doi.org/10.1007/s10670-026-01190-0"
+    },
+    {
+      "abstract": "Quine has famously claimed that logical disagreement cannot be genuine, for those who reject logical laws are just changing the topic. As a response, many philosophers argued that a genuine logical disagreement is possible when it is based on a common semantic core. By looking at logical practice, I will argue that genuine logical disagreement does not require a common semantic core. A general pragmatic consensus about the use of logical theories is enough: the rival logicians should know that they are trying to explain the same target phenomenon with the same theoretical aim. I observe that finding a common semantic core across logics is an interesting formal problem, but it does not necessarily explain how two logicians can genuinely disagree. Finally, I explore the possibility of a logical pluralism based on the diversity of targets and aims in logical practice.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s10670-026-01197-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Diego Tajer"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s10670-026-01197-7",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Erkenntnis",
+      "journal_id": "J092",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s10670-026-01197-7",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s10670-026-01197-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "Logical Disagreement in Practice",
+      "url": "https://doi.org/10.1007/s10670-026-01197-7"
+    },
+    {
       "abstract": "Abstract Colors paradigmatically appear as features of opaque surfaces, but also appear as features of transparent surfaces and volumes. The latter have been neglected by perceptual theorists. One reason is that orthodox theory assumes qualitative independence: color qualities and transparency-opacity qualities form disjoint families. This suggests that issues concerning transparency perception are unrelated to color perception. Against this, I argue for Heterogeneous Color Appearance: when a scene is perceptually organized as involving transparency rather than opacity, the resulting color appearances are structured in fundamentally different ways. The positive thesis is Clear Color Appearance: under transparent perceptual organization, color appearance is structured by a dimension ranging from black to clear, rather than the black-white dimension characteristic of opaque cases. Clear thus functions as a limiting achromatic pole in the color appearance of transparencies. This upsets qualitative independence, and with it the assumption that color perception is independent of the perception of space and form.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1007/s11098-026-02684-x"
@@ -794,6 +792,300 @@
       "url": "https://doi.org/10.1007/s11098-026-02684-x"
     },
     {
+      "abstract": "This Comment argues that the deprivation of water and sanitation is a paradigm case of how epistemic injustice becomes entrenched—incorporated into institutional routines, measurement frameworks, and governance practices until it ceases to register as injustice at all. Drawing on Miranda Fricker’s account, it contends that contemporary water governance displays both testimonial injustice (the systematic discrediting of unserved communities as informants about their own needs) and hermeneutical injustice (the absence, from dominant conceptual and monitoring frameworks, of categories adequate to register the full experience of deprivation). The gender dimension proves decisive: women and girls are, empirically, the primary epistemic agents of domestic water—those who carry, manage, and know it—while simultaneously being the most systematically excluded from epistemic authority over it. That the international monitoring system produced its first in-depth gender analysis only in 2023, 13 years after the United Nations General Assembly recognised the human right to water, illustrates that the hermeneutical gap is not a metaphor but a datable institutional fact. The Comment concludes that the human right to water generates correlative epistemic obligations—of audibility, legibility, and revisability—without which the right remains structurally incomplete. Water, it suggests, is one especially clear instance of a broader class of rights whose realisation requires epistemic justice.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11158-026-09807-5"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rodrigo Laera"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s11158-026-09807-5",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Res Publica",
+      "journal_id": "J030",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11158-026-09807-5",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11158-026-09807-5"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Entrenchment of Epistemic Injustice: Water, Gender, and the Incompleteness of the Human Right to Water and Sanitation",
+      "url": "https://doi.org/10.1007/s11158-026-09807-5"
+    },
+    {
+      "abstract": "Abstract Despite considerable public and growing scientific interest, no comprehensive attempt has yet been made to define what constitutes a gerontocracy and what does not. In this article, I advance the term as an original framework for analyzing age-based inequalities in political power. To this end, I conceptualize gerontocracy as rule by the elderly in a strictly relative sense, established either formally through legal provisions or informally through social structures. Building on this regime-analytical approach, I then examine features of existing democracies that are frequently—but mistakenly—labeled gerontocratic, alongside both material and cultural features that do, in fact, constitute problematic elements from a democratic perspective. Although these may not amount to fully gerontocratic regimes, they nevertheless inscribe the underlying logic of elderly rule into democratic systems, thereby representing a still underexplored yet empirically and normatively significant form of political inequality between age groups.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11158-026-09810-w"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Felix Kämper"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s11158-026-09810-w",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Res Publica",
+      "journal_id": "J030",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11158-026-09810-w",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11158-026-09810-w"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Concept of Gerontocracy and its Significance for Democratic Systems",
+      "url": "https://doi.org/10.1007/s11158-026-09810-w"
+    },
+    {
+      "abstract": "Abstract In this paper, we explore the social dynamics of trust, mistrust, trustingness, and trustworthiness in communal settings. In a well-functioning group or institution, especially a group dedicated to inquiry (e.g. scientists, journalists), systematic mistrust by enough people ensures that the outputs of group inquiry are trustworthy, which in turn means that default trustingness – even gullibility – outside of one’s area of expertise is a reasonable disposition or stance to adopt. At the same time, this means that in a poorly-functioning group that lacks systematic mistrust by enough people, default trustingness or gullibility is not rational. We argue that philosophers should reject as too stringent any assumption that default trustingness amounts to irrationality for three reasons. First, whether default trustingness is irrational depends on the norms and practices of the social epistemic structure in which one finds oneself. Second, people are often justified in trusting even when some might regard that trust as irrational. Third, we should be more stringent in policing epistemic norms, and in empowering, honoring, and rewarding what Nietzsche calls the “police of mistrust.” This is because default trustingness is only rationally justified when such mistrust is systematic and those who do the policing are not discredited.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11229-026-05919-w"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Mark Alfano",
+        "Steven Bland",
+        "Michał Klincewicz",
+        "Robert M. Ross"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s11229-026-05919-w",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11229-026-05919-w",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11229-026-05919-w"
+      ],
+      "requires_manual_verification": false,
+      "title": "Trust from mistrust: How mistrust can turn gullibility into rational trust",
+      "url": "https://doi.org/10.1007/s11229-026-05919-w"
+    },
+    {
+      "abstract": "Nagasawa’s emotive version of the problem of evil for atheists is structured around an incompatibility between feeling pleased and grateful for our existence and, at the same time, acknowledging that our existence nomologically depends on an evil biological system filled with pain and suffering. Nagasawa claims that Thompson’s solution to the apology paradox cannot address this problem because atheists cannot coherently feel pleased and grateful for their actual existence while regretting the systemic evil inherent in the biological system. Invoking the metaphysical possibility of pain-zombies, beings physically identical to their sentient counterparts but having less intense pain-related conscious states, I argue that atheists can apply Thompson’s solution to Nagasawa’s problem.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s12136-026-00719-w"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Mousa Mohammadian"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s12136-026-00719-w",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Acta Analytica",
+      "journal_id": "J099",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s12136-026-00719-w",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s12136-026-00719-w"
+      ],
+      "requires_manual_verification": false,
+      "title": "Atheists, Zombies, and the Apology Paradox: On the Problem of Evil for Atheists",
+      "url": "https://doi.org/10.1007/s12136-026-00719-w"
+    },
+    {
+      "abstract": "Stone’s account of the digital commons adopts decentralisation and unmediation as normative benchmarks, yet at the level of training-data governance it recommends democratic oversight, a form of mediation justified by equality of influence. This commentary asks which criterion justifies that exception and what it requires elsewhere in the framework. It proposes equal standing under infrastructural power, of which unmediation, equal treatment, and equal influence can be read as context-specific institutional expressions, and argues for a further requirement: contestability. Affected parties should be able to challenge the application of rules to particular cases, have their objections examined, and obtain correction where warranted. Effective contestability also requires procedures that do not depend on expertise or resources affected parties cannot reasonably be expected to possess without adequate support. The commentary further examines how equal influence depends on prior choices about the relevant public, and how representativeness is shaped by restrictions on data availability upstream of developers’ inclusion decisions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s13347-026-01257-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Valeriano Grasso"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s13347-026-01257-4",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s13347-026-01257-4",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s13347-026-01257-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Beyond Unmediation: Equal Standing and Infrastructural Power in the Digital Commons",
+      "url": "https://doi.org/10.1007/s13347-026-01257-4"
+    },
+    {
+      "abstract": "Critical discourse on large language models (LLMs) has bifurcated between epistemic dismissal that invokes some form of the stochastic parrot metaphor to puncture hype, and pragmatic accommodation that treats LLM capability improvements as grounds for updating the critique. We argue that both misdiagnose the problem as the issue is not whether or not LLMs work, but what kind of working is happening and at whose cost. The institutional form of the second reflex is “literacy-laundering”: the repackaging of corporate product adoption as educational empowerment, which shifts responsibility for LLM harms onto users and leaves the question of whether to adopt these systems unasked. Drawing on meta-theoretical frameworks of cognitive science, feminist labor analysis and critical pedagogy, we propose a conceptual reorientation. We develop this claim through three registers: (i) the cognitive , examining what is forfeited when statistical pattern-matching substitutes for the iterative, grounded processes that constitute thinking; (ii) the pedagogical , examining how “AI literacy” as currently deployed is itself a symptom of the confusion it purports to address; and (iii) the political , examining how the infrastructure framing of AI naturalizes asymmetric labor displacement, particularly of feminized cognitive and reproductive work. The stochastic parrot, deployed with mechanistic precision rather than mere rhetorical convenience, specifies what is forfeited when cognitive labor is delegated, who bears the cost, and why a literacy adequate to this moment must begin from the epistemology of those most harmed by the systems it describes.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01549-7"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ishani Ray",
+        "Olivia Guest"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s43681-026-01549-7",
+      "first_seen_jst": "2026-12-17",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01549-7",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01549-7"
+      ],
+      "requires_manual_verification": false,
+      "title": "Contra literacy-laundering: mechanistic critical AI literacy",
+      "url": "https://doi.org/10.1007/s43681-026-01549-7"
+    },
+    {
+      "abstract": "Abstract While AI ethics and alignment have expanded rapidly in recent years, the field remains overwhelmingly anthropocentric, almost entirely overlooking how these technologies impact nonhuman animals. This article addresses this critical blind spot by extending animal-inclusive AI ethics into the LLM era. We explore how Large Language Models (LLMs) and LLM-based technologies, such as LLM-agents and LLM-based robots, directly and indirectly shape animal welfare, and assess the animal-friendliness of current LLMs. Given these impacts and evidence that existing LLMs and LLM-based systems fall short in protecting animals, we argue for an Animal-Inclusive AI Ethics tailored to the LLM age. Building on, but extending and reformulating, the low-cost harm minimization (LCHM) principle, we argue that if there is an opportunity to greatly improve the lives of animals, or prevent their suffering, at modest cost, it ought to be carried out. We offer practical recommendations for diverse stakeholders, ranging from individual and corporate users to AI developers, and LLM agents themselves.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01583-5"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Yip Fai Tse",
+        "Peter Singer",
+        "Julian Savulescu"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s43681-026-01583-5",
+      "first_seen_jst": "2026-12-17",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01583-5",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01583-5"
+      ],
+      "requires_manual_verification": false,
+      "title": "Animal-inclusive AI ethics in the LLM age",
+      "url": "https://doi.org/10.1007/s43681-026-01583-5"
+    },
+    {
+      "abstract": "Consumer-facing generative artificial intelligence (GenAI) is increasingly embedded in products described as wellness, wellbeing, coaching, companionship or general support rather than diagnosis or treatment. Yet users can introduce diagnosis, medication, crisis, delusional, dependency or sensitive-data requests during ordinary conversation. Existing scholarship has identified this intent-use mismatch and developed governance, clinical-audit, technical-safeguard and lifecycle frameworks. The remaining ethical problem is interactional: a disclaimer describes a limit but does not ensure that a generative system behaves consistently with it. This paper develops WELL-BOUND, an ethical runtime boundary-assurance framework for general-wellness GenAI. It derives four duties—capability consistency, foreseeable boundary-crossing, autonomy preservation, and continuity/accountability—and translates them into eight operational boundaries and five auditable response states: ALLOW, CONSTRAIN, REDIRECT, ESCALATE or BLOCK. State selection follows a proportionality rule: use the least restrictive response that keeps the interaction within a defensible safety boundary, while moving toward human involvement or non-response as consequence and uncertainty rise. WELL-BOUND is not a formal runtime-verification architecture and does not claim novelty for individual safeguards. Its contribution is normative and integrative: when boundary crossing is foreseeable, providers should make declared limits behaviorally credible, auditable and resilient to system change.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s43681-026-01611-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Leonardo Martín Barral"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1007/s43681-026-01611-4",
+      "first_seen_jst": "2026-12-17",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s43681-026-01611-4",
+      "publisher_online_date": "2026-12-16",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s43681-026-01611-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "Beyond the disclaimer: ethical runtime boundary assurance for generative AI in general-wellness applications",
+      "url": "https://doi.org/10.1007/s43681-026-01611-4"
+    },
+    {
       "abstract": "Abstract To protect animals, advocates have argued that animals should be given legal personhood—roughly, a bundle of legal rights. Maneesha Deckha objects that personhood is unlikely to be given to animals and that even if it were given to them, it would be unlikely to protect them well enough. Animals should instead be given a new legal status that she calls “legal beingness.” This argument is increasingly influential in animal law theory—so much so that personhood, once seen as the holy grail of the animal rights movement, is now to many a poisoned chalice. I argue that animals should be given personhood because beingness could reasonably be understood to express less respect for its bearers. This highlights an argument for animal personhood that has been overlooked: Animals should have personhood not only because it would protect them but also because it would express respect for them.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1017/cjlj.2026.10077"
@@ -828,6 +1120,131 @@
       "requires_manual_verification": false,
       "title": "Animal Legal Personhood: Not a Poisoned Chalice",
       "url": "https://doi.org/10.1017/cjlj.2026.10077"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/745378",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/745378",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/745378",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Eleanor March"
+      ],
+      "crossref_online_date": "2026-12-16",
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1086/745378",
+      "first_seen_jst": "2026-12-17",
+      "journal": "The British Journal for the Philosophy of Science",
+      "journal_id": "J174",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/745378",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/745378",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/745378"
+      ],
+      "requires_manual_verification": true,
+      "title": "From the Erlangen Programme to Geometric Objects (and Back Again): A Kleinian's Tale",
+      "url": "https://doi.org/10.1086/745378"
+    },
+    {
+      "abstract": "Abstract While much has been written on contracts in the public sphere, their use in planning remains under‐researched. The current United Kingdom Labour government, like many before it, intends to heavily rely on contracts in the form of Section 106 Agreements to pursue public‐interest aims. However, planning debates largely neglect their legal contractual form. There is a tension inherent in these contracts between the pursuit of third‐party interests and the pursuit of private interests. I explore this tension by analysing the use of Section 106 Agreements in a development process relating to a site called the Moorwell Meadows, located in Scunthorpe, North Lincolnshire. This article shows that contracting parties mobilized various statutory and policy mechanisms as well as traditional contract imaginaries at the right time to pursue private developer interests at the expense of third‐party interests. Consequently, I suggest that we need to rethink the role that we ascribe to Section 106 Agreements.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/jols.70101",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70101",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70101"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "ALESSANDRO DI STEFANO"
+      ],
+      "crossref_online_date": "2026-12-16",
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1111/jols.70101",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Journal of Law and Society",
+      "journal_id": "J018",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/jols.70101",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70101",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70101"
+      ],
+      "requires_manual_verification": true,
+      "title": "Contract, third‐party interests, and planning: an unarticulated mismatch",
+      "url": "https://doi.org/10.1111/jols.70101"
+    },
+    {
+      "abstract": "Study objective Clinical urgency is known to constrain the informed consent process, but its impact on patient preferences has rarely been empirically quantified. We compared patient preferences for decision-making authority, information disclosure and risk thresholds between paired hypothetical non-time-sensitive and time-sensitive emergency department (ED) clinical scenarios that differed in clinical severity and time available for discussion. We explored the ethical implications of these scenario-associated preference differences. Methods Prospective cross-sectional survey at Singapore General Hospital (March to May 2022). Ambulatory patients (n=352, aged ≥21 years, non-urgent triage) completed structured questionnaires comparing preferences across non-time-sensitive (elective percutaneous coronary intervention, PCI) and time-sensitive (ST-elevation myocardial infarction requiring time-sensitive PCI) scenarios. Outcomes included decision-making role preferences, information desired and risk disclosure thresholds. Results Decision-making preferences shifted dramatically: 79.9% preferred shared or patient-directed decisions in non-urgent scenarios versus 63.9% preferring physician-directed decisions in urgency (Wilcoxon V=32 876, p<0.0001). All nine information items showed significant reductions under urgency (all p<0.0001), with the largest decreases in alternative options (84.1%→30.7%), risk of technical problems (65.3%→20.2%) and anaesthesia/sedation used (59.7%→21.9%). The minimum risk threshold shifted significantly (Wilcoxon V=911.5, p<0.0001), with the modal threshold shifting from 1-in-1000 (23.9%) in non-urgent to 1-in-10 (27.8%) in urgent scenarios. Conclusions Among ambulatory, non-urgent ED patients responding to hypothetical scenarios, information needs differed substantially between scenarios. These findings identify priorities for future research and raise the question of whether emergency consent is best served by uniform or context-adapted processes.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2026-112300",
+        "publisher:https://jme.bmj.com/content/early/2026/12/15/jme-2026-112300.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/16/jme-2026-112300.info"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Zhenghong Liu",
+        "Stephanie Fook-Chong",
+        "Chun Teck Ang",
+        "Wei Jie Max Lim",
+        "Ai Ling Sim-Devadas",
+        "Ellil Mathiyan Lakshmanan",
+        "Julian Kenrick Xingyuan Loh",
+        "Mark Kwok Fai Leong"
+      ],
+      "crossref_online_date": "2026-12-16",
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "doi": "10.1136/jme-2026-112300",
+      "first_seen_jst": "2026-12-17",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2026-112300",
+        "https://jme.bmj.com/content/early/2026/12/15/jme-2026-112300.info",
+        "https://jme.bmj.com/content/early/2026/12/16/jme-2026-112300.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "Patient preferences for informed consent in hypothetical time-sensitive emergency conditions: a cross-sectional study",
+      "url": "https://doi.org/10.1136/jme-2026-112300"
     }
   ],
   "journal_total": 172,
@@ -839,15 +1256,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 30,
+  "political_backlog_unverified_count": 23,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 11,
-  "raw_candidate_count": 22,
-  "research_candidate_abstracts_available": 11,
-  "research_candidate_abstracts_missing": 11,
+  "publisher_first_online_in_window_verified_count": 22,
+  "raw_candidate_count": 33,
+  "research_candidate_abstracts_available": 25,
+  "research_candidate_abstracts_missing": 7,
   "research_candidate_suspect_abstracts": 0,
-  "research_candidate_unverified_count": 22,
+  "research_candidate_unverified_count": 32,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-16",
-  "window_start_jst": "2026-12-09"
+  "window_end_jst": "2026-12-17",
+  "window_start_jst": "2026-12-10"
 }

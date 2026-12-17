@@ -1,41 +1,16 @@
 {
   "status": "structurally_valid_not_semantically_verified",
-  "checked_on_jst": "2026-12-17",
-  "raw_candidates": 33,
+  "checked_on_jst": "2026-12-18",
+  "raw_candidates": 16,
   "already_introduced": 0,
-  "eligible_candidates": 33,
+  "eligible_candidates": 16,
   "publisher_date_evidence_counts": {
-    "publisher_doi_matched": 22,
-    "crossref_published_online_only": 11,
+    "publisher_doi_matched": 6,
+    "crossref_published_online_only": 10,
     "unconfirmed": 0
   },
-  "manual_review_required_count": 13,
+  "manual_review_required_count": 12,
   "manual_review_required": [
-    {
-      "doi": "10.1017/lsr.2025.10060",
-      "reasons": [
-        "abstract absent or suspect"
-      ]
-    },
-    {
-      "doi": "10.1017/lsr.2025.10061",
-      "reasons": [
-        "abstract absent or suspect"
-      ]
-    },
-    {
-      "doi": "10.1080/00048402.2026.2753686",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1136/jme-2026-112924",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect"
-      ]
-    },
     {
       "doi": "10.1080/15265161.2026.2775339",
       "reasons": [
@@ -51,12 +26,6 @@
       ]
     },
     {
-      "doi": "10.1080/0020174x.2026.2765789",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
       "doi": "10.1111/1467-8675.70099",
       "reasons": [
         "publisher first-online date not independently verified",
@@ -64,34 +33,56 @@
       ]
     },
     {
-      "doi": "10.1177/00483931261515585",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect",
-        "book review requires bibliographic and content verification"
-      ]
-    },
-    {
-      "doi": "10.1002/hast.70052",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1086/745378",
+      "doi": "10.1080/13698230.2026.2780220",
       "reasons": [
         "publisher first-online date not independently verified",
         "abstract absent or suspect"
       ]
     },
     {
-      "doi": "10.1111/jols.70101",
+      "doi": "10.1086/745378",
       "reasons": [
         "publisher first-online date not independently verified"
       ]
     },
     {
-      "doi": "10.1136/jme-2026-112300",
+      "doi": "10.1111/phpr.70183",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/09717218261511759",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1017/lsr.2026.10138",
+      "reasons": [
+        "abstract absent or suspect"
+      ]
+    },
+    {
+      "doi": "10.1017/s0034670526101430",
+      "reasons": [
+        "abstract absent or suspect"
+      ]
+    },
+    {
+      "doi": "10.1111/theo.70147",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/01914537261518697",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/09646639261516465",
       "reasons": [
         "publisher first-online date not independently verified"
       ]
@@ -100,12 +91,10 @@
   "ready_for_automatic_formal_introduction": false,
   "errors": [],
   "warnings": [
-    "item 0: missing title or authors",
     "item 1: missing title or authors",
-    "item 5: missing title or authors",
-    "item 14: missing title or authors",
-    "7 research candidates lack abstracts",
-    "13 eligible candidates require manual semantic verification"
+    "item 2: missing title or authors",
+    "4 research candidates lack abstracts",
+    "12 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

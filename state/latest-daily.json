@@ -1,56 +1,19 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-17T19:47:39.216701+00:00",
-  "collected_on": "2026-12-18",
+  "book_review_abstracts_missing": 2,
+  "book_review_candidate_count": 2,
+  "checked_at_utc": "2026-12-18T19:47:15.511796+00:00",
+  "collected_on": "2026-12-19",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 16,
+  "eligible_candidate_count": 49,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2775339",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Zoe Lewczak",
-        "Arthur Caplan"
-      ],
-      "crossref_online_date": "2026-12-11",
-      "crossref_subtype": "",
-      "date": "2026-12-11",
-      "doi": "10.1080/15265161.2026.2775339",
-      "first_seen_jst": "2026-12-12",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2775339"
-      ],
-      "requires_manual_verification": true,
-      "title": "Who Gets to Age Well?",
-      "url": "https://doi.org/10.1080/15265161.2026.2775339"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -88,6 +51,609 @@
       "requires_manual_verification": true,
       "title": "Issue Information",
       "url": "https://doi.org/10.1111/bioe.70216"
+    },
+    {
+      "abstract": "Summary In De officiis , written in the autumn and winter of 44 bc , Cicero discusses, in 3,50 ff., the apparent conflict between the expedient ( utilitas ) and the morally right ( honestas ). In this context, he also addresses sellers’ duties of disclosure and liability for non-disclosure. The relevant passages are examined together here. They constitute important evidence for the development of the actio empti and the concept of bona fides in Roman contract law.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260302"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alexander Neumann"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260302",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260302"
+      ],
+      "requires_manual_verification": true,
+      "title": "Die Aufklärungspflichten des Verkäufers in Cic. off. 3,50 ff.",
+      "url": "https://doi.org/10.1163/15718190-20260302"
+    },
+    {
+      "abstract": "Summary Traditionally, the Collatio has been regarded as an unfinished work; this article argues that it is a structurally complete whole. Its biblical quotations, drawn from the Old Latin tradition, point to an origin in the west. Internal evidence places its composition after the promulgation of the Law of Citations in 426. Nov.Theod. 3 of 438, in which Theodosius ii branded the Jews as enemies of Roman law, most probably provided the immediate impetus; since that law entered into force in the west only in 448, the Collatio was in all likelihood composed in or soon after that year. It is an apologetic work, written in response to that anti-Jewish legislation by a member of the Jewish elite, very likely a defensor civitatis who had earlier practiced as an advocate. Its sixteen titles fall into two parts: the first fifteen refute that charge by demonstrating the convergence of Mosaic and Roman law, whereas the sixteenth, through the biblical case of Zelophehad’s daughters, whose petition was granted, implicitly advances a claim. Therefore, the Collatio is not a fragment but a deliberately designed and structurally complete work.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260303"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Haifeng MA"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260303",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260303"
+      ],
+      "requires_manual_verification": true,
+      "title": "Comparison as petition: New perspectives on the Collatio legum Mosaicarum et Romanarum",
+      "url": "https://doi.org/10.1163/15718190-20260303"
+    },
+    {
+      "abstract": "Summary In the Old Frisian sources of the fifteenth century, an endearing term appears, liafjefte , the love gift. It was a gift bestowed by the deceased to the surviving spouse and shares many similarities with both Germanic concepts such as the Leibgedinge and Wittum, as well as Roman legal constructs like the donatio causa mortis . This article analyses the love gift in the Frisian sources to discover its origin and to provide a suitable definition. The primary result is that while the love gift resembles other medieval legal constructs, it cannot be easily defined in their terms and may be something uniquely Frisian.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260304"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marvin Wiegand"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260304",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260304"
+      ],
+      "requires_manual_verification": true,
+      "title": "The love gift – defining the peculiar medieval Frisian liafjefte",
+      "url": "https://doi.org/10.1163/15718190-20260304"
+    },
+    {
+      "abstract": "Summary This article traces the development of Grotius’s views on slavery from his early writings to De iure belli ac pacis. When Grotius first wrote about slavery, he was serving as a legal advisor to the Dutch East India Company ( voc ). In his writings of this period, he defended slavery on religious grounds: in Grotius’s view, slavery could contribute to the propagation of the Christian religion, provided that Christian slave owners treated their slaves humanely, in accordance with ‘natural reason’ and Christian values. By comparing Grotius’s views on slavery with the voc ’s policies and regulations, this article shows how he justified the Dutch involvement in the East-Indian slave trade. Rather than criticizing slavery as an inherent violation of human dignity, Grotius proposed a more ‘humane’ form of slavery, thereby contributing to its legal and moral legitimation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260305"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marc de Wilde"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260305",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260305"
+      ],
+      "requires_manual_verification": true,
+      "title": "Hugo Grotius and East-Indian slavery",
+      "url": "https://doi.org/10.1163/15718190-20260305"
+    },
+    {
+      "abstract": "Summary The history of the Anglo-American law of tort is a marked feature of the modern civil recourse understanding of the remedy of punitive damages. In using tort law’s past, civil recourse theorists suggest that, until the turn of the twentieth century, the criminal aspect of punitive damages took a smaller role than their civil aspect. Only since then has the remedy’s criminal aspect taken a larger role. This article sets out to correct this narrative. In doing so, it establishes that at historical English common law, punitive damages had as much a criminal aspect as a civil one.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260306"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Nicholas Sinanis"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260306",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260306"
+      ],
+      "requires_manual_verification": true,
+      "title": "Civil recourse and the double aspect of punitive damages, 1750–1900",
+      "url": "https://doi.org/10.1163/15718190-20260306"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260308",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Andreas Herrmann"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260308",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260308"
+      ],
+      "requires_manual_verification": true,
+      "title": "A. Grebieniow, Estate planning by agreement in the sources of Roman law. [Warsaw studies on Roman law and the European legal tradition, 2]. Brill | Schöningh, [Paderborn 2025]. 459 p.",
+      "url": "https://doi.org/10.1163/15718190-20260308"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260309",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marie-Sophie Silan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260309",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260309"
+      ],
+      "requires_manual_verification": true,
+      "title": "Joanna Kulawiak-Cyrankowska, Utilitas in Roman jurists’ legal interpretation, transl. by D. Lata. [Potsdamer altertumswissenschaftliche Beiträge, 88]. Franz Steiner Verlag, Stuttgard 2025. 262 p.",
+      "url": "https://doi.org/10.1163/15718190-20260309"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260310",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Robin Moens"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260310",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260310"
+      ],
+      "requires_manual_verification": true,
+      "title": "C. de Miramon, La juridicisation de l’Église, Chanoines séculiers et droit canonique (1070–1130). Les Belles Lettres, Paris 2025. 478 p.",
+      "url": "https://doi.org/10.1163/15718190-20260310"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260311",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Elena Giannozzi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260311",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260311"
+      ],
+      "requires_manual_verification": true,
+      "title": "R. Goudjil, Une symphonie des pouvoirs judiciaires à Byzance, Le rôle de l’Église dans l’administration de la justice (xe–xve siècle). Sorbonne Université Presses, Paris [2024]. 450 p.",
+      "url": "https://doi.org/10.1163/15718190-20260311"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260312",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Quentin Leboutte"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260312",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260312"
+      ],
+      "requires_manual_verification": true,
+      "title": "H.-J. Becker, Die päpstlichen Wahlkapitulationen, Ein Beitrag zur kirchlichen Verfassungsgeschichte. [Päpste und Papstum, 51.1 and 51.2]. 2 volumes. Hiersemann, Stuttgart 2024. 1164 p. (xiii + 450 and xiii + 688 p.)",
+      "url": "https://doi.org/10.1163/15718190-20260312"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260313",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Emilie Colpaint"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260313",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260313"
+      ],
+      "requires_manual_verification": true,
+      "title": "H. Mohnhaupt, Privilegien als Sonderrechte in europäischen Rechtsordnungen vom Mittelalter bis heute. [Studien zur europäischen Rechtsgeschichte, 343]. Vittorio Klostermann, Frankfurt am Main 2024. xxii + 970 S.",
+      "url": "https://doi.org/10.1163/15718190-20260313"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260314",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Victor Simon"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260314",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260314"
+      ],
+      "requires_manual_verification": true,
+      "title": "J.D. Ford, Local customs and common laws: Essays on the law governing maritime commerce in sixteenth-century Scotland. [Legal history library, 67]. Brill | Nijhoff, Leiden – Boston [2024]. xvii + 398 p.",
+      "url": "https://doi.org/10.1163/15718190-20260314"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260315",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Matteo Moro"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260315",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260315"
+      ],
+      "requires_manual_verification": true,
+      "title": "V. Le Breton-Blon, L’évolution de la lettre de change pendant la seconde modernité, Étude conjointe des actes de la pratique, des réglementations royales et des discours à travers le port de Bordeaux (1673–1789). Presses de l’Université Toulouse Capitole, Toulouse 2024. 868 p.",
+      "url": "https://doi.org/10.1163/15718190-20260315"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260316",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jean-Louis Halpérin"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260316",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260316"
+      ],
+      "requires_manual_verification": true,
+      "title": "M. Kunze, Rudolf von Jhering – Das unsichtbare Recht, Eine Biographie. Wallstein, Göttingen 2025. 791 p.",
+      "url": "https://doi.org/10.1163/15718190-20260316"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260317",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alain Wijffels"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260317",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260317"
+      ],
+      "requires_manual_verification": true,
+      "title": "In memoriam Hendrik Willem van Soest, 1931–2025",
+      "url": "https://doi.org/10.1163/15718190-20260317"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260318",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260318",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260318"
+      ],
+      "requires_manual_verification": true,
+      "title": "Kroniek / Chronique / Chronicle",
+      "url": "https://doi.org/10.1163/15718190-20260318"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1163/15718190-20260319",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-14",
+      "doi": "10.1163/15718190-20260319",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
+      "journal_id": "J083",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1163/15718190-20260319"
+      ],
+      "requires_manual_verification": true,
+      "title": "Ontvangen werken / Ouvrages reçus / Publications received",
+      "url": "https://doi.org/10.1163/15718190-20260319"
     },
     {
       "abstract": "",
@@ -128,13 +694,13 @@
       "url": "https://doi.org/10.1111/1467-8675.70099"
     },
     {
-      "abstract": "",
+      "abstract": "Digital communication tools support the world’s languages to vastly different degrees, leaving many languages digitally marginalised or excluded. In response, this paper develops a normative case for digital language rights, understood as rights to the resources and political supports necessary to ensure a language’s digital survival and development. Drawing on the interest theory of rights, I suggest that digital language rights are best characterised as collective rights grounded in the aggregated interests of colinguals. After identifying three dimensions of digital linguistic marginalisation and exclusion (resources, corpora, and participation), I demonstrate how these conditions jeopardise three morally salient interests shared by all linguistic agents: effective communication with integrity, freedom from digital linguistic alienation, and access to a language‑specific lifeworld. I further argue that, because of the burdensome duties they entail, digital language rights must be conditional on a language having a sufficient number of users and a realistic chance of achieving digital vitality.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/13698230.2026.2780220",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -162,300 +728,6 @@
       "requires_manual_verification": true,
       "title": "A case for digital language rights",
       "url": "https://doi.org/10.1080/13698230.2026.2780220"
-    },
-    {
-      "abstract": "I critically discuss the historico-conceptual relationship between Klein's Erlanger Programm and the theory of geometric objects. This has important implications for the contemporary literature on 'Kleinian methods' in philosophy of spacetime physics, and in particular for the relationship between 'Kleinian methods' and implicit definition.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1086/745378",
-        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/745378",
-        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/745378",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Eleanor March"
-      ],
-      "crossref_online_date": "2026-12-16",
-      "crossref_subtype": "",
-      "date": "2026-12-16",
-      "doi": "10.1086/745378",
-      "first_seen_jst": "2026-12-17",
-      "journal": "The British Journal for the Philosophy of Science",
-      "journal_id": "J174",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1086/745378",
-        "https://www.journals.uchicago.edu/doi/full/10.1086/745378",
-        "https://www.journals.uchicago.edu/doi/abs/10.1086/745378"
-      ],
-      "requires_manual_verification": true,
-      "title": "From the Erlangen Programme to Geometric Objects (and Back Again): A Kleinian's Tale",
-      "url": "https://doi.org/10.1086/745378"
-    },
-    {
-      "abstract": "ABSTRACT A central divide in approaches to metaphysical explanation concerns whether its relata are worldly or representational. On so‐called generative approaches, metaphysical explanation relates distinct facts: More fundamental facts metaphysically explain less fundamental ones. On reductive approaches, by contrast, the difference between more and less fundamental is merely representational: Metaphysical explanation relates more or less perspicuous representations of the same underlying portion of reality. This distinction applies across a range of metaphysical debates, where the two approaches yield competing positions. I argue that reductive approaches are subject to an Independence constraint: A representational hierarchy must be constructible without commitment to a corresponding worldly hierarchy. I then examine whether this constraint can be met by existing accounts of perspicuity—the key notion in terms of which reduction is defined. I focus particularly on Correspondence accounts, according to which a sentence is perspicuous just in case its constituents correspond to worldly constituents. I argue that these accounts fail to satisfy Independence: The representational hierarchy ultimately reintroduces a metaphysical hierarchy.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70183",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70183",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70183"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Elisabetta Sassarini"
-      ],
-      "crossref_online_date": "2026-12-16",
-      "crossref_subtype": "",
-      "date": "2026-12-16",
-      "doi": "10.1111/phpr.70183",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70183",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70183",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70183"
-      ],
-      "requires_manual_verification": true,
-      "title": "On Perspicuity and Reductive Metaphysical Explanation",
-      "url": "https://doi.org/10.1111/phpr.70183"
-    },
-    {
-      "abstract": "Actor-network theory (ANT) explains how heterogeneous entities acquire identities, roles, and representative capacities through translation, but narrative accounts leave the dependencies, persistence, and possible ordering of these relational processes only partly explicit. Formalisation can make such relations executable and inspectable, but it must do so without fixing actors in advance or reducing translation to a fixed sequence of stages. This article reconstructs Callon’s scallop case as a source-traceable coloured Petri net representing problematisation, interessement, enrolment, mobilisation, dissidence, destabilisation, and retranslation. Provenance codes distinguish documented, interpretive, model-added, and parametric elements. A source-guided execution trace tests executability, while boundedness and unreduced reachability analysis examine the complete finite-state space. The model yields 683,908 reachable states and 2,626,049 firing edges. The operationalisation represents translation as partially ordered, separates established representative claims from later constituency fidelity (whether the represented constituency continues to sustain them), distinguishes relational collapse from formal destabilisation, and makes retranslation branch-contingent, with repair depending on active failure pathways. Exhaustive execution shows that the model reaches open retranslation without prior deadlock under all three failure thresholds and that stricter thresholds leave fewer reachable retranslation configurations. A limited continuous-time extension examines how ecological resistance and representative cohesion alter failure ordering and timing. These results concern the source-traceable reconstruction, not independent historical corroboration.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/09717218261511759"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Seok Kim"
-      ],
-      "crossref_online_date": "2026-12-16",
-      "crossref_subtype": "",
-      "date": "2026-12-16",
-      "doi": "10.1177/09717218261511759",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Science, Technology and Society",
-      "journal_id": "J043",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/09717218261511759"
-      ],
-      "requires_manual_verification": true,
-      "title": "Making Translation Executable: A Source-traceable Petri-net Reconstruction and State-space Analysis of Callon’s Scallop Case",
-      "url": "https://doi.org/10.1177/09717218261511759"
-    },
-    {
-      "abstract": "Abstract Carl Schmitt’s constitutional theory of the federation is an ingenious attempt to theorize the federation beyond the federal state-confederation (league) of states dichotomy, yet he concludes that the federation is an inherently unstable political form which is incompatible with democracy. His followers attribute this conclusion to Schmitt’s unapologetic attachment to the concept of sovereignty. In this paper, I argue that this critique does not reach the root of the matter and demonstrate that this attachment follows from Schmitt’s acceptance of statist spatial assumptions. As it predates his ‘spatial turn’, these assumptions are largely unstated and must be drawn from other elements of this theory. They are most clearly visible in his doctrine of popular sovereignty and his inability to accept compound and composite constituent power. Ultimately, Schmitt’s conclusions about the transitional character of the federation and its incompatibility with democracy demonstrate his failure to theorize the federation on its own terms.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cjlj.2026.10076"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jan Smoleński"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/cjlj.2026.10076",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Canadian Journal of Law &amp; Jurisprudence",
-      "journal_id": "J004",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cjlj.2026.10076",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cjlj.2026.10076"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Constitution of Indecision: Carl Schmitt’s Theory of Federation and the Limits of Statist Imaginary",
-      "url": "https://doi.org/10.1017/cjlj.2026.10076"
-    },
-    {
-      "abstract": "Abstract How should we update our credences that p when an artificial super intelligence (ASI) provides compelling evidence in support of p ? I argue that, given that the ASI’s interests in providing such evidence are opaque, i.e., do not transparently depend on whether p , we should not raise our credence that p significantly. I defend this claim with a Bayesian model and a defeat-theoretic argument. In both cases, the high probability that the ASI is capable of providing compelling evidence for p independently of whether p is true makes the opacity of its interest in providing such evidence the main driver of the argument. Although this opacity is an idealization, it is likely that across a broad range of cases an ASI’s interests would be sufficiently opaque as to permit at most a slight raising of one’s credence in reaction to ASI-evidence. I show that this also holds where the evidence provided by the ASI is independently verifiable. The resulting view that we should have firmly held credences in many readily possible ASI-encounters is further strengthened by a consideration regarding the dangers of credential bootstrapping, which make even slight inaccuracies in one’s initial credences concerning an ASI’s interests epistemically costly.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/epi.2026.10170"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jasper Lohmar"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/epi.2026.10170",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Episteme",
-      "journal_id": "J095",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/epi.2026.10170",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/epi.2026.10170"
-      ],
-      "requires_manual_verification": false,
-      "title": "Radically Opaque Interests and Firmly Held Credences: The Case for Epistemic ASI-Resistance",
-      "url": "https://doi.org/10.1017/epi.2026.10170"
-    },
-    {
-      "abstract": "Abstract Self-narration is an important practice for knowledge- and meaning-making. Most people frequently engage in self-narration in their everyday conversations. In recent years, research on situated cognition and affectivity in empirically informed philosophy of mind has made substantial contributions to our understanding of the possibilities and limitations of socio-culturally situated self-narration. Yet this research has left an important question unanswered: how can we understand uptake deficits, that is, cases in which self-narrators do not receive appropriate uptake for their self-narrative contributions to conversational exchanges? The aim of this article is to start answering this question by proposing that uptake deficits are, at least to a substantial degree, an attentional phenomenon. Integrating research on situated self-narration, epistemic injustice, and attention, this article proposes that many uptake deficits in the context of conversational self-narration can be understood as the manifestation of epistemically unjust attention deficits that can perpetuate various forms of structural oppression.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10120"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Regina E. Fabry"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/hyp.2026.10120",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10120",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10120"
-      ],
-      "requires_manual_verification": false,
-      "title": "Self-Narration and the Problem of Uptake",
-      "url": "https://doi.org/10.1017/hyp.2026.10120"
-    },
-    {
-      "abstract": "Abstract This paper interrogates silence not as absence but as grammar, a structural condition through which power organises meaning and recognition. Drawing on Black feminist thought, disability studies, decolonial philosophy, crip linguistics, and raciolinguistics, I argue that the problem of speech is not simply who speaks but how speech itself is structured to exclude disabled and racialised ways of languaging and knowing. Within feminist theory, “voice” has long been a metaphor for liberation. Yet in institutional and academic contexts, the demand for voice often becomes coercive: to be heard, one must first perform legibility. I reframe silence as a form of epistemic resistance, a mode of knowing that disrupts the grammar of coherence imposed by whiteness, sanism, and heteronormative rationality. Through feminist philosophy of language and disabled embodiment, I propose that the silenced subject is not voiceless but structurally misheard. The grammar of speech, its syntax, rhythm, and coherence, functions as a disciplinary mechanism that polices who can be believed or cited. This framework brings together disability theory, feminist affect, and Black studies to propose crip syntax : a feminist-linguistic refusal of normative legibility and a reclamation of silence as world-building.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10123"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Abigal Muchecheti"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/hyp.2026.10123",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10123",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10123"
-      ],
-      "requires_manual_verification": false,
-      "title": "Silence as Grammar: Disabled Speech, Feminist Theory, and the Limits of Legibility",
-      "url": "https://doi.org/10.1017/hyp.2026.10123"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0023921626101388/resource/name/firstPage-pdf-S0023921626101388a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/lsr.2026.10138"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Susan Silbey"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/lsr.2026.10138",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Law &amp; Society Review",
-      "journal_id": "J020",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10138",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/lsr.2026.10138"
-      ],
-      "requires_manual_verification": true,
-      "title": "Review:\n                    Governing the Global Clinic: HIV and the Legal Transformation of Medicine\n                    . Carol A. Heimer. University of Chicago Press, 2025.",
-      "url": "https://doi.org/10.1017/lsr.2026.10138"
     },
     {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101430/resource/name/firstPage-pdf-S0034670526101430a.jpg",
@@ -494,26 +766,25 @@
       "url": "https://doi.org/10.1017/s0034670526101430"
     },
     {
-      "abstract": "ABSTRACT One might desire a climate ethics that both (1) recognises meaningful duties in relation to behaviour whose only detrimental effect concerns the climatic conditions in which future generations live, that is, that does not treat all ways of acting that only affect the conditions in which future generations live as morally equivalent; and (2) makes all relevant duties requirements of practical rationality. I present an argument that satisfying the second desideratum means one cannot satisfy the first. Grounding a climate ethics in practical rationality seems bound to result in a certain kind of intergenerational indifference. In doing so, I aim to demonstrate a challenge for one specific way of developing a climate ethics grounded in Kant's writing on moral philosophy.",
+      "abstract": "On a widely held view, we ought to perform an action just in case and because it is the one most strongly supported by reasons. When coupled with the thought that normativity is unified, this view commits us to the claim that we ought to adopt a doxastic attitude just in case and because it is the one most strongly supported by reasons. The problem, it has been said, is that this has implausible implications: that if one ought to believe p, one ought to believe any of the countless trivialities entailed by p. I argue that existing approaches to solving this problem fail and propose my own solution. It consists in arguing that, on said view of the epistemic ought, we ought to believe trivialities only once we have considered them. More broadly, the paper explains why we generally ought not clutter our minds with trivialities while nonetheless sometimes being required to believe them. It thereby highlights an underappreciated connection between norms of inquiry and norms of belief, as well as a way in which evidence for p can fail to constitute a reason to believe p.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70147",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70147",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70147"
+        "publisher:https://doi.org/10.1080/00048402.2026.2731616",
+        "openalex_doi"
       ],
       "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "James Andow"
+        "Leo Eisenbach"
       ],
       "crossref_online_date": "2026-12-17",
       "crossref_subtype": "",
       "date": "2026-12-17",
-      "doi": "10.1111/theo.70147",
-      "first_seen_jst": "2026-12-18",
-      "journal": "Theoria",
-      "journal_id": "J094",
+      "doi": "10.1080/00048402.2026.2731616",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -524,31 +795,912 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70147",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70147",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70147"
+        "https://doi.org/10.1080/00048402.2026.2731616"
       ],
       "requires_manual_verification": true,
-      "title": "Intergenerational Indifference and Practical Rationality",
-      "url": "https://doi.org/10.1111/theo.70147"
+      "title": "Clutter Avoidance, the Epistemic Ought, and the Unity of Normativity",
+      "url": "https://doi.org/10.1080/00048402.2026.2731616"
     },
     {
-      "abstract": "This article advances the hypothesis of the ‘freedom trilemma’ as an interpretative key for understanding the relationship among three central powers of the digital age, namely, states, citizens, and big tech. Its central claim is that contemporary freedom can no longer be understood solely through the traditional relationship between public authority and individuals, since large technology platforms have become actors capable of shaping rights, public communication, markets, and democratic processes. The trilemma identifies three possible configurations: an alliance between states and big tech to the detriment of citizens, an alliance between citizen-users and platforms at the expense of the state’s regulatory and redistributive capacity, and a democratic alliance between citizens and public institutions aimed at limiting and orienting the power of big tech. The article does not seek to offer a definitive theory of digital freedom. Rather, it proposes a heuristic framework that may prove useful for understanding relations of power in the contemporary digital world.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261518697"
+        "publisher:https://doi.org/10.1080/00048402.2026.2731617",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rach Cosker-Rowland"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2731617",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2731617"
+      ],
+      "requires_manual_verification": true,
+      "title": "Moral Encroachment on Gender Metaphysics",
+      "url": "https://doi.org/10.1080/00048402.2026.2731617"
+    },
+    {
+      "abstract": "Expected value maximization is something like the gold standard in decision theory. For general theories of normativity, the notion of a reason (for action) is much more central. Surprisingly little work has been done on how reasons for action relate to expected value maximization. Can one have most reason to do something that would not maximize expected value? Or is there a way of securing some kind of correspondence between expected value and what one’s reasons support? In this paper, I develop a framework for giving a positive answer to the latter question. More precisely, I defend the following thesis: the totality of one’s possessed reasons always lends strongest support to an action with maximal expected value— provided one’s value function adequately reflects the strength of one’s reasons.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2736579",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Moritz Schulz"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2736579",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2736579"
+      ],
+      "requires_manual_verification": true,
+      "title": "Reasons for Expected Value",
+      "url": "https://doi.org/10.1080/00048402.2026.2736579"
+    },
+    {
+      "abstract": "We inquire together all the time, yet the norms of such inquiring are poorly understood. Parallels from norms of individual inquiry fall short in accurately characterizing our inquiring together. The need then for an account of inquiring together which provides normative guidance is pressing. This paper unpacks and defends a version of a crucial norm of such inquiry, inspired by Harman (1986), which codifies the kind of evidence necessary for a shared inquirer to permissibly settle her shared question. It is informed by the demands of directed openness between inquirers, characteristic of much shared activity generally, and shared inquiry specifically. In defending this norm, a general account of shared inquiry is developed, one which sheds light on the complex and surprising relationship between human cooperation and epistemic rationality.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2737707",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Daniel C Friedman"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2737707",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2737707"
+      ],
+      "requires_manual_verification": true,
+      "title": "Cooperation and Shared Inquiry",
+      "url": "https://doi.org/10.1080/00048402.2026.2737707"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2737712",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Asher Soryl"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2737712",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2737712"
+      ],
+      "requires_manual_verification": true,
+      "title": "A Requirement on Which Entities Are Well-Being Subjects",
+      "url": "https://doi.org/10.1080/00048402.2026.2737712"
+    },
+    {
+      "abstract": "Kendall Walton has (in)famously argued that photographs fundamentally differ from handmade pictures such as paintings and drawings in a crucial respect: unlike the latter, photographs are transparent in that looking at them allows one to literally see the objects they depict. Walton’s explanation for this alleged contrast appeals to the different ways in which the depictive content of a photograph and that of a handmade picture counterfactually depend on the depicted scene, and to the similarity between the dependence profiles of photographs and experiences of seeing an object. I argue that, even if photographs are indeed transparent and handmade pictures are not, it is a mistake to think that what grounds the transparency of the former and the non-transparency of the latter concerns the counterfactual dependence profiles of these different pictorial kinds. The dissimilarity between the dependence profiles of photographs and handmade pictures stems from some merely accidental features of certain types of cameras. Further, the dependence profiles of photography and ordinary object-seeing are not at all analogous in the way Walton supposes. Thus, even those who are convinced by photographic transparency need an alternative account of it.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2737715",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bahadir Eker"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2737715",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2737715"
+      ],
+      "requires_manual_verification": true,
+      "title": "Transparency, Pictures, Perception",
+      "url": "https://doi.org/10.1080/00048402.2026.2737715"
+    },
+    {
+      "abstract": "To a first approximation, risk aversion involves choosing guarantees over gambles, even when the gambles would maximize expected utility. Although orthodox expected utility theory forbids this sort of risk aversion, it is widely thought that some degree of risk aversion is rationally permissible. Accordingly, some have proposed alternative decision theories, which permit risk-averse decisions. This paper explores a difficulty for these risk-aversion-permitting alternatives: they permit impartial, risk-averse altruists to give someone a ⅙ chance of survival, when that same someone could be given a ⅓ chance instead—without affecting anyone else. This doesn’t look like the rational behavior of an altruistic agent.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2752602",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Zach Barnett"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2752602",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2752602"
+      ],
+      "requires_manual_verification": true,
+      "title": "An Argument Against Risk Aversion",
+      "url": "https://doi.org/10.1080/00048402.2026.2752602"
+    },
+    {
+      "abstract": "Physicalism is an attractive ontological view and revelation, the thesis that phenomenal concepts reveal the essence of phenomenal properties, is an attractive view of phenomenal concepts. I argue that neither orthodox Russellian nor type-B physicalism can reconcile physicalism with revelation. I then introduce a new view, a posteriori Russellian Physicalism, and show that it can succeed where they fail.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/00048402.2026.2764772",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marcelino Botin"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/00048402.2026.2764772",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Australasian Journal of Philosophy",
+      "journal_id": "J158",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/00048402.2026.2764772"
+      ],
+      "requires_manual_verification": true,
+      "title": "A Posteriori\n                    Russellian Physicalism, Revealed",
+      "url": "https://doi.org/10.1080/00048402.2026.2764772"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/02691728.2026.2692112",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Yetong Gan",
+        "Gaofeng Wang"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1080/02691728.2026.2692112",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Social Epistemology",
+      "journal_id": "J172",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/02691728.2026.2692112"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Incompleteness of Justified Epistemic Trust in Interdisciplinary Research Collaboration",
+      "url": "https://doi.org/10.1080/02691728.2026.2692112"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/jols.70103",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70103",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70103",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "PETER GOODRICH"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1111/jols.70103",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Journal of Law and Society",
+      "journal_id": "J018",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/jols.70103",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70103",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70103"
+      ],
+      "requires_manual_verification": true,
+      "title": "A World We Share: Hannah Arendt and the Power of Friendship in a Broken World\n                    By RogerBerkowitz, New Haven, CT: Yale University Press, 2026, 176 pp., £20.00",
+      "url": "https://doi.org/10.1111/jols.70103"
+    },
+    {
+      "abstract": "ABSTRACT The fear of missing out (FOMO) is usually read as the signal of an individual deficit: unmet needs for relatedness leave people anxiously monitoring what others are doing. That reading leaves three features of the experience unexplained: its indifference to the content of the missed scene, its persistence after inclusion, and its growth with the intensity of collective life rather than with expected reward. This article argues that FOMO is what a force of the social field feels like when it is mistaken for a place. The force comes from the ordinary loosening of self‐boundaries that research on identity fusion and self‐transcendent experience documents, which collective scenes re‐enact at group scale. This pull of belonging operates before a scene is evaluated, and personal factors such as age and disposition modulate how strongly it is registered. The account explains the three features with a single mechanism. It treats digital platforms as engineered fields that amplify the pull, and derives predictions that differ by platform type. It subsumes, rather than replaces, readings based on self‐determination theory.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/jtsb.70076",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70076",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70076"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Gabriele Giacomini"
+        "Celina Peinado Beltrán",
+        "Luis Escobar L.‐Dellamary"
       ],
       "crossref_online_date": "2026-12-17",
       "crossref_subtype": "",
       "date": "2026-12-17",
-      "doi": "10.1177/01914537261518697",
-      "first_seen_jst": "2026-12-18",
+      "doi": "10.1111/jtsb.70076",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Journal for the Theory of Social Behaviour",
+      "journal_id": "J175",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/jtsb.70076",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70076",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70076"
+      ],
+      "requires_manual_verification": true,
+      "title": "A Force Mistaken for a Place: The Fear of Missing Out and the Pull of Belonging",
+      "url": "https://doi.org/10.1111/jtsb.70076"
+    },
+    {
+      "abstract": "ABSTRACT Some properties seem objectively more natural than others, and many philosophers take naturalness to play central roles in metaphysics. But how are we supposed to know which properties are most natural? It is often suggested that physics can help us to answer this question. However, it is not clear how physics is supposed to do this, and serious examples of physically informed working hypotheses of highly natural properties are conspicuously absent from discussions of naturalness. Here, I propose a collection of weak requirements that must be satisfied in order for physics to inform us about which properties are most natural. I then examine some of the most fundamental physical theories we have available—namely, quantum theories—to determine whether these requirements can be met in this setting; I argue that they cannot. I conclude, contrary to familiar expectations, that physics is ill‐suited for informing us about naturalness as it is usually conceived. Hence, if physics is to inform us about naturalness, some modification to our conception of naturalness is required.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/nous.70083",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70083",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70083"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Patrick Fraser"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.1111/nous.70083",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Noûs",
+      "journal_id": "J086",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/nous.70083",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/nous.70083",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.70083"
+      ],
+      "requires_manual_verification": true,
+      "title": "Natural Quantum Properties?",
+      "url": "https://doi.org/10.1111/nous.70083"
+    },
+    {
+      "abstract": "In this paper, I develop the beginnings of a self-respect-based account of personal autonomy that conceptualizes self-respect as central to autonomous agency. On the account I develop, autonomous self-guidance involves a recognition of and responsiveness to the relevant features of our selves—our moral status, rational capacities, and individuality. In developing this account, I argue that other self-regarding attitudes that are often appealed to in discussions of autonomy—like self-trust and self-esteem—are best understood as facets of self-respect. By conceptualizing self-respect in this broader sense, we are better able to understand these various self-regarding attitudes and their relationship to autonomy. In addition, I argue that this theory of autonomy provides us with a wider range of conceptual tools than other theories have available for understanding how oppression can impact autonomy, including in cases of adaptive preferences, internalized oppression, and self-abnegation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/02fb2c26"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Andréa Daventry"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/02fb2c26",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/02fb2c26",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/02fb2c26"
+      ],
+      "requires_manual_verification": true,
+      "title": "Autonomy as Self-Respecting Self-Guidance",
+      "url": "https://doi.org/10.5206/02fb2c26"
+    },
+    {
+      "abstract": "This article discusses how different forms of misrecognition make it difficult for marginalized groups to become visible or audible and to make themselves known in the public sphere in their own terms. Through an elucidation of the difficulties that vulnerable groups have for resisting their social invisibility and hypervisibility simultaneously, I develop an argument for the need of epistemic reparative work that goes beyond the available proposals in the recent literature on epistemic reparations. I argue that restoring the dignity and adequate social visibility/audibility of stigmatized groups requires more than protecting their right to know or their right to be known; it requires protecting their right to make themselves known/unknown in their own terms. I further argue that protecting the right to make oneself known/unknown in one’s own terms requires the collective action of a supportive community; that is, it requires organized practices of resistance against forced invisibility and stigmatizing hypervisibility. I offer evidence from the history of protest movements in support of this argument, focusing on strategies of resistance that protest movements have developed to fight for their right to make themselves known/unknown in their own terms, while fighting against stigmatizing forms of invisibility and hypervisibility. In particular, this article focuses on how visibility actions have been used by protest movements to resist stigmatization and fight for dignified social visibility and audibility in the public sphere under the control of one’s own epistemic agency.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/35tdn315"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "José Medina"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/35tdn315",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/35tdn315",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/35tdn315"
+      ],
+      "requires_manual_verification": true,
+      "title": "Protest Movements and the Right to Make Oneself Known/Unknown",
+      "url": "https://doi.org/10.5206/35tdn315"
+    },
+    {
+      "abstract": "Introduction to the special section by guest editors Hilkje C. Hänel and Breno Santos.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/a8vya987"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hilkje C. Hänel",
+        "Breno Santos"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/a8vya987",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/a8vya987",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/a8vya987"
+      ],
+      "requires_manual_verification": true,
+      "title": "Introduction to Special Section on Social Movements",
+      "url": "https://doi.org/10.5206/a8vya987"
+    },
+    {
+      "abstract": "In Structural Violence, Elena Ruiz considers how philosophical accounts of epistemic injustice become entangled with what she calls “impunitycraft.” Theories of epistemic injustice can reproduce settler impunity, centering norms of sense-making that erase not merely cultural difference but the “conditions for the production of meaning and legibility,” as María del Rosario Acosta writes. Ruiz’s critique orients my assessment of Hegelian legacies in theories of epistemic harm. I take Acosta and Matthew Congdon’s work as paradigmatic. Both authors read Hegel as an important ally for theorizing structural epistemic violence. I explore Acosta’s account of a “philosophical grammar of violence” that is key to her understanding of the “catastrophe of meaning” that atrocity involves. I consider Congdon’s recognition-theoretic expansion of Miranda Fricker’s conception of epistemic injustice, tracing the Hegelian-Honnethian view of the relation between forms of care, respect, and esteem involved in a subject’s status as knower. I assess both interpretive options in light of Ruiz’s crucial claim that we should move from the category of hermeneutic injustice to hermeneutic violence. The notion of epistemic injustice is a form of erasure when it reduces epistemic violence to a logic of exclusion or a matter of inequality.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/ctgkk223"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rocío Zambrana"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/ctgkk223",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/ctgkk223",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/ctgkk223"
+      ],
+      "requires_manual_verification": true,
+      "title": "On Epistemic Violence",
+      "url": "https://doi.org/10.5206/ctgkk223"
+    },
+    {
+      "abstract": "Questions are requests for information, not demands, which leaves the recipient free to choose how they’d like to engage. Several philosophers and legal theorists have been interested in questions that aren’t seemingly just rude but genuinely morally wrong in the way that they violate the recipient’s privacy. This paper continues this exploration of how questions like “Why are you parked in the handicapped spot?” “What’s your scar from?” and “Do you have a permit to be in this country?” can violate our privacy. I argue these kinds of questions constitute privacy violations in two distinct ways. First, intrusive questions disrespect informational norms and impose inappropriate informational risks on the recipient of the question. Second, intrusive questions are bids to engage on a topic that the asker has no right to engage with. As such, they violate privacy in terms of searches, even if they do not compromise our informational privacy. Some intrusive questions are connected to social injustice; some forms of intrusive questions can be driven by epistemic injustice, and epistemic injustice can be one of the downstream harms caused by social or conversational situations that arise from the intrusive question.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/dn5xnh93"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alicia Patterson"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/dn5xnh93",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/dn5xnh93",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/dn5xnh93"
+      ],
+      "requires_manual_verification": true,
+      "title": "It Never Hurts to Ask",
+      "url": "https://doi.org/10.5206/dn5xnh93"
+    },
+    {
+      "abstract": "This article revisits Miranda Fricker’s Epistemic Injustice (2007) through one specific aspect of Axel Honneth’s recognition theory. Taking a first cue from Honneth’s critique of the limitations of the “language-theoretic framework” in Habermas’ discourse ethics, it floats the idea that the two categories of Fricker’s groundbreaking analysis—testimonial and hermeneutical injustice—likewise lean towards a speech-based metric (equating harm to the capacities to know with compromise to the capacity to speak of what one knows). If we accept, however, that there are also implicit, preverbal, affective, and embodied ways of knowing and channels of knowledge transmission, this warrants an expansion of Fricker’s original concept. By drawing on Honneth’s recognition theory (particularly his Winnicottian-inspired account of ‘first order’ recognition and basic trust), I argue it is possible to extend the account of epistemic injustice beyond Fricker’s two central categories, to glimpse yet another register of serious “wrong done to someone specifically in their capacity as a knower.” I define this harm as prediscursive epistemic injury and offer two central cases to illustrate this additional form of epistemic injustice.\n \nCorrection Notice for “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” by Andrea Lobb (FPQ 4, no. 4, 2018)\n \nAuthor Andrea Lobb contacted editors to advise that footnote 5 in her published article, “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” (Feminist Philosophy Quarterly 4. no. 4, 2018, https://doi.org/ 10.5206/fpq/2018.4.6232) incorrectly stated that Carmita Wood was black. The author regrets the error. An author’s correction, explaining the source of the misinformation, has been added to the article.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/fpq/2018.4.6232"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Andrea Lobb"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/fpq/2018.4.6232",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/fpq/2018.4.6232",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/fpq/2018.4.6232"
+      ],
+      "requires_manual_verification": true,
+      "title": "“Prediscursive Epistemic Injury”: Recognizing Another Form of Epistemic Injustice?",
+      "url": "https://doi.org/10.5206/fpq/2018.4.6232"
+    },
+    {
+      "abstract": "In this paper, we develop a view of autistic agency, autistic narrative agency, that emphasizes the connection between agency as revealing autistic subjectivity and agency as a form of resistance to injustice as it affects autistic people. Two interwoven strands in autism studies help us shed light on the relationship between the individual and political aspects of autistic agency: work on epistemic injustice experienced by autistic people and work on autistic autobiography. We supplement these approaches with a view of agency that underscores the importance of tracking back and forth between the particularity of autistic life experience and the systematic harms suffered by autistic people as a marginalized group. On our view, appearance before another as a unique self, which we call ontological agency, is a precondition for any kind of meaning-making, and meaning-making, in turn, is a precondition for meaningful resistance to neuronormative systems of power, which we call political agency. Drawing on two autistic autobiographies—Anand Prahlad’s The Secret Life of a Black Aspie and Joanne Limburg’s Letters to My Weird Sisters—we argue that autistic narrative agency can enhance epistemic and autobiographical accounts of autistic agency by grounding them in uniqueness.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/jm33we90"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sarah Drews Lucas",
+        "Anna Stenning"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/jm33we90",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/jm33we90",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/jm33we90"
+      ],
+      "requires_manual_verification": true,
+      "title": "Autistic Narrative Agency",
+      "url": "https://doi.org/10.5206/jm33we90"
+    },
+    {
+      "abstract": "This paper begins from the observation that acts of demanding recognition—from intimate interpersonal contexts to large-scale social movements—necessarily involve aesthetic choices concerning the style and medium through which those demands are conveyed. I defend the view that a demand’s aesthetic mode of expression can contribute to its ethical content, criticizing the assumption that ethical content and aesthetic form are always separable. I make my case by developing the idea that demands for recognition involve invitations into the perspective of the would-be recognizee, and so may require styles and media of expression that convey the meaning of concepts only available to one who can imaginatively and empathetically occupy that very perspective. I develop my position via two extended case studies from the context of disability social movements: the Capitol Crawl and Harriet McBryde Johnson’s narrative of her critical engagements with Peter Singer.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.5206/z8fkyj79"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Matthew Congdon"
+      ],
+      "crossref_online_date": "2026-12-17",
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "doi": "10.5206/z8fkyj79",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.5206/z8fkyj79",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.5206/z8fkyj79"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Demand for Recognition as an Aesthetic Act",
+      "url": "https://doi.org/10.5206/z8fkyj79"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2752613526101271/resource/name/firstPage-pdf-S2752613526101271a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/elo.2026.10127"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Rupert Dunbar"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1017/elo.2026.10127",
+      "first_seen_jst": "2026-12-19",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10127",
+      "publisher_online_date": "2026-12-18",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/elo.2026.10127"
+      ],
+      "requires_manual_verification": true,
+      "title": "Learning from failure in ‘an Integral Part’ of EU Law: interpretation of international treaties in the CJEU – CORRIGENDUM",
+      "url": "https://doi.org/10.1017/elo.2026.10127"
+    },
+    {
+      "abstract": "Abstract This case study traces the development and commercialization of Luxturna (voretigene neparvovec), the first FDA-approved gene therapy for an inherited disorder, from its origins as a publicly and charitably funded academic project to its acquisition by two multinational pharmaceutical companies. Drawing on grant records, SEC filings, FOIA requests, and interviews, the study shows that the foundational science — from the 1993 discovery of the RPE65 gene through early clinical trials — was financed almost entirely by the NIH and charities. Clinical trial costs were modest, estimated at $4.7–$6.2 million for the pivotal 31-patient Phase 3 trial. In 2013, the Children’s Hospital of Philadelphia (CHOP) created Spark Therapeutics to commercialize Luxturna and other gene therapies. Spark priced treatment of both eyes at $850,000 in the US, licensed non-US sales to Novartis, and was acquired by Roche in 2019 for $4.8 billion. CHOP turned its $32.5 million investment into more than $700 million, while Spark’s executives and shareholders realized hundreds of millions more. Global access remains uneven, with patients in low- and middle-income countries largely excluded. The study concludes by asking whether CHOP might have structured commercialization differently — through non-exclusive licensing, retained regulatory exclusivities, and negotiated access conditions — to achieve more equitable access.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/jme.2026.10323"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "James Packard Love",
+        "Arianna Schouten",
+        "Claire Cassedy",
+        "Kathryn Ardizzone",
+        "Luis Gil Abinader",
+        "Manon Ress",
+        "Kavian Kulasabanathan"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1017/jme.2026.10323",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10323",
+      "publisher_online_date": "2026-12-18",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/jme.2026.10323"
+      ],
+      "requires_manual_verification": false,
+      "title": "Luxturna: Financing the Development of a Gene Therapy",
+      "url": "https://doi.org/10.1017/jme.2026.10323"
+    },
+    {
+      "abstract": "Abstract I describe the major influences on my thinking about ethics, highlighting the importance of Sidgwick, along with H.J. McCloskey, J.J.C. Smart, R.M. Hare, “The Oxford Group,” Derek Parfit, and Katarzyna de Lazari-Radek. I explain why I came to accept that ethical judgments can be objective and why I decided that hedonistic utilitarianism is more defensible than preference utilitarianism. I conclude with a few remarks about the importance of ethics, especially utilitarian ethics.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s095382082610051x"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Peter Singer"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1017/s095382082610051x",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s095382082610051x",
+      "publisher_online_date": "2026-12-18",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s095382082610051x"
+      ],
+      "requires_manual_verification": false,
+      "title": "Sidgwick and Other Influencers",
+      "url": "https://doi.org/10.1017/s095382082610051x"
+    },
+    {
+      "abstract": "Abstract I thank my thoughtful critics for their commentary. In response to Peter Railton, I clarify my normative position, and suggest that ‘resource-sustainabilism’ is not sufficient to ground serious moral concern for extinction risk or value lock-in. In response to Eric Schwitzgebel, I argue that, for at least some longtermist actions – especially reducing extinction risk – neither infinite streams of value nor alleged cluelessness show that the effects of our actions wash out over time. In response to Alex Guerrero, I explain further why stagnation would be bad from a longtermist perspective, and argue that ‘detech’ is not a feasible plan for improving the long-term future. Finally, in response to Melinda Roberts, I argue that I rely on neither of her ‘dogmas’: I don’t endorse the mere addition principle, and I need not problematically rely on standard expected value theory.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0953820826100624"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "William MacAskill"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1017/s0953820826100624",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Utilitas",
+      "journal_id": "J052",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100624",
+      "publisher_online_date": "2026-12-18",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0953820826100624"
+      ],
+      "requires_manual_verification": false,
+      "title": "What We Owe the Future\n                    : A Response to My Critics",
+      "url": "https://doi.org/10.1017/s0953820826100624"
+    },
+    {
+      "abstract": "The lack of “strong theory” has been identified as the source of many of psychology’s problems. In response, many have proposed ways to strengthen this or that aspect of psychological theorizing. The present paper aims to contribute to this effort by connecting the motivations for such proposed strengthening to the underlying philosophical ideas that justify it. The paper’s core lesson is that many proposals in the theory reform literature overestimate the amount of realist commitment in theory-building that is necessary for achieving these goals.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/00483931261517552"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Kino Zhao"
+      ],
+      "crossref_online_date": "2026-12-18",
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1177/00483931261517552",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Philosophy of the Social Sciences",
+      "journal_id": "J108",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/00483931261517552"
+      ],
+      "requires_manual_verification": true,
+      "title": "How Much Realism Do We Need? Reflections on Psychology’s Call for Theory Reform",
+      "url": "https://doi.org/10.1177/00483931261517552"
+    },
+    {
+      "abstract": "This interdisciplinary paper, through applying philosophy to policy studies, evaluates the implications of Confucian family on public policy, with Hong Kong as a case study. The Hong Kong colonial government and HKSAR government after 1997 leverage on the Confucian legacy of the population in its public policy-making, with a ‘hue’ of Confucian characteristics in policy design. This paper will examine how Hong Kong tax policy, social security policy, domestic helper policy and policy for mobilizing community resources for childcare, housing policy are instituted in line with Confucian conception of family and its evolving nature in the modern society.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/01914537261518774"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Betty Yung"
+      ],
+      "crossref_online_date": "2026-12-18",
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1177/01914537261518774",
+      "first_seen_jst": "2026-12-19",
       "journal": "Philosophy &amp; Social Criticism",
       "journal_id": "J037",
       "origin": "crossref",
@@ -561,29 +1713,32 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261518697"
+        "https://doi.org/10.1177/01914537261518774"
       ],
       "requires_manual_verification": true,
-      "title": "The ‘Freedom Trilemma’ in the Digital Age. States, Citizens, and Big Tech Across Three Alternative Political Configurations",
-      "url": "https://doi.org/10.1177/01914537261518697"
+      "title": "Confucian Conception of Family and Public Policy: Socio-Cultural Legacy in Hong Kong Policy-Making",
+      "url": "https://doi.org/10.1177/01914537261518774"
     },
     {
-      "abstract": "This article critically examines the rehumanising potential of encounters between victims and victimisers in the aftermath of political violence. Drawing empirically from the lived experience of victims in the Irish context who privately engaged with their victimisers, it critiques how empathy, remorse and ordinariness helped to rehumanise victims and victimisers by re-framing them as quintessentially ordinary people whose lives were impacted by political conflict. The meetings allowed both the victim and the victimiser to understand different perspectives on the structural causes of and responses to political violence, to see the emotional harm caused during and by the conflict, and to look beyond a narrow framing of the ‘other’. This allowed victims and victimisers to be seen as complex humans with loved ones, hobbies, and different lived experiences. Victims telling their stories of these encounters, it is argued, ‘does good’ by restoring the ‘humanness’ of those often ‘othered’ in post-conflict contexts.",
+      "abstract": "Prison smoking restrictions and bans are an international trend, one that Finland followed in 2023 by prohibiting indoor smoking in prisons. This article examines the social processes that this legislative amendment set in motion and through which the reform reshaped prisoners’ and officers’ tobacco-related practices. Drawing on six months of ethnographic research in prisons, our analysis goes beyond conventional evaluation studies, which focus primarily on outcomes rather than the processes through which they are produced. By combining legal pluralism with a pragmatist conception of habit, we show how the crisis of tobacco habits and the search for new ones activated a range of norms related to personal autonomy, social dynamics among prisoners and officers’ interpretations of their own duties. We argue that the social processes initiated by the tobacco restrictions were steered by non-legal norms and by cultural understandings of the social roles to which these norms relate. Through these processes, some old tobacco-related habits were disrupted and others restored, while new smoking habits were created. By integrating legal pluralism and the conception of habit, we develop a processual understanding of legislation as a site of social creativity and transformation.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/09646639261516465"
+        "publisher:https://doi.org/10.1177/09646639261517221"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Kevin Hearty"
+        "Helena Huhta",
+        "Maija Helminen",
+        "Anu Katainen",
+        "Katariina Warpenius"
       ],
-      "crossref_online_date": "2026-12-17",
+      "crossref_online_date": "2026-12-18",
       "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1177/09646639261516465",
-      "first_seen_jst": "2026-12-18",
+      "date": "2026-12-18",
+      "doi": "10.1177/09646639261517221",
+      "first_seen_jst": "2026-12-19",
       "journal": "Social &amp; Legal Studies",
       "journal_id": "J168",
       "origin": "crossref",
@@ -596,11 +1751,47 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/09646639261516465"
+        "https://doi.org/10.1177/09646639261517221"
       ],
       "requires_manual_verification": true,
-      "title": "‘We might even have been friends’: Rehumanising victims and victimisers in transitional justice contexts through empathy, ordinariness and remorse",
-      "url": "https://doi.org/10.1177/09646639261516465"
+      "title": "Colliding norms and changing habits: An ethnographic study of implementing the prison smoking ban",
+      "url": "https://doi.org/10.1177/09646639261517221"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/09646639261517407",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Safrin Salam"
+      ],
+      "crossref_online_date": "2026-12-18",
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1177/09646639261517407",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Social &amp; Legal Studies",
+      "journal_id": "J168",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/09646639261517407"
+      ],
+      "requires_manual_verification": true,
+      "title": "Book Review:\n                    Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism\n                    by Gail Bruner Murrow and Richard W. Murrow MurrowGail BrunerMurrowRichard W.. Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism. Cham: Springer Nature, 2026, 173 pp., €109,99 (hbk), ISBN 978-3-032-31799-5 (print), 978-3-032-31800-8 (eBook).",
+      "url": "https://doi.org/10.1177/09646639261517407"
     }
   ],
   "journal_total": 172,
@@ -614,13 +1805,13 @@
   },
   "political_backlog_unverified_count": 25,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 6,
-  "raw_candidate_count": 16,
-  "research_candidate_abstracts_available": 12,
-  "research_candidate_abstracts_missing": 4,
+  "publisher_first_online_in_window_verified_count": 5,
+  "raw_candidate_count": 49,
+  "research_candidate_abstracts_available": 30,
+  "research_candidate_abstracts_missing": 17,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 16,
+  "research_candidate_unverified_count": 47,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-18",
-  "window_start_jst": "2026-12-11"
+  "window_end_jst": "2026-12-19",
+  "window_start_jst": "2026-12-12"
 }

@@ -23,6 +23,23 @@ jobs:
           persist-credentials: true
       - name: Install Python dependencies
         run: python -m pip install --quiet requests
+      - name: Restore complete prior candidate records
+        run: |
+          python3 - <<'PY'
+          import gzip, hashlib, json
+          from pathlib import Path
+          p = Path('state/latest-disciplinary-candidates.json')
+          if p.exists():
+              index = json.loads(p.read_text(encoding='utf-8'))
+              archive = index.get('full_records_archive')
+              if archive:
+                  raw = gzip.decompress(Path(archive['path']).read_bytes())
+                  assert hashlib.sha256(raw).hexdigest() == archive['sha256_uncompressed']
+                  full = json.loads(raw)
+                  assert len(full['candidates']) == archive['candidate_count']
+                  assert {x['doi'] for x in full['candidates']} == {x['doi'] for x in index['candidates']}
+                  p.write_bytes(raw)
+          PY
       - name: Free API discovery (OpenAlex, Crossref)
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -30,11 +47,38 @@ jobs:
           python3 -m py_compile scripts/discipline_discovery.py
           python3 -m unittest discover -s tests -p test_discipline_paging.py -q
           python3 scripts/discipline_discovery.py
+      - name: Preserve full candidate data and create bounded repository index
+        run: |
+          python3 - <<'PY'
+          import gzip, hashlib, json, os, shutil
+          from pathlib import Path
+          p = Path('state/latest-disciplinary-candidates.json')
+          raw = p.read_bytes()
+          full = json.loads(raw)
+          dest = Path(os.environ['RUNNER_TEMP']) / 'five-discipline-full'
+          dest.mkdir(exist_ok=True)
+          (dest / p.name).write_bytes(raw)
+          shutil.copy2('state/latest-disciplinary-audit.json', dest)
+          archive = p.with_suffix('.json.gz')
+          archive.write_bytes(gzip.compress(raw, compresslevel=6, mtime=0))
+          digest = hashlib.sha256(raw).hexdigest()
+          assert hashlib.sha256(gzip.decompress(archive.read_bytes())).hexdigest() == digest
+          for record in full['candidates']:
+              record.pop('abstract', None)
+              if isinstance(record.get('crossref'), dict):
+                  record['crossref'].pop('abstract', None)
+          full['full_records_archive'] = {'path': str(archive), 'encoding': 'gzip', 'sha256_uncompressed': digest, 'candidate_count': len(full['candidates'])}
+          assert len({x['doi'] for x in full['candidates']}) == full['candidate_count']
+          p.write_text(json.dumps(full, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+          assert p.stat().st_size < 95 * 1024 * 1024
+          assert archive.stat().st_size < 95 * 1024 * 1024
+          print(json.dumps({'candidate_count': full['candidate_count'], 'index_bytes': p.stat().st_size, 'archive_bytes': archive.stat().st_size, 'roundtrip_sha256': digest}))
+          PY
       - name: Commit candidates only, preserve introduction ledger
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/latest-disciplinary-candidates.json state/latest-disciplinary-audit.json
+          git add state/latest-disciplinary-candidates.json state/latest-disciplinary-candidates.json.gz state/latest-disciplinary-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Update five-discipline discovery candidates"
             git pull --rebase -X theirs origin master
@@ -46,8 +90,8 @@ jobs:
         with:
           name: five-discipline-discovery
           path: |
-            state/latest-disciplinary-candidates.json
-            state/latest-disciplinary-audit.json
+            ${{ runner.temp }}/five-discipline-full/latest-disciplinary-candidates.json
+            ${{ runner.temp }}/five-discipline-full/latest-disciplinary-audit.json
           if-no-files-found: warn
 
       - name: Publish bounded maintenance checkpoint

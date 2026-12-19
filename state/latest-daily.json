@@ -2,56 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 2,
   "book_review_candidate_count": 2,
-  "checked_at_utc": "2026-12-18T19:47:15.511796+00:00",
-  "collected_on": "2026-12-19",
+  "checked_at_utc": "2026-12-19T19:09:59.893138+00:00",
+  "collected_on": "2026-12-20",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 49,
+  "eligible_candidate_count": 54,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70216",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70216",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70216",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-12",
-      "crossref_subtype": "",
-      "date": "2026-12-12",
-      "doi": "10.1111/bioe.70216",
-      "first_seen_jst": "2026-12-13",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70216",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70216",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70216"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/bioe.70216"
-    },
     {
       "abstract": "Summary In De officiis , written in the autumn and winter of 44 bc , Cicero discusses, in 3,50 ff., the apparent conflict between the expedient ( utilitas ) and the morally right ( honestas ). In this context, he also addresses sellers’ duties of disclosure and liability for non-disclosure. The relevant passages are examined together here. They constitute important evidence for the development of the actio empti and the concept of bona fides in Roman contract law.",
       "abstract_attempts": [
@@ -730,18 +692,19 @@
       "url": "https://doi.org/10.1080/13698230.2026.2780220"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101430/resource/name/firstPage-pdf-S0034670526101430a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0034670526101430"
+        "publisher:https://doi.org/10.1017/s0034670526101430",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Thomas Holman"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-17",
       "crossref_subtype": "",
       "date": "2026-12-17",
       "doi": "10.1017/s0034670526101430",
@@ -750,14 +713,13 @@
       "journal_id": "J050",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101430",
-      "publisher_online_date": "2026-12-17",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/s0034670526101430"
       ],
@@ -802,13 +764,13 @@
       "url": "https://doi.org/10.1080/00048402.2026.2731616"
     },
     {
-      "abstract": "",
+      "abstract": "There is an emerging consensus in feminist work on the philosophy of gender that (a) we morally ought to treat trans women as women and to treat trans men as men in all ways even in societies where trans women are positioned as men and trans men are positioned as women but that (b) in an important way, in societies where trans women are positioned as men and trans men are positioned as women trans women are metaphysically not women and trans men are metaphysically not men. This paper argues for a view on which morality encroaches on gender metaphysics such that if (a) is true, (b) could not be true. It argues for Moral Encroachment: A is a member of gender kind G iff A is ascribed gender G by the standard for gender ascription that we morally ought to accept and use in normal conditions. The combination of Moral Encroachment and (a) implies that trans women are, metaphysically, women and are in no sense not-women. This paper presents an argument for accepting Moral Encroachment over alternative views in gender metaphysics developed by Ásta, Dembroff, Haslanger, and Jenkins.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2731617",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -838,7 +800,7 @@
       "url": "https://doi.org/10.1080/00048402.2026.2731617"
     },
     {
-      "abstract": "Expected value maximization is something like the gold standard in decision theory. For general theories of normativity, the notion of a reason (for action) is much more central. Surprisingly little work has been done on how reasons for action relate to expected value maximization. Can one have most reason to do something that would not maximize expected value? Or is there a way of securing some kind of correspondence between expected value and what one’s reasons support? In this paper, I develop a framework for giving a positive answer to the latter question. More precisely, I defend the following thesis: the totality of one’s possessed reasons always lends strongest support to an action with maximal expected value— provided one’s value function adequately reflects the strength of one’s reasons.",
+      "abstract": "Expected value maximisation is something like the gold standard in decision theory. For general theories of normativity, the notion of a reason (for action) is much more central. Surprisingly little work has been done on how reasons for action relate to expected value maximisation. Can one have most reason to do something that would not maximize expected value? Or is there a way of securing some kind of correspondence between expected value and what one’s reasons support? In this paper, I develop a framework for giving a positive answer to the latter question. More precisely, I defend the following thesis: the totality of one’s possessed reasons always lends strongest support to an action with maximal expected value—provided one’s value function adequately reflects the strength of one’s reasons.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2736579",
         "openalex_doi"
@@ -874,7 +836,7 @@
       "url": "https://doi.org/10.1080/00048402.2026.2736579"
     },
     {
-      "abstract": "We inquire together all the time, yet the norms of such inquiring are poorly understood. Parallels from norms of individual inquiry fall short in accurately characterizing our inquiring together. The need then for an account of inquiring together which provides normative guidance is pressing. This paper unpacks and defends a version of a crucial norm of such inquiry, inspired by Harman (1986), which codifies the kind of evidence necessary for a shared inquirer to permissibly settle her shared question. It is informed by the demands of directed openness between inquirers, characteristic of much shared activity generally, and shared inquiry specifically. In defending this norm, a general account of shared inquiry is developed, one which sheds light on the complex and surprising relationship between human cooperation and epistemic rationality.",
+      "abstract": "We inquire together all the time, yet the norms of such inquiring are poorly understood. Parallels from norms of individual inquiry fall short in accurately characterizing our inquiring together. The need then for an account of inquiring together which provides normative guidance is pressing. This paper unpacks and defends a version of a crucial norm of such inquiry, inspired by Harman (Citation1986), which codifies the kind of evidence necessary for a shared inquirer to permissibly settle her shared question. It is informed by the demands of directed openness between inquirers, characteristic of much shared inquiry activity generally, and shared inquiry specifically. In defending this norm, a general account of shared inquiry is developed, one which sheds light on the complex and surprising relationship between human cooperation and epistemic rationality.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2737707",
         "openalex_doi"
@@ -910,13 +872,13 @@
       "url": "https://doi.org/10.1080/00048402.2026.2737707"
     },
     {
-      "abstract": "",
+      "abstract": "Theories of well-being aim to describe the conditions under which well-being subjects become better or worse off. However, these theories do not tell us which classes of entities are well-being subjects. Using the claims made about well-being by hedonism, the desire fulfilment theory, and the objective list theory, this paper attempts to answer (1) under what conditions can an entity be classified as a well-being subject, and (2) what profiles of well-being subjects do these theories produce? In response to problems resulting from standard methods of deriving these profiles, I propose a requirement on well-being subjecthood that all subjects must satisfy—irrespective of one’s endorsed theory of well-being—and two desiderata for testing it. To this end, I evaluate the following two candidate requirements: the life requirement and the sentience requirement. I ultimately argue for the latter over the former, concluding that only sentient beings are well-being subjects.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2737712",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -946,7 +908,7 @@
       "url": "https://doi.org/10.1080/00048402.2026.2737712"
     },
     {
-      "abstract": "Kendall Walton has (in)famously argued that photographs fundamentally differ from handmade pictures such as paintings and drawings in a crucial respect: unlike the latter, photographs are transparent in that looking at them allows one to literally see the objects they depict. Walton’s explanation for this alleged contrast appeals to the different ways in which the depictive content of a photograph and that of a handmade picture counterfactually depend on the depicted scene, and to the similarity between the dependence profiles of photographs and experiences of seeing an object. I argue that, even if photographs are indeed transparent and handmade pictures are not, it is a mistake to think that what grounds the transparency of the former and the non-transparency of the latter concerns the counterfactual dependence profiles of these different pictorial kinds. The dissimilarity between the dependence profiles of photographs and handmade pictures stems from some merely accidental features of certain types of cameras. Further, the dependence profiles of photography and ordinary object-seeing are not at all analogous in the way Walton supposes. Thus, even those who are convinced by photographic transparency need an alternative account of it.",
+      "abstract": "Kendall Walton has (in)famously argued that photographs fundamentally differ from handmade pictures such as paintings and drawings in a crucial respect: unlike the latter, photographs are transparent in that looking at them allows one to literally see the objects they depict. Walton’s explanation for this alleged contrast appeals to the different ways in which the depictive content of a photograph and that of a handmade picture counterfactually depend on the depicted scene, and to the similarity between the dependence profiles of photographs and experiences of seeing an object. I argue that, even if photographs are indeed transparent and handmade pictures are not, it is a mistake to think that what grounds the transparency of the former and the non-transparency of the latter concerns the counterfactual dependence profiles of these different pictorial kinds. The dissimilarity between the dependence profiles of photographs and handmade pictures stems from some merely accidental features of certain types of cameras. Further, the dependence profiles of photography and ordinary object-seeing are not at all analogous in the way Walton supposes. Thus, even those who are convinced of photographic transparency need an alternative account of it.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2737715",
         "openalex_doi"
@@ -982,7 +944,7 @@
       "url": "https://doi.org/10.1080/00048402.2026.2737715"
     },
     {
-      "abstract": "To a first approximation, risk aversion involves choosing guarantees over gambles, even when the gambles would maximize expected utility. Although orthodox expected utility theory forbids this sort of risk aversion, it is widely thought that some degree of risk aversion is rationally permissible. Accordingly, some have proposed alternative decision theories, which permit risk-averse decisions. This paper explores a difficulty for these risk-aversion-permitting alternatives: they permit impartial, risk-averse altruists to give someone a ⅙ chance of survival, when that same someone could be given a ⅓ chance instead—without affecting anyone else. This doesn’t look like the rational behavior of an altruistic agent.",
+      "abstract": "To a first approximation, risk aversion involves choosing guarantees over gambles, even when the gambles would maximise expected utility. Although orthodox expected utility theory forbids this sort of risk aversion, it is widely thought that some degree of risk aversion is rationally permissible. Accordingly, some have proposed alternative decision theories, which permit risk-averse decisions. This paper explores a difficulty for these risk-aversion-permitting alternatives: they permit impartial, risk-averse altruists to give someone a ⅙ chance of survival, when that same someone could be given a ⅓ chance instead—without affecting anyone else. This doesn’t look like the rational behaviour of an altruistic agent.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2752602",
         "openalex_doi"
@@ -1018,7 +980,7 @@
       "url": "https://doi.org/10.1080/00048402.2026.2752602"
     },
     {
-      "abstract": "Physicalism is an attractive ontological view and revelation, the thesis that phenomenal concepts reveal the essence of phenomenal properties, is an attractive view of phenomenal concepts. I argue that neither orthodox Russellian nor type-B physicalism can reconcile physicalism with revelation. I then introduce a new view, a posteriori Russellian Physicalism, and show that it can succeed where they fail.",
+      "abstract": "Physicalism is an attractive ontological view. Revelation, the thesis that phenomenal concepts reveal the essence of phenomenal properties, is an attractive view of phenomenal concepts. I argue that neither orthodox Russellian nor type-B physicalism can reconcile physicalism with revelation. I then introduce a new view, a posteriori Russellian physicalism, and show that it can succeed where they fail.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/00048402.2026.2764772",
         "openalex_doi"
@@ -1054,13 +1016,13 @@
       "url": "https://doi.org/10.1080/00048402.2026.2764772"
     },
     {
-      "abstract": "",
+      "abstract": "The incompleteness of justified epistemic trust hinders the realisation of intellectual flourishing in interdisciplinary research collaboration (IDRC), yet its forms and underlying causes remain underexplored. This study argues that the justificatory basis of epistemic trust in IDRC includes trustees’ interactional expertise, intellectual humility, and the situational or institutional conditions that foster virtuous behaviour. Accordingly, this incompleteness is analysed at two levels: the individual level, focusing on trustees, and the systemic level, encompassing research team or the broader system. At the individual level, disciplinary centrism and overconfidence can render trustees epistemically untrustworthy. At the systemic level, excessive publication pressure and blind spots in accountability intensify responsibility diffusion in IDRC, thereby weakening the basis for trusting others. These challenges require trustees actively to demonstrate both competence and character, for example through humble inquiry, to enhance epistemic trust. The scientific community should shift towards contribution-based credit allocation and anticipatory responsibility management, while preregistration reforms across research and publishing processes can help to strengthen transparency in research practices. Such measures may ultimately provide a more robust justificatory basis for epistemic trust in IDRC.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/02691728.2026.2692112",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -1500,18 +1462,19 @@
       "url": "https://doi.org/10.5206/z8fkyj79"
     },
     {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2752613526101271/resource/name/firstPage-pdf-S2752613526101271a.jpg",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/elo.2026.10127"
+        "publisher:https://doi.org/10.1017/elo.2026.10127",
+        "openalex_doi"
       ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
         "Rupert Dunbar"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-18",
       "crossref_subtype": "",
       "date": "2026-12-18",
       "doi": "10.1017/elo.2026.10127",
@@ -1520,14 +1483,13 @@
       "journal_id": "J013",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10127",
-      "publisher_online_date": "2026-12-18",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/elo.2026.10127"
       ],
@@ -1553,7 +1515,7 @@
         "Manon Ress",
         "Kavian Kulasabanathan"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-18",
       "crossref_subtype": "",
       "date": "2026-12-18",
       "doi": "10.1017/jme.2026.10323",
@@ -1562,18 +1524,17 @@
       "journal_id": "J068",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/jme.2026.10323",
-      "publisher_online_date": "2026-12-18",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/jme.2026.10323"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Luxturna: Financing the Development of a Gene Therapy",
       "url": "https://doi.org/10.1017/jme.2026.10323"
     },
@@ -1589,7 +1550,7 @@
       "authors": [
         "Peter Singer"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-18",
       "crossref_subtype": "",
       "date": "2026-12-18",
       "doi": "10.1017/s095382082610051x",
@@ -1598,18 +1559,17 @@
       "journal_id": "J052",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s095382082610051x",
-      "publisher_online_date": "2026-12-18",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/s095382082610051x"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "Sidgwick and Other Influencers",
       "url": "https://doi.org/10.1017/s095382082610051x"
     },
@@ -1625,7 +1585,7 @@
       "authors": [
         "William MacAskill"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-18",
       "crossref_subtype": "",
       "date": "2026-12-18",
       "doi": "10.1017/s0953820826100624",
@@ -1634,20 +1594,54 @@
       "journal_id": "J052",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0953820826100624",
-      "publisher_online_date": "2026-12-18",
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
       "publisher_pages_attempted": [
         "https://doi.org/10.1017/s0953820826100624"
       ],
-      "requires_manual_verification": false,
+      "requires_manual_verification": true,
       "title": "What We Owe the Future\n                    : A Response to My Critics",
       "url": "https://doi.org/10.1017/s0953820826100624"
+    },
+    {
+      "abstract": "Abstract Constitutional law is empirical even when courts, lawyers, and scholars do not recognize it as such. A court that asks whether a burden is substantial, an interest compelling, a practice coercive, or an alternative less restrictive is making empirical claims about the world. Today, those claims are often answered by intuition rather than research. Mila Versteeg’s Foreword shows how comparative-structural empiricism has transformed our knowledge of comparative constitutional law and of constitutional architecture. This Afterword identifies a sibling concept with a different starting point and destination: doctrinal-operational empiricism. It focuses on the factual proposition on which a constitutional argument turns, tests it where possible, acknowledges uncertainty where testing is not possible, and brings the result back to law. The program is less comparative, more doctrinal, and more applicable to the day-to-day life of constitutional law. Both concepts of empiricism hold great promise to improve constitutional law.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag134"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Netta Barak-Corren"
+      ],
+      "crossref_online_date": "2026-12-18",
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1093/icon/moag134",
+      "first_seen_jst": "2026-12-20",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag134"
+      ],
+      "requires_manual_verification": true,
+      "title": "Two concepts of empiricism in constitutional law: Afterword to the Foreword by Mila Versteeg",
+      "url": "https://doi.org/10.1093/icon/moag134"
     },
     {
       "abstract": "The lack of “strong theory” has been identified as the source of many of psychology’s problems. In response, many have proposed ways to strengthen this or that aspect of psychological theorizing. The present paper aims to contribute to this effort by connecting the motivations for such proposed strengthening to the underlying philosophical ideas that justify it. The paper’s core lesson is that many proposals in the theory reform literature overestimate the amount of realist commitment in theory-building that is necessary for achieving these goals.",
@@ -1792,6 +1786,178 @@
       "requires_manual_verification": true,
       "title": "Book Review:\n                    Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism\n                    by Gail Bruner Murrow and Richard W. Murrow MurrowGail BrunerMurrowRichard W.. Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism. Cham: Springer Nature, 2026, 173 pp., €109,99 (hbk), ISBN 978-3-032-31799-5 (print), 978-3-032-31800-8 (eBook).",
       "url": "https://doi.org/10.1177/09646639261517407"
+    },
+    {
+      "abstract": "This article compares hateful group libels with equivalent individual libels, and evaluates whether major non-empirical free speech principles can justify treating them differently. The analysis examines arguments that appeal to listener-based autonomy, speaker-based self-realisation, thinker-based communicative interests, and democratic values. It concludes that none of these foundational principles possess the theoretical resources to justify protecting hateful group libels while prohibiting equivalent individual libels. While empirical considerations such as harm, abuse of state power, or chilling effects may offer alternative arguments, relying strictly on non-empirical normative theories leaves differential treatment without a principled foundation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.16995/pp.26337"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Adam Slavny"
+      ],
+      "crossref_online_date": "2026-12-19",
+      "crossref_subtype": "",
+      "date": "2026-12-19",
+      "doi": "10.16995/pp.26337",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Political Philosophy",
+      "journal_id": "J027",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.16995/pp.26337",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.16995/pp.26337"
+      ],
+      "requires_manual_verification": true,
+      "title": "Free Speech, Hate Speech, and Defamation",
+      "url": "https://doi.org/10.16995/pp.26337"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.A hearty thanks to Shlomo Cohen and Robert Noggle for their excellent work on manipulation. It is a great pleasure to take part in a discussion of the ideas raised in their exchange. As I noted in my “Manipulativeness,” there is a wide variety of ways in which we manipulate, some involving deceiving, misleading, or distracting (and so on), and some just pressuring the person in one way or another, making it very hard to turn down the manipulator’s request [insert FN1]. Is there something that they all have in common—something that makes them all count as manipulation? In asking this question, we should bear in mind the possibility that we are in error in believing of X that it is (or is not) an instance of manipulation. It won’t do to simply take as our data all the instances where people say they felt manipulated. One might feel manipulated without being manipulated. At the same time, we should take care not to understand manipulation too narrowly; sometimes manipulative conduct isn’t recognized as such simply because it is intended by the manipulator to benefit the person she is manipulating. Can we come up with a criterion to resolve the question of whether something should count as manipulation? Application of the criterion might not be straightforward but, setting that aside, can we come up with one that in principle can resolve it?",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/jpe.11232"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-20",
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11232",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11232",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/jpe.11232"
+      ],
+      "requires_manual_verification": true,
+      "title": "Title Pending 11232",
+      "url": "https://doi.org/10.3998/jpe.11232"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.Robert Noggle and Shlomo Cohen have produced very important and insightful books on what manipulation is and on when and why it is a moral issue. But they give very different answers. In this commentary, I argue that both views get something important right. Noggle is right that we should look for a clear criterion of manipulation. Cohen is right that manipulation is more diverse than Noggle's mistake account allows. I argue that the Indifference account of manipulation offers a third option. On this view, manipulation is purposeful influence that is guided by what will work, without sufficient regard for whether it helps the target respond to reasons. The account preserves Noggle's search for unity while accommodating the diversity of manipulation that Cohen stresses. Moreover, it provides a nuanced explanation of manipulation's moral status and helps explain the distinctive worries raised by online influence.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/jpe.11233"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-20",
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11233",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11233",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/jpe.11233"
+      ],
+      "requires_manual_verification": true,
+      "title": "Title Pending 11233",
+      "url": "https://doi.org/10.3998/jpe.11233"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.This paper offers selective criticisms and discussions of Robert Noggle’s and Shlomo Cohen’s recent books on manipulation. After discussing Noggle’s remarks on the relationship between manipulation, harm, and autonomy, I criticize his claim that manipulation makes victims complicit in their own victimization. I then turn to Cohen’s view that ‘manipulation’ is a metaphorical concept and challenge his claim that this view provides a unified account of ‘manipulation’. Finally, I raise doubts about Cohen’s view that manipulation is neither inherently disrespectful nor typically bad.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/jpe.11234"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-20",
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11234",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11234",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/jpe.11234"
+      ],
+      "requires_manual_verification": true,
+      "title": "Title Pending 11234",
+      "url": "https://doi.org/10.3998/jpe.11234"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.This paper presents selective reflections on Robert Noggle's and Shlomo Cohen's recent books on manipulation. After discussing Noggle's arguments on the relation between manipulation, harm, and autonomy, I criticize his claim that manipulation makes victims complicit in their own victimization. I then turn to Cohen's view that 'manipulation' is a metaphorical concept and challenge his claim that this view provides a unified account of 'manipulation'. Finally, I raise doubts about Cohen's view that manipulation is neither inherently disrespectful nor typically bad.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/jpe.11235"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-20",
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11235",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11235",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/jpe.11235"
+      ],
+      "requires_manual_verification": true,
+      "title": "Title Pending 11235",
+      "url": "https://doi.org/10.3998/jpe.11235"
     }
   ],
   "journal_total": 172,
@@ -1803,15 +1969,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 25,
+  "political_backlog_unverified_count": 26,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 5,
-  "raw_candidate_count": 49,
-  "research_candidate_abstracts_available": 30,
-  "research_candidate_abstracts_missing": 17,
-  "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 47,
+  "publisher_first_online_in_window_verified_count": 0,
+  "raw_candidate_count": 54,
+  "research_candidate_abstracts_available": 37,
+  "research_candidate_abstracts_missing": 15,
+  "research_candidate_suspect_abstracts": 0,
+  "research_candidate_unverified_count": 52,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-19",
-  "window_start_jst": "2026-12-12"
+  "window_end_jst": "2026-12-20",
+  "window_start_jst": "2026-12-13"
 }

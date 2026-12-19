@@ -1,217 +1,6 @@
 {
-  "collected_on": "2026-12-19",
+  "collected_on": "2026-12-20",
   "items": [
-    {
-      "abstract": "Abstract Recent years have seen a decisive turn in neuroscience toward embodiment, shifting focus from a brain-bound view of the mind to a more holistic one where the body is treated as constitutive of self and consciousness. While this turn has yielded valuable insights through studies on interoception, multisensory integration and bodily ownership, it also carries significant theoretical and ethical risks. This essay identifies the body problem: the risk of collapsing selfhood into bodyhood, with troubling consequences when applied to bodies that are marginalized or that otherwise do not meet the status quo. Tracing historical debates on mind–body relations, clarifying contemporary notions of the self and examining empirical findings on embodiment, it is argued that strong formulations of the embodied self risk reviving old reductions whereby “less body” implies “less self,” not because such formulations explicitly assert the inference, but because they leave it available for others to make. Such reductions threaten to undermine the value of persons whose bodies diverge from normative assumptions. Rather than rejecting embodiment research, this essay calls for caution against its uncritical extension, underscoring the need to guard against theoretical slippage that may entail harmful social consequences.",
-      "authors": [
-        "Leyla Loued-Khenissi"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1007/s12152-026-09683-z",
-      "first_seen_jst": "2026-11-05",
-      "journal": "Neuroethics",
-      "journal_id": "J078",
-      "origin": "crossref",
-      "title": "The Body Problem: Cautionary Notes on the Embodied Self",
-      "url": "https://doi.org/10.1007/s12152-026-09683-z"
-    },
-    {
-      "abstract": "Abstract Sparse autoencoders (SAEs) can expose interpretable features in language-model activations, but public SAE resources such as GemmaScope and Llama Scope are trained on generic web text rather than cybersecurity evidence. CyberLens is a purpose-trained SAE and heuristic taxonomy-mapping pipeline for cybersecurity interpretability of an open-weight language model. Because cyber uplift is a foreseeable deployment risk, reasonable care requires developers of general-purpose language models to provide proportionate internal observability of cyber-relevant behaviour. We train a width-4096 JumpReLU SAE on layer 8 of EleutherAI/pythia-160 m, a 12-layer, 162-million-parameter model with a 768-dimensional residual stream, using 14,925 documents (approximately 1.85 million tokens) of MITRE ATT&CK descriptions and procedure examples, NVD vulnerability reports, CISA KEV records, CAPEC, malware reports, phishing emails, and Dolly-15k benign contrasts, with grouped splitting to prevent source-document leakage. The cybersecurity SAE achieves FVU 0.0435 (95.7% explained variance) versus 0.186 for a matched generic-text SAE—an absolute explained- variance gain of 14.2 percentage points on the reported activation sample. Its 4,096 feature rows are mapped heuristically to ATT&CK techniques and CISSP domains using local all-MiniLM-L6-v2 similarity, with confidence scores from 0.313 to 0.928; the top 50 remain pending hand-verification after a labelling pilot failed. Refusal is 0.000 in both arms (a Pythia-160 M base model without instruction tuning or RLHF). Suppressing 20 selected features increases keyword-flagged cyber content from 0.067 to 0.317 overall and from 0.050 to 0.800 for exploit items; phishing and malware are null, and 15 of 20 exploit placeholders contain “Exploit,” inflating this lexical metric. English-only, phishing-heavy corpus; one completed layer-8 width-4,096 SAE whose observed $$L_0=286$$ greatly exceeds the target 20; heuristic, unverified labels; keyword-based outcomes; a placeholder-heavy 60-prompt intervention set; no evidence about frontier models or effective cyber-content suppression. SAE weights, feature dictionary, loader, and an interactive demonstration are released for reproducible small-model research; scaling to larger models remains future work.",
-      "authors": [
-        "Fahad Hafeez"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1007/s43681-026-01480-x",
-      "first_seen_jst": "2026-11-05",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "title": "Cyberlens: taxonomy-mapped sparse autoencoders for cybersecurity interpretability of open-weight language models",
-      "url": "https://doi.org/10.1007/s43681-026-01480-x"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Zhaoyan Jin"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1007/s43681-026-01490-9",
-      "first_seen_jst": "2026-11-06",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "origin": "crossref",
-      "title": "The intelligent successor paradox: human knowledge, displacement narratives, and the ethics of knowledge production",
-      "url": "https://doi.org/10.1007/s43681-026-01490-9"
-    },
-    {
-      "abstract": "Abstract The Gettier problem suggests that the core challenge for theories of knowledge lies in eliminating knowledge-undermining epistemic luck. In response, two major approaches have emerged in contemporary epistemology: modalism and explanationism. However, both approaches have limitations and exhibit an interesting theoretical symmetry: while modalism effectively handles environmental luck, it struggles with certain cases of intervening luck; explanationism faces the reverse difficulty. This symmetrical limitation suggests that any theory of knowledge relying on a single dimension is likely to be inadequate. To address this, this paper presents a new, integrated approach – Modal Explanationism (ME). ME requires that a belief counts as knowledge just in case it is explained by the truth of the believed proposition in the actual world, and that this explanatory connection is preserved across a range of nearby possible worlds. It is argued that ME offers a more successful solution to the Gettier problem than either modalism or explanationism alone.",
-      "authors": [
-        "Ying Zhang",
-        "Haicheng Zhao"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1017/epi.2026.10165",
-      "first_seen_jst": "2026-11-05",
-      "journal": "Episteme",
-      "journal_id": "J095",
-      "origin": "crossref",
-      "title": "A Modal Explanationist Solution to the Gettier Problem",
-      "url": "https://doi.org/10.1017/epi.2026.10165"
-    },
-    {
-      "abstract": "Abstract The Article analyzes how gender markers on passports are used to bolster the digital racial borders of the European Union (EU). It traces the history of gender markers on passports, showing that they increasingly emerged in the EU and elsewhere as part of border digitalization processes from the 1980s onward. It further investigates how gender markers on passports increasingly serve border-related risk assessments by examining the ongoing expansion of Advanced Passenger Information, Passenger Name Records, and the Visa Information System in the EU. While this analysis shows that gender markers help to identify the “unwanted” migrant—a deeply racialized concept—the Article also interrogates whether abolishing gender markers would necessarily render borders gender- or race-neutral. It therefore explores how border governance that relies on big data and biometric tools, rather than gender markers, may equally reinforce cisnormative and racialized borders.",
-      "authors": [
-        "Lena Holzer"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1017/glj.2026.10238",
-      "first_seen_jst": "2026-11-05",
-      "journal": "German Law Journal",
-      "journal_id": "J126",
-      "origin": "crossref",
-      "title": "Gender Markers in Passports and the Digital Racial Borders of the European Union",
-      "url": "https://doi.org/10.1017/glj.2026.10238"
-    },
-    {
-      "abstract": "Abstract This paper aims to advance current debates on gendered language reform by making explicit the assumptions in much of the philosophical literature, and by proposing a reorientation of how we theorize about pronoun reform and linguistic amelioration. While sympathetic to the normative aims of prominent proposals, I caution that prescriptions grounded in any single language risk overstating language-specific features and blurring the sources and dynamics of gender essentialism. Drawing on the case of Mandarin Chinese, where gendered pronouns were a modern invention, I clarify the limits of language-specific diagnoses and show how reform is mediated by social conditions of uptake. More broadly, I advocate a shift from language-specific proposals to a cross- and trans-linguistic perspective: cross-linguistic comparison identifies which claims generalize across languages, and a trans-linguistic lens highlights how reform ideas and practices travel across contexts and are reshaped through uptake and negotiation. This approach offers a more philosophically robust account of the prospects and limits of linguistic amelioration, and of language’s role in social change.",
-      "authors": [
-        "Hsiang-Yun Chen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1017/hyp.2026.10106",
-      "first_seen_jst": "2026-11-05",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "title": "Pronouns and Linguistic Amelioration",
-      "url": "https://doi.org/10.1017/hyp.2026.10106"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Michael Blake"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1017/s0034670526101260",
-      "first_seen_jst": "2026-11-05",
-      "journal": "The Review of Politics",
-      "journal_id": "J050",
-      "origin": "crossref",
-      "title": "Shmuel Nili, Beyond the Law’s Reach? Powerful Criminals, Foreign Entanglement, and Justice in the Shadow of Violence. (New York: Oxford University Press, 2024.)",
-      "url": "https://doi.org/10.1017/s0034670526101260"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Sabrina Ragone"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1093/icon/moag112",
-      "first_seen_jst": "2026-11-05",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "title": "Una reflexión a doce años de “Comparative Matters”, de Ran Hirschl",
-      "url": "https://doi.org/10.1093/icon/moag112"
-    },
-    {
-      "abstract": "ABSTRACT This article develops a critical account of human rights through an encounter between Jacques Derrida and Jacques Rancière. Rather than treating their approaches as complementary components of a single theory, I argue that their disagreement reveals two irreducible dimensions of the politics of rights: the situated enactment of equality and the temporal non‐closure of every such enactment. Rancière shows how rights become political when those excluded from an existing distribution invoke their egalitarian inscriptions to stage a dissensus and enact themselves as political subjects. Derrida, through the distinction between law and justice and the temporality of the à venir, shows why no institutional or political articulation of equality can determine in advance the subjects and forms through which future claims may emerge. This reading rejects both the interpretation of deconstruction as an indefinite deferral of political action and the claim that Rancière fails to recognize the recurrence of exclusion through the politics/police distinction and le tort. Bringing these positions into tension, I argue that human rights require determinate legal and political forms while remaining contestable by claims those forms cannot anticipate. A deconstructive politics of human rights thus emerges in the interval between enactment and non‐closure: Equality must take political form without any particular form becoming its final horizon.",
-      "authors": [
-        "Efe Basturk"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/1467-8675.70087",
-      "first_seen_jst": "2026-11-06",
-      "journal": "Constellations",
-      "journal_id": "J049",
-      "origin": "crossref",
-      "title": "A Scene of Contention at the Limits of Sovereignty: Derrida, Rancière, and the Deconstructive Politics of Human Rights",
-      "url": "https://doi.org/10.1111/1467-8675.70087"
-    },
-    {
-      "abstract": "ABSTRACT This article revisits Agamben's state of exception. Homo Sacer and State of Exception frame camps as spaces where law is suspended and life reduced to “bare life.” This decisionist paradigm underestimates the institutional and economic complexity of refugee management. This article proposes the concept of sovereignty by omission: Exclusion produced not by a decisive suspension of law but by legal ambiguity, bureaucratic deferral, and systemic inaction. Engaging Schmitt, Benjamin, Foucault, and Butler, the article situates omission within debates on sovereignty and rights and develops the argument through the case of Gaza. The argument rests on systematic analysis of legal, monitoring, and advocacy documents published between October 2023 and August 2025, each coded for acknowledgement, assignment, and execution. Gaza's blockade, siege, and overlapping legal regimes, invoked yet unenforced, exemplify omission, even as cultural and political life persists. Camps and enclaves are thus fractured fields of governance where abandonment and resilience coexist; sovereignty today manifests less in decision than in omission.",
-      "authors": [
-        "Monica Adami"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/1467-8675.70088",
-      "first_seen_jst": "2026-11-06",
-      "journal": "Constellations",
-      "journal_id": "J049",
-      "origin": "crossref",
-      "title": "Sovereignty by Omission: Rethinking Agamben's State of Exception",
-      "url": "https://doi.org/10.1111/1467-8675.70088"
-    },
-    {
-      "abstract": "ABSTRACT Daryush Shayegan (1935–2018), a major yet underrecognized Iranian philosopher, offers a compelling framework for rethinking the Islamic revolution and broader religious‐political dynamics. This article introduces his thought to Anglophone audiences, challenging traditional interpretations of the 1979 revolution. Rather than a return to tradition, Shayegan views it as a modern event, in which religious symbols act as unconscious psychological defenses against change. Through a process he terms “ontological shift,” political and religious realms become intertwined, each repressing the other. These hybrid religious‐political symbols, detached from their original contexts, gain power through misrecognition. The study also extends Shayegan's insights beyond Iran, arguing that various fundamentalisms and populisms reflect similar reactions to existential disruption. It concludes by examining the notable academic oversight of his incisive analyses, highlighting the research trajectories that his rediscovery might generate.",
-      "authors": [
-        "Christophe Gaudin"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/1467-8675.70089",
-      "first_seen_jst": "2026-11-06",
-      "journal": "Constellations",
-      "journal_id": "J049",
-      "origin": "crossref",
-      "title": "Reconceptualizing “Religious Revolutions”: An Introduction to Daryush Shayegan",
-      "url": "https://doi.org/10.1111/1467-8675.70089"
-    },
-    {
-      "abstract": "Having a child by in vitro fertilisation (IVF) entails the creation of in vitro embryos, their transfer to a woman's uterus, a successful pregnancy, and live birth. Under the European Convention on Human Rights, using IVF principally engages the right to respect for private and family life under Article 8(1). The approach of the European Court of Human Rights (ECtHR) to the embryo is part of its jurisprudence regarding prenatal life, which it has considered under Article 8(2), including regarding the right to life under Article 2. Since an embryo currently needs a woman's uterus to have any chance of born life, questions about what legal status and claims to life it may have, if any, involve consideration of a woman's autonomy and bodily integrity interests under Article 8(1), and thus the legal relationship between the embryo and the woman – the central focus here. This paper principally identifies and analyses several problematic features of the ECtHR's jurisprudence regarding prenatal life as this relates to a woman, with particular reference to the embryo. It also considers the implications of a heightened concern for the embryo in a minority of States’ IVF laws, and in debates about heritable human genome editing.",
-      "authors": [
-        "Rosamund Scott"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/1468-2230.70075",
-      "first_seen_jst": "2026-11-06",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "title": "The Embryo at the European Court of Human Rights",
-      "url": "https://doi.org/10.1111/1468-2230.70075"
-    },
-    {
-      "abstract": "ABSTRACT This article focuses on the question of how to understand the role and use of ethical theories in bioethics. Work in bioethics often involves uses of ethical theory, but methodological developments such as the empirical turn and the growing insights into the plurality and contextuality of moral considerations challenge a traditional view of ethical theories as providing moral input into the value‐neutral descriptions offered by empirical studies. Nevertheless, bioethics is characterised by a relative neglect of questions related to the use of ethical theories. The article develops a number of desiderata that any understanding of the role of ethical theories should be able to address; to accommodate moral plurality and contextuality, to motivate choices and uses of specific theories, to minimise risks of theory‐driven attention and blindness, to allow for theoretical plurality, to address relations between theories and theoretical integrity. It then presents some challenges for existing accounts of theory‐use in bioethics, thus paving the way for an alternative understanding of the role of ethical theories in bioethics. The suggestion presented here is that ethical theories should be understood as descriptions or representations of moral grammars , implicit normative structures of thinking and action that constitute moral considerations. Furthermore, in relation to problems in bioethics, it is suggested that ethical theories are used as heuristic tools to illuminate and clarify moral grammars as they appear in specific bioethical poblems or studies.",
-      "authors": [
-        "Anne‐Marie Søndergaard Christensen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/bioe.70208",
-      "first_seen_jst": "2026-11-05",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "title": "Reconsidering the Role of Ethical Theories in Bioethics: Ethical Theories as Heuristic Descriptions of Moral Grammars",
-      "url": "https://doi.org/10.1111/bioe.70208"
-    },
-    {
-      "abstract": "ABSTRACT Several influential approaches to responsibility already recognise that agency is causally, socially and institutionally conditioned. This article begins from that shared baseline and identifies a different problem: attributional lag. Institutions may acknowledge the social formation of agency when explaining how choices arise yet continue to treat a prior choice as a sufficient warrant for concentrating durable consequences on the individual. I distinguish token‐action moral responsibility from institutional personal accountability and develop three diagnostic dimensions for evaluating this mismatch: epistemic access, practical accessibility and temporal revisability. Practical accessibility is not a revival of the principle of alternative possibilities; it asks whether alternatives invoked by institutions were realistically available rather than merely formal options. Temporal revisability does not imply costless reversal; it asks whether later learning can be given proportionate weight in institutional decisions. Attributional lag therefore names a mismatch between an institution's explanation of agency and its later use of choice to justify consequences.",
-      "authors": [
-        "Chong‐Yu Chen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-04",
-      "doi": "10.1111/jtsb.70072",
-      "first_seen_jst": "2026-12-07",
-      "journal": "Journal for the Theory of Social Behaviour",
-      "journal_id": "J175",
-      "origin": "crossref",
-      "title": "Attributional Lag: Structured Choice and the Conditions of Personal Accountability",
-      "url": "https://doi.org/10.1111/jtsb.70072"
-    },
     {
       "abstract": "Abstract One of today’s foremost counterfactual analyses draws many causal links where it shouldn’t—not only towards the future, but also towards the past. The root of these problems is that unlikely events are too modally fragile to ground reasonable causal claims. However, I will argue that these issues arise just as readily for likely events, spelling double trouble for this analysis. By recentring this approach around probabilities instead, causation tracks structure whose modal robustness justifies its name, sidestepping the old problems and the new.",
       "authors": [
@@ -15045,6 +14834,21 @@
       "url": "https://doi.org/10.1017/s0953820826100624"
     },
     {
+      "abstract": "Abstract Constitutional law is empirical even when courts, lawyers, and scholars do not recognize it as such. A court that asks whether a burden is substantial, an interest compelling, a practice coercive, or an alternative less restrictive is making empirical claims about the world. Today, those claims are often answered by intuition rather than research. Mila Versteeg’s Foreword shows how comparative-structural empiricism has transformed our knowledge of comparative constitutional law and of constitutional architecture. This Afterword identifies a sibling concept with a different starting point and destination: doctrinal-operational empiricism. It focuses on the factual proposition on which a constitutional argument turns, tests it where possible, acknowledges uncertainty where testing is not possible, and brings the result back to law. The program is less comparative, more doctrinal, and more applicable to the day-to-day life of constitutional law. Both concepts of empiricism hold great promise to improve constitutional law.",
+      "authors": [
+        "Netta Barak-Corren"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "doi": "10.1093/icon/moag134",
+      "first_seen_jst": "2026-12-20",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "title": "Two concepts of empiricism in constitutional law: Afterword to the Foreword by Mila Versteeg",
+      "url": "https://doi.org/10.1093/icon/moag134"
+    },
+    {
       "abstract": "The lack of “strong theory” has been identified as the source of many of psychology’s problems. In response, many have proposed ways to strengthen this or that aspect of psychological theorizing. The present paper aims to contribute to this effort by connecting the motivations for such proposed strengthening to the underlying philosophical ideas that justify it. The paper’s core lesson is that many proposals in the theory reform literature overestimate the amount of realist commitment in theory-building that is necessary for achieving these goals.",
       "authors": [
         "Kino Zhao"
@@ -15106,9 +14910,76 @@
       "origin": "crossref",
       "title": "Book Review:\n                    Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism\n                    by Gail Bruner Murrow and Richard W. Murrow MurrowGail BrunerMurrowRichard W.. Neurobiological Legal Theory: Dehumanizing Hate Speech Facilitates Fascism. Cham: Springer Nature, 2026, 173 pp., €109,99 (hbk), ISBN 978-3-032-31799-5 (print), 978-3-032-31800-8 (eBook).",
       "url": "https://doi.org/10.1177/09646639261517407"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Adam Slavny"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-19",
+      "doi": "10.16995/pp.26337",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Political Philosophy",
+      "journal_id": "J027",
+      "origin": "crossref",
+      "title": "Free Speech, Hate Speech, and Defamation",
+      "url": "https://doi.org/10.16995/pp.26337"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11232",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "title": "Title Pending 11232",
+      "url": "https://doi.org/10.3998/jpe.11232"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11233",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "title": "Title Pending 11233",
+      "url": "https://doi.org/10.3998/jpe.11233"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11234",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "title": "Title Pending 11234",
+      "url": "https://doi.org/10.3998/jpe.11234"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-20",
+      "doi": "10.3998/jpe.11235",
+      "first_seen_jst": "2026-12-20",
+      "journal": "Journal of Practical Ethics",
+      "journal_id": "J076",
+      "origin": "crossref",
+      "title": "Title Pending 11235",
+      "url": "https://doi.org/10.3998/jpe.11235"
     }
   ],
   "needs_publisher_verification": true,
-  "window_end": "2026-12-19",
-  "window_start": "2026-11-04"
+  "window_end": "2026-12-20",
+  "window_start": "2026-11-05"
 }

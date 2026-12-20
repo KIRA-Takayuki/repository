@@ -1,7 +1,7 @@
 {
-  "collected_at_utc": "2026-12-19T00:58:10.194888+00:00",
-  "window_end": "2026-12-19",
-  "candidate_count": 59711,
+  "collected_at_utc": "2026-12-20T00:06:26.560173+00:00",
+  "window_end": "2026-12-20",
+  "candidate_count": 61785,
   "checks": {
     "openalex": true,
     "crossref": true,
@@ -16,17 +16,17 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2247,
+      "raw_records_scanned": 2442,
       "queries": [
         {
-          "from": "2026-12-05",
-          "to": "2026-12-19",
-          "unique": 2247,
-          "pages": 23,
+          "from": "2026-12-06",
+          "to": "2026-12-20",
+          "unique": 2442,
+          "pages": 25,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 2247
+          "expected": 2442
         }
       ],
       "complete": true,
@@ -39,17 +39,17 @@
           "name": "Philosophy"
         }
       ],
-      "raw_records_scanned": 2247,
+      "raw_records_scanned": 2442,
       "queries": [
         {
-          "from": "2026-12-05",
-          "to": "2026-12-19",
-          "unique": 2247,
-          "pages": 23,
+          "from": "2026-12-06",
+          "to": "2026-12-20",
+          "unique": 2442,
+          "pages": 25,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 2247,
+          "expected": 2442,
           "reused_subfield": "1211"
         }
       ],
@@ -63,17 +63,17 @@
           "name": "History and Philosophy of Science"
         }
       ],
-      "raw_records_scanned": 1366,
+      "raw_records_scanned": 1502,
       "queries": [
         {
-          "from": "2026-12-05",
-          "to": "2026-12-19",
-          "unique": 1366,
-          "pages": 14,
+          "from": "2026-12-06",
+          "to": "2026-12-20",
+          "unique": 1502,
+          "pages": 16,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 1366
+          "expected": 1502
         }
       ],
       "complete": true,
@@ -86,17 +86,17 @@
           "name": "Law"
         }
       ],
-      "raw_records_scanned": 7996,
+      "raw_records_scanned": 8501,
       "queries": [
         {
-          "from": "2026-12-05",
-          "to": "2026-12-19",
-          "unique": 7996,
-          "pages": 80,
+          "from": "2026-12-06",
+          "to": "2026-12-20",
+          "unique": 8501,
+          "pages": 86,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 7996
+          "expected": 8501
         }
       ],
       "complete": true,
@@ -109,17 +109,17 @@
           "name": "Political Science and International Relations"
         }
       ],
-      "raw_records_scanned": 7994,
+      "raw_records_scanned": 8693,
       "queries": [
         {
-          "from": "2026-12-05",
-          "to": "2026-12-19",
-          "unique": 7994,
-          "pages": 80,
+          "from": "2026-12-06",
+          "to": "2026-12-20",
+          "unique": 8693,
+          "pages": 87,
           "mode": "basic",
           "attempt": 1,
           "complete": true,
-          "expected": 7994
+          "expected": 8693
         }
       ],
       "complete": true,
@@ -130,41 +130,41 @@
     "Ethics": [
       {
         "query": "ethics",
-        "count": 431,
+        "count": 447,
         "complete": true,
-        "total_results": 431
+        "total_results": 447
       },
       {
         "query": "moral philosophy",
-        "count": 568,
+        "count": 585,
         "complete": true,
-        "total_results": 568
+        "total_results": 585
       },
       {
         "query": "bioethics",
-        "count": 36,
+        "count": 35,
         "complete": true,
-        "total_results": 36
+        "total_results": 35
       },
       {
         "query": "normative ethics",
-        "count": 518,
+        "count": 536,
         "complete": true,
-        "total_results": 518
+        "total_results": 536
       }
     ],
     "Philosophy": [
       {
         "query": "philosophy",
-        "count": 319,
+        "count": 331,
         "complete": true,
-        "total_results": 319
+        "total_results": 331
       },
       {
         "query": "epistemology",
-        "count": 46,
+        "count": 48,
         "complete": true,
-        "total_results": 46
+        "total_results": 48
       },
       {
         "query": "metaphysics",
@@ -174,63 +174,63 @@
       },
       {
         "query": "political philosophy",
-        "count": 1281,
+        "count": 1304,
         "complete": true,
-        "total_results": 1281
+        "total_results": 1304
       }
     ],
     "History & Philosophy of Science": [
       {
         "query": "philosophy of science",
-        "count": 10738,
+        "count": 10855,
         "complete": true,
-        "total_results": 10738
+        "total_results": 10855
       },
       {
         "query": "history of science",
-        "count": 11876,
+        "count": 12024,
         "complete": true,
-        "total_results": 11876
+        "total_results": 12024
       }
     ],
     "Law": [
       {
         "query": "law",
-        "count": 1985,
+        "count": 1990,
         "complete": true,
-        "total_results": 1985
+        "total_results": 1990
       },
       {
         "query": "jurisprudence",
-        "count": 84,
+        "count": 87,
         "complete": true,
-        "total_results": 84
+        "total_results": 87
       },
       {
         "query": "legal theory",
-        "count": 2522,
+        "count": 2550,
         "complete": true,
-        "total_results": 2522
+        "total_results": 2550
       }
     ],
     "Political Science": [
       {
         "query": "political science",
-        "count": 11279,
+        "count": 11398,
         "complete": true,
-        "total_results": 11279
+        "total_results": 11398
       },
       {
         "query": "political theory",
-        "count": 2323,
+        "count": 2348,
         "complete": true,
-        "total_results": 2323
+        "total_results": 2348
       },
       {
         "query": "political institutions",
-        "count": 1372,
+        "count": 1392,
         "complete": true,
-        "total_results": 1372
+        "total_results": 1392
       }
     ]
   },
@@ -243,7 +243,7 @@
       "J163"
     ],
     "scanned_journal_total": 172,
-    "collected_on": "2026-12-19",
+    "collected_on": "2026-12-20",
     "fresh": true,
     "journal_scan_counts": {
       "checked": 172,
@@ -252,17 +252,15 @@
       "unresolved": 0
     },
     "category_counts": {
-      "倫理学": 12,
-      "法史学・法制史": 17,
-      "政治哲学": 4,
-      "哲学一般": 12,
-      "法哲学・法社会学": 3,
+      "法史学・法制史": 3,
+      "政治哲学": 3,
+      "倫理学": 6,
       "法学一般（ローレビュー等）": 1
     },
     "counts": {
-      "journal_only": 5,
-      "discipline_only": 1,
-      "both": 44
+      "journal_only": 42,
+      "discipline_only": 2,
+      "both": 12
     }
   }
 }

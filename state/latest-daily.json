@@ -1,123 +1,19 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 1,
-  "checked_at_utc": "2026-12-20T19:21:46.200994+00:00",
-  "collected_on": "2026-12-21",
+  "book_review_abstracts_missing": 5,
+  "book_review_candidate_count": 5,
+  "checked_at_utc": "2026-12-21T22:47:25.998123+00:00",
+  "collected_on": "2026-12-22",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 20,
+  "eligible_candidate_count": 68,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1163/15718190-20260317",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Alain Wijffels"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-14",
-      "doi": "10.1163/15718190-20260317",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
-      "journal_id": "J083",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1163/15718190-20260317"
-      ],
-      "requires_manual_verification": true,
-      "title": "In memoriam Hendrik Willem van Soest, 1931–2025",
-      "url": "https://doi.org/10.1163/15718190-20260317"
-    },
-    {
-      "abstract": "Bundels / Recueils / Collections Bibliothèques et circulation des livres, Recherches sur les registres de prêt médiévaux et modernes, Etudes réunies par Chr. Bénévent et E. Chapron. [Bibliothèque de l'école des chartes, 179-1 (2024)] 7-43: Chr. BÉNÉVENT et E. CHAPRON, Pour une histoire des publics dans les bibliothèques anciennes et modernes: nouvelles recherches sur les registres de prêt; 45-62: D. NEBBI-AI-DALLA GUARDA, Fidem facio de manu propria: communautés des lecteurs, prêt de livres et documentation à la fin du Moyen Âge; 63-92: G. FOURNIER, D'une maison l'autre: la circulation institutionnelle du livre d'après le registre de prêt de la bibliothèque du collège de Sorbonne dans le second quart du XV e siècle; 93-107: O. MAZZON, Le prêt de livres à la Libreria di San Marco entre XV e et XVI e siècle: supports et pratiques; 109-123: C. DURAND, Avoir en sa « puissance »: archives et livres du chapitre de Saint-Just de Lyon (1507-1562); 125-139: E. CHAPRON, Emprunter des manuscrits à la Bibliothèque du roi au XVIII e siècle; 141-158: A. SAADA, La politique de prêt de la bibliothèque universitaire de Göttingen au XVIII e siècle; 159-175: K. HALSEY, Une analyse des regristres de prêt écossais: présentation du project « Books and borrowing, 1750-1830 »; [Mélanges:] 177-220: M.-P. LITAUDON, La collection de Brienne, entre patrimoine familial et trésor d'Etat, Contexte de création, modalités de constitution et enjeux de pouvoir (1615-1638); 221-256: M. PUREN, Edition et séditions: le choc des logiques française et allemande dans l'« aryanisation » des maisons d'édition juives (1940-1942), L'exemple des éditions Ferenczi. Regulae iuris in the medieval and modern age, Essential stability vs. evolving contexts, edited by I.A.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1163/15718190-20260318",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-14",
-      "doi": "10.1163/15718190-20260318",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
-      "journal_id": "J083",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1163/15718190-20260318"
-      ],
-      "requires_manual_verification": true,
-      "title": "Kroniek / Chronique / Chronicle",
-      "url": "https://doi.org/10.1163/15718190-20260318"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1163/15718190-20260319",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-14",
-      "doi": "10.1163/15718190-20260319",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Tijdschrift voor Rechtsgeschiedenis / Revue d'histoire du droit / The Legal History Review",
-      "journal_id": "J083",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1163/15718190-20260319"
-      ],
-      "requires_manual_verification": true,
-      "title": "Ontvangen werken / Ouvrages reçus / Publications received",
-      "url": "https://doi.org/10.1163/15718190-20260319"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -375,25 +271,25 @@
       "url": "https://doi.org/10.1111/jols.70102"
     },
     {
-      "abstract": "Political scientists and philosophers have always been deeply interested in Marx’s 1875 Marginal Notes on the Programme of the German Workers’ Party . Marx describes post-capitalist society in significantly more detail here than anywhere else. In particular, he speaks about “the first phase of communist society.” I argue that Marx conceptualized the basic structure of this social phase on the model of the association universelle , the kind of society that Saint-Simonian socialists had endorsed in their main work, Doctrine de Saint-Simon . However, Marx never made this treatment explicit and even dismissed the work of early French socialists as unscientific. For these and other reasons, commentators have simply failed to notice the connection between Marx and the Saint-Simonians. By establishing this connection, I offer an entirely new way of reading the Marginal Notes that both clarifies Marx’s understanding of early communism and sheds light on his theory of history.",
+      "abstract": "ABSTRACT Jonathan Wolff and Avner de‐Shalit argue that exposure to risks to functionings, or ‘functioning insecurity’, can itself constitute individual disadvantage. This article argues that it cannot. Since risk, as they describe it, is a probabilistic concept, its normative significance depends in part on how probability is understood. But no plausible interpretation of probability can support the constitutive role that Wolff and de‐Shalit assign to risk. If risk is understood epistemically, it is a matter of belief and cannot by itself make a person worse off. If it is understood objectively, neither frequentist nor propensity interpretations can establish the individual‐level, mind‐independent property needed to ground the claim that risk itself constitutes disadvantage in the context of distributive justice. We suggest that risk can still matter through its contingent effects – for example, through anxiety, planning constraints, and the costs of risk reduction – but these are not disadvantages constituted by risk itself. Rejecting the constitutive claim does not weaken Wolff and de‐Shalit's framework. Instead, it clarifies the distinction between present disadvantage and the risk of future disadvantage, avoids implausible judgments about who is worst off, and yields a more precise and more plausible account of disadvantage and priority.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/00905917261505823"
+        "publisher:https://doi.org/10.1002/japp.70155"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Hans-Christoph Schmidt am Busch",
-        "For Max Cherem"
+        "Jay Zameska",
+        "Lasse Nielsen"
       ],
-      "crossref_online_date": "2026-12-19",
+      "crossref_online_date": "2026-12-20",
       "crossref_subtype": "",
-      "date": "2026-12-19",
-      "doi": "10.1177/00905917261505823",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Political Theory",
-      "journal_id": "J031",
+      "date": "2026-12-20",
+      "doi": "10.1002/japp.70155",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -404,193 +300,90 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/00905917261505823"
+        "https://doi.org/10.1002/japp.70155"
       ],
       "requires_manual_verification": true,
-      "title": "The Saint-Simonian Roots of Marx’s Theory of Early Communism",
-      "url": "https://doi.org/10.1177/00905917261505823"
+      "title": "Risk and Disadvantage: A Necessary Distinction",
+      "url": "https://doi.org/10.1002/japp.70155"
     },
     {
-      "abstract": "Artificial Intelligence, Media and International Security: The Weaponization of AI Use in Media and International Security , edited by Fatima Roumate and Amaro La Rosa, examines the increasingly consequential relationship among artificial intelligence, media systems, information flows, and international security. This review argues that the volume’s principal contribution lies not simply in its interdisciplinary composition but in its attempt to reposition media and information infrastructures as constitutive elements of contemporary security. Across nine chapters, the contributors connect autonomous warfare, generative AI, information warfare, digital imperialism, media diplomacy, data sovereignty, journalism, and AI adoption in Russia. The volume is strongest when it exposes the relationships among technological capability, control over information, and geopolitical power, particularly through its discussions of digital imperialism, transnational data flows, and media diplomacy. Its distinctive contribution is nevertheless uneven. Several chapters demonstrate that AI intensifies existing mechanisms of propaganda, concentration and surveillance rather than creating entirely new forms of power, while the volume does not fully consolidate its diverse theoretical and methodological approaches into a unified framework. The book therefore contributes less by establishing a wholly new interdisciplinary paradigm than by bringing dispersed debates into a common conversation about AI-mediated security.",
+      "abstract": "Abstract At least since Darwin it has become imperative to understand humans and their practical and conceptual skills as part of nature. In particular, experimental knowledge requires technical participation in nature. This article makes a case for ecosophic philosophy of technology that solves the problem of human involvement in nature. The argument has five steps. First, experience must be understood cybernetically or ecologically as organism ‐ environment intra‐action . This notion annihilates the distinctions between mind and matter, subject and object, and artificial and natural. Second, habits or practices mediate the intra‐action between organism and environment without reducing to either. Third, experiment gives rise to meaning by associating actions with their putative results. Fourth, meanings, or potential practical causes and effects, make the projection of purposes possible. And, fifth, it follows that both experience and reasoning are at least potentially practice‐laden . This places human knowledge and discourse strictly within nature.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s00146-026-03422-x"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "B. M. Darshan",
-        "M. N. Nirmala"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.1007/s00146-026-03422-x",
-      "first_seen_jst": "2026-12-21",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s00146-026-03422-x",
-      "publisher_online_date": "2026-12-20",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s00146-026-03422-x"
-      ],
-      "requires_manual_verification": true,
-      "title": "Book review of Artificial Intelligence, Media and International Security: The Weaponization of AI Use in Media and International Security",
-      "url": "https://doi.org/10.1007/s00146-026-03422-x"
-    },
-    {
-      "abstract": "Avihay Dorfman and Alon Harel’s innovative and ambitious theory of institutional pluralism holds that a right’s institutional source determines its normative basis: statutory rights express democratic fiat, while constitutional and common law rights express reason. This article argues that the theory faces two difficulties. First, because it treats constitutional and common law rights as expressions of choice-independent reason, it cannot explain why some such rights should be entrenched constitutionally while others remain subject to legislative override. Second, by placing reason and fiat in separate institutional silos, institutional pluralism cannot account for their interaction within constitutional and statutory law. The challenge, then, is not to assign reason and fiat to separate institutions, but to explain the distinctive mode of their interaction within each institutional setting.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.26556/jesp.v31i7.6266"
+        "publisher:https://doi.org/10.1111/meta.70061",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70061",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70061"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Jacob Weinrib"
+        "Juho Lindholm"
       ],
       "crossref_online_date": "2026-12-20",
       "crossref_subtype": "",
       "date": "2026-12-20",
-      "doi": "10.26556/jesp.v31i7.6266",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Journal of Ethics and Social Philosophy",
-      "journal_id": "J071",
+      "doi": "10.1111/meta.70061",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.26556/jesp.v31i7.6266",
+      "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.26556/jesp.v31i7.6266"
+        "https://doi.org/10.1111/meta.70061",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70061",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70061"
       ],
       "requires_manual_verification": true,
-      "title": "Reason and Fiat in Public Law",
-      "url": "https://doi.org/10.26556/jesp.v31i7.6266"
+      "title": "All Philosophy Ought to Be Ecosophic Philosophy of Technics",
+      "url": "https://doi.org/10.1111/meta.70061"
     },
     {
-      "abstract": "This article explores the grounds for the legitimacy of political authority through the lens of perspectivism—the idea that binding political decisions must be made in the name of the people subject to them, reflecting their deeply held convictions, values, and lived experiences (although not necessarily their expressed views). We defend perspectivism by reference to people’s interests in independence, equality, and public autonomy. Perspectivism also bears on our political responsibility: we argue that by meeting the requirement of perspectivism, the decisions made by a political authority are attributable to those subject to this authority. The article addresses the implications of this framework for a range of substantive, institutional, and legal questions. The article concludes by outlining key future challenges in refining perspectivism, particularly in determining the appropriate level of abstraction that should guide political decisions to ensure they sufficiently align with the actual perspectives of individuals.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.26556/jesp.v31i7.6268"
+        "publisher:https://doi.org/10.1111/theo.70150",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70150",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70150",
+        "openalex_doi"
       ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Avihay Dorfman",
-        "Alon Harel"
+        "Sven Ove Hansson"
       ],
       "crossref_online_date": "2026-12-20",
       "crossref_subtype": "",
       "date": "2026-12-20",
-      "doi": "10.26556/jesp.v31i7.6268",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Journal of Ethics and Social Philosophy",
-      "journal_id": "J071",
+      "doi": "10.1111/theo.70150",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Theoria",
+      "journal_id": "J094",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
+      "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
       "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.26556/jesp.v31i7.6268",
+      "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.26556/jesp.v31i7.6268"
+        "https://doi.org/10.1111/theo.70150",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70150",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70150"
       ],
       "requires_manual_verification": true,
-      "title": "A Public Conception of Political Authority: \nPerspectivism and Attributability",
-      "url": "https://doi.org/10.26556/jesp.v31i7.6268"
-    },
-    {
-      "abstract": "Avihay Dorfman and Alon Harel argue persuasively that public institutions, to be understood properly as such—as public rather than private—must be understood noninstrumentally as institutions that purport to speak in our name. They distinguish their view from fiduciary theories of public institutions by qualifying such theories as instrumental. These latter theories are said to be instrumental because allegedly they explain public institutions in terms of their comparative advantage vis-à-vis private institutions to act loyally (in a broad sense) on behalf of or in the interests of a people. While this may be a way to understand some fiduciary theories, Evan Criddle and I understand the core of fiduciary theory to rest on a representational premise akin to Dorfman and Harel’s. On our view, fiduciary theory, properly understood, supplies a criterion of legitimacy according to which a public act can count as legitimate if and only if it is intelligible as action made on behalf of or in the name of the individual subject to it, even if the action sets back the individual’s interests. In this article, I compare and contrast the fiduciary representational criterion of legitimacy with Dorfman and Harel’s representational account of the public. There are clear parallels but also important differences.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.26556/jesp.v31i7.6276"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Evan Fox-Decent"
-      ],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.26556/jesp.v31i7.6276",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Journal of Ethics and Social Philosophy",
-      "journal_id": "J071",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.26556/jesp.v31i7.6276",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.26556/jesp.v31i7.6276"
-      ],
-      "requires_manual_verification": true,
-      "title": "Representation, Law, and the Public",
-      "url": "https://doi.org/10.26556/jesp.v31i7.6276"
-    },
-    {
-      "abstract": "The basic value of public officials and public institutions is that they give a political community the agency and the agencies that it needs. And the general principle of public action is that the state and its agencies should act for the good of the community. To defend this community agency account of the value of the public, I contest the argument of Avihay Dorfman and Alon Harel in their article “A Public Conception of Political Authority: Perspectivism and Attributability,” in which they claim that the value of the public is that public officials and public institutions give agency to the people of a community and that the general principle of public action is that public officials and institutions should act in accordance with the worldview of the people.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.26556/jesp.v31i7.6280"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Timothy Endicott"
-      ],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.26556/jesp.v31i7.6280",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Journal of Ethics and Social Philosophy",
-      "journal_id": "J071",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.26556/jesp.v31i7.6280",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.26556/jesp.v31i7.6280"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Value of the Public",
-      "url": "https://doi.org/10.26556/jesp.v31i7.6280"
+      "title": "Qualitative and Quantitative Research",
+      "url": "https://doi.org/10.1111/theo.70150"
     },
     {
       "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.A hearty thanks to Shlomo Cohen and Robert Noggle for their excellent work on manipulation. It is a great pleasure to take part in a discussion of the ideas raised in their exchange. As I noted in my “Manipulativeness,” there is a wide variety of ways in which we manipulate, some involving deceiving, misleading, or distracting (and so on), and some just pressuring the person in one way or another, making it very hard to turn down the manipulator’s request [insert FN1]. Is there something that they all have in common—something that makes them all count as manipulation? In asking this question, we should bear in mind the possibility that we are in error in believing of X that it is (or is not) an instance of manipulation. It won’t do to simply take as our data all the instances where people say they felt manipulated. One might feel manipulated without being manipulated. At the same time, we should take care not to understand manipulation too narrowly; sometimes manipulative conduct isn’t recognized as such simply because it is intended by the manipulator to benefit the person she is manipulating. Can we come up with a criterion to resolve the question of whether something should count as manipulation? Application of the criterion might not be straightforward but, setting that aside, can we come up with one that in principle can resolve it?",
@@ -727,6 +520,1999 @@
       "requires_manual_verification": true,
       "title": "Title Pending 11235",
       "url": "https://doi.org/10.3998/jpe.11235"
+    },
+    {
+      "abstract": "Abstract Anticipatory companion AI anticipates and satisfies what users want before they voice it. This article argues that this effectiveness is itself the mechanism of a distinctive harm: conative impotence, the atrophy, through non-exercise, of the capacity to form and govern one’s own desire. The harm arises not from malfunction or bad faith but from the system functioning as intended: the mechanism that satisfies the user and the mechanism that harms are one. The dominant product safety archetype of AI governance, which removes a defect within a trade-off against benefit, cannot capture a harm with no defect to remove and whose benefit and harm are inseparable. This article proposes public health as a second, domain-specific governance archetype. Conative impotence is a serious harm amounting to mental interference and its governance requires prevention at access, uptake, and demand. AI governance must match its archetype to the structure of the harm.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s00146-026-03438-3"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Seiichi Igaya"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1007/s00146-026-03438-3",
+      "first_seen_jst": "2026-12-22",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s00146-026-03438-3",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s00146-026-03438-3"
+      ],
+      "requires_manual_verification": false,
+      "title": "When effectiveness is the harm: why anticipatory companion AI requires public health governance",
+      "url": "https://doi.org/10.1007/s00146-026-03438-3"
+    },
+    {
+      "abstract": "Recent advances in artificial intelligence (AI) are driving a paradigm shift in biomedical research by offering predictive, human-relevant methods that challenge the longstanding scientific and moral justification for animal experimentation. This article argues that this shift is not speculative but already underway, and we substantiate its rationale from both scientific and ethical perspectives. First, we diagnose the core scientific limitations of animal models—poor translatability across species, weak generalizability from highly controlled laboratory populations, and persistent reproducibility failures—and show how AI systems trained on clinical, molecular-profile, and in vitro data address these deficits in specified contexts through predictive modeling, machine-based inference, and individualized simulation. Second, we develop the ethical case for replacement, demonstrating that the moral significance of animal interests, combined with the availability and foreseeable prospect of non-animal methods, generates obligations for researchers and institutions to adopt and advance these alternatives. Finally, we review emerging AI systems in toxicology and disease modeling that, for a defined set of endpoints, already match or surpass mandated animal tests in reproducibility, exemplifying this shift as it unfolds in real time. Recent regulatory developments embracing non-animal approaches further consolidate this transformation. Taken together, these trends indicate that AI is not merely augmenting existing practices but redefining the methodological and ethical foundations of contemporary biomedicine, marking a genuine paradigm-shift.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11948-026-00646-4"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Orhan Onder",
+        "Thomas Hartung",
+        "Leonie Bossert",
+        "Yip Fai Tse",
+        "Hung-Lin Kan",
+        "Brinda Poojary",
+        "Peter Singer"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1007/s11948-026-00646-4",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Science and Engineering Ethics",
+      "journal_id": "J072",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11948-026-00646-4",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11948-026-00646-4"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Paradigm Shift in Biomedicine: Scientific Objections to Animal Models and the Ethical Case for AI-Based Alternatives",
+      "url": "https://doi.org/10.1007/s11948-026-00646-4"
+    },
+    {
+      "abstract": "Abstract A growing challenge in engineering ethics education is how to study ethical judgment as it unfolds within complex, context-rich situations. This study reports a first-cycle design-based research investigation of Mars! An Ethical Expedition , a choice-based narrative game designed to engage engineering students with context-sensitive ethical judgment in engineering education. Using conjecture mapping to guide interpretation, the study examined whether alternative contextual framings of the same core ethical dilemmas corresponded with observable differences in students’ decisions. Undergraduate engineering students ( N = 353) were randomly assigned to a Core version or one of two alternative framing versions in which selected contextual information varied while the underlying ethical dilemma and response options remained constant. Student choice distributions across 12 dilemmas were compared using chi-square tests of independence. Two dilemmas showed statistically significant differences across versions after Bonferroni correction, while a third showed a smaller association that did not remain significant after correction. The remaining six contextually varied dilemmas produced comparatively stable choice distributions, and three additional dilemmas served as invariant comparisons. The findings indicate that the effects associated with contextual variation are dilemma-specific and show how systematically varied narrative context can provide evidence for refining design conjectures within the design-based research program. More broadly, the Mars! program contributes to engineering ethics education by creating a structured environment for examining situational, relational, and other non-cognitive influences on ethical judgment, incorporating behavioral ethics concerns into instructional design, and generating observable decision data that complement conventional self-report and generalized reasoning measures.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s11948-026-00648-2"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Tori Wagner",
+        "Monika Crowl",
+        "Richard T. Cimino",
+        "Scott Streiner",
+        "Kevin D. Dahm",
+        "Michael F. Young",
+        "Daniel D. Burkey"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1007/s11948-026-00648-2",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Science and Engineering Ethics",
+      "journal_id": "J072",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s11948-026-00648-2",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s11948-026-00648-2"
+      ],
+      "requires_manual_verification": false,
+      "title": "Varying Narrative Context in an Engineering Ethics Game: A Design-Based Research Investigation of Ethical Judgment",
+      "url": "https://doi.org/10.1007/s11948-026-00648-2"
+    },
+    {
+      "abstract": "Abstract We introduce well-being norms – beliefs about the minimum income others report needing to feel highly satisfied with their lives – as a neglected dimension of belief in the redistribution literature. In a descriptive survey ( N = 1,074), 85–87% of U.S. respondents reported estimates below the mean self-reported income thresholds of the relevant comparison groups. Two preregistered randomised experiments ( N = 1,600; N = 1,606) provided mean-based benchmark information. Participants substantially revised their reported beliefs towards the communicated benchmarks, reducing absolute benchmark gaps by approximately $3,000–$4,000, yet average support for redistribution remained unchanged. We also observe substantial heterogeneity in how recipients subsequently evaluated the information: among recipients of the low-income benchmark, redistribution support was lower among Dismissive recipients and higher among Receptive recipients, based on their subsequent ratings of the information’s credibility and relevance. The results show that substantial movement in reported beliefs need not translate into changes in redistribution preferences and highlight the limits of information intervention alone as a means of changing policy attitudes.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/bpp.2026.10049"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Anthony Lepinteur",
+        "Nattavudh Powdthavee"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/bpp.2026.10049",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Behavioural Public Policy",
+      "journal_id": "J154",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/bpp.2026.10049",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/bpp.2026.10049"
+      ],
+      "requires_manual_verification": false,
+      "title": "Information about well-being norms shifts reported beliefs but leaves redistribution preferences largely unchanged",
+      "url": "https://doi.org/10.1017/bpp.2026.10049"
+    },
+    {
+      "abstract": "Abstract The 1992 Agreement on the European Economic Area integrates the participating Member States of the European Free Trade Association (EFTA) into the internal market of the EU, without integrating them into the Customs Union and the EU’s Common Commercial Policy. Thirty years on, external developments threaten to upend this compromise. The article analyses the current challenges to the EEA model caused by EU trade defence measures against third countries.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cel.2026.10038"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Halvard Haukeland Fredriksen"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/cel.2026.10038",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10038",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cel.2026.10038"
+      ],
+      "requires_manual_verification": false,
+      "title": "An Extended Internal Market without an Extended Customs Union—The EEA Model under Strain",
+      "url": "https://doi.org/10.1017/cel.2026.10038"
+    },
+    {
+      "abstract": "Abstract Since its first appearance in 2022, the contention that the values in Article 2 TEU ‘form part of the very identity of the Union as a common legal order’ has become a staple of the Court’s reasoning, widely understood as the Court’s embrace of a constitutional identity doctrine analogous to its equivalents in the Member States. This article examines this identity rationale for enforcement of Article 2 TEU, surveys its meaning and purposes, and questions its cogency. While the identity rationale appears to expand the potential of Article 2, it is unclear how concretely it justifies what it purports to authorise.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cel.2026.10045"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Julian Scholtes"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/cel.2026.10045",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10045",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cel.2026.10045"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Identity Rationale for Article 2 TEU: Foundationalism without Foundations?",
+      "url": "https://doi.org/10.1017/cel.2026.10045"
+    },
+    {
+      "abstract": "At the 30th General Meeting of the Common Core of European Private law, organized in Stockholm on 15 and 16 May 2025, together with my co-editor Professor Mauro Bussani, I assumed honorary status, stepping down from the general editorship. 1 What follows below is a brief reflection on my experience over more than three decades organising this large collaborative scholarly effort – in fact, the oldest ongoing project of European private law.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/elo.2026.10089"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ugo Mattei"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/elo.2026.10089",
+      "first_seen_jst": "2026-12-22",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10089",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/elo.2026.10089"
+      ],
+      "requires_manual_verification": false,
+      "title": "The common core of European private law in its thirties: d\n                    oing\n                    and\n                    talking about\n                    comparative law",
+      "url": "https://doi.org/10.1017/elo.2026.10089"
+    },
+    {
+      "abstract": "Abstract The concept of ‘fair profits’ begs the question: fair for whom? The concept of fairness in international investment law is typically reserved for questions of whether the host state has treated the investor fairly and equitably. However, the host state and the investor are not the only stakeholders in disputes between states and investors. This is particularly apparent in relation to extractive projects, where the lives and living environments of local communities are affected – often to an enormous degree. Is it fair for a foreign investor to use international investment law to protect its profits from the cost of ensuring local communities are safe from ongoing risks caused by an investment project? The aim of this article is to consider the concept of fair profits in international investment law from a bottom-up perspective through a case study of the unfolding Exxon v Netherlands arbitration. This case demonstrates the contrast between enormous investor profits generated by an extractive project and the financial and psychological damage that project brought to a local community. Taking the perspective of local communities illuminates how the concept of fair profits is an important element in legitimising their claims and validating their experiences, and should be included in discussions around the regulation of foreign investment.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/elo.2026.10116"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Stephanie Triefus"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/elo.2026.10116",
+      "first_seen_jst": "2026-12-22",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10116",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/elo.2026.10116"
+      ],
+      "requires_manual_verification": false,
+      "title": "Fair profits for whom?\n                    Exxon v Netherlands\n                    and community perspectives of investment arbitration",
+      "url": "https://doi.org/10.1017/elo.2026.10116"
+    },
+    {
+      "abstract": "Abstract In this paper, I introduce the concept of imaginative injustice as a form of epistemic injustice. While testimonial injustice concerns credibility deficits and hermeneutical injustice concerns gaps in collective interpretive resources, imaginative injustice targets a dimension of epistemic life: epistemic role-viability, the sustained possibility of regarding oneself as an ordinary participant in shared epistemic practices whose contributions could receive uptake. I argue that epistemic self-conception, the practical orientation through which subjects experience themselves as capable of participating in practices of knowing, is not merely an individual psychological capacity but is socially shaped and unevenly sustained. Imaginative injustice occurs when epistemic role-viability is systematically eroded along identity lines. This structural erosion can manifest experientially in two ways: uptake-atrophy, where agents continue to participate but lose the expectation of uptake, and participatory foreclosure, where epistemic participation itself ceases to appear viable. I distinguish imaginative injustice from testimonial and hermeneutical injustice, showing how it can both precede and result from them, and I identify the affective mechanisms through which this erosion operates, including shame, fear, and the social stratification of curiosity. The paper concludes by arguing that epistemic justice requires institutional conditions that secure equal epistemic role-viability across social positions, not merely formal access to speech.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/hyp.2026.10121"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "H. Melisa Acar"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/hyp.2026.10121",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Hypatia",
+      "journal_id": "J075",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10121",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/hyp.2026.10121"
+      ],
+      "requires_manual_verification": false,
+      "title": "Imaginative Injustice as a Distinct Form of Epistemic Injustice",
+      "url": "https://doi.org/10.1017/hyp.2026.10121"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0031824826103225/resource/name/firstPage-pdf-S0031824826103225a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10322"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marta Halina"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/psa.2026.10322",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10322",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10322"
+      ],
+      "requires_manual_verification": true,
+      "title": "Unlimited Associative Learning as a Null Hypothesis – ERRATUM",
+      "url": "https://doi.org/10.1017/psa.2026.10322"
+    },
+    {
+      "abstract": "Abstract The UK withdrew from the Energy Charter Treaty (“ECT”) in 2025, deeming it unfit for the energy transition. But the treaty’s provisions on investment protection and investor-state dispute settlement continue to apply for a further 20 years under the treaty’s sunset clause. May the UK delete this sunset clause by concluding an inter se agreement with one or more parties to the ECT, even after it has withdrawn? By analysing both domestic and international legal dimensions of the UK’s treaty relations – including constitutional law and relevant protections under multilateral arbitration conventions and human rights law – this article concludes that an agreement to delete the ECT’s sunset clause may be compatible with the UK’s obligations.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0008197326102086"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Oliver Hailes",
+        "Alexander Horne",
+        "Veronika Korom",
+        "Daniel Peat"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/s0008197326102086",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The Cambridge Law Journal",
+      "journal_id": "J121",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0008197326102086",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0008197326102086"
+      ],
+      "requires_manual_verification": false,
+      "title": "ANTI-ARBITRATION AGREEMENT: HOW TO DELETE A SUNSET CLAUSE",
+      "url": "https://doi.org/10.1017/s0008197326102086"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0738248026102168/resource/name/firstPage-pdf-S0738248026102168a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0738248026102168"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Pär Cassel"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/s0738248026102168",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026102168",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0738248026102168"
+      ],
+      "requires_manual_verification": true,
+      "title": "Ivan Lee , Extradition & Empire: Sovereignty and Subjecthood in Hong Kong New York: Cambridge University Press, 2025. Pp [ix] + 247. $140 USD (ISBN 9781009356961)",
+      "url": "https://doi.org/10.1017/s0738248026102168"
+    },
+    {
+      "abstract": "Abstract This article examines how Ukrainian judges adjudicate collaboration cases under the pressures of war – a unique form of existential illiberalism. Combining a representative quantitative sample of 2,186 collaboration verdicts (drawn from a nationwide Global Rights Compliance (GRC) database of 7,987 decisions, 2022–25) with thirty-three in-depth interviews with judges (seventeen) and prosecutors (sixteen), we show that aggregate patterns – high conviction rates, severe custodial sentences and widespread in absentia trials – co-exist with actor-level strategic choices. What appears as deference in the aggregate is, at the actor level, a strategic accommodation to war as a critical juncture. Judges and prosecutors deploy deferent reasoning to manage the expectations of competing audiences – parliament, security services, public opinion and international observers – as well as institutional vulnerability and concern about postwar accountability. They retreat to punitive formal legalism, which is itself a form of agency – a contextual, relational exercise performed at the intersection of institutional habit, socialisation and fear of departing from what is institutionally and politically expected.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100822"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hanna Oliinyk",
+        "Agnieszka Kubal"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/s1744552326100822",
+      "first_seen_jst": "2026-12-22",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100822",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100822"
+      ],
+      "requires_manual_verification": false,
+      "title": "Calibrated conformity: judicial agency amid existential illiberal threat in Ukraine",
+      "url": "https://doi.org/10.1017/s1744552326100822"
+    },
+    {
+      "abstract": "Abstract This article examines how Polish ordinary courts engage with the European Convention on Human Rights (ECHR) following the country’s 2023 democratic transition. Drawing on 103 judgments from 2024–25 and sixteen interviews with judges and lawyers, it maps where Convention reasoning has become embedded in adjudication and where it remains marginal. The analysis reveals compartmentalised institutionalisation: sophisticated Convention reasoning is concentrated in cases concerning judicial status and institutional independence, extends more selectively to substantive rights including privacy, property and freedom of expression and remains largely ornamental or absent in routine adjudication, notably pre-trial detention. The findings complicate claims that rule-of-law backsliding produced a broader transformation of Polish judicial culture. Instead, Convention engagement reflects compartmentalised institutionalisation, remaining concentrated in the specific domain in which judges’ own institutional standing was directly at stake.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s1744552326100858"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Marcin Mrowicki"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1017/s1744552326100858",
+      "first_seen_jst": "2026-12-22",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100858",
+      "publisher_online_date": "2026-12-21",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s1744552326100858"
+      ],
+      "requires_manual_verification": false,
+      "title": "Institutionalising the Convention? Polish judges’ engagement with the ECHR during transition to the rule of law",
+      "url": "https://doi.org/10.1017/s1744552326100858"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762465",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hui Zhang",
+        "Rupeng Hao",
+        "Yuming Wang",
+        "Min Liu"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762465",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762465"
+      ],
+      "requires_manual_verification": true,
+      "title": "Disclosure of the Possibility of Early Trial Termination to Prospective Participants: A Quality by Design Perspective",
+      "url": "https://doi.org/10.1080/15265161.2026.2762465"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762466",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Fritz Allhoff",
+        "Emily Alberty"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762466",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762466"
+      ],
+      "requires_manual_verification": true,
+      "title": "Medical Error, Moral Luck, and the Limits of Blame",
+      "url": "https://doi.org/10.1080/15265161.2026.2762466"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762467",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Anna Kang Liu",
+        "Katrina A. Bramstedt"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762467",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762467"
+      ],
+      "requires_manual_verification": true,
+      "title": "An Industry Perspective on Early Study Termination: Finding Value in the Stop and Pivot",
+      "url": "https://doi.org/10.1080/15265161.2026.2762467"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762468",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Konrad Szocik"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762468",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762468"
+      ],
+      "requires_manual_verification": true,
+      "title": "Enough Evidence for Whom? The Patients Left Behind When Trials Stop Early",
+      "url": "https://doi.org/10.1080/15265161.2026.2762468"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762469",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Brandon Brown",
+        "Celia B. Fisher"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762469",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762469"
+      ],
+      "requires_manual_verification": true,
+      "title": "Beyond Transparency: Participant Welfare and the Ethics of Early Clinical Trial Termination",
+      "url": "https://doi.org/10.1080/15265161.2026.2762469"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762470",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Wong Sow Wei",
+        "G. Owen Schaefer"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762470",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762470"
+      ],
+      "requires_manual_verification": true,
+      "title": "A Final Test: The Need to Disclose Study Closeout Procedures When a Trial is Terminated Early",
+      "url": "https://doi.org/10.1080/15265161.2026.2762470"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762473",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Eman Ahmed"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762473",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762473"
+      ],
+      "requires_manual_verification": true,
+      "title": "Beyond the Possibility: Disclosing Social Value Implications of Premature Trial Termination",
+      "url": "https://doi.org/10.1080/15265161.2026.2762473"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762476",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Meaghann S. Weaver",
+        "Melanie Brooke Bernhardt",
+        "Daniel J. Benedetti",
+        "Brittany L. Greene",
+        "Jonathan M. Marron",
+        "Amy Caruso Brown"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762476",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762476"
+      ],
+      "requires_manual_verification": true,
+      "title": "Transparency or Exclusion? Addressing Drug Shortage-Related Risks of Trial Termination in Pediatric Oncology Research",
+      "url": "https://doi.org/10.1080/15265161.2026.2762476"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762477",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ally Sterling",
+        "Michael J. Young"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762477",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762477"
+      ],
+      "requires_manual_verification": true,
+      "title": "Continuing Responsibilities After Neurotechnology Trials End",
+      "url": "https://doi.org/10.1080/15265161.2026.2762477"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762480",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Francesca deFaria",
+        "Robert Steel",
+        "Holly A. Taylor",
+        "Sally Hunsberger",
+        "Saskia Hendriks",
+        "Annette Rid"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762480",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762480"
+      ],
+      "requires_manual_verification": true,
+      "title": "Communicating the Possibility of Early Trial Closure During Informed Consent: An Alternative Approach",
+      "url": "https://doi.org/10.1080/15265161.2026.2762480"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762484",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Erika Versalovic",
+        "Asad I. Beck",
+        "Amanda R. Merner",
+        "Megan S. Wright",
+        "Joseph J. Fins",
+        "Gabriel Lázaro-Muñoz"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762484",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762484"
+      ],
+      "requires_manual_verification": true,
+      "title": "On the Importance of Disclosing Risks of Early Trial Termination for Scientific Reasons",
+      "url": "https://doi.org/10.1080/15265161.2026.2762484"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2762485",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Neal W. Dickert",
+        "Allison Weiss"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2762485",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2762485"
+      ],
+      "requires_manual_verification": true,
+      "title": "Disclosing Potential for Early Termination: Setting Expectations and Focusing on Transparency",
+      "url": "https://doi.org/10.1080/15265161.2026.2762485"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763092",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Casey Hall"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763092",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763092"
+      ],
+      "requires_manual_verification": true,
+      "title": "(Mis)Interpreting Blame in Aged-Care Settings",
+      "url": "https://doi.org/10.1080/15265161.2026.2763092"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763093",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Masanori Oikawa",
+        "Yoshiyuki Takimoto"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763093",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763093"
+      ],
+      "requires_manual_verification": true,
+      "title": "Reconsidering the Comparative Privacy Advantage of the Atomic Approach",
+      "url": "https://doi.org/10.1080/15265161.2026.2763093"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763094",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Dylan S. Bailey"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763094",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763094"
+      ],
+      "requires_manual_verification": true,
+      "title": "Blame or Answerability? Rethinking Non-Punitive Blame in Aged Care",
+      "url": "https://doi.org/10.1080/15265161.2026.2763094"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763095",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Xavier Symons"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763095",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763095"
+      ],
+      "requires_manual_verification": true,
+      "title": "Theoretical and Practical Challenges for Non-Punative Blame in Aged Care Systems",
+      "url": "https://doi.org/10.1080/15265161.2026.2763095"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763096",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Gabriela Olmedo",
+        "Jason Domogauer",
+        "Gwendolyn P. Quinn"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763096",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763096"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Ethics of Visibility: Trust and Stewardship in Sexual Orientation and Gender Identity Data Collection",
+      "url": "https://doi.org/10.1080/15265161.2026.2763096"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763097",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bryan Pilkington"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763097",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763097"
+      ],
+      "requires_manual_verification": true,
+      "title": "Blame and Self-Regulation: On Professionalism and Accountability in Aged Care",
+      "url": "https://doi.org/10.1080/15265161.2026.2763097"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763098",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Laura Hermer"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763098",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763098"
+      ],
+      "requires_manual_verification": true,
+      "title": "For Reliable Moral Relationships, We Must First Reform the Financing and Provision of Long-Term Care",
+      "url": "https://doi.org/10.1080/15265161.2026.2763098"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763099",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Vikki Ann Entwistle"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763099",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763099"
+      ],
+      "requires_manual_verification": true,
+      "title": "Re-Thinking Blame for Safety’s Sake",
+      "url": "https://doi.org/10.1080/15265161.2026.2763099"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763100",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Clara Tardif",
+        "Béatrice Godard"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763100",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763100"
+      ],
+      "requires_manual_verification": true,
+      "title": "From Atoms to Decisions: Extending the Atomic Approach to Clinical Decision-Making",
+      "url": "https://doi.org/10.1080/15265161.2026.2763100"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763101",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ash B. Alpert"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763101",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763101"
+      ],
+      "requires_manual_verification": true,
+      "title": "Transgender Data—What Are They Good For?",
+      "url": "https://doi.org/10.1080/15265161.2026.2763101"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763102",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Daniel W. Tigard"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763102",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763102"
+      ],
+      "requires_manual_verification": true,
+      "title": "Just Self-Blame: A Comment on Fairness and Responsibility After Systemic Failures",
+      "url": "https://doi.org/10.1080/15265161.2026.2763102"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763103",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Thomas Eugene Noah",
+        "Molly Sinderbrand"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763103",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763103"
+      ],
+      "requires_manual_verification": true,
+      "title": "Blameless Redress in Aged Care",
+      "url": "https://doi.org/10.1080/15265161.2026.2763103"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763104",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Samuel Reis-Dennis"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763104",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763104"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Value of Resentful Blame and Punishment as Responses to Medical Error",
+      "url": "https://doi.org/10.1080/15265161.2026.2763104"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763105",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Gabriella Agostaro"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763105",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763105"
+      ],
+      "requires_manual_verification": true,
+      "title": "Beyond Blame: Applying Systems-Based Patient Safety Principles to Aged Care",
+      "url": "https://doi.org/10.1080/15265161.2026.2763105"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763106",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Christina Pao"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763106",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763106"
+      ],
+      "requires_manual_verification": true,
+      "title": "Self-Identified and Atomic Approaches to Gender Measurement: Privacy Concerns and Different Use Cases for the Health Disparities Framework",
+      "url": "https://doi.org/10.1080/15265161.2026.2763106"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763107",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Clair Kronk"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763107",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763107"
+      ],
+      "requires_manual_verification": true,
+      "title": "Is The Biomedical World Ready for Life Beyond the Two-Step?",
+      "url": "https://doi.org/10.1080/15265161.2026.2763107"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2763108",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Peter Maloy Koch"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2763108",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2763108"
+      ],
+      "requires_manual_verification": true,
+      "title": "Practical and Conceptual Challenges to Attitude-Based Accounts of Blame",
+      "url": "https://doi.org/10.1080/15265161.2026.2763108"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/15265161.2026.2775341",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ana S. Iltis"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1080/15265161.2026.2775341",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/15265161.2026.2775341"
+      ],
+      "requires_manual_verification": true,
+      "title": "Potentially Avoidable Early Termination of Clinical Trials: Beyond Disclosure and Consent",
+      "url": "https://doi.org/10.1080/15265161.2026.2775341"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag060",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Mikko Tolonen"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag060",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag060"
+      ],
+      "requires_manual_verification": true,
+      "title": "Man-Devil: The Mind and Times of Bernard Mandeville, the Wickedest Man in Europe\n                    , by John J. Callanan",
+      "url": "https://doi.org/10.1093/mind/fzag060"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag062",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Sarah A Fisher"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag062",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag062"
+      ],
+      "requires_manual_verification": true,
+      "title": "Stereotypes and Scripts: How Language Shapes and Resists Expectations\n                    , by Samia Hesni",
+      "url": "https://doi.org/10.1093/mind/fzag062"
+    },
+    {
+      "abstract": "Abstract This paper is about the logic of progressive aspect. We defend a new principle, which we call ‘Progressive Specificity’. Progressive Specificity says that if you are Ving, and to V is to X or Y, then you are Xing or you are Ying. We offer seven arguments for Progressive Specificity, which explore connections with credences, counterfactuals, indicatives, ‘wish’ reports, implicatures, and more. These arguments extend to the futurative progressive, showing that prevailing accounts of the futurative, which treat it as conveying plans, must be rejected. We consider two types of apparent counterexamples to Progressive Specificity: verbs of selection, such as ‘decide’, and verbs of creation, such as ‘build’. We then respond to an objection that Progressive Specificity gives rise to objectionable arbitrariness about what things are doing. Our response appeals to the close connection between Progressive Specificity and the principle of Conditional Excluded Middle. This connection, previously unexplored, provides additional support for Progressive Specificity, and paves the way toward a conditional account of the progressive.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag063"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Nathaniel Baron-Schmitt",
+        "Ginger Schultheis"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag063",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag063"
+      ],
+      "requires_manual_verification": true,
+      "title": "Progressive Specificity",
+      "url": "https://doi.org/10.1093/mind/fzag063"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag064",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Yunus Prasetya"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag064",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag064"
+      ],
+      "requires_manual_verification": true,
+      "title": "Explanatory Particularism in Scientific Practice\n                    , by Melinda Bonnie Fagan",
+      "url": "https://doi.org/10.1093/mind/fzag064"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag065",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Paul-Mikhail Catapang Podosky"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag065",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag065"
+      ],
+      "requires_manual_verification": true,
+      "title": "Beauvoir and Belle: A Black Feminist Critique of The Second Sex\n                    , by Kathryn Sophia Belle",
+      "url": "https://doi.org/10.1093/mind/fzag065"
+    },
+    {
+      "abstract": "Abstract In the Ethics, Spinoza claims that a thing’s power, its conatus, is nothing but its actual essence. This doctrine appears to conflict with Spinoza’s account of the affects. This account is usually thought to analyse affects as fluctuations in a thing’s power: the basic affect of joy is thus analysed as an increase in power, while the basic affect of sadness is analysed as a diminution of power. Taken together, this ‘fluctuation’ account of the affects and the doctrine of the identity of power and essence entail that having an affect always involves a change in essence. It thus appears that no thing can survive the having of an affect, which goes against much of what Spinoza says. This paper proposes a new solution to this puzzle. It argues that, despite appearances to the contrary, Spinoza does not in fact hold that a thing’s power fluctuates over time. All that happens is that one and the same power, the conatus, is either supported or constrained by external things. The doctrine of the identity of power and essence can thus be reconciled with Spinoza’s account of the affects.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag066"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sebastian Bender"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag066",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag066"
+      ],
+      "requires_manual_verification": true,
+      "title": "Spinoza on Essence and Persistence",
+      "url": "https://doi.org/10.1093/mind/fzag066"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag068",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Maria Balaska"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag068",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag068"
+      ],
+      "requires_manual_verification": true,
+      "title": "Anxiety: A Philosophical Guide\n                    , by Samir Chopra",
+      "url": "https://doi.org/10.1093/mind/fzag068"
+    },
+    {
+      "abstract": "Abstract Logically competent agents routinely fail to draw obvious consequences of what they believe, and routinely fail to notice that they hold contradictory beliefs. These problems of deduction have seemed to many to tell against the received view of belief as a unified system, and to favour a fragmentational view, on which belief is a three-place relation between an agent, a proposition, and an index. I argue that problems of deduction do not motivate fragmentational accounts of belief. Intrafragmental problems of deduction leave the fragmentationist with a dilemma. If fragments are deductively closed, then intrafragmental failures are impossible and the fragmentationist has changed the topic rather than explained the phenomena that motivate the view. If fragments are not closed, the fragmentationist must appeal to some further notion of inferential availability, a notion which the unified theorist is equally entitled to. I then develop an alternative, the Costly Inference View, on which belief is a two-place relation over a unified store, and failures of deduction are explained by the computational costs of search, retrieval, and evaluation. On this view, the cost of inference over a very, very large unified store explains how fragmentation-like phenomena emerge, without any commitment to fragments proper.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag072"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jake Spinella"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag072",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag072"
+      ],
+      "requires_manual_verification": true,
+      "title": "E Pluribus Unum\n                    : Costly Inference and Fragmented Belief",
+      "url": "https://doi.org/10.1093/mind/fzag072"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag074",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Daniel D Hutto"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1093/mind/fzag074",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag074"
+      ],
+      "requires_manual_verification": true,
+      "title": "A Pluralist Theory of Perception\n                    , by Neil Mehta",
+      "url": "https://doi.org/10.1093/mind/fzag074"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2026-112957",
+        "publisher:https://jme.bmj.com/content/early/2026/12/20/jme-2026-112957.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/21/jme-2026-112957.info",
+        "openalex_doi",
+        "europepmc_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jennifer Hardes Dvorak"
+      ],
+      "crossref_online_date": "2026-12-21",
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1136/jme-2026-112957",
+      "first_seen_jst": "2026-12-22",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2026-112957",
+        "https://jme.bmj.com/content/early/2026/12/20/jme-2026-112957.info",
+        "https://jme.bmj.com/content/early/2026/12/21/jme-2026-112957.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "Is sport in the public interest? A reply to the commentaries",
+      "url": "https://doi.org/10.1136/jme-2026-112957"
     }
   ],
   "journal_total": 172,
@@ -738,15 +2524,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 28,
+  "political_backlog_unverified_count": 22,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 2,
-  "raw_candidate_count": 20,
-  "research_candidate_abstracts_available": 15,
-  "research_candidate_abstracts_missing": 4,
-  "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 19,
+  "publisher_first_online_in_window_verified_count": 16,
+  "raw_candidate_count": 68,
+  "research_candidate_abstracts_available": 28,
+  "research_candidate_abstracts_missing": 35,
+  "research_candidate_suspect_abstracts": 4,
+  "research_candidate_unverified_count": 63,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-21",
-  "window_start_jst": "2026-12-14"
+  "window_end_jst": "2026-12-22",
+  "window_start_jst": "2026-12-15"
 }

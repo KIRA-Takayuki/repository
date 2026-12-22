@@ -1,164 +1,6 @@
 {
-  "collected_on": "2026-12-22",
+  "collected_on": "2026-12-23",
   "items": [
-    {
-      "abstract": "Abstract Digital nudging increasingly shapes behavior, impressions, and decision-making in public spaces. However, existing empirical research has largely focused on nudging in relation to individualized decision-making, offering limited insight into how diverse publics interpret such technologies when embedded in public infrastructures—what we refer to here as infrastructural digital nudging. In such settings, the influence of digital nudging may become less visible and less easily avoidable, while asymmetries between those who design the technology and those who encounter it may become more consequential. These conditions, together with the possibility that public expectations and social implications extend beyond expert-defined frameworks, highlight the need for early engagement. In this study, we investigate public perceptions of infrastructural digital nudging based on multi-display signage through a demonstration conducted at a national science museum in Japan. We used a convergent mixed-methods design that combined quantitative analyses of structured questionnaire responses with qualitative analyses of open-ended questionnaire responses and sticky notes. This research design enabled both statistical analysis and fine-grained interpretation of participants’ concerns, interests, and imagined uses. Our results show that, at an aggregate level, participants prioritized understanding the technology’s mechanisms, purposes, and social impacts over canonical ethical categories such as autonomy and transparency. However, qualitative analyses revealed considerable heterogeneity: some participants expressed strong concerns about unconscious influence, manipulation, and misuse. Co-occurrence analyses further indicated that participants’ evaluations were structured around different perspectives, including science-focused assessment and social concerns. These findings suggest that public perceptions of infrastructural digital nudging are heterogeneous and organized around multiple perspectives, not reducible to expert-defined categories. This underscores the importance of empirically examining how such technologies are interpreted when encountered in environments approximating real-world situations.",
-      "authors": [
-        "Yuki Kubota",
-        "Kazushi Maruya",
-        "Maki Ogawa",
-        "Taiki Fukiage",
-        "Takumi Yokosaka",
-        "Yuri Mikawa"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s00146-026-03370-6",
-      "first_seen_jst": "2026-12-06",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "origin": "crossref",
-      "title": "Public perceptions of infrastructural digital nudging: an experience-based study in a quasi-public setting",
-      "url": "https://doi.org/10.1007/s00146-026-03370-6"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Firat Ismailoglu",
-        "Asuman Çapar"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s10506-026-09546-1",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Artificial Intelligence and Law",
-      "journal_id": "J022",
-      "origin": "crossref",
-      "title": "Explainable long-document classification for predicting outcomes of individual applications to the C​onstitutional Court of Türkiye",
-      "url": "https://doi.org/10.1007/s10506-026-09546-1"
-    },
-    {
-      "abstract": "Abstract Williamson (2007) has given a celebrated isomorphism or translation-invariance argument that an infinite sequence of heads should have zero probability. However, infinitesimalists who hold that such a sequence has non-zero infinitesimal probability are very likely to deny the translation-invariance (e.g., Weintraub, 2008). Thus, we give two new arguments that an infinite sequence of heads has zero probability, without relying on the full translation-invariance thesis. We also show that two of our arguments extend to the setting of primitive conditional probabilities such as Popper functions and to total comparative probabilities.",
-      "authors": [
-        "Alexander R. Pruss"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s11098-026-02655-2",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "The probability of an infinite sequence of heads is zero",
-      "url": "https://doi.org/10.1007/s11098-026-02655-2"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Sebastian Montesinos",
-        "Benjamin Goswell"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s11098-026-02661-4",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "Revenge of the indifference objection to fine-tuning",
-      "url": "https://doi.org/10.1007/s11098-026-02661-4"
-    },
-    {
-      "abstract": "Abstract Epistemic supererogation involves going beyond what epistemic rationality requires. If some beliefs can be epistemically supererogatory, then others are epistemically suboptimal yet still rational. In ethics, knowingly doing the suboptimal is commonplace—we often spend money on ourselves rather than giving it to charity. By contrast, existing accounts of epistemic supererogation deny that one could knowingly adopt an epistemically suboptimal attitude. I challenge this assumption and develop a commitment-based account of epistemic supererogation. I focus on cases involving religious, moral, practical, or interpersonal commitments, where the evidence allows more than one rational attitude. In these cases, a longstanding commitment can help explain why someone reasonably sticks with a belief that is epistemically suboptimal. I then consider two ways of explaining this: one on which the belief remains rational because it fits the evidence well enough, and another on which practical factors affect epistemic rationality. This account strengthens the analogy between ethics and epistemology by showing that, in some cases, we can knowingly—and rationally—decline to take the epistemically best option.",
-      "authors": [
-        "Elizabeth Grace Jackson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s11098-026-02665-0",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "origin": "crossref",
-      "title": "Knowing the better, believing the worse: a commitment account of epistemic supererogation",
-      "url": "https://doi.org/10.1007/s11098-026-02665-0"
-    },
-    {
-      "abstract": "Abstract This paper is divided into two main parts. In the first part, I defend a non-descriptivist account of imperatives, based on Paul Portner’s idea that imperatives serve to manage speakers’ to-do lists. I show that, once we recognize the multiplicity of operations that can be performed on a to-do list, the account can explain weak uses of imperatives without postulating additional structure on the to-do list or another list alongside it. In the second part of the paper, I present a logical framework which integrates the dynamic forces associated with declaratives, imperatives, and rejections thereof. I use this framework to inferentially explain the meaning of deontic modals such as must in terms of imperatives. The resulting inferential expressivist account has the resources to explain performative uses of must and hitherto unaccounted for data about their occurrence pattern.",
-      "authors": [
-        "Luca Incurvati"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s11245-026-10475-6",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "title": "Imperatives and Deontic Modality: An Inferential Expressivist Perspective",
-      "url": "https://doi.org/10.1007/s11245-026-10475-6"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Siraprapa Chavanayarn"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1007/s11245-026-10495-2",
-      "first_seen_jst": "2026-11-08",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "title": "Argumentative Injustice as Structural Pathology: A Theory of Collective Epistemic Vice",
-      "url": "https://doi.org/10.1007/s11245-026-10495-2"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Rodrigo Pérez de Arce P."
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1111/1468-2230.70080",
-      "first_seen_jst": "2026-11-08",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "title": "RichardBellamy, Defending the Political Constitution, Oxford, Oxford University Press, 2026, 368 pp, hb, £105",
-      "url": "https://doi.org/10.1111/1468-2230.70080"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Margaret Davies",
-        "Kirsten McConnachie"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1177/09646639261503950",
-      "first_seen_jst": "2026-12-07",
-      "journal": "Social &amp; Legal Studies",
-      "journal_id": "J168",
-      "origin": "crossref",
-      "title": "Pluralising law and resituating the human: Dialogue and debate with Margaret Davies",
-      "url": "https://doi.org/10.1177/09646639261503950"
-    },
-    {
-      "abstract": "",
-      "authors": [
-        "Ran Xi"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-07",
-      "doi": "10.1177/09646639261505029",
-      "first_seen_jst": "2026-12-07",
-      "journal": "Social &amp; Legal Studies",
-      "journal_id": "J168",
-      "origin": "crossref",
-      "title": "Book Review:\n                    An Introduction to Law and Regulation: Text and Materials\n                    by Yeung Karen and Ranchordás Sofia KarenYeungSofiaRanchordás. An Introduction to Law and Regulation: Text and Materials, 2nd ed.Cambridge: Cambridge University Press, 2024, 454 pp., £50 (pbk), ISBN 9781009379038.",
-      "url": "https://doi.org/10.1177/09646639261505029"
-    },
     {
       "abstract": "ABSTRACT We argue that time is the great enabler: it is that which makes causation and change possible. We develop this idea into a functionalist account of time that has some very nice features: (i) it differentiates time from space where needed, (ii) it illuminates time via its connection to causation and change, (iii) it accounts for the apparent multiple realizability of time, and (iv) it correctly classifies worlds that have time as such. We compare our account to three rivals: time as the great necessitator, time as the great informer, and time as the measure of change. We show that treating time as an enabler does better.",
       "authors": [
@@ -6944,22 +6786,6 @@
     {
       "abstract": "",
       "authors": [
-        "André Juthe",
-        "José Alhambra"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-29",
-      "doi": "10.1007/s11245-026-10524-0",
-      "first_seen_jst": "2026-11-30",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "title": "Introduction: Exploring the Foundations and Frontiers of Argumentation by Analogy",
-      "url": "https://doi.org/10.1007/s11245-026-10524-0"
-    },
-    {
-      "abstract": "",
-      "authors": [
         "Dharma Raju Bathini",
         "Vipin Kumar Chathayam",
         "Swati Suravi"
@@ -11519,21 +11345,6 @@
       "url": "https://doi.org/10.1007/s10551-026-06511-5"
     },
     {
-      "abstract": "",
-      "authors": [
-        "Jean H. M. Wagemans"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-11",
-      "doi": "10.1007/s11245-026-10532-0",
-      "first_seen_jst": "2026-12-12",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "origin": "crossref",
-      "title": "What Makes an Argument Analogical? Using the Periodic Table of Arguments (PTA) to Analyze Different Accounts of Argumentation from Analogy",
-      "url": "https://doi.org/10.1007/s11245-026-10532-0"
-    },
-    {
       "abstract": "Abstract We live in a time of upheaval with profound implications for criminal law as a pre-eminent expression of state authority. As the rules-based international order frays and rule-of-law principles erode within self-professed liberal democracies, the constraints that liberalism placed on state criminalising power are under sustained threat, posing a particular challenge for those critical of liberal criminal law theory. Where should such critiques stand in the face of growing illiberalism, and have they themselves contributed to it? Situating these questions within a political economy framework and a longer historical trajectory, this paper explores case studies that illustrate the impact of social and political upheavals on the authority and operation of criminal law during the twenty-first century: the preventive turn in criminal law, the ‘war on terror’, the ‘war on drugs’, ‘crimmigration’, and human rights penality. We conclude by reflecting on future directions for criminal law theory, and in particular the relationship between its normative and positive strands.",
       "authors": [
         "Nicola Lacey",
@@ -15137,6 +14948,36 @@
       "url": "https://doi.org/10.1093/mind/fzag074"
     },
     {
+      "abstract": "Abstract There are some scholars who have argued that Buddhism does not present us with any political theory. Contrary to such interpretations, this essay argues that, from the Chan Buddhist perspective, any attempt to liberate sentient beings from suffering would be incomplete if our practices do not acknowledge that suffering and ignorance are the byproducts of patterns of causal conditions. Accordingly, the moral and political dimensions of Buddhist philosophy cannot be easily separated from each other. Cultural, political, and social institutions produce both particular forms of suffering and the attendant epistemological frameworks that perpetuate them. From the Chan Buddhist perspective, in order to address human ignorance we must transform the social institutions that continuously reproduce the same (ignorant) patterns of relationships. Liberation and the cultivation of greater freedom require that we adjust the political relations that condition sentient beings.",
+      "authors": [
+        "Jacob Bender"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1111/meta.70065",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
+      "origin": "crossref",
+      "title": "Liberation Without Remainder: A Study of the Political Dimensions of Chan Buddhism",
+      "url": "https://doi.org/10.1111/meta.70065"
+    },
+    {
+      "abstract": "ABSTRACT A tempting way to vindicate predictive induction is to assign higher intrinsic probability to simpler worlds. I consider several explications of this idea, with a focus on Carnap's and Solomonoff's early inductive logics. I show that an a priori favoring of simpler worlds licenses too much induction, incorrectly delivering inductive probability assignments in cases involving random or causally disconnected processes, such as tosses of a fair coin. This result holds for various formal and informal explications of simplicity and different analyses of chance. The same problem also afflicts Carnap's and Solomonoff's later inductive logics, which assign probabilities to descriptions of the world based on formal criteria broader than just simplicity. I argue that we can avoid this problem with a theory of probability that does not build induction into its formal structure but makes whether and how one learns by induction depend on explanatory relations in the relevant domain. On this theory, explanatory inference is prior to predictive induction, and lower level conditional probabilities are prior to probabilities of complete descriptions of the world.",
+      "authors": [
+        "Nevin Climenhaga"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "doi": "10.1111/phpr.70181",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
+      "origin": "crossref",
+      "title": "Are Simpler Worlds More Probable? Carnap, Solomonoff, and the Limits of Inductive Logic",
+      "url": "https://doi.org/10.1111/phpr.70181"
+    },
+    {
       "abstract": "",
       "authors": [
         "Jennifer Hardes Dvorak"
@@ -15150,9 +14991,176 @@
       "origin": "crossref",
       "title": "Is sport in the public interest? A reply to the commentaries",
       "url": "https://doi.org/10.1136/jme-2026-112957"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Xulong Zhang",
+        "Shihong Du"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1007/s00146-026-03497-6",
+      "first_seen_jst": "2026-12-23",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "origin": "crossref",
+      "title": "Geoff Keeling and Winnie Street, Emerging Questions in AI Welfare",
+      "url": "https://doi.org/10.1007/s00146-026-03497-6"
+    },
+    {
+      "abstract": "This article critically examines the concentration of power in the capital markets due to index funds. I argue that large asset managers exercise political power that is not legitimate. First, I examine the economic drivers of the size and power of the asset managers: the passive investing revolution, which has made a large share of investors universal owners. Then, I argue that asset managers shape the rules of the game of public capital markets, in effect regulating public companies. I develop two arguments that asset manager power is not legitimate: a substantive critique with consequentialism as its normative basis and a procedural critique with democratic theory as its normative basis. In the concluding section, I argue that existing reform proposals are inadequate, and instead propose that shares held by index funds should be disenfranchised; index fund owners have a conflict of interest, and as such they should not vote.",
+      "authors": [
+        "Paul Forrester"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/beq.2026.10119",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "title": "Universal Owners, Private Rules: Asset Managers and the Accountability Deficit in Capital Markets",
+      "url": "https://doi.org/10.1017/beq.2026.10119"
+    },
+    {
+      "abstract": "Abstract This article examines the evolving mandate of the European Central Bank (ECB), focusing on the growing prominence of its secondary objectives alongside its primary objective of price stability. It sets out two competing interpretations of the secondary mandate and argues that adopting the broader one, under which secondary objectives may be pursued without actively pursuing price stability, would add to the challenges that the Court of Justice of the European Union (CJEU) faces in policing the boundaries of the ECB’s mandate. It concludes that such policing will remain as relevant as ever, and perhaps more so, but that the CJEU may have to rethink the tools it has used to this end in the past.",
+      "authors": [
+        "Alicia Hinarejos"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/cel.2026.10043",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "title": "On the Secondary Mandate of the European Central Bank and Its Judicial Control",
+      "url": "https://doi.org/10.1017/cel.2026.10043"
+    },
+    {
+      "abstract": "Abstract Through an analysis of the Court’s Article 2 TEU case law and its traditional margin-of-appreciation case law on public morality, this article examines the double life of values in EU law: homogeneity and pluralism. It argues that Article 2 TEU values do not always require the same degree of homogeneity. Some values, such as the rule of law and judicial independence, perform a structural function and justify common specification. Others, including equality and non-discrimination, may allow reasonable disagreement as to their concrete obligations, especially in morally divisive fields. The article warns against using value homogeneity to close political contestation.",
+      "authors": [
+        "María Barril Rodríguez-Arana"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/cel.2026.10044",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "title": "The Double Life of Values in the EU: Homogeneity and Pluralism",
+      "url": "https://doi.org/10.1017/cel.2026.10044"
+    },
+    {
+      "abstract": "Abstract The Gibbsian approach to statistical mechanics (GSM) is widely used by working physicists, yet in recent philosophy of physics literature, it is often dismissed as merely a set of calculational tools rather than a physical theory. The Boltzmannian approach to statistical mechanics (BSM) is considered the conceptually satisfactory alternative. I challenge this dismissal. I propose understanding statistical mechanics as a framework theory, which covers a wide range of concrete theories for specific kinds of systems. I argue that GSM can serve as such a broad framework, whereas BSM, as currently developed, faces challenges in being applicable to systems such as Brownian particles and is thus a more concrete theory.",
+      "authors": [
+        "Bixin Guo"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10286",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "title": "Making Sense of Statistical Mechanics: The Boltzmannian and the Gibbsian Approaches",
+      "url": "https://doi.org/10.1017/psa.2026.10286"
+    },
+    {
+      "abstract": "Abstract It is now widely acknowledged that machine learning (ML) models are value-laden, raising a value demarcation problem: how to distinguish between legitimate and illegitimate non-epistemic value influences in ML development and use? This paper makes two key contributions. First, it surveys existing value demarcation strategies in ML, identifying critical gaps in the debate. Second, it tackles the deeper issue of justification: with numerous strategies and demarcation options available, there is a need for meta-norms to evaluate these approaches across different contexts. I propose contextual adequacy as a meta-norm to assess the prima facie justification of value demarcation proposals in ML.",
+      "authors": [
+        "Yeji Streppel"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10317",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "title": "Demarcating value demarcation in ML",
+      "url": "https://doi.org/10.1017/psa.2026.10317"
+    },
+    {
+      "abstract": "Abstract It is commonplace to bemoan small studies in empirical fields, and to call for larger sample sizes, for example by pooling data within large-scale collaborations. However, while higher-powered studies are individually more reliable, we show that, under conditions of data scarcity, they can make scientific communities less reliable by reducing theoretical diversity. Our results build on a model introduced for science by Kevin Zollman, which we adapt, stringently interpret, and partially de-idealize to address worries about its real-life significance. We conclude that collaborative pooling is only beneficial up to some (context-dependent) point and argue against one-size-fits-all norms about sample size.",
+      "authors": [
+        "Cyrille Imbert",
+        "David Waszek"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10318",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "title": "Draining the Data Pool: Why Larger Samples Need Not Always Be Better",
+      "url": "https://doi.org/10.1017/psa.2026.10318"
+    },
+    {
+      "abstract": "Abstract Penrose’s Weyl Curvature Hypothesis treats early-universe smoothness as a restriction on gravitational degrees of freedom, while quantum Darwinism explains objective classicality through redundant environmental records. This paper proposes a bridge between them. Low Weyl curvature may function not only as a condition of low gravitational entropy, but as a recordadmissibility condition at the boundary of classical spacetime emergence. At that boundary, sufficiently large Weyl exposure may disrupt fragmentaccessible redundancy through tidal distortion, phase mixing, information delocalization, or loss of fragment independence. The proposal reframes part of the low-entropy problem as a question about which geometries can support objective classical histories.",
+      "authors": [
+        "Patrick Panella"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10326",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "title": "Low Weyl Curvature as a Record-Admissibility Condition for Classical Spacetime",
+      "url": "https://doi.org/10.1017/psa.2026.10326"
+    },
+    {
+      "abstract": "Abstract What is the relevance of consciousness for criminal responsibility? ‘Conscious’, like many terms, is said in many ways. Given this, the question of how consciousness matters for criminal responsibility cannot be properly posed, let alone answered, unless we distinguish the different things ‘conscious’ might mean. This article attempts to make progress towards answering this question by focusing on a more specific one. When a criminal offence requires that a defendant knows, believes or is aware of something, should we require these mental states to be conscious? And if we should, in what sense of ‘conscious’? With regards to some senses of ‘conscious’, the answer is clearly ‘no’. But I argue there is one sense in which we should require knowledge, belief and awareness to be conscious in criminal law. In this sense, a mental state is conscious when a subject has immediate and authoritative self-knowledge of it.",
+      "authors": [
+        "Alexander Greenberg"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1093/ojls/gqag025",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Oxford Journal of Legal Studies",
+      "journal_id": "J003",
+      "origin": "crossref",
+      "title": "Consciousness and Cognitive\n                    Mens Rea",
+      "url": "https://doi.org/10.1093/ojls/gqag025"
+    },
+    {
+      "abstract": "Democratic theory usually treats legitimacy as a matter of procedure, justification, constraint or authorisation. This article argues that those dimensions are indispensable but incomplete. Democratic legitimacy also requires recognisability: citizens must experience public norms as emerging from institutions through which their values can be translated, contested and revised. Against the classical view of ochlocracy as the degeneration of the people into a crowd, the article reconstructs the ochlocratic threshold as a structural condition in which a democratic people loses collective self-recognition. It grounds this threshold in political values understood as identity-bound obligations formed in moral and civic formation environments. The article links recognition theory, alienation and democratic legitimacy, distinguishes capture from suppression, and concludes that democratic reconstruction should aim not at moral unity but at institutions capable of sustaining non-alienated self-rule under durable pluralism.",
+      "authors": [
+        "Elvio G. Russi"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1177/01914537261519046",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "origin": "crossref",
+      "title": "Democratic Recognisability and the Ochlocratic Threshold: Value Conflict and Non-Alienated Self-Rule",
+      "url": "https://doi.org/10.1177/01914537261519046"
+    },
+    {
+      "abstract": "Child marriage law reform is commonly understood as a process through which global and national legal norms are translated, adopted or resisted within local contexts. Drawing on socio-legal theories of governance, scale and legal pluralism, this article examines the implementation of Indonesia's 2019 child marriage law reform. It argues that implementation is best understood as a process unfolding through multiple governance arrangements. The findings show that differentiated governance arrangements co-existed, competed or became dominant across institutional settings. While moral regulations appear highly influential at the provincial and regency levels, technocratic forms of governance at the village level are operationalised by actors embedded in the community. These dynamics generated different understandings of puberty and marriage. The article concludes that implementation outcomes are shaped not by locality alone but by the governance arrangements through which law reform is enacted.",
+      "authors": [
+        "Agus Pratiwi"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1177/09646639261519719",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Social &amp; Legal Studies",
+      "journal_id": "J168",
+      "origin": "crossref",
+      "title": "Beyond the local: Differentiated governance and child marriage law reform in Indonesia",
+      "url": "https://doi.org/10.1177/09646639261519719"
     }
   ],
   "needs_publisher_verification": true,
-  "window_end": "2026-12-22",
-  "window_start": "2026-11-07"
+  "window_end": "2026-12-23",
+  "window_start": "2026-11-08"
 }

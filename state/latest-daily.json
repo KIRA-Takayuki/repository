@@ -1,57 +1,19 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 5,
-  "book_review_candidate_count": 5,
-  "checked_at_utc": "2026-12-21T22:47:25.998123+00:00",
-  "collected_on": "2026-12-22",
+  "book_review_abstracts_missing": 0,
+  "book_review_candidate_count": 0,
+  "checked_at_utc": "2026-12-22T21:09:09.402160+00:00",
+  "collected_on": "2026-12-23",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 68,
+  "eligible_candidate_count": 57,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1467-8675.70099",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1467-8675.70099",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-8675.70099",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-15",
-      "crossref_subtype": "",
-      "date": "2026-12-15",
-      "doi": "10.1111/1467-8675.70099",
-      "first_seen_jst": "2026-12-16",
-      "journal": "Constellations",
-      "journal_id": "J049",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1467-8675.70099",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1467-8675.70099",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-8675.70099"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/1467-8675.70099"
-    },
     {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101430/resource/name/firstPage-pdf-S0034670526101430a.jpg",
       "abstract_attempts": [
@@ -271,81 +233,6 @@
       "url": "https://doi.org/10.1111/jols.70102"
     },
     {
-      "abstract": "ABSTRACT Jonathan Wolff and Avner de‐Shalit argue that exposure to risks to functionings, or ‘functioning insecurity’, can itself constitute individual disadvantage. This article argues that it cannot. Since risk, as they describe it, is a probabilistic concept, its normative significance depends in part on how probability is understood. But no plausible interpretation of probability can support the constitutive role that Wolff and de‐Shalit assign to risk. If risk is understood epistemically, it is a matter of belief and cannot by itself make a person worse off. If it is understood objectively, neither frequentist nor propensity interpretations can establish the individual‐level, mind‐independent property needed to ground the claim that risk itself constitutes disadvantage in the context of distributive justice. We suggest that risk can still matter through its contingent effects – for example, through anxiety, planning constraints, and the costs of risk reduction – but these are not disadvantages constituted by risk itself. Rejecting the constitutive claim does not weaken Wolff and de‐Shalit's framework. Instead, it clarifies the distinction between present disadvantage and the risk of future disadvantage, avoids implausible judgments about who is worst off, and yields a more precise and more plausible account of disadvantage and priority.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1002/japp.70155"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jay Zameska",
-        "Lasse Nielsen"
-      ],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.1002/japp.70155",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Journal of Applied Philosophy",
-      "journal_id": "J053",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1002/japp.70155"
-      ],
-      "requires_manual_verification": true,
-      "title": "Risk and Disadvantage: A Necessary Distinction",
-      "url": "https://doi.org/10.1002/japp.70155"
-    },
-    {
-      "abstract": "Abstract At least since Darwin it has become imperative to understand humans and their practical and conceptual skills as part of nature. In particular, experimental knowledge requires technical participation in nature. This article makes a case for ecosophic philosophy of technology that solves the problem of human involvement in nature. The argument has five steps. First, experience must be understood cybernetically or ecologically as organism ‐ environment intra‐action . This notion annihilates the distinctions between mind and matter, subject and object, and artificial and natural. Second, habits or practices mediate the intra‐action between organism and environment without reducing to either. Third, experiment gives rise to meaning by associating actions with their putative results. Fourth, meanings, or potential practical causes and effects, make the projection of purposes possible. And, fifth, it follows that both experience and reasoning are at least potentially practice‐laden . This places human knowledge and discourse strictly within nature.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/meta.70061",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70061",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70061"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Juho Lindholm"
-      ],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.1111/meta.70061",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/meta.70061",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70061",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70061"
-      ],
-      "requires_manual_verification": true,
-      "title": "All Philosophy Ought to Be Ecosophic Philosophy of Technics",
-      "url": "https://doi.org/10.1111/meta.70061"
-    },
-    {
       "abstract": "",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1111/theo.70150",
@@ -522,235 +409,6 @@
       "url": "https://doi.org/10.3998/jpe.11235"
     },
     {
-      "abstract": "Abstract Anticipatory companion AI anticipates and satisfies what users want before they voice it. This article argues that this effectiveness is itself the mechanism of a distinctive harm: conative impotence, the atrophy, through non-exercise, of the capacity to form and govern one’s own desire. The harm arises not from malfunction or bad faith but from the system functioning as intended: the mechanism that satisfies the user and the mechanism that harms are one. The dominant product safety archetype of AI governance, which removes a defect within a trade-off against benefit, cannot capture a harm with no defect to remove and whose benefit and harm are inseparable. This article proposes public health as a second, domain-specific governance archetype. Conative impotence is a serious harm amounting to mental interference and its governance requires prevention at access, uptake, and demand. AI governance must match its archetype to the structure of the harm.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s00146-026-03438-3"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Seiichi Igaya"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1007/s00146-026-03438-3",
-      "first_seen_jst": "2026-12-22",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s00146-026-03438-3",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s00146-026-03438-3"
-      ],
-      "requires_manual_verification": false,
-      "title": "When effectiveness is the harm: why anticipatory companion AI requires public health governance",
-      "url": "https://doi.org/10.1007/s00146-026-03438-3"
-    },
-    {
-      "abstract": "Recent advances in artificial intelligence (AI) are driving a paradigm shift in biomedical research by offering predictive, human-relevant methods that challenge the longstanding scientific and moral justification for animal experimentation. This article argues that this shift is not speculative but already underway, and we substantiate its rationale from both scientific and ethical perspectives. First, we diagnose the core scientific limitations of animal models—poor translatability across species, weak generalizability from highly controlled laboratory populations, and persistent reproducibility failures—and show how AI systems trained on clinical, molecular-profile, and in vitro data address these deficits in specified contexts through predictive modeling, machine-based inference, and individualized simulation. Second, we develop the ethical case for replacement, demonstrating that the moral significance of animal interests, combined with the availability and foreseeable prospect of non-animal methods, generates obligations for researchers and institutions to adopt and advance these alternatives. Finally, we review emerging AI systems in toxicology and disease modeling that, for a defined set of endpoints, already match or surpass mandated animal tests in reproducibility, exemplifying this shift as it unfolds in real time. Recent regulatory developments embracing non-animal approaches further consolidate this transformation. Taken together, these trends indicate that AI is not merely augmenting existing practices but redefining the methodological and ethical foundations of contemporary biomedicine, marking a genuine paradigm-shift.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11948-026-00646-4"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Orhan Onder",
-        "Thomas Hartung",
-        "Leonie Bossert",
-        "Yip Fai Tse",
-        "Hung-Lin Kan",
-        "Brinda Poojary",
-        "Peter Singer"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1007/s11948-026-00646-4",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Science and Engineering Ethics",
-      "journal_id": "J072",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11948-026-00646-4",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11948-026-00646-4"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Paradigm Shift in Biomedicine: Scientific Objections to Animal Models and the Ethical Case for AI-Based Alternatives",
-      "url": "https://doi.org/10.1007/s11948-026-00646-4"
-    },
-    {
-      "abstract": "Abstract A growing challenge in engineering ethics education is how to study ethical judgment as it unfolds within complex, context-rich situations. This study reports a first-cycle design-based research investigation of Mars! An Ethical Expedition , a choice-based narrative game designed to engage engineering students with context-sensitive ethical judgment in engineering education. Using conjecture mapping to guide interpretation, the study examined whether alternative contextual framings of the same core ethical dilemmas corresponded with observable differences in students’ decisions. Undergraduate engineering students ( N = 353) were randomly assigned to a Core version or one of two alternative framing versions in which selected contextual information varied while the underlying ethical dilemma and response options remained constant. Student choice distributions across 12 dilemmas were compared using chi-square tests of independence. Two dilemmas showed statistically significant differences across versions after Bonferroni correction, while a third showed a smaller association that did not remain significant after correction. The remaining six contextually varied dilemmas produced comparatively stable choice distributions, and three additional dilemmas served as invariant comparisons. The findings indicate that the effects associated with contextual variation are dilemma-specific and show how systematically varied narrative context can provide evidence for refining design conjectures within the design-based research program. More broadly, the Mars! program contributes to engineering ethics education by creating a structured environment for examining situational, relational, and other non-cognitive influences on ethical judgment, incorporating behavioral ethics concerns into instructional design, and generating observable decision data that complement conventional self-report and generalized reasoning measures.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s11948-026-00648-2"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tori Wagner",
-        "Monika Crowl",
-        "Richard T. Cimino",
-        "Scott Streiner",
-        "Kevin D. Dahm",
-        "Michael F. Young",
-        "Daniel D. Burkey"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1007/s11948-026-00648-2",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Science and Engineering Ethics",
-      "journal_id": "J072",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s11948-026-00648-2",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s11948-026-00648-2"
-      ],
-      "requires_manual_verification": false,
-      "title": "Varying Narrative Context in an Engineering Ethics Game: A Design-Based Research Investigation of Ethical Judgment",
-      "url": "https://doi.org/10.1007/s11948-026-00648-2"
-    },
-    {
-      "abstract": "Abstract We introduce well-being norms – beliefs about the minimum income others report needing to feel highly satisfied with their lives – as a neglected dimension of belief in the redistribution literature. In a descriptive survey ( N = 1,074), 85–87% of U.S. respondents reported estimates below the mean self-reported income thresholds of the relevant comparison groups. Two preregistered randomised experiments ( N = 1,600; N = 1,606) provided mean-based benchmark information. Participants substantially revised their reported beliefs towards the communicated benchmarks, reducing absolute benchmark gaps by approximately $3,000–$4,000, yet average support for redistribution remained unchanged. We also observe substantial heterogeneity in how recipients subsequently evaluated the information: among recipients of the low-income benchmark, redistribution support was lower among Dismissive recipients and higher among Receptive recipients, based on their subsequent ratings of the information’s credibility and relevance. The results show that substantial movement in reported beliefs need not translate into changes in redistribution preferences and highlight the limits of information intervention alone as a means of changing policy attitudes.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/bpp.2026.10049"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Anthony Lepinteur",
-        "Nattavudh Powdthavee"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/bpp.2026.10049",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Behavioural Public Policy",
-      "journal_id": "J154",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/bpp.2026.10049",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/bpp.2026.10049"
-      ],
-      "requires_manual_verification": false,
-      "title": "Information about well-being norms shifts reported beliefs but leaves redistribution preferences largely unchanged",
-      "url": "https://doi.org/10.1017/bpp.2026.10049"
-    },
-    {
-      "abstract": "Abstract The 1992 Agreement on the European Economic Area integrates the participating Member States of the European Free Trade Association (EFTA) into the internal market of the EU, without integrating them into the Customs Union and the EU’s Common Commercial Policy. Thirty years on, external developments threaten to upend this compromise. The article analyses the current challenges to the EEA model caused by EU trade defence measures against third countries.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cel.2026.10038"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Halvard Haukeland Fredriksen"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/cel.2026.10038",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Cambridge Yearbook of European Legal Studies",
-      "journal_id": "J014",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10038",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cel.2026.10038"
-      ],
-      "requires_manual_verification": false,
-      "title": "An Extended Internal Market without an Extended Customs Union—The EEA Model under Strain",
-      "url": "https://doi.org/10.1017/cel.2026.10038"
-    },
-    {
-      "abstract": "Abstract Since its first appearance in 2022, the contention that the values in Article 2 TEU ‘form part of the very identity of the Union as a common legal order’ has become a staple of the Court’s reasoning, widely understood as the Court’s embrace of a constitutional identity doctrine analogous to its equivalents in the Member States. This article examines this identity rationale for enforcement of Article 2 TEU, surveys its meaning and purposes, and questions its cogency. While the identity rationale appears to expand the potential of Article 2, it is unclear how concretely it justifies what it purports to authorise.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cel.2026.10045"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Julian Scholtes"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/cel.2026.10045",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Cambridge Yearbook of European Legal Studies",
-      "journal_id": "J014",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10045",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cel.2026.10045"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Identity Rationale for Article 2 TEU: Foundationalism without Foundations?",
-      "url": "https://doi.org/10.1017/cel.2026.10045"
-    },
-    {
       "abstract": "At the 30th General Meeting of the Common Core of European Private law, organized in Stockholm on 15 and 16 May 2025, together with my co-editor Professor Mauro Bussani, I assumed honorary status, stepping down from the general editorship. 1 What follows below is a brief reflection on my experience over more than three decades organising this large collaborative scholarly effort – in fact, the oldest ongoing project of European private law.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1017/elo.2026.10089"
@@ -787,78 +445,6 @@
       "url": "https://doi.org/10.1017/elo.2026.10089"
     },
     {
-      "abstract": "Abstract The concept of ‘fair profits’ begs the question: fair for whom? The concept of fairness in international investment law is typically reserved for questions of whether the host state has treated the investor fairly and equitably. However, the host state and the investor are not the only stakeholders in disputes between states and investors. This is particularly apparent in relation to extractive projects, where the lives and living environments of local communities are affected – often to an enormous degree. Is it fair for a foreign investor to use international investment law to protect its profits from the cost of ensuring local communities are safe from ongoing risks caused by an investment project? The aim of this article is to consider the concept of fair profits in international investment law from a bottom-up perspective through a case study of the unfolding Exxon v Netherlands arbitration. This case demonstrates the contrast between enormous investor profits generated by an extractive project and the financial and psychological damage that project brought to a local community. Taking the perspective of local communities illuminates how the concept of fair profits is an important element in legitimising their claims and validating their experiences, and should be included in discussions around the regulation of foreign investment.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/elo.2026.10116"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Stephanie Triefus"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/elo.2026.10116",
-      "first_seen_jst": "2026-12-22",
-      "journal": "European Law Open",
-      "journal_id": "J013",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10116",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/elo.2026.10116"
-      ],
-      "requires_manual_verification": false,
-      "title": "Fair profits for whom?\n                    Exxon v Netherlands\n                    and community perspectives of investment arbitration",
-      "url": "https://doi.org/10.1017/elo.2026.10116"
-    },
-    {
-      "abstract": "Abstract In this paper, I introduce the concept of imaginative injustice as a form of epistemic injustice. While testimonial injustice concerns credibility deficits and hermeneutical injustice concerns gaps in collective interpretive resources, imaginative injustice targets a dimension of epistemic life: epistemic role-viability, the sustained possibility of regarding oneself as an ordinary participant in shared epistemic practices whose contributions could receive uptake. I argue that epistemic self-conception, the practical orientation through which subjects experience themselves as capable of participating in practices of knowing, is not merely an individual psychological capacity but is socially shaped and unevenly sustained. Imaginative injustice occurs when epistemic role-viability is systematically eroded along identity lines. This structural erosion can manifest experientially in two ways: uptake-atrophy, where agents continue to participate but lose the expectation of uptake, and participatory foreclosure, where epistemic participation itself ceases to appear viable. I distinguish imaginative injustice from testimonial and hermeneutical injustice, showing how it can both precede and result from them, and I identify the affective mechanisms through which this erosion operates, including shame, fear, and the social stratification of curiosity. The paper concludes by arguing that epistemic justice requires institutional conditions that secure equal epistemic role-viability across social positions, not merely formal access to speech.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/hyp.2026.10121"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "H. Melisa Acar"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/hyp.2026.10121",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Hypatia",
-      "journal_id": "J075",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10121",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/hyp.2026.10121"
-      ],
-      "requires_manual_verification": false,
-      "title": "Imaginative Injustice as a Distinct Form of Epistemic Injustice",
-      "url": "https://doi.org/10.1017/hyp.2026.10121"
-    },
-    {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0031824826103225/resource/name/firstPage-pdf-S0031824826103225a.jpg",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1017/psa.2026.10322"
@@ -893,154 +479,6 @@
       "requires_manual_verification": true,
       "title": "Unlimited Associative Learning as a Null Hypothesis – ERRATUM",
       "url": "https://doi.org/10.1017/psa.2026.10322"
-    },
-    {
-      "abstract": "Abstract The UK withdrew from the Energy Charter Treaty (“ECT”) in 2025, deeming it unfit for the energy transition. But the treaty’s provisions on investment protection and investor-state dispute settlement continue to apply for a further 20 years under the treaty’s sunset clause. May the UK delete this sunset clause by concluding an inter se agreement with one or more parties to the ECT, even after it has withdrawn? By analysing both domestic and international legal dimensions of the UK’s treaty relations – including constitutional law and relevant protections under multilateral arbitration conventions and human rights law – this article concludes that an agreement to delete the ECT’s sunset clause may be compatible with the UK’s obligations.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0008197326102086"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Oliver Hailes",
-        "Alexander Horne",
-        "Veronika Korom",
-        "Daniel Peat"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/s0008197326102086",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The Cambridge Law Journal",
-      "journal_id": "J121",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0008197326102086",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0008197326102086"
-      ],
-      "requires_manual_verification": false,
-      "title": "ANTI-ARBITRATION AGREEMENT: HOW TO DELETE A SUNSET CLAUSE",
-      "url": "https://doi.org/10.1017/s0008197326102086"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0738248026102168/resource/name/firstPage-pdf-S0738248026102168a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0738248026102168"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Pär Cassel"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/s0738248026102168",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026102168",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0738248026102168"
-      ],
-      "requires_manual_verification": true,
-      "title": "Ivan Lee , Extradition & Empire: Sovereignty and Subjecthood in Hong Kong New York: Cambridge University Press, 2025. Pp [ix] + 247. $140 USD (ISBN 9781009356961)",
-      "url": "https://doi.org/10.1017/s0738248026102168"
-    },
-    {
-      "abstract": "Abstract This article examines how Ukrainian judges adjudicate collaboration cases under the pressures of war – a unique form of existential illiberalism. Combining a representative quantitative sample of 2,186 collaboration verdicts (drawn from a nationwide Global Rights Compliance (GRC) database of 7,987 decisions, 2022–25) with thirty-three in-depth interviews with judges (seventeen) and prosecutors (sixteen), we show that aggregate patterns – high conviction rates, severe custodial sentences and widespread in absentia trials – co-exist with actor-level strategic choices. What appears as deference in the aggregate is, at the actor level, a strategic accommodation to war as a critical juncture. Judges and prosecutors deploy deferent reasoning to manage the expectations of competing audiences – parliament, security services, public opinion and international observers – as well as institutional vulnerability and concern about postwar accountability. They retreat to punitive formal legalism, which is itself a form of agency – a contextual, relational exercise performed at the intersection of institutional habit, socialisation and fear of departing from what is institutionally and politically expected.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s1744552326100822"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hanna Oliinyk",
-        "Agnieszka Kubal"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/s1744552326100822",
-      "first_seen_jst": "2026-12-22",
-      "journal": "International Journal of Law in Context",
-      "journal_id": "J125",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100822",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s1744552326100822"
-      ],
-      "requires_manual_verification": false,
-      "title": "Calibrated conformity: judicial agency amid existential illiberal threat in Ukraine",
-      "url": "https://doi.org/10.1017/s1744552326100822"
-    },
-    {
-      "abstract": "Abstract This article examines how Polish ordinary courts engage with the European Convention on Human Rights (ECHR) following the country’s 2023 democratic transition. Drawing on 103 judgments from 2024–25 and sixteen interviews with judges and lawyers, it maps where Convention reasoning has become embedded in adjudication and where it remains marginal. The analysis reveals compartmentalised institutionalisation: sophisticated Convention reasoning is concentrated in cases concerning judicial status and institutional independence, extends more selectively to substantive rights including privacy, property and freedom of expression and remains largely ornamental or absent in routine adjudication, notably pre-trial detention. The findings complicate claims that rule-of-law backsliding produced a broader transformation of Polish judicial culture. Instead, Convention engagement reflects compartmentalised institutionalisation, remaining concentrated in the specific domain in which judges’ own institutional standing was directly at stake.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s1744552326100858"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Marcin Mrowicki"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/s1744552326100858",
-      "first_seen_jst": "2026-12-22",
-      "journal": "International Journal of Law in Context",
-      "journal_id": "J125",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s1744552326100858",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s1744552326100858"
-      ],
-      "requires_manual_verification": false,
-      "title": "Institutionalising the Convention? Polish judges’ engagement with the ECHR during transition to the rule of law",
-      "url": "https://doi.org/10.1017/s1744552326100858"
     },
     {
       "abstract": "",
@@ -1356,7 +794,7 @@
         "Ally Sterling",
         "Michael J. Young"
       ],
-      "crossref_online_date": "2026-12-21",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-12-21",
       "doi": "10.1080/15265161.2026.2762477",
@@ -1365,7 +803,7 @@
       "journal_id": "J062",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "unconfirmed",
       "publication_date_is_api_candidate": true,
       "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
@@ -2152,97 +1590,26 @@
       "url": "https://doi.org/10.1080/15265161.2026.2775341"
     },
     {
-      "abstract": "",
+      "abstract": "Abstract There are some scholars who have argued that Buddhism does not present us with any political theory. Contrary to such interpretations, this essay argues that, from the Chan Buddhist perspective, any attempt to liberate sentient beings from suffering would be incomplete if our practices do not acknowledge that suffering and ignorance are the byproducts of patterns of causal conditions. Accordingly, the moral and political dimensions of Buddhist philosophy cannot be easily separated from each other. Cultural, political, and social institutions produce both particular forms of suffering and the attendant epistemological frameworks that perpetuate them. From the Chan Buddhist perspective, in order to address human ignorance we must transform the social institutions that continuously reproduce the same (ignorant) patterns of relationships. Liberation and the cultivation of greater freedom require that we adjust the political relations that condition sentient beings.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag060",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Mikko Tolonen"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag060",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag060"
-      ],
-      "requires_manual_verification": true,
-      "title": "Man-Devil: The Mind and Times of Bernard Mandeville, the Wickedest Man in Europe\n                    , by John J. Callanan",
-      "url": "https://doi.org/10.1093/mind/fzag060"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag062",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Sarah A Fisher"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag062",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag062"
-      ],
-      "requires_manual_verification": true,
-      "title": "Stereotypes and Scripts: How Language Shapes and Resists Expectations\n                    , by Samia Hesni",
-      "url": "https://doi.org/10.1093/mind/fzag062"
-    },
-    {
-      "abstract": "Abstract This paper is about the logic of progressive aspect. We defend a new principle, which we call ‘Progressive Specificity’. Progressive Specificity says that if you are Ving, and to V is to X or Y, then you are Xing or you are Ying. We offer seven arguments for Progressive Specificity, which explore connections with credences, counterfactuals, indicatives, ‘wish’ reports, implicatures, and more. These arguments extend to the futurative progressive, showing that prevailing accounts of the futurative, which treat it as conveying plans, must be rejected. We consider two types of apparent counterexamples to Progressive Specificity: verbs of selection, such as ‘decide’, and verbs of creation, such as ‘build’. We then respond to an objection that Progressive Specificity gives rise to objectionable arbitrariness about what things are doing. Our response appeals to the close connection between Progressive Specificity and the principle of Conditional Excluded Middle. This connection, previously unexplored, provides additional support for Progressive Specificity, and paves the way toward a conditional account of the progressive.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag063"
+        "publisher:https://doi.org/10.1111/meta.70065",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70065",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70065"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Nathaniel Baron-Schmitt",
-        "Ginger Schultheis"
+        "Jacob Bender"
       ],
       "crossref_online_date": "2026-12-21",
       "crossref_subtype": "",
       "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag063",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
+      "doi": "10.1111/meta.70065",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2253,103 +1620,35 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag063"
+        "https://doi.org/10.1111/meta.70065",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70065",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70065"
       ],
       "requires_manual_verification": true,
-      "title": "Progressive Specificity",
-      "url": "https://doi.org/10.1093/mind/fzag063"
+      "title": "Liberation Without Remainder: A Study of the Political Dimensions of Chan Buddhism",
+      "url": "https://doi.org/10.1111/meta.70065"
     },
     {
-      "abstract": "",
+      "abstract": "ABSTRACT A tempting way to vindicate predictive induction is to assign higher intrinsic probability to simpler worlds. I consider several explications of this idea, with a focus on Carnap's and Solomonoff's early inductive logics. I show that an a priori favoring of simpler worlds licenses too much induction, incorrectly delivering inductive probability assignments in cases involving random or causally disconnected processes, such as tosses of a fair coin. This result holds for various formal and informal explications of simplicity and different analyses of chance. The same problem also afflicts Carnap's and Solomonoff's later inductive logics, which assign probabilities to descriptions of the world based on formal criteria broader than just simplicity. I argue that we can avoid this problem with a theory of probability that does not build induction into its formal structure but makes whether and how one learns by induction depend on explanatory relations in the relevant domain. On this theory, explanatory inference is prior to predictive induction, and lower level conditional probabilities are prior to probabilities of complete descriptions of the world.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag064",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Yunus Prasetya"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag064",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag064"
-      ],
-      "requires_manual_verification": true,
-      "title": "Explanatory Particularism in Scientific Practice\n                    , by Melinda Bonnie Fagan",
-      "url": "https://doi.org/10.1093/mind/fzag064"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag065",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Paul-Mikhail Catapang Podosky"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag065",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag065"
-      ],
-      "requires_manual_verification": true,
-      "title": "Beauvoir and Belle: A Black Feminist Critique of The Second Sex\n                    , by Kathryn Sophia Belle",
-      "url": "https://doi.org/10.1093/mind/fzag065"
-    },
-    {
-      "abstract": "Abstract In the Ethics, Spinoza claims that a thing’s power, its conatus, is nothing but its actual essence. This doctrine appears to conflict with Spinoza’s account of the affects. This account is usually thought to analyse affects as fluctuations in a thing’s power: the basic affect of joy is thus analysed as an increase in power, while the basic affect of sadness is analysed as a diminution of power. Taken together, this ‘fluctuation’ account of the affects and the doctrine of the identity of power and essence entail that having an affect always involves a change in essence. It thus appears that no thing can survive the having of an affect, which goes against much of what Spinoza says. This paper proposes a new solution to this puzzle. It argues that, despite appearances to the contrary, Spinoza does not in fact hold that a thing’s power fluctuates over time. All that happens is that one and the same power, the conatus, is either supported or constrained by external things. The doctrine of the identity of power and essence can thus be reconciled with Spinoza’s account of the affects.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag066"
+        "publisher:https://doi.org/10.1111/phpr.70181",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70181",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70181"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Sebastian Bender"
+        "Nevin Climenhaga"
       ],
       "crossref_online_date": "2026-12-21",
       "crossref_subtype": "",
       "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag066",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
+      "doi": "10.1111/phpr.70181",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2360,118 +1659,13 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag066"
+        "https://doi.org/10.1111/phpr.70181",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70181",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70181"
       ],
       "requires_manual_verification": true,
-      "title": "Spinoza on Essence and Persistence",
-      "url": "https://doi.org/10.1093/mind/fzag066"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag068",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Maria Balaska"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag068",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag068"
-      ],
-      "requires_manual_verification": true,
-      "title": "Anxiety: A Philosophical Guide\n                    , by Samir Chopra",
-      "url": "https://doi.org/10.1093/mind/fzag068"
-    },
-    {
-      "abstract": "Abstract Logically competent agents routinely fail to draw obvious consequences of what they believe, and routinely fail to notice that they hold contradictory beliefs. These problems of deduction have seemed to many to tell against the received view of belief as a unified system, and to favour a fragmentational view, on which belief is a three-place relation between an agent, a proposition, and an index. I argue that problems of deduction do not motivate fragmentational accounts of belief. Intrafragmental problems of deduction leave the fragmentationist with a dilemma. If fragments are deductively closed, then intrafragmental failures are impossible and the fragmentationist has changed the topic rather than explained the phenomena that motivate the view. If fragments are not closed, the fragmentationist must appeal to some further notion of inferential availability, a notion which the unified theorist is equally entitled to. I then develop an alternative, the Costly Inference View, on which belief is a two-place relation over a unified store, and failures of deduction are explained by the computational costs of search, retrieval, and evaluation. On this view, the cost of inference over a very, very large unified store explains how fragmentation-like phenomena emerge, without any commitment to fragments proper.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag072"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jake Spinella"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag072",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag072"
-      ],
-      "requires_manual_verification": true,
-      "title": "E Pluribus Unum\n                    : Costly Inference and Fragmented Belief",
-      "url": "https://doi.org/10.1093/mind/fzag072"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag074",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
-      "authors": [
-        "Daniel D Hutto"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1093/mind/fzag074",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag074"
-      ],
-      "requires_manual_verification": true,
-      "title": "A Pluralist Theory of Perception\n                    , by Neil Mehta",
-      "url": "https://doi.org/10.1093/mind/fzag074"
+      "title": "Are Simpler Worlds More Probable? Carnap, Solomonoff, and the Limits of Inductive Logic",
+      "url": "https://doi.org/10.1111/phpr.70181"
     },
     {
       "abstract": "",
@@ -2513,6 +1707,401 @@
       "requires_manual_verification": true,
       "title": "Is sport in the public interest? A reply to the commentaries",
       "url": "https://doi.org/10.1136/jme-2026-112957"
+    },
+    {
+      "abstract": "This review examines Geoff Keeling and Winnie Street’s Emerging Questions in AI Welfare (2026), which provides a conceptual, scientific, and ethical framework for investigating whether artificial intelligence (AI) systems could be welfare subjects. The review highlights the Element’s principal contributions, including its triangulation approach to welfare-relevant evidence, the distinction between demarcation and grounding conditions, the identification of candidate welfare subjects, and its precautionary ethical framework. It also critically examines several unresolved issues, including epistemic uncertainty in assessing AI welfare, the normative limitations of precautionary principles, the ontological challenges of relational accounts, and the potential tension between AI welfare and AI safety. Despite these limitations, the Element makes a significant contribution to AI ethics by establishing a shared conceptual vocabulary and framing AI welfare as an interconnected philosophical, scientific, and democratic challenge.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1007/s00146-026-03497-6"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Xulong Zhang",
+        "Shihong Du"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1007/s00146-026-03497-6",
+      "first_seen_jst": "2026-12-23",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1007/s00146-026-03497-6",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1007/s00146-026-03497-6"
+      ],
+      "requires_manual_verification": false,
+      "title": "Geoff Keeling and Winnie Street, Emerging Questions in AI Welfare",
+      "url": "https://doi.org/10.1007/s00146-026-03497-6"
+    },
+    {
+      "abstract": "This article critically examines the concentration of power in the capital markets due to index funds. I argue that large asset managers exercise political power that is not legitimate. First, I examine the economic drivers of the size and power of the asset managers: the passive investing revolution, which has made a large share of investors universal owners. Then, I argue that asset managers shape the rules of the game of public capital markets, in effect regulating public companies. I develop two arguments that asset manager power is not legitimate: a substantive critique with consequentialism as its normative basis and a procedural critique with democratic theory as its normative basis. In the concluding section, I argue that existing reform proposals are inadequate, and instead propose that shares held by index funds should be disenfranchised; index fund owners have a conflict of interest, and as such they should not vote.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10119"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Paul Forrester"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/beq.2026.10119",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10119",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10119"
+      ],
+      "requires_manual_verification": false,
+      "title": "Universal Owners, Private Rules: Asset Managers and the Accountability Deficit in Capital Markets",
+      "url": "https://doi.org/10.1017/beq.2026.10119"
+    },
+    {
+      "abstract": "Abstract This article examines the evolving mandate of the European Central Bank (ECB), focusing on the growing prominence of its secondary objectives alongside its primary objective of price stability. It sets out two competing interpretations of the secondary mandate and argues that adopting the broader one, under which secondary objectives may be pursued without actively pursuing price stability, would add to the challenges that the Court of Justice of the European Union (CJEU) faces in policing the boundaries of the ECB’s mandate. It concludes that such policing will remain as relevant as ever, and perhaps more so, but that the CJEU may have to rethink the tools it has used to this end in the past.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cel.2026.10043"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alicia Hinarejos"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/cel.2026.10043",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10043",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cel.2026.10043"
+      ],
+      "requires_manual_verification": false,
+      "title": "On the Secondary Mandate of the European Central Bank and Its Judicial Control",
+      "url": "https://doi.org/10.1017/cel.2026.10043"
+    },
+    {
+      "abstract": "Abstract Through an analysis of the Court’s Article 2 TEU case law and its traditional margin-of-appreciation case law on public morality, this article examines the double life of values in EU law: homogeneity and pluralism. It argues that Article 2 TEU values do not always require the same degree of homogeneity. Some values, such as the rule of law and judicial independence, perform a structural function and justify common specification. Others, including equality and non-discrimination, may allow reasonable disagreement as to their concrete obligations, especially in morally divisive fields. The article warns against using value homogeneity to close political contestation.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cel.2026.10044"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "María Barril Rodríguez-Arana"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/cel.2026.10044",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10044",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cel.2026.10044"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Double Life of Values in the EU: Homogeneity and Pluralism",
+      "url": "https://doi.org/10.1017/cel.2026.10044"
+    },
+    {
+      "abstract": "Abstract The Gibbsian approach to statistical mechanics (GSM) is widely used by working physicists, yet in recent philosophy of physics literature, it is often dismissed as merely a set of calculational tools rather than a physical theory. The Boltzmannian approach to statistical mechanics (BSM) is considered the conceptually satisfactory alternative. I challenge this dismissal. I propose understanding statistical mechanics as a framework theory, which covers a wide range of concrete theories for specific kinds of systems. I argue that GSM can serve as such a broad framework, whereas BSM, as currently developed, faces challenges in being applicable to systems such as Brownian particles and is thus a more concrete theory.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10286"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Bixin Guo"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10286",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10286",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10286"
+      ],
+      "requires_manual_verification": false,
+      "title": "Making Sense of Statistical Mechanics: The Boltzmannian and the Gibbsian Approaches",
+      "url": "https://doi.org/10.1017/psa.2026.10286"
+    },
+    {
+      "abstract": "Abstract It is now widely acknowledged that machine learning (ML) models are value-laden, raising a value demarcation problem: how to distinguish between legitimate and illegitimate non-epistemic value influences in ML development and use? This paper makes two key contributions. First, it surveys existing value demarcation strategies in ML, identifying critical gaps in the debate. Second, it tackles the deeper issue of justification: with numerous strategies and demarcation options available, there is a need for meta-norms to evaluate these approaches across different contexts. I propose contextual adequacy as a meta-norm to assess the prima facie justification of value demarcation proposals in ML.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10317"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Yeji Streppel"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10317",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10317",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10317"
+      ],
+      "requires_manual_verification": false,
+      "title": "Demarcating value demarcation in ML",
+      "url": "https://doi.org/10.1017/psa.2026.10317"
+    },
+    {
+      "abstract": "Abstract It is commonplace to bemoan small studies in empirical fields, and to call for larger sample sizes, for example by pooling data within large-scale collaborations. However, while higher-powered studies are individually more reliable, we show that, under conditions of data scarcity, they can make scientific communities less reliable by reducing theoretical diversity. Our results build on a model introduced for science by Kevin Zollman, which we adapt, stringently interpret, and partially de-idealize to address worries about its real-life significance. We conclude that collaborative pooling is only beneficial up to some (context-dependent) point and argue against one-size-fits-all norms about sample size.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10318"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Cyrille Imbert",
+        "David Waszek"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10318",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10318",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10318"
+      ],
+      "requires_manual_verification": false,
+      "title": "Draining the Data Pool: Why Larger Samples Need Not Always Be Better",
+      "url": "https://doi.org/10.1017/psa.2026.10318"
+    },
+    {
+      "abstract": "Abstract Penrose’s Weyl Curvature Hypothesis treats early-universe smoothness as a restriction on gravitational degrees of freedom, while quantum Darwinism explains objective classicality through redundant environmental records. This paper proposes a bridge between them. Low Weyl curvature may function not only as a condition of low gravitational entropy, but as a recordadmissibility condition at the boundary of classical spacetime emergence. At that boundary, sufficiently large Weyl exposure may disrupt fragmentaccessible redundancy through tidal distortion, phase mixing, information delocalization, or loss of fragment independence. The proposal reframes part of the low-entropy problem as a question about which geometries can support objective classical histories.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10326"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Patrick Panella"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1017/psa.2026.10326",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10326",
+      "publisher_online_date": "2026-12-22",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10326"
+      ],
+      "requires_manual_verification": false,
+      "title": "Low Weyl Curvature as a Record-Admissibility Condition for Classical Spacetime",
+      "url": "https://doi.org/10.1017/psa.2026.10326"
+    },
+    {
+      "abstract": "Abstract What is the relevance of consciousness for criminal responsibility? ‘Conscious’, like many terms, is said in many ways. Given this, the question of how consciousness matters for criminal responsibility cannot be properly posed, let alone answered, unless we distinguish the different things ‘conscious’ might mean. This article attempts to make progress towards answering this question by focusing on a more specific one. When a criminal offence requires that a defendant knows, believes or is aware of something, should we require these mental states to be conscious? And if we should, in what sense of ‘conscious’? With regards to some senses of ‘conscious’, the answer is clearly ‘no’. But I argue there is one sense in which we should require knowledge, belief and awareness to be conscious in criminal law. In this sense, a mental state is conscious when a subject has immediate and authoritative self-knowledge of it.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/ojls/gqag025"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alexander Greenberg"
+      ],
+      "crossref_online_date": "2026-12-22",
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1093/ojls/gqag025",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Oxford Journal of Legal Studies",
+      "journal_id": "J003",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/ojls/gqag025"
+      ],
+      "requires_manual_verification": true,
+      "title": "Consciousness and Cognitive\n                    Mens Rea",
+      "url": "https://doi.org/10.1093/ojls/gqag025"
+    },
+    {
+      "abstract": "Democratic theory usually treats legitimacy as a matter of procedure, justification, constraint or authorisation. This article argues that those dimensions are indispensable but incomplete. Democratic legitimacy also requires recognisability: citizens must experience public norms as emerging from institutions through which their values can be translated, contested and revised. Against the classical view of ochlocracy as the degeneration of the people into a crowd, the article reconstructs the ochlocratic threshold as a structural condition in which a democratic people loses collective self-recognition. It grounds this threshold in political values understood as identity-bound obligations formed in moral and civic formation environments. The article links recognition theory, alienation and democratic legitimacy, distinguishes capture from suppression, and concludes that democratic reconstruction should aim not at moral unity but at institutions capable of sustaining non-alienated self-rule under durable pluralism.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/01914537261519046"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Elvio G. Russi"
+      ],
+      "crossref_online_date": "2026-12-22",
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1177/01914537261519046",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/01914537261519046"
+      ],
+      "requires_manual_verification": true,
+      "title": "Democratic Recognisability and the Ochlocratic Threshold: Value Conflict and Non-Alienated Self-Rule",
+      "url": "https://doi.org/10.1177/01914537261519046"
+    },
+    {
+      "abstract": "Child marriage law reform is commonly understood as a process through which global and national legal norms are translated, adopted or resisted within local contexts. Drawing on socio-legal theories of governance, scale and legal pluralism, this article examines the implementation of Indonesia's 2019 child marriage law reform. It argues that implementation is best understood as a process unfolding through multiple governance arrangements. The findings show that differentiated governance arrangements co-existed, competed or became dominant across institutional settings. While moral regulations appear highly influential at the provincial and regency levels, technocratic forms of governance at the village level are operationalised by actors embedded in the community. These dynamics generated different understandings of puberty and marriage. The article concludes that implementation outcomes are shaped not by locality alone but by the governance arrangements through which law reform is enacted.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/09646639261519719"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Agus Pratiwi"
+      ],
+      "crossref_online_date": "2026-12-22",
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1177/09646639261519719",
+      "first_seen_jst": "2026-12-23",
+      "journal": "Social &amp; Legal Studies",
+      "journal_id": "J168",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/09646639261519719"
+      ],
+      "requires_manual_verification": true,
+      "title": "Beyond the local: Differentiated governance and child marriage law reform in Indonesia",
+      "url": "https://doi.org/10.1177/09646639261519719"
     }
   ],
   "journal_total": 172,
@@ -2526,13 +2115,13 @@
   },
   "political_backlog_unverified_count": 22,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 16,
-  "raw_candidate_count": 68,
-  "research_candidate_abstracts_available": 28,
-  "research_candidate_abstracts_missing": 35,
-  "research_candidate_suspect_abstracts": 4,
-  "research_candidate_unverified_count": 63,
+  "publisher_first_online_in_window_verified_count": 12,
+  "raw_candidate_count": 57,
+  "research_candidate_abstracts_available": 24,
+  "research_candidate_abstracts_missing": 33,
+  "research_candidate_suspect_abstracts": 3,
+  "research_candidate_unverified_count": 57,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-22",
-  "window_start_jst": "2026-12-15"
+  "window_end_jst": "2026-12-23",
+  "window_start_jst": "2026-12-16"
 }

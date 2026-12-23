@@ -1,0 +1,45 @@
+{
+  "description": "Substantively introduced publisher-only articles without DOI; use canonical article URL plus title, author and volume/issue for deduplication.",
+  "articles": [
+    {
+      "url": "https://journals.library.brocku.ca/index.php/CJPP/article/view/5307",
+      "journal_id": "J177",
+      "author": "Mark Kingwell",
+      "title": "The Idea of Canada: Is There a Postmodern Nationalism?",
+      "volume": 1,
+      "issue": 1,
+      "publication_date": "2026-07-15",
+      "introduced_on": "2026-12-24"
+    },
+    {
+      "url": "https://journals.library.brocku.ca/index.php/CJPP/article/view/5426",
+      "journal_id": "J177",
+      "author": "Timothy Berk",
+      "title": "Canadian Confrontations with Heidegger: George Grant and Charles Taylor",
+      "volume": 1,
+      "issue": 1,
+      "publication_date": "2026-07-15",
+      "introduced_on": "2026-12-24"
+    },
+    {
+      "url": "https://journals.library.brocku.ca/index.php/CJPP/article/view/5189",
+      "journal_id": "J177",
+      "author": "Jeffrey Noonan",
+      "title": "If Philosophy is its Own Time Comprehended in Thought, is it Also its Own Space Comprehended in Thought?",
+      "volume": 1,
+      "issue": 1,
+      "publication_date": "2026-07-15",
+      "introduced_on": "2026-12-24"
+    },
+    {
+      "url": "https://journals.library.brocku.ca/index.php/CJPP/article/view/5481",
+      "journal_id": "J177",
+      "author": "Eric Wilkinson",
+      "title": "A Brief History of Canadian Political Philosophy",
+      "volume": 1,
+      "issue": 1,
+      "publication_date": "2026-07-15",
+      "introduced_on": "2026-12-24"
+    }
+  ]
+}

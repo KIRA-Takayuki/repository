@@ -2,7 +2,7 @@
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
   "total": 172,
-  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history. 2026-12-10: 172 journals in automated DOI monitoring; four journals lacking verifiable current DOI feeds are preserved separately under publisher_only_journals, with original IDs and official URLs. The four do not count as successful automatic scans.",
+  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history. 2026-12-10: 172 journals in automated DOI monitoring; four journals lacking verifiable current DOI feeds are preserved separately under publisher_only_journals, with original IDs and official URLs. The four do not count as successful automatic scans. 2026-12-23: J177 The Canadian Journal of Political Philosophy added to publisher-only monitoring; total roster 177 (172 automated DOI + 5 publisher-only).",
   "journals": [
     {
       "id": "J001",
@@ -2538,6 +2538,21 @@
       "last_new_doi": null,
       "abbrev": "Law Q. Rev.",
       "automatic_exclusion": "Both Crossref journal endpoints return 404. Matched OpenAlex print source ends in 2021; publisher subscription page is not a current article feed."
+    },
+    {
+      "id": "J177",
+      "category": "政治哲学",
+      "journal": "The Canadian Journal of Political Philosophy",
+      "site": "https://journals.library.brocku.ca/index.php/CJPP/issue/archive",
+      "domain": "journals.library.brocku.ca",
+      "platform": "Brock University Library (OJS)",
+      "issn": null,
+      "openalex_id": null,
+      "source_method": "publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "automatic_exclusion": "New journal; publisher issue and article pages verified, but no ISSN or DOI feed established. Monitor publisher directly."
     }
   ]
 }

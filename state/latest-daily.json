@@ -1,16 +1,16 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-22T21:09:09.402160+00:00",
-  "collected_on": "2026-12-23",
+  "book_review_abstracts_missing": 1,
+  "book_review_candidate_count": 1,
+  "checked_at_utc": "2026-12-23T20:55:02.871928+00:00",
+  "collected_on": "2026-12-24",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 57,
+  "eligible_candidate_count": 56,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
@@ -794,7 +794,7 @@
         "Ally Sterling",
         "Michael J. Young"
       ],
-      "crossref_online_date": null,
+      "crossref_online_date": "2026-12-21",
       "crossref_subtype": "",
       "date": "2026-12-21",
       "doi": "10.1080/15265161.2026.2762477",
@@ -803,7 +803,7 @@
       "journal_id": "J062",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_evidence_level": "crossref_published_online_only",
       "publication_date_is_api_candidate": true,
       "publisher_check_status": "publisher_request_failed_HTTPError",
       "publisher_date_conflict": false,
@@ -1590,84 +1590,6 @@
       "url": "https://doi.org/10.1080/15265161.2026.2775341"
     },
     {
-      "abstract": "Abstract There are some scholars who have argued that Buddhism does not present us with any political theory. Contrary to such interpretations, this essay argues that, from the Chan Buddhist perspective, any attempt to liberate sentient beings from suffering would be incomplete if our practices do not acknowledge that suffering and ignorance are the byproducts of patterns of causal conditions. Accordingly, the moral and political dimensions of Buddhist philosophy cannot be easily separated from each other. Cultural, political, and social institutions produce both particular forms of suffering and the attendant epistemological frameworks that perpetuate them. From the Chan Buddhist perspective, in order to address human ignorance we must transform the social institutions that continuously reproduce the same (ignorant) patterns of relationships. Liberation and the cultivation of greater freedom require that we adjust the political relations that condition sentient beings.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/meta.70065",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70065",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70065"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jacob Bender"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1111/meta.70065",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/meta.70065",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70065",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70065"
-      ],
-      "requires_manual_verification": true,
-      "title": "Liberation Without Remainder: A Study of the Political Dimensions of Chan Buddhism",
-      "url": "https://doi.org/10.1111/meta.70065"
-    },
-    {
-      "abstract": "ABSTRACT A tempting way to vindicate predictive induction is to assign higher intrinsic probability to simpler worlds. I consider several explications of this idea, with a focus on Carnap's and Solomonoff's early inductive logics. I show that an a priori favoring of simpler worlds licenses too much induction, incorrectly delivering inductive probability assignments in cases involving random or causally disconnected processes, such as tosses of a fair coin. This result holds for various formal and informal explications of simplicity and different analyses of chance. The same problem also afflicts Carnap's and Solomonoff's later inductive logics, which assign probabilities to descriptions of the world based on formal criteria broader than just simplicity. I argue that we can avoid this problem with a theory of probability that does not build induction into its formal structure but makes whether and how one learns by induction depend on explanatory relations in the relevant domain. On this theory, explanatory inference is prior to predictive induction, and lower level conditional probabilities are prior to probabilities of complete descriptions of the world.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70181",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70181",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70181"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Nevin Climenhaga"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1111/phpr.70181",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70181",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70181",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70181"
-      ],
-      "requires_manual_verification": true,
-      "title": "Are Simpler Worlds More Probable? Carnap, Solomonoff, and the Limits of Inductive Logic",
-      "url": "https://doi.org/10.1111/phpr.70181"
-    },
-    {
       "abstract": "",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1136/jme-2026-112957",
@@ -1709,314 +1631,25 @@
       "url": "https://doi.org/10.1136/jme-2026-112957"
     },
     {
-      "abstract": "This review examines Geoff Keeling and Winnie Street’s Emerging Questions in AI Welfare (2026), which provides a conceptual, scientific, and ethical framework for investigating whether artificial intelligence (AI) systems could be welfare subjects. The review highlights the Element’s principal contributions, including its triangulation approach to welfare-relevant evidence, the distinction between demarcation and grounding conditions, the identification of candidate welfare subjects, and its precautionary ethical framework. It also critically examines several unresolved issues, including epistemic uncertainty in assessing AI welfare, the normative limitations of precautionary principles, the ontological challenges of relational accounts, and the potential tension between AI welfare and AI safety. Despite these limitations, the Element makes a significant contribution to AI ethics by establishing a shared conceptual vocabulary and framing AI welfare as an interconnected philosophical, scientific, and democratic challenge.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1007/s00146-026-03497-6"
+        "publisher:https://doi.org/10.1080/20403313.2026.2767994",
+        "openalex_doi"
       ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Xulong Zhang",
-        "Shihong Du"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1007/s00146-026-03497-6",
-      "first_seen_jst": "2026-12-23",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1007/s00146-026-03497-6",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1007/s00146-026-03497-6"
-      ],
-      "requires_manual_verification": false,
-      "title": "Geoff Keeling and Winnie Street, Emerging Questions in AI Welfare",
-      "url": "https://doi.org/10.1007/s00146-026-03497-6"
-    },
-    {
-      "abstract": "This article critically examines the concentration of power in the capital markets due to index funds. I argue that large asset managers exercise political power that is not legitimate. First, I examine the economic drivers of the size and power of the asset managers: the passive investing revolution, which has made a large share of investors universal owners. Then, I argue that asset managers shape the rules of the game of public capital markets, in effect regulating public companies. I develop two arguments that asset manager power is not legitimate: a substantive critique with consequentialism as its normative basis and a procedural critique with democratic theory as its normative basis. In the concluding section, I argue that existing reform proposals are inadequate, and instead propose that shares held by index funds should be disenfranchised; index fund owners have a conflict of interest, and as such they should not vote.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/beq.2026.10119"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Paul Forrester"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/beq.2026.10119",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Business Ethics Quarterly",
-      "journal_id": "J058",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10119",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/beq.2026.10119"
-      ],
-      "requires_manual_verification": false,
-      "title": "Universal Owners, Private Rules: Asset Managers and the Accountability Deficit in Capital Markets",
-      "url": "https://doi.org/10.1017/beq.2026.10119"
-    },
-    {
-      "abstract": "Abstract This article examines the evolving mandate of the European Central Bank (ECB), focusing on the growing prominence of its secondary objectives alongside its primary objective of price stability. It sets out two competing interpretations of the secondary mandate and argues that adopting the broader one, under which secondary objectives may be pursued without actively pursuing price stability, would add to the challenges that the Court of Justice of the European Union (CJEU) faces in policing the boundaries of the ECB’s mandate. It concludes that such policing will remain as relevant as ever, and perhaps more so, but that the CJEU may have to rethink the tools it has used to this end in the past.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cel.2026.10043"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Alicia Hinarejos"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/cel.2026.10043",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Cambridge Yearbook of European Legal Studies",
-      "journal_id": "J014",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10043",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cel.2026.10043"
-      ],
-      "requires_manual_verification": false,
-      "title": "On the Secondary Mandate of the European Central Bank and Its Judicial Control",
-      "url": "https://doi.org/10.1017/cel.2026.10043"
-    },
-    {
-      "abstract": "Abstract Through an analysis of the Court’s Article 2 TEU case law and its traditional margin-of-appreciation case law on public morality, this article examines the double life of values in EU law: homogeneity and pluralism. It argues that Article 2 TEU values do not always require the same degree of homogeneity. Some values, such as the rule of law and judicial independence, perform a structural function and justify common specification. Others, including equality and non-discrimination, may allow reasonable disagreement as to their concrete obligations, especially in morally divisive fields. The article warns against using value homogeneity to close political contestation.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cel.2026.10044"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "María Barril Rodríguez-Arana"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/cel.2026.10044",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Cambridge Yearbook of European Legal Studies",
-      "journal_id": "J014",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cel.2026.10044",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cel.2026.10044"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Double Life of Values in the EU: Homogeneity and Pluralism",
-      "url": "https://doi.org/10.1017/cel.2026.10044"
-    },
-    {
-      "abstract": "Abstract The Gibbsian approach to statistical mechanics (GSM) is widely used by working physicists, yet in recent philosophy of physics literature, it is often dismissed as merely a set of calculational tools rather than a physical theory. The Boltzmannian approach to statistical mechanics (BSM) is considered the conceptually satisfactory alternative. I challenge this dismissal. I propose understanding statistical mechanics as a framework theory, which covers a wide range of concrete theories for specific kinds of systems. I argue that GSM can serve as such a broad framework, whereas BSM, as currently developed, faces challenges in being applicable to systems such as Brownian particles and is thus a more concrete theory.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10286"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Bixin Guo"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/psa.2026.10286",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10286",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10286"
-      ],
-      "requires_manual_verification": false,
-      "title": "Making Sense of Statistical Mechanics: The Boltzmannian and the Gibbsian Approaches",
-      "url": "https://doi.org/10.1017/psa.2026.10286"
-    },
-    {
-      "abstract": "Abstract It is now widely acknowledged that machine learning (ML) models are value-laden, raising a value demarcation problem: how to distinguish between legitimate and illegitimate non-epistemic value influences in ML development and use? This paper makes two key contributions. First, it surveys existing value demarcation strategies in ML, identifying critical gaps in the debate. Second, it tackles the deeper issue of justification: with numerous strategies and demarcation options available, there is a need for meta-norms to evaluate these approaches across different contexts. I propose contextual adequacy as a meta-norm to assess the prima facie justification of value demarcation proposals in ML.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10317"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Yeji Streppel"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/psa.2026.10317",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10317",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10317"
-      ],
-      "requires_manual_verification": false,
-      "title": "Demarcating value demarcation in ML",
-      "url": "https://doi.org/10.1017/psa.2026.10317"
-    },
-    {
-      "abstract": "Abstract It is commonplace to bemoan small studies in empirical fields, and to call for larger sample sizes, for example by pooling data within large-scale collaborations. However, while higher-powered studies are individually more reliable, we show that, under conditions of data scarcity, they can make scientific communities less reliable by reducing theoretical diversity. Our results build on a model introduced for science by Kevin Zollman, which we adapt, stringently interpret, and partially de-idealize to address worries about its real-life significance. We conclude that collaborative pooling is only beneficial up to some (context-dependent) point and argue against one-size-fits-all norms about sample size.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10318"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Cyrille Imbert",
-        "David Waszek"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/psa.2026.10318",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10318",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10318"
-      ],
-      "requires_manual_verification": false,
-      "title": "Draining the Data Pool: Why Larger Samples Need Not Always Be Better",
-      "url": "https://doi.org/10.1017/psa.2026.10318"
-    },
-    {
-      "abstract": "Abstract Penrose’s Weyl Curvature Hypothesis treats early-universe smoothness as a restriction on gravitational degrees of freedom, while quantum Darwinism explains objective classicality through redundant environmental records. This paper proposes a bridge between them. Low Weyl curvature may function not only as a condition of low gravitational entropy, but as a recordadmissibility condition at the boundary of classical spacetime emergence. At that boundary, sufficiently large Weyl exposure may disrupt fragmentaccessible redundancy through tidal distortion, phase mixing, information delocalization, or loss of fragment independence. The proposal reframes part of the low-entropy problem as a question about which geometries can support objective classical histories.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10326"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Patrick Panella"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1017/psa.2026.10326",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10326",
-      "publisher_online_date": "2026-12-22",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10326"
-      ],
-      "requires_manual_verification": false,
-      "title": "Low Weyl Curvature as a Record-Admissibility Condition for Classical Spacetime",
-      "url": "https://doi.org/10.1017/psa.2026.10326"
-    },
-    {
-      "abstract": "Abstract What is the relevance of consciousness for criminal responsibility? ‘Conscious’, like many terms, is said in many ways. Given this, the question of how consciousness matters for criminal responsibility cannot be properly posed, let alone answered, unless we distinguish the different things ‘conscious’ might mean. This article attempts to make progress towards answering this question by focusing on a more specific one. When a criminal offence requires that a defendant knows, believes or is aware of something, should we require these mental states to be conscious? And if we should, in what sense of ‘conscious’? With regards to some senses of ‘conscious’, the answer is clearly ‘no’. But I argue there is one sense in which we should require knowledge, belief and awareness to be conscious in criminal law. In this sense, a mental state is conscious when a subject has immediate and authoritative self-knowledge of it.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/ojls/gqag025"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Alexander Greenberg"
+        "Cinzia Ruggeri"
       ],
       "crossref_online_date": "2026-12-22",
       "crossref_subtype": "",
       "date": "2026-12-22",
-      "doi": "10.1093/ojls/gqag025",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Oxford Journal of Legal Studies",
-      "journal_id": "J003",
+      "doi": "10.1080/20403313.2026.2767994",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Jurisprudence",
+      "journal_id": "J006",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2027,31 +1660,33 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1093/ojls/gqag025"
+        "https://doi.org/10.1080/20403313.2026.2767994"
       ],
       "requires_manual_verification": true,
-      "title": "Consciousness and Cognitive\n                    Mens Rea",
-      "url": "https://doi.org/10.1093/ojls/gqag025"
+      "title": "Associations and personal flourishing",
+      "url": "https://doi.org/10.1080/20403313.2026.2767994"
     },
     {
-      "abstract": "Democratic theory usually treats legitimacy as a matter of procedure, justification, constraint or authorisation. This article argues that those dimensions are indispensable but incomplete. Democratic legitimacy also requires recognisability: citizens must experience public norms as emerging from institutions through which their values can be translated, contested and revised. Against the classical view of ochlocracy as the degeneration of the people into a crowd, the article reconstructs the ochlocratic threshold as a structural condition in which a democratic people loses collective self-recognition. It grounds this threshold in political values understood as identity-bound obligations formed in moral and civic formation environments. The article links recognition theory, alienation and democratic legitimacy, distinguishes capture from suppression, and concludes that democratic reconstruction should aim not at moral unity but at institutions capable of sustaining non-alienated self-rule under durable pluralism.",
+      "abstract": "This article reconceptualises legislative consent as a process of negotiated governance within the UK's territorial constitution. Existing accounts tend to treat consent as a binary outcome – granted or withheld – framing the Sewel Convention primarily as a political safeguard of devolved competences. This article argues that such accounts underplay the structured and iterative processes through which agreement is contested, qualified and often secured in practice. Drawing on an original coding of 437 Legislative Consent Memoranda laid before the Scottish Parliament and Senedd Cymru, it provides the first longitudinal, cross‐territorial analysis of legislative consent reasoning. The analysis shows that consent functions as a process of justificatory interaction between the devolved and UK governments, in which recommendations to withhold consent routinely form part of intergovernmental engagement rather than expressions of conflict. Legislative consent thus emerges not as a binary safeguard, but as a process through which the boundaries of devolved competence are negotiated in practice.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261519046"
+        "publisher:https://doi.org/10.1111/1468-2230.70094",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70094",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70094"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Elvio G. Russi"
+        "Thomas Horsley"
       ],
       "crossref_online_date": "2026-12-22",
       "crossref_subtype": "",
       "date": "2026-12-22",
-      "doi": "10.1177/01914537261519046",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
+      "doi": "10.1111/1468-2230.70094",
+      "first_seen_jst": "2026-12-24",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2062,31 +1697,35 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261519046"
+        "https://doi.org/10.1111/1468-2230.70094",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70094",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70094"
       ],
       "requires_manual_verification": true,
-      "title": "Democratic Recognisability and the Ochlocratic Threshold: Value Conflict and Non-Alienated Self-Rule",
-      "url": "https://doi.org/10.1177/01914537261519046"
+      "title": "Legislative Consent as Negotiated Governance: An Empirical Study of Scotland and Wales",
+      "url": "https://doi.org/10.1111/1468-2230.70094"
     },
     {
-      "abstract": "Child marriage law reform is commonly understood as a process through which global and national legal norms are translated, adopted or resisted within local contexts. Drawing on socio-legal theories of governance, scale and legal pluralism, this article examines the implementation of Indonesia's 2019 child marriage law reform. It argues that implementation is best understood as a process unfolding through multiple governance arrangements. The findings show that differentiated governance arrangements co-existed, competed or became dominant across institutional settings. While moral regulations appear highly influential at the provincial and regency levels, technocratic forms of governance at the village level are operationalised by actors embedded in the community. These dynamics generated different understandings of puberty and marriage. The article concludes that implementation outcomes are shaped not by locality alone but by the governance arrangements through which law reform is enacted.",
+      "abstract": "ABSTRACT Violence justified in the name of honour has drawn persistent scholarly attention; however, dominant explanations still rely on the notion of ‘honour culture’. This framing risks cultural essentialism and analytical imprecision. Such accounts locate causality in static cultural customs and traditions, obscuring the social mechanisms through which violence against women is committed, legitimised and perpetuated. This paper uses Dave Elder‐Vass's critical realist social constructionist framework, particularly the concept of the norm circle, as a theoretically pragmatic alternative. Drawing on qualitative material from Pakistan and the UK, it conceptualises honour killings as a social practice maintained through interconnected notions of izzat and ghairat (honour), dishonour and shame that together provide justifications and the underlying mechanisms for the rules and practices that make up the honour system. The community or social groups that believe in the honour norms and are affected by the honour system's rules and practices are identified as norm circles. These are embedded in the system and intersect, operating across family, kinship, communal and institutional domains. The paper contributes a mechanism‐based explanation of how honour‐related violence is reproduced through asymmetric normative power rather than through culture as an inherent or unchanging attribute.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/09646639261519719"
+        "publisher:https://doi.org/10.1111/jtsb.70078",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70078",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70078"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Agus Pratiwi"
+        "Sadiq Bhanbhro"
       ],
       "crossref_online_date": "2026-12-22",
       "crossref_subtype": "",
       "date": "2026-12-22",
-      "doi": "10.1177/09646639261519719",
-      "first_seen_jst": "2026-12-23",
-      "journal": "Social &amp; Legal Studies",
-      "journal_id": "J168",
+      "doi": "10.1111/jtsb.70078",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Journal for the Theory of Social Behaviour",
+      "journal_id": "J175",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2097,11 +1736,361 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/09646639261519719"
+        "https://doi.org/10.1111/jtsb.70078",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70078",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70078"
       ],
       "requires_manual_verification": true,
-      "title": "Beyond the local: Differentiated governance and child marriage law reform in Indonesia",
-      "url": "https://doi.org/10.1177/09646639261519719"
+      "title": "From Honour Culture to Honour System: Rethinking Honour Killings as a Social Practice of Norm Circles",
+      "url": "https://doi.org/10.1111/jtsb.70078"
+    },
+    {
+      "abstract": "Abstract I am very grateful to Carla Faralli and to Ratio Juris for making possible this exchange among philosophers of rights and right‐holding. I am likewise grateful to Andrew Halpin and Rowan Cruft and Gopal Sreenivasan for their responses to my article “Logical Quantification and the Hohfeldian Analysis of Rights” (Kramer 2026 [this issue]). I shall reply to each of them in turn.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/raju.70038",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/raju.70038",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/raju.70038"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Matthew H. Kramer"
+      ],
+      "crossref_online_date": "2026-12-22",
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1111/raju.70038",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Ratio Juris",
+      "journal_id": "J005",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/raju.70038",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/raju.70038",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/raju.70038"
+      ],
+      "requires_manual_verification": true,
+      "title": "More on Logical Quantification and the Hohfeldian Analysis: Replies to Halpin, Cruft, and Sreenivasan",
+      "url": "https://doi.org/10.1111/raju.70038"
+    },
+    {
+      "abstract": "ABSTRACT This paper asks how moral and political concern for sentient nonhuman animals ought to affect our attitudes to war. It argues that a modest level of concern for animals greatly bolsters the case for ‘anti‐war pacifism’. Anti‐war pacifism accepts that forms of personal and political violence can sometimes be justified, but opposes war. This opposition can take one of two forms: ‘contingent pacifism’ opposes war that is conceived of as episodes of military action; while ‘political pacifism’ opposes war that is conceived of as a social and political institution. Anti‐war pacifism in both these forms opposes war on the grounds of its enormous and tragic costs: it is judged to harm too many innocent individuals for too little gain. Some proponents of just war theory have resisted these anti‐war arguments by claiming that they: (1) overestimate the harms that war inflicts upon innocents; and (2) underestimate the gains that war can achieve. The paper claims that concern for the interests and lives of animals leads us to the opposite conclusion. The enormous volume of harms that war inflicts on innocent animals, together with the limited potential gains that war offers animals, gives us further reasons to oppose it.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/rati.70059",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70059",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70059"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alasdair Cochrane"
+      ],
+      "crossref_online_date": "2026-12-22",
+      "crossref_subtype": "",
+      "date": "2026-12-22",
+      "doi": "10.1111/rati.70059",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Ratio",
+      "journal_id": "J093",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/rati.70059",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70059",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70059"
+      ],
+      "requires_manual_verification": true,
+      "title": "Animals and the Case for Anti‐War Pacifism",
+      "url": "https://doi.org/10.1111/rati.70059"
+    },
+    {
+      "abstract": "Abstract The erosion of scientific authority is an important issue, particularly within the values-in-science debate. However, despite its prevalence, the notion remains underdeveloped. First, it is unclear how authority differs from trust in science. Second, there is ambiguity about the type of authority that science has. We argue that science has not only epistemic authority but also indirect and potentially even direct political authority. Because of this, scientific authority should not be conflated with trust in science. As we show, this has consequences for value-management strategies.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10327"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hannah Hilligardt",
+        "Hanna Metzen"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1017/psa.2026.10327",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10327",
+      "publisher_online_date": "2026-12-23",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10327"
+      ],
+      "requires_manual_verification": false,
+      "title": "Scientific Authority",
+      "url": "https://doi.org/10.1017/psa.2026.10327"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/mind/fzag069",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Yonathan Fiat"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1093/mind/fzag069",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Mind",
+      "journal_id": "J091",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/mind/fzag069"
+      ],
+      "requires_manual_verification": true,
+      "title": "Iterated Knowledge",
+      "url": "https://doi.org/10.1093/mind/fzag069"
+    },
+    {
+      "abstract": "ABSTRACT Abortion misinformation increasingly reaches pregnant women in the very settings where they seek reproductive health care. This essay distinguishes three settings in which it does so, and argues that each calls for a different response: physicians who misinform their own patients within a treatment relationship; physicians who disseminate misinformation to the public, particularly online, where no professional‐patient relationship exists; and crisis pregnancy centres (CPCs) (facilities that emerged from the anti‐abortion movement's effort to offer alternatives to abortion, which present themselves in the manner of health care facilities and are mostly staffed by people who are not regulated health professionals). We provide an ethical and legal analysis of each setting, comparing Canada and the United States. Within the treatment relationship, existing professional norms suffice, in principle, but require more determinate directives and more consistent enforcement in practice. For physicians' public speech, professional discipline can survive constitutional scrutiny in Canada, as College of Physicians and Surgeons of Ontario v Trozzi illustrates; in the United States, National Institute of Family and Life Advocates v Becerra and Chiles v Salazar now place most such regulation offside, constitutionally. For CPCs, professional ethics cannot apply where no health professionals are involved; the wrong at issue is the deprivation of autonomy through deception. Because fraud is not protected speech in either jurisdiction, litigation grounded in battery, where consent to touching such as an ultrasound examination is vitiated by a centre's misrepresentations, emerges as the most promising avenue for addressing the harms CPCs cause, and in the United States effectively the only one likely to withstand constitutional challenge. That strategy has limits: it reaches only encounters that involve touching, and consumer protection legislation, as it currently exists, is unlikely to reach services provided free of charge.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70224",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70224",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70224"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ricardo Smalling",
+        "Udo Schuklenk"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1111/bioe.70224",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70224",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70224",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70224"
+      ],
+      "requires_manual_verification": true,
+      "title": "Abortion Misinformation Within and Beyond the Clinic: Ethical and Legal Responses in Canada and the United States",
+      "url": "https://doi.org/10.1111/bioe.70224"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70226",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70226",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70226",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Parker Crutchfield"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1111/bioe.70226",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70226",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70226",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70226"
+      ],
+      "requires_manual_verification": true,
+      "title": "Bite Me: A Response to Critics of “Beneficial Bloodsucking”",
+      "url": "https://doi.org/10.1111/bioe.70226"
+    },
+    {
+      "abstract": "ABSTRACT The development of evidence‐based treatment guidelines requires consideration of the strength of the evidence, clinician judgment, and patient values and preferences. While some contend that patient values and preferences justify treatment, respect for values and preferences should not be conflated with an obligation to provide any and all treatments that patients request, particularly when those treatments lack a positive benefit‐risk ratio and the patient's ability to provide fully informed consent is in doubt. Patient values and preferences are not sufficient justification for offering non‐beneficial treatments, especially those with known harms. Gender affirming treatments are supported only by low/very low certainty evidence of benefit and carry known risks of harm. Ardent advocates for increased access to gender affirming treatments argue that the conventional measures of health benefits are irrelevant as the purpose of gender‐affirming treatments is to fulfill patients' self‐determined embodiment goals, which complicates guideline development. Guideline development requires consideration of the values and preferences of the entire relevant patient population; however, the polarized debate surrounding gender medicine makes obtaining unbiased information on patient preferences difficult. Moreover, the values and preferences of children and adolescents are still developing and they are unlikely to have the capacity to understand the permanent and long‐term consequences of gender affirming treatments, calling into question their ability to provide informed consent.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70229",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70229",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70229"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Peter Sim",
+        "Chan Kulatunga Moruzi",
+        "Joanne Sinai",
+        "Ari R. Joffe"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1111/bioe.70229",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70229",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70229",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70229"
+      ],
+      "requires_manual_verification": true,
+      "title": "Values and Preferences and Shared Decision Making in Pediatric Gender Medicine: An Argument for Caution",
+      "url": "https://doi.org/10.1111/bioe.70229"
+    },
+    {
+      "abstract": "ABSTRACT Universal simultaneous causation is the thesis that all causal relations are simultaneous. According to Hume's reductio, this would collapse causal and temporal succession. Several responses have been proposed. Although some have been criticised, the existing criticisms are neither decisive nor comprehensive. This article systematically reassesses the debate. I first amend Hume's reductio and clarify the notion of causal chains, then distinguish and criticise three models proposed by defenders of universal simultaneous causation. I argue that none reconciles universal simultaneous causation with causal chains or successfully denies or replaces them. Consequently, none of the existing responses answers the amended reductio.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/papq.70036",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/papq.70036",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/papq.70036"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jincheng Li"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1111/papq.70036",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Pacific Philosophical Quarterly",
+      "journal_id": "J161",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/papq.70036",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/papq.70036",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/papq.70036"
+      ],
+      "requires_manual_verification": true,
+      "title": "Universal Simultaneous Causation and Causal Chains",
+      "url": "https://doi.org/10.1111/papq.70036"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/09717218261513444",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Abhinandan Saikia"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1177/09717218261513444",
+      "first_seen_jst": "2026-12-24",
+      "journal": "Science, Technology and Society",
+      "journal_id": "J043",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/09717218261513444"
+      ],
+      "requires_manual_verification": true,
+      "title": "Book review: Rockwell F. Clancy, Qin Zhu and Xiaofeng Tang (Eds),\n                    China, Engineering, and Ethics: A Sketch of the Landscape",
+      "url": "https://doi.org/10.1177/09717218261513444"
     }
   ],
   "journal_total": 172,
@@ -2115,13 +2104,13 @@
   },
   "political_backlog_unverified_count": 22,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 12,
-  "raw_candidate_count": 57,
-  "research_candidate_abstracts_available": 24,
-  "research_candidate_abstracts_missing": 33,
+  "publisher_first_online_in_window_verified_count": 5,
+  "raw_candidate_count": 56,
+  "research_candidate_abstracts_available": 19,
+  "research_candidate_abstracts_missing": 36,
   "research_candidate_suspect_abstracts": 3,
-  "research_candidate_unverified_count": 57,
+  "research_candidate_unverified_count": 55,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-23",
-  "window_start_jst": "2026-12-16"
+  "window_end_jst": "2026-12-24",
+  "window_start_jst": "2026-12-17"
 }

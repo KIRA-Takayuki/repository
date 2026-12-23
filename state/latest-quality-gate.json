@@ -1,15 +1,15 @@
 {
   "status": "structurally_valid_not_semantically_verified",
-  "checked_on_jst": "2026-12-23",
-  "raw_candidates": 57,
+  "checked_on_jst": "2026-12-24",
+  "raw_candidates": 56,
   "already_introduced": 0,
-  "eligible_candidates": 57,
+  "eligible_candidates": 56,
   "publisher_date_evidence_counts": {
-    "publisher_doi_matched": 12,
-    "crossref_published_online_only": 44,
-    "unconfirmed": 1
+    "publisher_doi_matched": 5,
+    "crossref_published_online_only": 51,
+    "unconfirmed": 0
   },
-  "manual_review_required_count": 48,
+  "manual_review_required_count": 54,
   "manual_review_required": [
     {
       "doi": "10.1017/s0034670526101430",
@@ -296,18 +296,6 @@
       ]
     },
     {
-      "doi": "10.1111/meta.70065",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1111/phpr.70181",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
       "doi": "10.1136/jme-2026-112957",
       "reasons": [
         "publisher first-online date not independently verified",
@@ -315,21 +303,74 @@
       ]
     },
     {
-      "doi": "10.1093/ojls/gqag025",
+      "doi": "10.1080/20403313.2026.2767994",
+      "reasons": [
+        "publisher first-online date not independently verified",
+        "abstract absent or suspect"
+      ]
+    },
+    {
+      "doi": "10.1111/1468-2230.70094",
       "reasons": [
         "publisher first-online date not independently verified"
       ]
     },
     {
-      "doi": "10.1177/01914537261519046",
+      "doi": "10.1111/jtsb.70078",
       "reasons": [
         "publisher first-online date not independently verified"
       ]
     },
     {
-      "doi": "10.1177/09646639261519719",
+      "doi": "10.1111/raju.70038",
       "reasons": [
         "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1111/rati.70059",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1093/mind/fzag069",
+      "reasons": [
+        "publisher first-online date not independently verified",
+        "abstract absent or suspect"
+      ]
+    },
+    {
+      "doi": "10.1111/bioe.70224",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1111/bioe.70226",
+      "reasons": [
+        "publisher first-online date not independently verified",
+        "abstract absent or suspect"
+      ]
+    },
+    {
+      "doi": "10.1111/bioe.70229",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1111/papq.70036",
+      "reasons": [
+        "publisher first-online date not independently verified"
+      ]
+    },
+    {
+      "doi": "10.1177/09717218261513444",
+      "reasons": [
+        "publisher first-online date not independently verified",
+        "abstract absent or suspect",
+        "book review requires bibliographic and content verification"
       ]
     }
   ],
@@ -341,8 +382,8 @@
     "item 8: missing title or authors",
     "item 9: missing title or authors",
     "item 10: missing title or authors",
-    "33 research candidates lack abstracts",
-    "48 eligible candidates require manual semantic verification"
+    "36 research candidates lack abstracts",
+    "54 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

@@ -1,128 +1,19 @@
 {
   "already_introduced_count": 0,
-  "book_review_abstracts_missing": 1,
-  "book_review_candidate_count": 1,
-  "checked_at_utc": "2026-12-23T20:55:02.871928+00:00",
-  "collected_on": "2026-12-24",
+  "book_review_abstracts_missing": 0,
+  "book_review_candidate_count": 0,
+  "checked_at_utc": "2026-12-24T20:54:15.892836+00:00",
+  "collected_on": "2026-12-25",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 56,
+  "eligible_candidate_count": 62,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0034670526101430/resource/name/firstPage-pdf-S0034670526101430a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s0034670526101430"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas Holman"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.1017/s0034670526101430",
-      "first_seen_jst": "2026-12-18",
-      "journal": "The Review of Politics",
-      "journal_id": "J050",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s0034670526101430",
-      "publisher_online_date": "2026-12-17",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s0034670526101430"
-      ],
-      "requires_manual_verification": true,
-      "title": "Matthew Benjamin Cole: Fear the Future: Dystopia and Political Imagination in the Twentieth Century. (Ann Arbor: University of Michigan Press, 2025. Pp. xi, 291.) – CORRIGENDUM",
-      "url": "https://doi.org/10.1017/s0034670526101430"
-    },
-    {
-      "abstract": "Introduction to the special section by guest editors Hilkje C. Hänel and Breno Santos.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.5206/a8vya987"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hilkje C. Hänel",
-        "Breno Santos"
-      ],
-      "crossref_online_date": "2026-12-17",
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.5206/a8vya987",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Feminist Philosophy Quarterly",
-      "journal_id": "J110",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.5206/a8vya987",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.5206/a8vya987"
-      ],
-      "requires_manual_verification": true,
-      "title": "Introduction to Special Section on Social Movements",
-      "url": "https://doi.org/10.5206/a8vya987"
-    },
-    {
-      "abstract": "This article revisits Miranda Fricker’s Epistemic Injustice (2007) through one specific aspect of Axel Honneth’s recognition theory. Taking a first cue from Honneth’s critique of the limitations of the “language-theoretic framework” in Habermas’ discourse ethics, it floats the idea that the two categories of Fricker’s groundbreaking analysis—testimonial and hermeneutical injustice—likewise lean towards a speech-based metric (equating harm to the capacities to know with compromise to the capacity to speak of what one knows). If we accept, however, that there are also implicit, preverbal, affective, and embodied ways of knowing and channels of knowledge transmission, this warrants an expansion of Fricker’s original concept. By drawing on Honneth’s recognition theory (particularly his Winnicottian-inspired account of ‘first order’ recognition and basic trust), I argue it is possible to extend the account of epistemic injustice beyond Fricker’s two central categories, to glimpse yet another register of serious “wrong done to someone specifically in their capacity as a knower.” I define this harm as prediscursive epistemic injury and offer two central cases to illustrate this additional form of epistemic injustice.\n \nCorrection Notice for “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” by Andrea Lobb (FPQ 4, no. 4, 2018)\n \nAuthor Andrea Lobb contacted editors to advise that footnote 5 in her published article, “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” (Feminist Philosophy Quarterly 4. no. 4, 2018, https://doi.org/ 10.5206/fpq/2018.4.6232) incorrectly stated that Carmita Wood was black. The author regrets the error. An author’s correction, explaining the source of the misinformation, has been added to the article.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.5206/fpq/2018.4.6232"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Andrea Lobb"
-      ],
-      "crossref_online_date": "2026-12-17",
-      "crossref_subtype": "",
-      "date": "2026-12-17",
-      "doi": "10.5206/fpq/2018.4.6232",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Feminist Philosophy Quarterly",
-      "journal_id": "J110",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.5206/fpq/2018.4.6232",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.5206/fpq/2018.4.6232"
-      ],
-      "requires_manual_verification": true,
-      "title": "“Prediscursive Epistemic Injury”: Recognizing Another Form of Epistemic Injustice?",
-      "url": "https://doi.org/10.5206/fpq/2018.4.6232"
-    },
     {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2752613526101271/resource/name/firstPage-pdf-S2752613526101271a.jpg",
       "abstract_attempts": [
@@ -1631,13 +1522,13 @@
       "url": "https://doi.org/10.1136/jme-2026-112957"
     },
     {
-      "abstract": "",
+      "abstract": "This paper argues that associations play a constitutive role in personal flourishing. Against a conventional view implicit in human rights law, which conceives flourishing as an individual and rational pursuit, it advances a relational and affective account. Drawing on philosophical and psychological insights, the paper contends that flourishing unfolds as an affective emancipation from social schemes embedded in intimate associations. It further argues that flourishing is shaped through two social categories operative within non-intimate associations: familiarity and difference. Finally, the paper suggests complementing existing justifications of the right to freedom of association in light of the proposed flourishing-centred lens. Ultimately, this paper seeks to articulate a theoretical framework for understanding the right to freedom of association as important for flourishing.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/20403313.2026.2767994",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -1665,84 +1556,6 @@
       "requires_manual_verification": true,
       "title": "Associations and personal flourishing",
       "url": "https://doi.org/10.1080/20403313.2026.2767994"
-    },
-    {
-      "abstract": "This article reconceptualises legislative consent as a process of negotiated governance within the UK's territorial constitution. Existing accounts tend to treat consent as a binary outcome – granted or withheld – framing the Sewel Convention primarily as a political safeguard of devolved competences. This article argues that such accounts underplay the structured and iterative processes through which agreement is contested, qualified and often secured in practice. Drawing on an original coding of 437 Legislative Consent Memoranda laid before the Scottish Parliament and Senedd Cymru, it provides the first longitudinal, cross‐territorial analysis of legislative consent reasoning. The analysis shows that consent functions as a process of justificatory interaction between the devolved and UK governments, in which recommendations to withhold consent routinely form part of intergovernmental engagement rather than expressions of conflict. Legislative consent thus emerges not as a binary safeguard, but as a process through which the boundaries of devolved competence are negotiated in practice.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/1468-2230.70094",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70094",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70094"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas Horsley"
-      ],
-      "crossref_online_date": "2026-12-22",
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1111/1468-2230.70094",
-      "first_seen_jst": "2026-12-24",
-      "journal": "The Modern Law Review",
-      "journal_id": "J120",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/1468-2230.70094",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/1468-2230.70094",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-2230.70094"
-      ],
-      "requires_manual_verification": true,
-      "title": "Legislative Consent as Negotiated Governance: An Empirical Study of Scotland and Wales",
-      "url": "https://doi.org/10.1111/1468-2230.70094"
-    },
-    {
-      "abstract": "ABSTRACT Violence justified in the name of honour has drawn persistent scholarly attention; however, dominant explanations still rely on the notion of ‘honour culture’. This framing risks cultural essentialism and analytical imprecision. Such accounts locate causality in static cultural customs and traditions, obscuring the social mechanisms through which violence against women is committed, legitimised and perpetuated. This paper uses Dave Elder‐Vass's critical realist social constructionist framework, particularly the concept of the norm circle, as a theoretically pragmatic alternative. Drawing on qualitative material from Pakistan and the UK, it conceptualises honour killings as a social practice maintained through interconnected notions of izzat and ghairat (honour), dishonour and shame that together provide justifications and the underlying mechanisms for the rules and practices that make up the honour system. The community or social groups that believe in the honour norms and are affected by the honour system's rules and practices are identified as norm circles. These are embedded in the system and intersect, operating across family, kinship, communal and institutional domains. The paper contributes a mechanism‐based explanation of how honour‐related violence is reproduced through asymmetric normative power rather than through culture as an inherent or unchanging attribute.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/jtsb.70078",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70078",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70078"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Sadiq Bhanbhro"
-      ],
-      "crossref_online_date": "2026-12-22",
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1111/jtsb.70078",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Journal for the Theory of Social Behaviour",
-      "journal_id": "J175",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/jtsb.70078",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/jtsb.70078",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jtsb.70078"
-      ],
-      "requires_manual_verification": true,
-      "title": "From Honour Culture to Honour System: Rethinking Honour Killings as a Social Practice of Norm Circles",
-      "url": "https://doi.org/10.1111/jtsb.70078"
     },
     {
       "abstract": "Abstract I am very grateful to Carla Faralli and to Ratio Juris for making possible this exchange among philosophers of rights and right‐holding. I am likewise grateful to Andrew Halpin and Rowan Cruft and Gopal Sreenivasan for their responses to my article “Logical Quantification and the Hohfeldian Analysis of Rights” (Kramer 2026 [this issue]). I shall reply to each of them in turn.",
@@ -1784,26 +1597,25 @@
       "url": "https://doi.org/10.1111/raju.70038"
     },
     {
-      "abstract": "ABSTRACT This paper asks how moral and political concern for sentient nonhuman animals ought to affect our attitudes to war. It argues that a modest level of concern for animals greatly bolsters the case for ‘anti‐war pacifism’. Anti‐war pacifism accepts that forms of personal and political violence can sometimes be justified, but opposes war. This opposition can take one of two forms: ‘contingent pacifism’ opposes war that is conceived of as episodes of military action; while ‘political pacifism’ opposes war that is conceived of as a social and political institution. Anti‐war pacifism in both these forms opposes war on the grounds of its enormous and tragic costs: it is judged to harm too many innocent individuals for too little gain. Some proponents of just war theory have resisted these anti‐war arguments by claiming that they: (1) overestimate the harms that war inflicts upon innocents; and (2) underestimate the gains that war can achieve. The paper claims that concern for the interests and lives of animals leads us to the opposite conclusion. The enormous volume of harms that war inflicts on innocent animals, together with the limited potential gains that war offers animals, gives us further reasons to oppose it.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/rati.70059",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70059",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70059"
+        "publisher:https://doi.org/10.1080/21550085.2026.2781713",
+        "openalex_doi"
       ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Alasdair Cochrane"
+        "Tony Chackal"
       ],
-      "crossref_online_date": "2026-12-22",
+      "crossref_online_date": "2026-12-23",
       "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1111/rati.70059",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Ratio",
-      "journal_id": "J093",
+      "date": "2026-12-23",
+      "doi": "10.1080/21550085.2026.2781713",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Ethics, Policy &amp; Environment",
+      "journal_id": "J148",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -1814,50 +1626,11 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/rati.70059",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70059",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70059"
+        "https://doi.org/10.1080/21550085.2026.2781713"
       ],
       "requires_manual_verification": true,
-      "title": "Animals and the Case for Anti‐War Pacifism",
-      "url": "https://doi.org/10.1111/rati.70059"
-    },
-    {
-      "abstract": "Abstract The erosion of scientific authority is an important issue, particularly within the values-in-science debate. However, despite its prevalence, the notion remains underdeveloped. First, it is unclear how authority differs from trust in science. Second, there is ambiguity about the type of authority that science has. We argue that science has not only epistemic authority but also indirect and potentially even direct political authority. Because of this, scientific authority should not be conflated with trust in science. As we show, this has consequences for value-management strategies.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10327"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hannah Hilligardt",
-        "Hanna Metzen"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1017/psa.2026.10327",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10327",
-      "publisher_online_date": "2026-12-23",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10327"
-      ],
-      "requires_manual_verification": false,
-      "title": "Scientific Authority",
-      "url": "https://doi.org/10.1017/psa.2026.10327"
+      "title": "More Than Just a Transition: Toward a Socially and Ecologically Just Transformation",
+      "url": "https://doi.org/10.1080/21550085.2026.2781713"
     },
     {
       "abstract": "",
@@ -1894,46 +1667,6 @@
       "requires_manual_verification": true,
       "title": "Iterated Knowledge",
       "url": "https://doi.org/10.1093/mind/fzag069"
-    },
-    {
-      "abstract": "ABSTRACT Abortion misinformation increasingly reaches pregnant women in the very settings where they seek reproductive health care. This essay distinguishes three settings in which it does so, and argues that each calls for a different response: physicians who misinform their own patients within a treatment relationship; physicians who disseminate misinformation to the public, particularly online, where no professional‐patient relationship exists; and crisis pregnancy centres (CPCs) (facilities that emerged from the anti‐abortion movement's effort to offer alternatives to abortion, which present themselves in the manner of health care facilities and are mostly staffed by people who are not regulated health professionals). We provide an ethical and legal analysis of each setting, comparing Canada and the United States. Within the treatment relationship, existing professional norms suffice, in principle, but require more determinate directives and more consistent enforcement in practice. For physicians' public speech, professional discipline can survive constitutional scrutiny in Canada, as College of Physicians and Surgeons of Ontario v Trozzi illustrates; in the United States, National Institute of Family and Life Advocates v Becerra and Chiles v Salazar now place most such regulation offside, constitutionally. For CPCs, professional ethics cannot apply where no health professionals are involved; the wrong at issue is the deprivation of autonomy through deception. Because fraud is not protected speech in either jurisdiction, litigation grounded in battery, where consent to touching such as an ultrasound examination is vitiated by a centre's misrepresentations, emerges as the most promising avenue for addressing the harms CPCs cause, and in the United States effectively the only one likely to withstand constitutional challenge. That strategy has limits: it reaches only encounters that involve touching, and consumer protection legislation, as it currently exists, is unlikely to reach services provided free of charge.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70224",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70224",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70224"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ricardo Smalling",
-        "Udo Schuklenk"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1111/bioe.70224",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70224",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70224",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70224"
-      ],
-      "requires_manual_verification": true,
-      "title": "Abortion Misinformation Within and Beyond the Clinic: Ethical and Legal Responses in Canada and the United States",
-      "url": "https://doi.org/10.1111/bioe.70224"
     },
     {
       "abstract": "",
@@ -1976,27 +1709,246 @@
       "url": "https://doi.org/10.1111/bioe.70226"
     },
     {
-      "abstract": "ABSTRACT The development of evidence‐based treatment guidelines requires consideration of the strength of the evidence, clinician judgment, and patient values and preferences. While some contend that patient values and preferences justify treatment, respect for values and preferences should not be conflated with an obligation to provide any and all treatments that patients request, particularly when those treatments lack a positive benefit‐risk ratio and the patient's ability to provide fully informed consent is in doubt. Patient values and preferences are not sufficient justification for offering non‐beneficial treatments, especially those with known harms. Gender affirming treatments are supported only by low/very low certainty evidence of benefit and carry known risks of harm. Ardent advocates for increased access to gender affirming treatments argue that the conventional measures of health benefits are irrelevant as the purpose of gender‐affirming treatments is to fulfill patients' self‐determined embodiment goals, which complicates guideline development. Guideline development requires consideration of the values and preferences of the entire relevant patient population; however, the polarized debate surrounding gender medicine makes obtaining unbiased information on patient preferences difficult. Moreover, the values and preferences of children and adolescents are still developing and they are unlikely to have the capacity to understand the permanent and long‐term consequences of gender affirming treatments, calling into question their ability to provide informed consent.",
+      "abstract": "ABSTRACT Two key questions of normative decision theory are: (1) whether evidential decision theory, rather than causal decision theory or some other view, is true; and (2) whether agents should be risk‐ neutral , particularly with respect to the moral good, and so maximise the expected moral value of the outcome, or instead be risk‐ averse (or otherwise sensitive to risk). These questions are typically thought to have no bearing on one another—that our answer to one tells us nothing about how we must answer the other. But there is a surprising argument that a particular answer to (1) commits us to a particular answer to (2). In this paper, I show that evidential decision theory implies that we must accept the verdicts of risk neutrality, at least in moral decision‐making and at least on various plausible assumptions. Take any decision theory that accommodates risk aversion, apply it using the probabilities prescribed by evidential decision theory, and no verdict of moral betterness you reach in practice will ever disagree with that of expected value theory.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70229",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70229",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70229"
+        "publisher:https://doi.org/10.1111/phpr.70185",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70185",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70185"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Peter Sim",
-        "Chan Kulatunga Moruzi",
-        "Joanne Sinai",
-        "Ari R. Joffe"
+        "Hayden Wilkinson"
       ],
       "crossref_online_date": "2026-12-23",
       "crossref_subtype": "",
       "date": "2026-12-23",
-      "doi": "10.1111/bioe.70229",
-      "first_seen_jst": "2026-12-24",
+      "doi": "10.1111/phpr.70185",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/phpr.70185",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70185",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70185"
+      ],
+      "requires_manual_verification": true,
+      "title": "Can an Evidentialist be Risk‐Averse in the Moral Good?",
+      "url": "https://doi.org/10.1111/phpr.70185"
+    },
+    {
+      "abstract": "ABSTRACT Bullshit, on the standard Frankfurtian story, is a state of mind: the bullshitter simply does not care whether what he says is true. I argue that this indifference never does the work it is asked to, and that bullshit lives in the utterance instead. A bullshit utterance is ‘locally shallow’: it is built to shift the hearer's attitudes by some route other than weighing what it actually says, while the hearer goes on taking the exchange to turn on truth. The Fourth of July orator, the student inventing a sick father, the academic hiding behind jargon all do this, opening what in the persuasion literature is called the ‘peripheral route’. Seen from the hearer's side, such an utterance is manipulative, and against a recent cluster account of manipulation it scores high. Side benefit: Frankfurt bullshit and Cohen bullshit, long kept apart, turn out to be two faces of one pragmatic phenomenon.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/theo.70149",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70149",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70149"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Y. Sandy Berkovski"
+      ],
+      "crossref_online_date": "2026-12-23",
+      "crossref_subtype": "",
+      "date": "2026-12-23",
+      "doi": "10.1111/theo.70149",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Theoria",
+      "journal_id": "J094",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/theo.70149",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70149",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70149"
+      ],
+      "requires_manual_verification": true,
+      "title": "Bullshit as Pragmatic Shallowness",
+      "url": "https://doi.org/10.1111/theo.70149"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS073824802610217X/resource/name/firstPage-pdf-S073824802610217Xa.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s073824802610217x"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ka-chai Tam"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1017/s073824802610217x",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s073824802610217x",
+      "publisher_online_date": "2026-12-24",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s073824802610217x"
+      ],
+      "requires_manual_verification": true,
+      "title": "Tristan G. Brown , Laws of the Land: Fengshui and the State in Qing Dynasty China, Princeton: Princeton University Press, 2023. Pp 356 Hardcover ＄48 USD (ISBN 9780691246734)",
+      "url": "https://doi.org/10.1017/s073824802610217x"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag104",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lando Kirchmair"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1093/icon/moag104",
+      "first_seen_jst": "2026-12-25",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag104"
+      ],
+      "requires_manual_verification": true,
+      "title": "Federico Fabbrini.\n                    The EU Constitution in Time of War: Legal Responses to Russia’s Aggression Against Ukraine.",
+      "url": "https://doi.org/10.1093/icon/moag104"
+    },
+    {
+      "abstract": "Abstract Discourse around vaccines typically comes with cultural and ethical baggage that significantly contribute to vaccines’ special status in society. In this paper, I do three things. First, I analyze the very scientific conceptualization of vaccines, showing how metaphors have accompanied it from the beginning. Second, I zoom into the figurative language typically attached to the key defining aspect of vaccines, namely, “immunity.” I argue that the notions of immunity and immunological memory embed ethical and political values and cultural norms that contribute to vaccines’ special status. Third, I analyze some of the figurative language in discourse on vaccination ethics and policy, and how metaphors both reflect and reinforce those ethical, political, and cultural norms around vaccines that define their special status. All in all, I suggest that both the scientific and ethical conceptualization of vaccines can significantly explain, and partly sustain, the current tensions around vaccines.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/jmp/jhag042"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alberto Giubilini"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1093/jmp/jhag042",
+      "first_seen_jst": "2026-12-25",
+      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
+      "journal_id": "J069",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/jmp/jhag042"
+      ],
+      "requires_manual_verification": true,
+      "title": "What Is (Special about) a Vaccine?",
+      "url": "https://doi.org/10.1093/jmp/jhag042"
+    },
+    {
+      "abstract": "Abstract This article addresses the philosophical challenge of justifying coercive immunization policies in liberal democracies when significant portions of the population endorse false beliefs about vaccines. Public reason political philosophy holds that for a coercive law to be politically legitimate, it must be justifiable to epistemically idealized versions of those subject to it. However, proponents of public reason disagree over the appropriate degree of idealization: full or moderate. Using non-medical exemptions to the measles, mumps, rubella vaccine as a case study, I argue that public reason views that adopt moderate idealization face a serious problem: they leave room for poorly justified empirical beliefs, including those advanced by conspiracy theorists and science denialists, to block otherwise legitimate policy. To address this problem, I propose the exclusion principle: empirical beliefs that both survive moderate idealization and contradict a consensus of relevant experts in a mature natural science should be excluded from the domain of public reason. This amendment preserves the advantages of moderate idealization while avoiding its permissiveness. The result is a version of public reason that both respects pluralism and justifies science-based policies such as mandatory vaccination and the closure of non-medical exemptions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/jmp/jhag043"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Amitabha Palmer"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1093/jmp/jhag043",
+      "first_seen_jst": "2026-12-25",
+      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
+      "journal_id": "J069",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/jmp/jhag043"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Political Justification of Immunization Policy Under Conditions of Widespread Misinformation and Conspiracism About Vaccines",
+      "url": "https://doi.org/10.1093/jmp/jhag043"
+    },
+    {
+      "abstract": "ABSTRACT Scholars have long been interested in the ways knowledge is produced and shaped. In recent decades, feminist theorists have criticized one‐dimensional and homogenous views of knowledge production. Building on Donna Haraway's concept of situated knowledge and Jana Bacevic's notion of epistemic positioning, we examine how dominant epistemic norms may contribute to the marginalization of particular perspectives, knowledge claims, and research traditions within bioethics. We use gendered ageism as an example to explore how both people affected by marginalization and scholars working on marginalized topics may be positioned in ways that shape what is recognized as relevant and authoritative knowledge. Drawing on Bacevic's mechanisms of bounding, domaining, non‐attribution, and appropriation as heuristic lenses, we identify different ways in which such epistemic marginalization may operate. By doing so, we aim to enrich theoretical reflections on the epistemic foundations of bioethics and to offer new opportunities for ethical analysis that better address the complexities of health and care.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70227",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70227",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70227"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Merle Weßel",
+        "Anna‐Christina Kainradl",
+        "Elisabeth Langmann"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1111/bioe.70227",
+      "first_seen_jst": "2026-12-25",
       "journal": "Bioethics",
       "journal_id": "J063",
       "origin": "crossref",
@@ -2009,35 +1961,75 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70229",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70229",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70229"
+        "https://doi.org/10.1111/bioe.70227",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70227",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70227"
       ],
       "requires_manual_verification": true,
-      "title": "Values and Preferences and Shared Decision Making in Pediatric Gender Medicine: An Argument for Caution",
-      "url": "https://doi.org/10.1111/bioe.70229"
+      "title": "Epistemic Positioning in Bioethics: Challenging Dominant Paradigms With Gendered Ageism",
+      "url": "https://doi.org/10.1111/bioe.70227"
     },
     {
-      "abstract": "ABSTRACT Universal simultaneous causation is the thesis that all causal relations are simultaneous. According to Hume's reductio, this would collapse causal and temporal succession. Several responses have been proposed. Although some have been criticised, the existing criticisms are neither decisive nor comprehensive. This article systematically reassesses the debate. I first amend Hume's reductio and clarify the notion of causal chains, then distinguish and criticise three models proposed by defenders of universal simultaneous causation. I argue that none reconciles universal simultaneous causation with causal chains or successfully denies or replaces them. Consequently, none of the existing responses answers the amended reductio.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/papq.70036",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/papq.70036",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/papq.70036"
+        "publisher:https://doi.org/10.1111/bioe.70228",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70228",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70228",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Udo Schuklenk"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1111/bioe.70228",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70228",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70228",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70228"
+      ],
+      "requires_manual_verification": true,
+      "title": "Authenticity Isn't an Ethically Defensible Access Threshold for Medical Assistance in Dying",
+      "url": "https://doi.org/10.1111/bioe.70228"
+    },
+    {
+      "abstract": "ABSTRACT Responsibility has been proposed as a criterion to allocate scarce resources in the domain of public healthcare. If people have freely chosen to undertake risks, this can be a valid ground to deprioritise their treatment in favour of people who require it due to sheer luck. A series of objections to this form of policy have been put forward, related to its harshness or its punitive nature. In this paper, I propose a different type of objection. Policies to deprioritise medical treatment based on responsibility face a dilemma. Either they apply to a huge swathe of risky lifestyles, which makes for an inapplicable and unattractive policy, or they violate liberal neutrality. This is a problem for responsibility‐sensitive healthcare. First, illiberal healthcare policy incurs in serious epistemic risks; errors in assessing the value of risky activities can be morally disastrous given the stakes of healthcare. Second, by forgoing liberal neutrality, defenders of specific responsibility‐sensitive healthcare policies need to appeal to substantive and contestable notions of the good, giving up on much of the strength of the fairness‐based principle at the core of their view.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70231",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70231",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70231"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Jincheng Li"
+        "Álvaro Rodríguez‐González"
       ],
-      "crossref_online_date": "2026-12-23",
+      "crossref_online_date": "2026-12-24",
       "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1111/papq.70036",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Pacific Philosophical Quarterly",
-      "journal_id": "J161",
+      "date": "2026-12-24",
+      "doi": "10.1111/bioe.70231",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Bioethics",
+      "journal_id": "J063",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2048,34 +2040,154 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/papq.70036",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/papq.70036",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/papq.70036"
+        "https://doi.org/10.1111/bioe.70231",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70231",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70231"
       ],
       "requires_manual_verification": true,
-      "title": "Universal Simultaneous Causation and Causal Chains",
-      "url": "https://doi.org/10.1111/papq.70036"
+      "title": "Liberal Neutrality and Responsibility in Healthcare",
+      "url": "https://doi.org/10.1111/bioe.70231"
+    },
+    {
+      "abstract": "ABSTRACT Menopause is an ethical and political issue, having a significant impact on many aspects of life, including physical and mental health, marriages and relationships, family life, friendships and careers. It raises concerns about inequalities of treatment in healthcare and wider society, sexism, ageism, the influence of discredited research and, crucially, human health and well‐being. Until recently, however, these concerns have been largely neglected or inappropriately dealt with. The fact that it is becoming increasingly clear that many problems associated with menopause transition can be prevented or ameliorated by progressive social, political and medical measures lends urgency to righting that state of affairs. Given what we now know, to continue to fail to pursue such measures is both a huge disservice to people going through menopause transition and a significant social and medical injustice.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70235",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70235",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70235"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Richard J. Hull"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1111/bioe.70235",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70235",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70235",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70235"
+      ],
+      "requires_manual_verification": true,
+      "title": "Menopause: A Significant Ethical Issue",
+      "url": "https://doi.org/10.1111/bioe.70235"
+    },
+    {
+      "abstract": "Abstract This paper argues that philosophical claims and arguments generated by large language models (LLMs) will constitute a form of information disorder, but different from standard examples of misinformation. First, the paper contrasts such arguments with other forms of information disorder. Next, it explains the specifics of how LLM‐generated arguments will be information disorder: in brief, that they will be mass‐producible, superficially plausible arguments that the nominal, human authors will have relatively little stake in. Then, it describes two harmful implications of this mass production: an undermining of both the knowledge and the understanding that published philosophy arguments can provide in ideal circumstances. As for knowledge, the important signals sent by the publication and plausibility of the argument will be weakened. And as for understanding or wisdom, it will be much more difficult to learn from mistaken LLM‐generated arguments than from mistaken human‐generated arguments.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/meta.70060",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70060",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70060"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Thomas Metcalf"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1111/meta.70060",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/meta.70060",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70060",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70060"
+      ],
+      "requires_manual_verification": true,
+      "title": "LLM\n                    ‐Generated Arguments as Information Disorder",
+      "url": "https://doi.org/10.1111/meta.70060"
+    },
+    {
+      "abstract": "ABSTRACT In this paper, I demonstrate that existing arguments against relative identity are inconclusive. Critics who charge relative identity with metaphysical implausibility rely on tautological identity—a relation generated by the repeated use of a sign and carrying no metaphysical weight. Worse, attributing metaphysical significance to tautological identity covertly presupposes absolute identity, which renders the reasoning circular. I therefore argue that relative identity deserves serious consideration. Discussions of relative identity must exercise caution with proper names, because they risk prejudging the thesis false by stipulation. To avoid this pitfall, I propose guise‐theoretical language as a more neutral framework for this debate.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/rati.70058",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70058",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70058"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Zixuan Liu"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1111/rati.70058",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Ratio",
+      "journal_id": "J093",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/rati.70058",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70058",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70058"
+      ],
+      "requires_manual_verification": true,
+      "title": "Inconclusive Arguments Against Relative Identity",
+      "url": "https://doi.org/10.1111/rati.70058"
     },
     {
       "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/09717218261513444",
-        "openalex_doi"
+        "publisher:https://doi.org/10.1136/jme-2026-112636",
+        "publisher:https://jme.bmj.com/content/early/2026/12/23/jme-2026-112636.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2026-112636.info",
+        "openalex_doi",
+        "europepmc_doi"
       ],
       "abstract_review_status": "missing",
       "abstract_source": "missing",
       "already_introduced": false,
-      "article_type_guess": "book_review_candidate",
+      "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Abhinandan Saikia"
+        "Steven Dezort"
       ],
-      "crossref_online_date": "2026-12-23",
+      "crossref_online_date": "2026-12-24",
       "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1177/09717218261513444",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Science, Technology and Society",
-      "journal_id": "J043",
+      "date": "2026-12-24",
+      "doi": "10.1136/jme-2026-112636",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2086,11 +2198,124 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/09717218261513444"
+        "https://doi.org/10.1136/jme-2026-112636",
+        "https://jme.bmj.com/content/early/2026/12/23/jme-2026-112636.info",
+        "https://jme.bmj.com/content/early/2026/12/24/jme-2026-112636.info"
       ],
       "requires_manual_verification": true,
-      "title": "Book review: Rockwell F. Clancy, Qin Zhu and Xiaofeng Tang (Eds),\n                    China, Engineering, and Ethics: A Sketch of the Landscape",
-      "url": "https://doi.org/10.1177/09717218261513444"
+      "title": "The principle of double effect and sport-related harm",
+      "url": "https://doi.org/10.1136/jme-2026-112636"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2026-112682",
+        "publisher:https://jme.bmj.com/content/early/2026/12/23/jme-2026-112682.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2026-112682.info",
+        "openalex_doi",
+        "europepmc_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "James J Cordeiro"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1136/jme-2026-112682",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2026-112682",
+        "https://jme.bmj.com/content/early/2026/12/23/jme-2026-112682.info",
+        "https://jme.bmj.com/content/early/2026/12/24/jme-2026-112682.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "What must a safer alternative preserve? Sporting harm and proportionality",
+      "url": "https://doi.org/10.1136/jme-2026-112682"
+    },
+    {
+      "abstract": "This article provides a new reconstruction and evaluation of Hegel’s envy objection to Kant’s moral philosophy in §625 of the Phenomenology of Spirit , viz. that Kantian morality is surreptitiously motivated by envy towards the happiness of others. After presenting this objection, I consider a series of possible Kantian replies, along with several related interpretive puzzles that arise from Hegel’s positive alternative to Kant.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/01914537261518983"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Dylan Shaul"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1177/01914537261518983",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/01914537261518983"
+      ],
+      "requires_manual_verification": true,
+      "title": "Hegel’s Envy Objection to Kant’s Moral Philosophy",
+      "url": "https://doi.org/10.1177/01914537261518983"
+    },
+    {
+      "abstract": "Democratic citizens cannot independently verify most of the claims on which political decisions depend. They rely on religious authorities, scientific experts, political leaders, cultural traditions, and epistemic communities. While democracy cannot eliminate this dependence, it can insist that dependence not become deference. I develop that demand as political non-absolutism : a civic disposition of non-deference that refuses to treat any purported authority—religious, secular, traditional, technocratic, populist—as entitled to exemption from critical scrutiny and democratic accountability. A structural analogy to what might be called “political atheism” illuminates the concept: just as atheism refuses to treat divine authority as self-authenticating merely because it is claimed as divine, political non-absolutism refuses to treat political authority as self-authenticating merely because it is claimed as authoritative. To be sure, the normative object here is not religion, theism, or nonbelief. The object is unaccountable authority. I identify four democratic dispositions constitutive of political non-absolutism: critical autonomy, epistemic humility, justificatory demandingness, and resistance to epistemic domination. These are democratic virtues, not atheistic traits. Citizens may invoke religious reasons in political advocacy; the requirement is not that political speech be secular but that no speaker’s preferred authority be treated as dispositive merely because the speaker regards it as authoritative. Public accessibility then means reciprocal intelligibility and contestability. It does not mean universal acceptance. Democratic institutions may cultivate these dispositions through civic education, deliberative practices, transparency, opportunities for opposition, and institutional review. But cultivation is not coercive enforcement. Political non-absolutism is a civic ethic, not a censorship regime: it protects the freedom to offer reasons while denying anyone a presumptive entitlement to have those reasons accepted as politically authoritative. I then distinguish political non-absolutism from political skepticism, anti-authoritarianism, secularism, state atheism, technocracy, and populism; address nine objections; and conclude that democratic legitimacy is incomplete when citizens or institutions treat some sources of political authority as presumptively exempt from critical scrutiny.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/01914537261519119"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Benjamin Gregg"
+      ],
+      "crossref_online_date": "2026-12-24",
+      "crossref_subtype": "",
+      "date": "2026-12-24",
+      "doi": "10.1177/01914537261519119",
+      "first_seen_jst": "2026-12-25",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/01914537261519119"
+      ],
+      "requires_manual_verification": true,
+      "title": "Political Non-Absolutism and Democratic Citizenship",
+      "url": "https://doi.org/10.1177/01914537261519119"
     }
   ],
   "journal_total": 172,
@@ -2102,15 +2327,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 22,
+  "political_backlog_unverified_count": 21,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 5,
-  "raw_candidate_count": 56,
-  "research_candidate_abstracts_available": 19,
-  "research_candidate_abstracts_missing": 36,
+  "publisher_first_online_in_window_verified_count": 4,
+  "raw_candidate_count": 62,
+  "research_candidate_abstracts_available": 22,
+  "research_candidate_abstracts_missing": 40,
   "research_candidate_suspect_abstracts": 3,
-  "research_candidate_unverified_count": 55,
+  "research_candidate_unverified_count": 62,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-24",
-  "window_start_jst": "2026-12-17"
+  "window_end_jst": "2026-12-25",
+  "window_start_jst": "2026-12-18"
 }

@@ -1,11 +1,11 @@
 {
-  "collected_at_utc": "2026-12-24T23:43:39.933866+00:00",
+  "collected_at_utc": "2026-12-25T01:52:36.361599+00:00",
   "window_end": "2026-12-25",
-  "candidate_count": 74638,
+  "candidate_count": 74731,
   "checks": {
     "openalex": true,
     "crossref": false,
-    "journals": false
+    "journals": true
   },
   "passed": false,
   "openalex": {
@@ -130,35 +130,35 @@
     "Ethics": [
       {
         "query": "ethics",
-        "count": 452,
+        "count": 453,
         "complete": true,
-        "total_results": 452
+        "total_results": 453
       },
       {
         "query": "moral philosophy",
-        "count": 752,
+        "count": 755,
         "complete": true,
-        "total_results": 752
+        "total_results": 755
       },
       {
         "query": "bioethics",
-        "count": 75,
+        "count": 76,
         "complete": true,
-        "total_results": 75
+        "total_results": 76
       },
       {
         "query": "normative ethics",
-        "count": 545,
+        "count": 546,
         "complete": true,
-        "total_results": 545
+        "total_results": 546
       }
     ],
     "Philosophy": [
       {
         "query": "philosophy",
-        "count": 475,
+        "count": 476,
         "complete": true,
-        "total_results": 475
+        "total_results": 476
       },
       {
         "query": "epistemology",
@@ -174,31 +174,33 @@
       },
       {
         "query": "political philosophy",
-        "count": 1570,
+        "count": 1573,
         "complete": true,
-        "total_results": 1570
+        "total_results": 1573
       }
     ],
     "History & Philosophy of Science": [
       {
         "query": "philosophy of science",
-        "count": 10769,
-        "complete": true,
-        "total_results": 10769
+        "count": 10811,
+        "complete": false,
+        "total_results": 10855,
+        "error": "Empty page before expected count"
       },
       {
         "query": "history of science",
-        "count": 11852,
-        "complete": true,
-        "total_results": 11852
+        "count": 11901,
+        "complete": false,
+        "total_results": 11937,
+        "error": "Empty page before expected count"
       }
     ],
     "Law": [
       {
         "query": "law",
-        "count": 2425,
+        "count": 2433,
         "complete": true,
-        "total_results": 2425
+        "total_results": 2433
       },
       {
         "query": "jurisprudence",
@@ -208,30 +210,29 @@
       },
       {
         "query": "legal theory",
-        "count": 2813,
+        "count": 2817,
         "complete": true,
-        "total_results": 2813
+        "total_results": 2817
       }
     ],
     "Political Science": [
       {
         "query": "political science",
-        "count": 11217,
-        "complete": false,
-        "total_results": 11271,
-        "error": "Empty page before expected count"
+        "count": 11358,
+        "complete": true,
+        "total_results": 11358
       },
       {
         "query": "political theory",
-        "count": 2582,
+        "count": 2586,
         "complete": true,
-        "total_results": 2582
+        "total_results": 2586
       },
       {
         "query": "political institutions",
-        "count": 1520,
+        "count": 1522,
         "complete": true,
-        "total_results": 1520
+        "total_results": 1522
       }
     ]
   },
@@ -245,8 +246,8 @@
       "J177"
     ],
     "scanned_journal_total": 172,
-    "collected_on": "2026-12-24",
-    "fresh": false,
+    "collected_on": "2026-12-25",
+    "fresh": true,
     "journal_scan_counts": {
       "checked": 172,
       "failed": 0,
@@ -254,16 +255,17 @@
       "unresolved": 0
     },
     "category_counts": {
-      "政治哲学": 2,
-      "倫理学": 38,
       "法学一般（ローレビュー等）": 2,
-      "法哲学・法社会学": 3,
-      "哲学一般": 3
+      "政治哲学": 2,
+      "法哲学・法社会学": 2,
+      "哲学一般": 3,
+      "倫理学": 39,
+      "法史学・法制史": 1
     },
     "counts": {
-      "journal_only": 10,
-      "discipline_only": 10,
-      "both": 46
+      "journal_only": 15,
+      "discipline_only": 1,
+      "both": 47
     }
   }
 }

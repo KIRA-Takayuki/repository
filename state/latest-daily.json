@@ -2,89 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-24T20:54:15.892836+00:00",
-  "collected_on": "2026-12-25",
+  "checked_at_utc": "2026-12-25T20:49:14.998925+00:00",
+  "collected_on": "2026-12-26",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 62,
+  "eligible_candidate_count": 52,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS2752613526101271/resource/name/firstPage-pdf-S2752613526101271a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/elo.2026.10127"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Rupert Dunbar"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-18",
-      "doi": "10.1017/elo.2026.10127",
-      "first_seen_jst": "2026-12-19",
-      "journal": "European Law Open",
-      "journal_id": "J013",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10127",
-      "publisher_online_date": "2026-12-18",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/elo.2026.10127"
-      ],
-      "requires_manual_verification": true,
-      "title": "Learning from failure in ‘an Integral Part’ of EU Law: interpretation of international treaties in the CJEU – CORRIGENDUM",
-      "url": "https://doi.org/10.1017/elo.2026.10127"
-    },
-    {
-      "abstract": "This interdisciplinary paper, through applying philosophy to policy studies, evaluates the implications of Confucian family on public policy, with Hong Kong as a case study. The Hong Kong colonial government and HKSAR government after 1997 leverage on the Confucian legacy of the population in its public policy-making, with a ‘hue’ of Confucian characteristics in policy design. This paper will examine how Hong Kong tax policy, social security policy, domestic helper policy and policy for mobilizing community resources for childcare, housing policy are instituted in line with Confucian conception of family and its evolving nature in the modern society.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261518774"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Betty Yung"
-      ],
-      "crossref_online_date": "2026-12-18",
-      "crossref_subtype": "",
-      "date": "2026-12-18",
-      "doi": "10.1177/01914537261518774",
-      "first_seen_jst": "2026-12-19",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261518774"
-      ],
-      "requires_manual_verification": true,
-      "title": "Confucian Conception of Family and Public Policy: Socio-Cultural Legacy in Hong Kong Policy-Making",
-      "url": "https://doi.org/10.1177/01914537261518774"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -1522,42 +1451,6 @@
       "url": "https://doi.org/10.1136/jme-2026-112957"
     },
     {
-      "abstract": "This paper argues that associations play a constitutive role in personal flourishing. Against a conventional view implicit in human rights law, which conceives flourishing as an individual and rational pursuit, it advances a relational and affective account. Drawing on philosophical and psychological insights, the paper contends that flourishing unfolds as an affective emancipation from social schemes embedded in intimate associations. It further argues that flourishing is shaped through two social categories operative within non-intimate associations: familiarity and difference. Finally, the paper suggests complementing existing justifications of the right to freedom of association in light of the proposed flourishing-centred lens. Ultimately, this paper seeks to articulate a theoretical framework for understanding the right to freedom of association as important for flourishing.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/20403313.2026.2767994",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Cinzia Ruggeri"
-      ],
-      "crossref_online_date": "2026-12-22",
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1080/20403313.2026.2767994",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Jurisprudence",
-      "journal_id": "J006",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/20403313.2026.2767994"
-      ],
-      "requires_manual_verification": true,
-      "title": "Associations and personal flourishing",
-      "url": "https://doi.org/10.1080/20403313.2026.2767994"
-    },
-    {
       "abstract": "Abstract I am very grateful to Carla Faralli and to Ratio Juris for making possible this exchange among philosophers of rights and right‐holding. I am likewise grateful to Andrew Halpin and Rowan Cruft and Gopal Sreenivasan for their responses to my article “Logical Quantification and the Hohfeldian Analysis of Rights” (Kramer 2026 [this issue]). I shall reply to each of them in turn.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1111/raju.70038",
@@ -1597,13 +1490,13 @@
       "url": "https://doi.org/10.1111/raju.70038"
     },
     {
-      "abstract": "",
+      "abstract": "Two models of just transition are outlined, differing in scope and scale. Both support distributional, participatory, and restorative justice. A socially just transition supports them for humans and is linked with environmental justice. A socially and ecologically just transformation supports them for humans and nature. It calls for transformations in metaphysical, ethical, and epistemic thinking, and in social, political, and economic policy. It is linked with indigenous environmental justice. This avoids dualism, anthropocentrism, and instrumentalism; posits ecological selfhood; and incorporates ecological justice, which recognizes nature within the community of justice, affords it rights, and seeks just human–nature relationships.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1080/21550085.2026.2781713",
         "openalex_doi"
       ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -1709,84 +1602,6 @@
       "url": "https://doi.org/10.1111/bioe.70226"
     },
     {
-      "abstract": "ABSTRACT Two key questions of normative decision theory are: (1) whether evidential decision theory, rather than causal decision theory or some other view, is true; and (2) whether agents should be risk‐ neutral , particularly with respect to the moral good, and so maximise the expected moral value of the outcome, or instead be risk‐ averse (or otherwise sensitive to risk). These questions are typically thought to have no bearing on one another—that our answer to one tells us nothing about how we must answer the other. But there is a surprising argument that a particular answer to (1) commits us to a particular answer to (2). In this paper, I show that evidential decision theory implies that we must accept the verdicts of risk neutrality, at least in moral decision‐making and at least on various plausible assumptions. Take any decision theory that accommodates risk aversion, apply it using the probabilities prescribed by evidential decision theory, and no verdict of moral betterness you reach in practice will ever disagree with that of expected value theory.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70185",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70185",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70185"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hayden Wilkinson"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1111/phpr.70185",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70185",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70185",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70185"
-      ],
-      "requires_manual_verification": true,
-      "title": "Can an Evidentialist be Risk‐Averse in the Moral Good?",
-      "url": "https://doi.org/10.1111/phpr.70185"
-    },
-    {
-      "abstract": "ABSTRACT Bullshit, on the standard Frankfurtian story, is a state of mind: the bullshitter simply does not care whether what he says is true. I argue that this indifference never does the work it is asked to, and that bullshit lives in the utterance instead. A bullshit utterance is ‘locally shallow’: it is built to shift the hearer's attitudes by some route other than weighing what it actually says, while the hearer goes on taking the exchange to turn on truth. The Fourth of July orator, the student inventing a sick father, the academic hiding behind jargon all do this, opening what in the persuasion literature is called the ‘peripheral route’. Seen from the hearer's side, such an utterance is manipulative, and against a recent cluster account of manipulation it scores high. Side benefit: Frankfurt bullshit and Cohen bullshit, long kept apart, turn out to be two faces of one pragmatic phenomenon.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70149",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70149",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70149"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Y. Sandy Berkovski"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1111/theo.70149",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70149",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70149",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70149"
-      ],
-      "requires_manual_verification": true,
-      "title": "Bullshit as Pragmatic Shallowness",
-      "url": "https://doi.org/10.1111/theo.70149"
-    },
-    {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS073824802610217X/resource/name/firstPage-pdf-S073824802610217Xa.jpg",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1017/s073824802610217x"
@@ -1823,58 +1638,23 @@
       "url": "https://doi.org/10.1017/s073824802610217x"
     },
     {
-      "abstract": "",
+      "abstract": "Abstract We apply Bernard Williams’ theory of internal reasons to psychiatric practice, offering an innovative stance on rational suicide. Rather than viewing all suicidal behavior as pathological or requiring purely external justifications, we argue that an individual’s motives, when accurately informed, can sometimes ground a rational choice to die. Clinical cases show how attending to a person’s internal reasons can provide psychiatrists with a method to distinguish between rational and non-rational desires to die. We describe how a person’s internal reasons may become eclipsed by psychopathology. This approach mitigates paternalism by clarifying whether treatment refusal is based on internal or external reasons. The internal reason approach provides conceptual clarity in difficult cases and offers normative guidance for everyday clinical dilemmas. Although it does not resolve every controversy in emergency psychiatry, it identifies where forced hospitalization may be justified and where it risks imposing external values on the patient.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/icon/moag104",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Lando Kirchmair"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1093/icon/moag104",
-      "first_seen_jst": "2026-12-25",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/icon/moag104"
-      ],
-      "requires_manual_verification": true,
-      "title": "Federico Fabbrini.\n                    The EU Constitution in Time of War: Legal Responses to Russia’s Aggression Against Ukraine.",
-      "url": "https://doi.org/10.1093/icon/moag104"
-    },
-    {
-      "abstract": "Abstract Discourse around vaccines typically comes with cultural and ethical baggage that significantly contribute to vaccines’ special status in society. In this paper, I do three things. First, I analyze the very scientific conceptualization of vaccines, showing how metaphors have accompanied it from the beginning. Second, I zoom into the figurative language typically attached to the key defining aspect of vaccines, namely, “immunity.” I argue that the notions of immunity and immunological memory embed ethical and political values and cultural norms that contribute to vaccines’ special status. Third, I analyze some of the figurative language in discourse on vaccination ethics and policy, and how metaphors both reflect and reinforce those ethical, political, and cultural norms around vaccines that define their special status. All in all, I suggest that both the scientific and ethical conceptualization of vaccines can significantly explain, and partly sustain, the current tensions around vaccines.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/jmp/jhag042"
+        "publisher:https://doi.org/10.1093/jmp/jhag057"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Alberto Giubilini"
+        "Gary J Gala",
+        "Daniel D Moseley"
       ],
       "crossref_online_date": "2026-12-24",
       "crossref_subtype": "",
       "date": "2026-12-24",
-      "doi": "10.1093/jmp/jhag042",
-      "first_seen_jst": "2026-12-25",
+      "doi": "10.1093/jmp/jhag057",
+      "first_seen_jst": "2026-12-26",
       "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
       "journal_id": "J069",
       "origin": "crossref",
@@ -1887,87 +1667,11 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1093/jmp/jhag042"
+        "https://doi.org/10.1093/jmp/jhag057"
       ],
       "requires_manual_verification": true,
-      "title": "What Is (Special about) a Vaccine?",
-      "url": "https://doi.org/10.1093/jmp/jhag042"
-    },
-    {
-      "abstract": "Abstract This article addresses the philosophical challenge of justifying coercive immunization policies in liberal democracies when significant portions of the population endorse false beliefs about vaccines. Public reason political philosophy holds that for a coercive law to be politically legitimate, it must be justifiable to epistemically idealized versions of those subject to it. However, proponents of public reason disagree over the appropriate degree of idealization: full or moderate. Using non-medical exemptions to the measles, mumps, rubella vaccine as a case study, I argue that public reason views that adopt moderate idealization face a serious problem: they leave room for poorly justified empirical beliefs, including those advanced by conspiracy theorists and science denialists, to block otherwise legitimate policy. To address this problem, I propose the exclusion principle: empirical beliefs that both survive moderate idealization and contradict a consensus of relevant experts in a mature natural science should be excluded from the domain of public reason. This amendment preserves the advantages of moderate idealization while avoiding its permissiveness. The result is a version of public reason that both respects pluralism and justifies science-based policies such as mandatory vaccination and the closure of non-medical exemptions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/jmp/jhag043"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Amitabha Palmer"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1093/jmp/jhag043",
-      "first_seen_jst": "2026-12-25",
-      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
-      "journal_id": "J069",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/jmp/jhag043"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Political Justification of Immunization Policy Under Conditions of Widespread Misinformation and Conspiracism About Vaccines",
-      "url": "https://doi.org/10.1093/jmp/jhag043"
-    },
-    {
-      "abstract": "ABSTRACT Scholars have long been interested in the ways knowledge is produced and shaped. In recent decades, feminist theorists have criticized one‐dimensional and homogenous views of knowledge production. Building on Donna Haraway's concept of situated knowledge and Jana Bacevic's notion of epistemic positioning, we examine how dominant epistemic norms may contribute to the marginalization of particular perspectives, knowledge claims, and research traditions within bioethics. We use gendered ageism as an example to explore how both people affected by marginalization and scholars working on marginalized topics may be positioned in ways that shape what is recognized as relevant and authoritative knowledge. Drawing on Bacevic's mechanisms of bounding, domaining, non‐attribution, and appropriation as heuristic lenses, we identify different ways in which such epistemic marginalization may operate. By doing so, we aim to enrich theoretical reflections on the epistemic foundations of bioethics and to offer new opportunities for ethical analysis that better address the complexities of health and care.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70227",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70227",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70227"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Merle Weßel",
-        "Anna‐Christina Kainradl",
-        "Elisabeth Langmann"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/bioe.70227",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70227",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70227",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70227"
-      ],
-      "requires_manual_verification": true,
-      "title": "Epistemic Positioning in Bioethics: Challenging Dominant Paradigms With Gendered Ageism",
-      "url": "https://doi.org/10.1111/bioe.70227"
+      "title": "Rational Suicide and Internal Reasons",
+      "url": "https://doi.org/10.1093/jmp/jhag057"
     },
     {
       "abstract": "",
@@ -2010,141 +1714,23 @@
       "url": "https://doi.org/10.1111/bioe.70228"
     },
     {
-      "abstract": "ABSTRACT Responsibility has been proposed as a criterion to allocate scarce resources in the domain of public healthcare. If people have freely chosen to undertake risks, this can be a valid ground to deprioritise their treatment in favour of people who require it due to sheer luck. A series of objections to this form of policy have been put forward, related to its harshness or its punitive nature. In this paper, I propose a different type of objection. Policies to deprioritise medical treatment based on responsibility face a dilemma. Either they apply to a huge swathe of risky lifestyles, which makes for an inapplicable and unattractive policy, or they violate liberal neutrality. This is a problem for responsibility‐sensitive healthcare. First, illiberal healthcare policy incurs in serious epistemic risks; errors in assessing the value of risky activities can be morally disastrous given the stakes of healthcare. Second, by forgoing liberal neutrality, defenders of specific responsibility‐sensitive healthcare policies need to appeal to substantive and contestable notions of the good, giving up on much of the strength of the fairness‐based principle at the core of their view.",
+      "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70231",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70231",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70231"
+        "publisher:https://doi.org/10.1111/rati.70054",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70054",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70054",
+        "openalex_doi"
       ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Álvaro Rodríguez‐González"
-      ],
+      "authors": [],
       "crossref_online_date": "2026-12-24",
       "crossref_subtype": "",
       "date": "2026-12-24",
-      "doi": "10.1111/bioe.70231",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70231",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70231",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70231"
-      ],
-      "requires_manual_verification": true,
-      "title": "Liberal Neutrality and Responsibility in Healthcare",
-      "url": "https://doi.org/10.1111/bioe.70231"
-    },
-    {
-      "abstract": "ABSTRACT Menopause is an ethical and political issue, having a significant impact on many aspects of life, including physical and mental health, marriages and relationships, family life, friendships and careers. It raises concerns about inequalities of treatment in healthcare and wider society, sexism, ageism, the influence of discredited research and, crucially, human health and well‐being. Until recently, however, these concerns have been largely neglected or inappropriately dealt with. The fact that it is becoming increasingly clear that many problems associated with menopause transition can be prevented or ameliorated by progressive social, political and medical measures lends urgency to righting that state of affairs. Given what we now know, to continue to fail to pursue such measures is both a huge disservice to people going through menopause transition and a significant social and medical injustice.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70235",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70235",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70235"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Richard J. Hull"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/bioe.70235",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70235",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70235",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70235"
-      ],
-      "requires_manual_verification": true,
-      "title": "Menopause: A Significant Ethical Issue",
-      "url": "https://doi.org/10.1111/bioe.70235"
-    },
-    {
-      "abstract": "Abstract This paper argues that philosophical claims and arguments generated by large language models (LLMs) will constitute a form of information disorder, but different from standard examples of misinformation. First, the paper contrasts such arguments with other forms of information disorder. Next, it explains the specifics of how LLM‐generated arguments will be information disorder: in brief, that they will be mass‐producible, superficially plausible arguments that the nominal, human authors will have relatively little stake in. Then, it describes two harmful implications of this mass production: an undermining of both the knowledge and the understanding that published philosophy arguments can provide in ideal circumstances. As for knowledge, the important signals sent by the publication and plausibility of the argument will be weakened. And as for understanding or wisdom, it will be much more difficult to learn from mistaken LLM‐generated arguments than from mistaken human‐generated arguments.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/meta.70060",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70060",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70060"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas Metcalf"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/meta.70060",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/meta.70060",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70060",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70060"
-      ],
-      "requires_manual_verification": true,
-      "title": "LLM\n                    ‐Generated Arguments as Information Disorder",
-      "url": "https://doi.org/10.1111/meta.70060"
-    },
-    {
-      "abstract": "ABSTRACT In this paper, I demonstrate that existing arguments against relative identity are inconclusive. Critics who charge relative identity with metaphysical implausibility rely on tautological identity—a relation generated by the repeated use of a sign and carrying no metaphysical weight. Worse, attributing metaphysical significance to tautological identity covertly presupposes absolute identity, which renders the reasoning circular. I therefore argue that relative identity deserves serious consideration. Discussions of relative identity must exercise caution with proper names, because they risk prejudging the thesis false by stipulation. To avoid this pitfall, I propose guise‐theoretical language as a more neutral framework for this debate.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/rati.70058",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70058",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70058"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Zixuan Liu"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/rati.70058",
-      "first_seen_jst": "2026-12-25",
+      "doi": "10.1111/rati.70054",
+      "first_seen_jst": "2026-12-26",
       "journal": "Ratio",
       "journal_id": "J093",
       "origin": "crossref",
@@ -2157,13 +1743,13 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/rati.70058",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70058",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70058"
+        "https://doi.org/10.1111/rati.70054",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70054",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70054"
       ],
       "requires_manual_verification": true,
-      "title": "Inconclusive Arguments Against Relative Identity",
-      "url": "https://doi.org/10.1111/rati.70058"
+      "title": "Issue Information",
+      "url": "https://doi.org/10.1111/rati.70054"
     },
     {
       "abstract": "",
@@ -2248,24 +1834,26 @@
       "url": "https://doi.org/10.1136/jme-2026-112682"
     },
     {
-      "abstract": "This article provides a new reconstruction and evaluation of Hegel’s envy objection to Kant’s moral philosophy in §625 of the Phenomenology of Spirit , viz. that Kantian morality is surreptitiously motivated by envy towards the happiness of others. After presenting this objection, I consider a series of possible Kantian replies, along with several related interpretive puzzles that arise from Hegel’s positive alternative to Kant.",
+      "abstract": "ABSTRACT Suppose that  is depicted as causally upstream from  in some true causal graph. Does it follow that  causally depends on ? Philosophers of causation often maintain that the answer is no on the grounds that there are counterexamples to the transitivity of causal dependence. I argue here that these supposed counterexamples do not deserve their billing and defend the simple view that  causally depends on  exactly when there is a directed path from  to  in some true causal graph. In the process, I argue that Woodward's more complicated interventionist account likewise implies that causal dependence is transitive, despite his best efforts to avoid this result.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261518983"
+        "publisher:https://doi.org/10.1111/phpr.70186",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70186",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70186"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Dylan Shaul"
+        "Reuben Stern"
       ],
-      "crossref_online_date": "2026-12-24",
+      "crossref_online_date": "2026-12-25",
       "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1177/01914537261518983",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
+      "date": "2026-12-25",
+      "doi": "10.1111/phpr.70186",
+      "first_seen_jst": "2026-12-26",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2276,31 +1864,35 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261518983"
+        "https://doi.org/10.1111/phpr.70186",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70186",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70186"
       ],
       "requires_manual_verification": true,
-      "title": "Hegel’s Envy Objection to Kant’s Moral Philosophy",
-      "url": "https://doi.org/10.1177/01914537261518983"
+      "title": "The Elusive Transitivity of Causal Dependence",
+      "url": "https://doi.org/10.1111/phpr.70186"
     },
     {
-      "abstract": "Democratic citizens cannot independently verify most of the claims on which political decisions depend. They rely on religious authorities, scientific experts, political leaders, cultural traditions, and epistemic communities. While democracy cannot eliminate this dependence, it can insist that dependence not become deference. I develop that demand as political non-absolutism : a civic disposition of non-deference that refuses to treat any purported authority—religious, secular, traditional, technocratic, populist—as entitled to exemption from critical scrutiny and democratic accountability. A structural analogy to what might be called “political atheism” illuminates the concept: just as atheism refuses to treat divine authority as self-authenticating merely because it is claimed as divine, political non-absolutism refuses to treat political authority as self-authenticating merely because it is claimed as authoritative. To be sure, the normative object here is not religion, theism, or nonbelief. The object is unaccountable authority. I identify four democratic dispositions constitutive of political non-absolutism: critical autonomy, epistemic humility, justificatory demandingness, and resistance to epistemic domination. These are democratic virtues, not atheistic traits. Citizens may invoke religious reasons in political advocacy; the requirement is not that political speech be secular but that no speaker’s preferred authority be treated as dispositive merely because the speaker regards it as authoritative. Public accessibility then means reciprocal intelligibility and contestability. It does not mean universal acceptance. Democratic institutions may cultivate these dispositions through civic education, deliberative practices, transparency, opportunities for opposition, and institutional review. But cultivation is not coercive enforcement. Political non-absolutism is a civic ethic, not a censorship regime: it protects the freedom to offer reasons while denying anyone a presumptive entitlement to have those reasons accepted as politically authoritative. I then distinguish political non-absolutism from political skepticism, anti-authoritarianism, secularism, state atheism, technocracy, and populism; address nine objections; and conclude that democratic legitimacy is incomplete when citizens or institutions treat some sources of political authority as presumptively exempt from critical scrutiny.",
+      "abstract": "ABSTRACT Here is a question many of us would like to know the answer to: “What could I (we) accomplish, if I (we) really tried?” First, I suggest that when we ask this question, we are often interested in an underexplored sense of ability that I call “achievement ability.” I then argue that the best way of approaching a well‐founded answer to this question will generally be to simply try to do the thing and see what happens. And on the other hand, “really trying” to succeed will involve inquiring into the conditions bearing on whether and how it will be possible to succeed. We end up with the idea that difficult attempts in the face of uncertainty just are, at the same time, instances of inquiry. Finally, I explore the implications of the fact that there can be a single act‐token to which both practical and theoretical standards and assessments apply.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261519119"
+        "publisher:https://doi.org/10.1111/phpr.70188",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70188",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70188"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Benjamin Gregg"
+        "Sarah K. Paul"
       ],
-      "crossref_online_date": "2026-12-24",
+      "crossref_online_date": "2026-12-25",
       "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1177/01914537261519119",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
+      "date": "2026-12-25",
+      "doi": "10.1111/phpr.70188",
+      "first_seen_jst": "2026-12-26",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -2311,11 +1903,53 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261519119"
+        "https://doi.org/10.1111/phpr.70188",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70188",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70188"
       ],
       "requires_manual_verification": true,
-      "title": "Political Non-Absolutism and Democratic Citizenship",
-      "url": "https://doi.org/10.1177/01914537261519119"
+      "title": "Attempts as Inquiry",
+      "url": "https://doi.org/10.1111/phpr.70188"
+    },
+    {
+      "abstract": "Here, we argue that the 2022 WHO ethical framework for monitored emergency use of unregistered and experimental interventions (MEURI) acts as a toll bridge between non-validated practice and research. The ‘toll’ emphasises the component of the four main ethical criteria (justification, ethical and regulatory oversight, consent process and contribution to evidence) that restrict the possible use of unproven clinical interventions outside of causal research, ensuring that only a subset is used responsibly from a public health ethics point of view. The ‘bridge’ highlights the MEURI framework as the most robust tool available to guide the ethical and regulatory oversight of the responsible transitions from monitored non-validated practice to research in emergency settings. Schaefer uses a resemblance-based argument to consider MEURI as so similar to research that it simply is (at least) observational research. He proposes replacing the MEURI framework with a ‘more straightforward oversight system’ plus a trimmed-down approach to emergency use called professional oversight of emergency-use interventions and monitoring systems (POEIMS) for case-by-case uses that does not aim to generate evidence as two distinct emergency pathways when causal research is not possible. We agree with Schaefer on the need to implement a clear pathway to expedited individual monitored emergency use, but this does not justify conflating research with practice, nor removing ‘contribution to evidence generation’ as an ethical requirement for non-validated practice outside causal research in emergency settings.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1136/jme-2025-111082",
+        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2025-111082.info",
+        "publisher:https://jme.bmj.com/content/early/2026/12/25/jme-2025-111082.info"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ignacio Mastroleo",
+        "Timothy Daly"
+      ],
+      "crossref_online_date": "2026-12-25",
+      "crossref_subtype": "",
+      "date": "2026-12-25",
+      "doi": "10.1136/jme-2025-111082",
+      "first_seen_jst": "2026-12-26",
+      "journal": "Journal of Medical Ethics",
+      "journal_id": "J067",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1136/jme-2025-111082",
+        "https://jme.bmj.com/content/early/2026/12/24/jme-2025-111082.info",
+        "https://jme.bmj.com/content/early/2026/12/25/jme-2025-111082.info"
+      ],
+      "requires_manual_verification": true,
+      "title": "MEURI is a toll bridge: a responsible transition from monitored emergency use to causal research",
+      "url": "https://doi.org/10.1136/jme-2025-111082"
     }
   ],
   "journal_total": 172,
@@ -2327,15 +1961,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 21,
+  "political_backlog_unverified_count": 20,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 4,
-  "raw_candidate_count": 62,
-  "research_candidate_abstracts_available": 22,
-  "research_candidate_abstracts_missing": 40,
-  "research_candidate_suspect_abstracts": 3,
-  "research_candidate_unverified_count": 62,
+  "publisher_first_online_in_window_verified_count": 3,
+  "raw_candidate_count": 52,
+  "research_candidate_abstracts_available": 13,
+  "research_candidate_abstracts_missing": 39,
+  "research_candidate_suspect_abstracts": 2,
+  "research_candidate_unverified_count": 52,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-25",
-  "window_start_jst": "2026-12-18"
+  "window_end_jst": "2026-12-26",
+  "window_start_jst": "2026-12-19"
 }

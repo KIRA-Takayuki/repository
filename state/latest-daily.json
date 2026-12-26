@@ -2,56 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-25T20:49:14.998925+00:00",
-  "collected_on": "2026-12-26",
+  "checked_at_utc": "2026-12-26T19:40:12.425024+00:00",
+  "collected_on": "2026-12-27",
   "counts": {
-    "checked": 172,
-    "failed": 0,
+    "checked": 170,
+    "failed": 2,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 52,
+  "eligible_candidate_count": 48,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/jols.70102",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70102",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70102",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-19",
-      "crossref_subtype": "",
-      "date": "2026-12-19",
-      "doi": "10.1111/jols.70102",
-      "first_seen_jst": "2026-12-21",
-      "journal": "Journal of Law and Society",
-      "journal_id": "J018",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/jols.70102",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/jols.70102",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/jols.70102"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/jols.70102"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -1490,78 +1452,6 @@
       "url": "https://doi.org/10.1111/raju.70038"
     },
     {
-      "abstract": "Two models of just transition are outlined, differing in scope and scale. Both support distributional, participatory, and restorative justice. A socially just transition supports them for humans and is linked with environmental justice. A socially and ecologically just transformation supports them for humans and nature. It calls for transformations in metaphysical, ethical, and epistemic thinking, and in social, political, and economic policy. It is linked with indigenous environmental justice. This avoids dualism, anthropocentrism, and instrumentalism; posits ecological selfhood; and incorporates ecological justice, which recognizes nature within the community of justice, affords it rights, and seeks just human–nature relationships.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/21550085.2026.2781713",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tony Chackal"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1080/21550085.2026.2781713",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Ethics, Policy &amp; Environment",
-      "journal_id": "J148",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/21550085.2026.2781713"
-      ],
-      "requires_manual_verification": true,
-      "title": "More Than Just a Transition: Toward a Socially and Ecologically Just Transformation",
-      "url": "https://doi.org/10.1080/21550085.2026.2781713"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/mind/fzag069",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Yonathan Fiat"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1093/mind/fzag069",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Mind",
-      "journal_id": "J091",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/mind/fzag069"
-      ],
-      "requires_manual_verification": true,
-      "title": "Iterated Knowledge",
-      "url": "https://doi.org/10.1093/mind/fzag069"
-    },
-    {
       "abstract": "",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1111/bioe.70226",
@@ -1636,42 +1526,6 @@
       "requires_manual_verification": true,
       "title": "Tristan G. Brown , Laws of the Land: Fengshui and the State in Qing Dynasty China, Princeton: Princeton University Press, 2023. Pp 356 Hardcover ＄48 USD (ISBN 9780691246734)",
       "url": "https://doi.org/10.1017/s073824802610217x"
-    },
-    {
-      "abstract": "Abstract We apply Bernard Williams’ theory of internal reasons to psychiatric practice, offering an innovative stance on rational suicide. Rather than viewing all suicidal behavior as pathological or requiring purely external justifications, we argue that an individual’s motives, when accurately informed, can sometimes ground a rational choice to die. Clinical cases show how attending to a person’s internal reasons can provide psychiatrists with a method to distinguish between rational and non-rational desires to die. We describe how a person’s internal reasons may become eclipsed by psychopathology. This approach mitigates paternalism by clarifying whether treatment refusal is based on internal or external reasons. The internal reason approach provides conceptual clarity in difficult cases and offers normative guidance for everyday clinical dilemmas. Although it does not resolve every controversy in emergency psychiatry, it identifies where forced hospitalization may be justified and where it risks imposing external values on the patient.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/jmp/jhag057"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gary J Gala",
-        "Daniel D Moseley"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1093/jmp/jhag057",
-      "first_seen_jst": "2026-12-26",
-      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
-      "journal_id": "J069",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/jmp/jhag057"
-      ],
-      "requires_manual_verification": true,
-      "title": "Rational Suicide and Internal Reasons",
-      "url": "https://doi.org/10.1093/jmp/jhag057"
     },
     {
       "abstract": "",
@@ -1834,26 +1688,25 @@
       "url": "https://doi.org/10.1136/jme-2026-112682"
     },
     {
-      "abstract": "ABSTRACT Suppose that  is depicted as causally upstream from  in some true causal graph. Does it follow that  causally depends on ? Philosophers of causation often maintain that the answer is no on the grounds that there are counterexamples to the transitivity of causal dependence. I argue here that these supposed counterexamples do not deserve their billing and defend the simple view that  causally depends on  exactly when there is a directed path from  to  in some true causal graph. In the process, I argue that Woodward's more complicated interventionist account likewise implies that causal dependence is transitive, despite his best efforts to avoid this result.",
+      "abstract": "ABSTRACT Chronic pain is a public health challenge, a leading cause of disability, and a source of significant suffering for a large percentage of the world's population. Many chronic pain patients report that their pain testimonies are unfairly doubted and dismissed in clinical contexts, especially when their pain has an unknown etiology. In the existing literature, these ‘credibility deficits’ are often attributed to identity prejudice. While we agree that identity prejudice likely plays an important role, we draw attention to another contributor: clinicians' oversimplified views of pain. We discuss empirical evidence that suggests that many clinicians continue to adhere to outdated, oversimplified views, consider how such views and identity prejudice might interact and bolster one another in real‐world clinical settings, and argue that ameliorative interventions should address both. We also propose that the insights generalize: outdated views about medical symptoms, and the mechanisms that produce them, plausibly constitute an important, previously neglected source of credibility deficits.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70186",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70186",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70186"
+        "publisher:https://doi.org/10.1002/japp.70156"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Reuben Stern"
+        "Tiina Carita Rosenqvist",
+        "Vasia Barka"
       ],
-      "crossref_online_date": "2026-12-25",
+      "crossref_online_date": "2026-12-26",
       "crossref_subtype": "",
-      "date": "2026-12-25",
-      "doi": "10.1111/phpr.70186",
-      "first_seen_jst": "2026-12-26",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
+      "date": "2026-12-26",
+      "doi": "10.1002/japp.70156",
+      "first_seen_jst": "2026-12-27",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -1864,35 +1717,31 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70186",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70186",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70186"
+        "https://doi.org/10.1002/japp.70156"
       ],
       "requires_manual_verification": true,
-      "title": "The Elusive Transitivity of Causal Dependence",
-      "url": "https://doi.org/10.1111/phpr.70186"
+      "title": "Chronic Pain, Credibility, and Clinical Practice",
+      "url": "https://doi.org/10.1002/japp.70156"
     },
     {
-      "abstract": "ABSTRACT Here is a question many of us would like to know the answer to: “What could I (we) accomplish, if I (we) really tried?” First, I suggest that when we ask this question, we are often interested in an underexplored sense of ability that I call “achievement ability.” I then argue that the best way of approaching a well‐founded answer to this question will generally be to simply try to do the thing and see what happens. And on the other hand, “really trying” to succeed will involve inquiring into the conditions bearing on whether and how it will be possible to succeed. We end up with the idea that difficult attempts in the face of uncertainty just are, at the same time, instances of inquiry. Finally, I explore the implications of the fact that there can be a single act‐token to which both practical and theoretical standards and assessments apply.",
+      "abstract": "Abstract It is widely held that morally worthy actions must be non-accidentally right. A prominent strategy cashes out this constraint in counterfactual terms. I first argue that familiar objections to the relevance of counterfactuals for moral worth fail to refute a sufficiently refined counterfactual view. I then offer a novel objection, centred on the modal structure of achievements in general. The upshot is that although counterfactuals can play a diagnostic role in assessing the quality of an agent’s motivation, counterfactual robustness is not constitutive of moral worth.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/phpr.70188",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70188",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70188"
+        "publisher:https://doi.org/10.1093/analys/anag103"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Sarah K. Paul"
+        "Haicheng Zhao"
       ],
-      "crossref_online_date": "2026-12-25",
+      "crossref_online_date": "2026-12-26",
       "crossref_subtype": "",
-      "date": "2026-12-25",
-      "doi": "10.1111/phpr.70188",
-      "first_seen_jst": "2026-12-26",
-      "journal": "Philosophy and Phenomenological Research",
-      "journal_id": "J157",
+      "date": "2026-12-26",
+      "doi": "10.1093/analys/anag103",
+      "first_seen_jst": "2026-12-27",
+      "journal": "Analysis",
+      "journal_id": "J097",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -1903,36 +1752,31 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1111/phpr.70188",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/phpr.70188",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phpr.70188"
+        "https://doi.org/10.1093/analys/anag103"
       ],
       "requires_manual_verification": true,
-      "title": "Attempts as Inquiry",
-      "url": "https://doi.org/10.1111/phpr.70188"
+      "title": "Moral Worth Without Counterfactual Robustness",
+      "url": "https://doi.org/10.1093/analys/anag103"
     },
     {
-      "abstract": "Here, we argue that the 2022 WHO ethical framework for monitored emergency use of unregistered and experimental interventions (MEURI) acts as a toll bridge between non-validated practice and research. The ‘toll’ emphasises the component of the four main ethical criteria (justification, ethical and regulatory oversight, consent process and contribution to evidence) that restrict the possible use of unproven clinical interventions outside of causal research, ensuring that only a subset is used responsibly from a public health ethics point of view. The ‘bridge’ highlights the MEURI framework as the most robust tool available to guide the ethical and regulatory oversight of the responsible transitions from monitored non-validated practice to research in emergency settings. Schaefer uses a resemblance-based argument to consider MEURI as so similar to research that it simply is (at least) observational research. He proposes replacing the MEURI framework with a ‘more straightforward oversight system’ plus a trimmed-down approach to emergency use called professional oversight of emergency-use interventions and monitoring systems (POEIMS) for case-by-case uses that does not aim to generate evidence as two distinct emergency pathways when causal research is not possible. We agree with Schaefer on the need to implement a clear pathway to expedited individual monitored emergency use, but this does not justify conflating research with practice, nor removing ‘contribution to evidence generation’ as an ethical requirement for non-validated practice outside causal research in emergency settings.",
+      "abstract": "As applied to the field of Islamic studies, the Rawlsian idea of “conjecture” is a type of argument about overlapping consensus between Islam and liberalism, which is made by an outsider, a non-believer who is rather sympathetic to Islam. From a purely Rawlsian perspective, even an Edward Saidian “Orientalist” such as Bernard Lewis, H.A.R. Gibb, and Gustave E. von Grunebaum, can contribute to “conjecture” if he/she remains committed to the condition of “plausibility.” However, my hypothesis is that by reducing literature produced by Orientalists to a matter of power domination of the West over Muslims, post-Orientalist, post-structuralist methodology of Said may unintentionally hinder the participation of Orientalists, dissident Muslims, or ex-Muslims either in engaging in a Rawlsian “conjecture” (if they wish to do so), or more generally may discourage them from any fair critique of Muslim civilization. To test this claim, I focus on the example of the Islamic exceptionalism thesis, a doctrine adopted by Orientalists such as Lewis and some Muslim scholars based on their textual reading of Islam, but seriously rejected by Said. I propose that while Islamic exceptionalism is by no means the only theologically “reasonable” reading of the relationship between religion and politics in Islam vs. Christianity, it is theologically and historically “plausible” from an Islamic perspective. I will also argue that through labeling so-called “essentialists” as instruments of domination of the West over the East or Christianity over Islam, whatever the merits of anti-essentialism be, post-orientalists such as Said may unintentionally discourage dissident Muslims or ex-Muslims from engaging in fair criticism of their culture, where their position could be regarded as engagement in the act of Self-Orientalization. This article is written having in mind the situation of Iran and Türkiye as two Muslim-majority countries ruled by parties with strong connections to the Islamist discourse.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1136/jme-2025-111082",
-        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2025-111082.info",
-        "publisher:https://jme.bmj.com/content/early/2026/12/25/jme-2025-111082.info"
+        "publisher:https://doi.org/10.1177/01914537261518724"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Ignacio Mastroleo",
-        "Timothy Daly"
+        "Meysam Badamchi"
       ],
-      "crossref_online_date": "2026-12-25",
+      "crossref_online_date": "2026-12-26",
       "crossref_subtype": "",
-      "date": "2026-12-25",
-      "doi": "10.1136/jme-2025-111082",
-      "first_seen_jst": "2026-12-26",
-      "journal": "Journal of Medical Ethics",
-      "journal_id": "J067",
+      "date": "2026-12-26",
+      "doi": "10.1177/01914537261518724",
+      "first_seen_jst": "2026-12-27",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -1943,13 +1787,11 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1136/jme-2025-111082",
-        "https://jme.bmj.com/content/early/2026/12/24/jme-2025-111082.info",
-        "https://jme.bmj.com/content/early/2026/12/25/jme-2025-111082.info"
+        "https://doi.org/10.1177/01914537261518724"
       ],
       "requires_manual_verification": true,
-      "title": "MEURI is a toll bridge: a responsible transition from monitored emergency use to causal research",
-      "url": "https://doi.org/10.1136/jme-2025-111082"
+      "title": "Post-Orientalism and the Rawlsian Idea of “Conjecture”: A Critical Reflection on Edward Saidian, Bernard Lewisian Debate on Islam and Liberalism",
+      "url": "https://doi.org/10.1177/01914537261518724"
     }
   ],
   "journal_total": 172,
@@ -1961,15 +1803,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 20,
+  "political_backlog_unverified_count": 19,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 3,
-  "raw_candidate_count": 52,
-  "research_candidate_abstracts_available": 13,
-  "research_candidate_abstracts_missing": 39,
+  "raw_candidate_count": 48,
+  "research_candidate_abstracts_available": 11,
+  "research_candidate_abstracts_missing": 37,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 52,
+  "research_candidate_unverified_count": 48,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-26",
-  "window_start_jst": "2026-12-19"
+  "window_end_jst": "2026-12-27",
+  "window_start_jst": "2026-12-20"
 }

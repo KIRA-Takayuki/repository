@@ -2,15 +2,15 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-26T19:40:12.425024+00:00",
+  "checked_at_utc": "2026-12-27T00:09:14.883560+00:00",
   "collected_on": "2026-12-27",
   "counts": {
-    "checked": 170,
-    "failed": 2,
+    "checked": 172,
+    "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 48,
+  "eligible_candidate_count": 43,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
@@ -1452,46 +1452,6 @@
       "url": "https://doi.org/10.1111/raju.70038"
     },
     {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70226",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70226",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70226",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Parker Crutchfield"
-      ],
-      "crossref_online_date": "2026-12-23",
-      "crossref_subtype": "",
-      "date": "2026-12-23",
-      "doi": "10.1111/bioe.70226",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70226",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70226",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70226"
-      ],
-      "requires_manual_verification": true,
-      "title": "Bite Me: A Response to Critics of “Beneficial Bloodsucking”",
-      "url": "https://doi.org/10.1111/bioe.70226"
-    },
-    {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS073824802610217X/resource/name/firstPage-pdf-S073824802610217Xa.jpg",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1017/s073824802610217x"
@@ -1645,153 +1605,6 @@
       "requires_manual_verification": true,
       "title": "The principle of double effect and sport-related harm",
       "url": "https://doi.org/10.1136/jme-2026-112636"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1136/jme-2026-112682",
-        "publisher:https://jme.bmj.com/content/early/2026/12/23/jme-2026-112682.info",
-        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2026-112682.info",
-        "openalex_doi",
-        "europepmc_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "James J Cordeiro"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1136/jme-2026-112682",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Journal of Medical Ethics",
-      "journal_id": "J067",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1136/jme-2026-112682",
-        "https://jme.bmj.com/content/early/2026/12/23/jme-2026-112682.info",
-        "https://jme.bmj.com/content/early/2026/12/24/jme-2026-112682.info"
-      ],
-      "requires_manual_verification": true,
-      "title": "What must a safer alternative preserve? Sporting harm and proportionality",
-      "url": "https://doi.org/10.1136/jme-2026-112682"
-    },
-    {
-      "abstract": "ABSTRACT Chronic pain is a public health challenge, a leading cause of disability, and a source of significant suffering for a large percentage of the world's population. Many chronic pain patients report that their pain testimonies are unfairly doubted and dismissed in clinical contexts, especially when their pain has an unknown etiology. In the existing literature, these ‘credibility deficits’ are often attributed to identity prejudice. While we agree that identity prejudice likely plays an important role, we draw attention to another contributor: clinicians' oversimplified views of pain. We discuss empirical evidence that suggests that many clinicians continue to adhere to outdated, oversimplified views, consider how such views and identity prejudice might interact and bolster one another in real‐world clinical settings, and argue that ameliorative interventions should address both. We also propose that the insights generalize: outdated views about medical symptoms, and the mechanisms that produce them, plausibly constitute an important, previously neglected source of credibility deficits.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1002/japp.70156"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tiina Carita Rosenqvist",
-        "Vasia Barka"
-      ],
-      "crossref_online_date": "2026-12-26",
-      "crossref_subtype": "",
-      "date": "2026-12-26",
-      "doi": "10.1002/japp.70156",
-      "first_seen_jst": "2026-12-27",
-      "journal": "Journal of Applied Philosophy",
-      "journal_id": "J053",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1002/japp.70156"
-      ],
-      "requires_manual_verification": true,
-      "title": "Chronic Pain, Credibility, and Clinical Practice",
-      "url": "https://doi.org/10.1002/japp.70156"
-    },
-    {
-      "abstract": "Abstract It is widely held that morally worthy actions must be non-accidentally right. A prominent strategy cashes out this constraint in counterfactual terms. I first argue that familiar objections to the relevance of counterfactuals for moral worth fail to refute a sufficiently refined counterfactual view. I then offer a novel objection, centred on the modal structure of achievements in general. The upshot is that although counterfactuals can play a diagnostic role in assessing the quality of an agent’s motivation, counterfactual robustness is not constitutive of moral worth.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1093/analys/anag103"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Haicheng Zhao"
-      ],
-      "crossref_online_date": "2026-12-26",
-      "crossref_subtype": "",
-      "date": "2026-12-26",
-      "doi": "10.1093/analys/anag103",
-      "first_seen_jst": "2026-12-27",
-      "journal": "Analysis",
-      "journal_id": "J097",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1093/analys/anag103"
-      ],
-      "requires_manual_verification": true,
-      "title": "Moral Worth Without Counterfactual Robustness",
-      "url": "https://doi.org/10.1093/analys/anag103"
-    },
-    {
-      "abstract": "As applied to the field of Islamic studies, the Rawlsian idea of “conjecture” is a type of argument about overlapping consensus between Islam and liberalism, which is made by an outsider, a non-believer who is rather sympathetic to Islam. From a purely Rawlsian perspective, even an Edward Saidian “Orientalist” such as Bernard Lewis, H.A.R. Gibb, and Gustave E. von Grunebaum, can contribute to “conjecture” if he/she remains committed to the condition of “plausibility.” However, my hypothesis is that by reducing literature produced by Orientalists to a matter of power domination of the West over Muslims, post-Orientalist, post-structuralist methodology of Said may unintentionally hinder the participation of Orientalists, dissident Muslims, or ex-Muslims either in engaging in a Rawlsian “conjecture” (if they wish to do so), or more generally may discourage them from any fair critique of Muslim civilization. To test this claim, I focus on the example of the Islamic exceptionalism thesis, a doctrine adopted by Orientalists such as Lewis and some Muslim scholars based on their textual reading of Islam, but seriously rejected by Said. I propose that while Islamic exceptionalism is by no means the only theologically “reasonable” reading of the relationship between religion and politics in Islam vs. Christianity, it is theologically and historically “plausible” from an Islamic perspective. I will also argue that through labeling so-called “essentialists” as instruments of domination of the West over the East or Christianity over Islam, whatever the merits of anti-essentialism be, post-orientalists such as Said may unintentionally discourage dissident Muslims or ex-Muslims from engaging in fair criticism of their culture, where their position could be regarded as engagement in the act of Self-Orientalization. This article is written having in mind the situation of Iran and Türkiye as two Muslim-majority countries ruled by parties with strong connections to the Islamist discourse.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261518724"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Meysam Badamchi"
-      ],
-      "crossref_online_date": "2026-12-26",
-      "crossref_subtype": "",
-      "date": "2026-12-26",
-      "doi": "10.1177/01914537261518724",
-      "first_seen_jst": "2026-12-27",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261518724"
-      ],
-      "requires_manual_verification": true,
-      "title": "Post-Orientalism and the Rawlsian Idea of “Conjecture”: A Critical Reflection on Edward Saidian, Bernard Lewisian Debate on Islam and Liberalism",
-      "url": "https://doi.org/10.1177/01914537261518724"
     }
   ],
   "journal_total": 172,
@@ -1806,11 +1619,11 @@
   "political_backlog_unverified_count": 19,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 3,
-  "raw_candidate_count": 48,
-  "research_candidate_abstracts_available": 11,
-  "research_candidate_abstracts_missing": 37,
+  "raw_candidate_count": 43,
+  "research_candidate_abstracts_available": 8,
+  "research_candidate_abstracts_missing": 35,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 48,
+  "research_candidate_unverified_count": 43,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
   "window_end_jst": "2026-12-27",
   "window_start_jst": "2026-12-20"

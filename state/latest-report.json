@@ -1,18 +1,18 @@
 {
   "candidate_count": 920,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-26T19:40:12.425024+00:00",
+  "checked_at_utc": "2026-12-27T00:09:14.883560+00:00",
   "counts": {
-    "checked": 170,
-    "failed": 2,
+    "checked": 172,
+    "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "daily_abstracts_missing": 37,
-  "daily_candidate_count": 48,
-  "daily_unverified_research_candidate_count": 48,
+  "daily_abstracts_missing": 35,
+  "daily_candidate_count": 43,
+  "daily_unverified_research_candidate_count": 43,
   "dry_run": false,
-  "first_observed_doi_count": 3,
+  "first_observed_doi_count": 0,
   "journal_status": {
     "J001": {
       "candidate_count": 5,
@@ -631,10 +631,9 @@
     "J122": {
       "candidate_count": 0,
       "errors": [
-        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A",
-        "OpenAlex HTTP 429: https://api.openalex.org/works"
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A"
       ],
-      "status": "failed"
+      "status": "checked"
     },
     "J123": {
       "candidate_count": 0,
@@ -660,10 +659,9 @@
       "candidate_count": 0,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A",
-        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A",
-        "OpenAlex HTTP 429: https://api.openalex.org/works"
+        "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A"
       ],
-      "status": "failed"
+      "status": "checked"
     },
     "J128": {
       "candidate_count": 0,

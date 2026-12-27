@@ -2,194 +2,18 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-27T00:09:14.883560+00:00",
-  "collected_on": "2026-12-27",
+  "checked_at_utc": "2026-12-27T19:57:50.546884+00:00",
+  "collected_on": "2026-12-28",
   "counts": {
     "checked": 172,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 43,
+  "eligible_candidate_count": 39,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/theo.70150",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70150",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70150",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Sven Ove Hansson"
-      ],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.1111/theo.70150",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/theo.70150",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/theo.70150",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70150"
-      ],
-      "requires_manual_verification": true,
-      "title": "Qualitative and Quantitative Research",
-      "url": "https://doi.org/10.1111/theo.70150"
-    },
-    {
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.A hearty thanks to Shlomo Cohen and Robert Noggle for their excellent work on manipulation. It is a great pleasure to take part in a discussion of the ideas raised in their exchange. As I noted in my “Manipulativeness,” there is a wide variety of ways in which we manipulate, some involving deceiving, misleading, or distracting (and so on), and some just pressuring the person in one way or another, making it very hard to turn down the manipulator’s request [insert FN1]. Is there something that they all have in common—something that makes them all count as manipulation? In asking this question, we should bear in mind the possibility that we are in error in believing of X that it is (or is not) an instance of manipulation. It won’t do to simply take as our data all the instances where people say they felt manipulated. One might feel manipulated without being manipulated. At the same time, we should take care not to understand manipulation too narrowly; sometimes manipulative conduct isn’t recognized as such simply because it is intended by the manipulator to benefit the person she is manipulating. Can we come up with a criterion to resolve the question of whether something should count as manipulation? Application of the criterion might not be straightforward but, setting that aside, can we come up with one that in principle can resolve it?",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.3998/jpe.11232"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.3998/jpe.11232",
-      "first_seen_jst": "2026-12-20",
-      "journal": "Journal of Practical Ethics",
-      "journal_id": "J076",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11232",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.3998/jpe.11232"
-      ],
-      "requires_manual_verification": true,
-      "title": "Title Pending 11232",
-      "url": "https://doi.org/10.3998/jpe.11232"
-    },
-    {
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.Robert Noggle and Shlomo Cohen have produced very important and insightful books on what manipulation is and on when and why it is a moral issue. But they give very different answers. In this commentary, I argue that both views get something important right. Noggle is right that we should look for a clear criterion of manipulation. Cohen is right that manipulation is more diverse than Noggle's mistake account allows. I argue that the Indifference account of manipulation offers a third option. On this view, manipulation is purposeful influence that is guided by what will work, without sufficient regard for whether it helps the target respond to reasons. The account preserves Noggle's search for unity while accommodating the diversity of manipulation that Cohen stresses. Moreover, it provides a nuanced explanation of manipulation's moral status and helps explain the distinctive worries raised by online influence.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.3998/jpe.11233"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.3998/jpe.11233",
-      "first_seen_jst": "2026-12-20",
-      "journal": "Journal of Practical Ethics",
-      "journal_id": "J076",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11233",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.3998/jpe.11233"
-      ],
-      "requires_manual_verification": true,
-      "title": "Title Pending 11233",
-      "url": "https://doi.org/10.3998/jpe.11233"
-    },
-    {
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.This paper offers selective criticisms and discussions of Robert Noggle’s and Shlomo Cohen’s recent books on manipulation. After discussing Noggle’s remarks on the relationship between manipulation, harm, and autonomy, I criticize his claim that manipulation makes victims complicit in their own victimization. I then turn to Cohen’s view that ‘manipulation’ is a metaphorical concept and challenge his claim that this view provides a unified account of ‘manipulation’. Finally, I raise doubts about Cohen’s view that manipulation is neither inherently disrespectful nor typically bad.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.3998/jpe.11234"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.3998/jpe.11234",
-      "first_seen_jst": "2026-12-20",
-      "journal": "Journal of Practical Ethics",
-      "journal_id": "J076",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11234",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.3998/jpe.11234"
-      ],
-      "requires_manual_verification": true,
-      "title": "Title Pending 11234",
-      "url": "https://doi.org/10.3998/jpe.11234"
-    },
-    {
-      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.This paper presents selective reflections on Robert Noggle's and Shlomo Cohen's recent books on manipulation. After discussing Noggle's arguments on the relation between manipulation, harm, and autonomy, I criticize his claim that manipulation makes victims complicit in their own victimization. I then turn to Cohen's view that 'manipulation' is a metaphorical concept and challenge his claim that this view provides a unified account of 'manipulation'. Finally, I raise doubts about Cohen's view that manipulation is neither inherently disrespectful nor typically bad.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.3998/jpe.11235"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-20",
-      "crossref_subtype": "",
-      "date": "2026-12-20",
-      "doi": "10.3998/jpe.11235",
-      "first_seen_jst": "2026-12-20",
-      "journal": "Journal of Practical Ethics",
-      "journal_id": "J076",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.3998/jpe.11235",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.3998/jpe.11235"
-      ],
-      "requires_manual_verification": true,
-      "title": "Title Pending 11235",
-      "url": "https://doi.org/10.3998/jpe.11235"
-    },
     {
       "abstract": "At the 30th General Meeting of the Common Core of European Private law, organized in Stockholm on 15 and 16 May 2025, together with my co-editor Professor Mauro Bussani, I assumed honorary status, stepping down from the general editorship. 1 What follows below is a brief reflection on my experience over more than three decades organising this large collaborative scholarly effort – in fact, the oldest ongoing project of European private law.",
       "abstract_attempts": [
@@ -1605,6 +1429,42 @@
       "requires_manual_verification": true,
       "title": "The principle of double effect and sport-related harm",
       "url": "https://doi.org/10.1136/jme-2026-112636"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag138",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Mila Versteeg"
+      ],
+      "crossref_online_date": "2026-12-26",
+      "crossref_subtype": "",
+      "date": "2026-12-26",
+      "doi": "10.1093/icon/moag138",
+      "first_seen_jst": "2026-12-28",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag138"
+      ],
+      "requires_manual_verification": true,
+      "title": "Empirical constitutional studies, properly defined: A rejoinder",
+      "url": "https://doi.org/10.1093/icon/moag138"
     }
   ],
   "journal_total": 172,
@@ -1616,15 +1476,15 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 19,
+  "political_backlog_unverified_count": 15,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 3,
-  "raw_candidate_count": 43,
-  "research_candidate_abstracts_available": 8,
+  "raw_candidate_count": 39,
+  "research_candidate_abstracts_available": 4,
   "research_candidate_abstracts_missing": 35,
   "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 43,
+  "research_candidate_unverified_count": 39,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-27",
-  "window_start_jst": "2026-12-20"
+  "window_end_jst": "2026-12-28",
+  "window_start_jst": "2026-12-21"
 }

@@ -2113,5 +2113,18 @@
     ],
     "openalex_id": null,
     "status": "publisher_only"
+  },
+  "J178": {
+    "issn": "1855-7112",
+    "issns": [
+      "1855-7112",
+      "1581-7652"
+    ],
+    "name": "Revus",
+    "notes": [
+      "Print and electronic ISSNs verified via European Diamond Journals Directory (verified by OpenEdition Center) and Dialnet; OpenAlex source S4210187661 matches both ISSNs; DOI-bearing published articles verified via bibliographic records. Actual API collection pending the next workflow run."
+    ],
+    "openalex_id": "S4210187661",
+    "status": "identified"
   }
 }

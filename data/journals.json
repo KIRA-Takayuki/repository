@@ -1,8 +1,8 @@
 {
   "source": "User-uploaded journal_list(3).html",
   "extracted_on": "2026-10-16",
-  "total": 172,
-  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history. 2026-12-10: 172 journals in automated DOI monitoring; four journals lacking verifiable current DOI feeds are preserved separately under publisher_only_journals, with original IDs and official URLs. The four do not count as successful automatic scans. 2026-12-23: J177 The Canadian Journal of Political Philosophy added to publisher-only monitoring; total roster 177 (172 automated DOI + 5 publisher-only).",
+  "total": 173,
+  "note": "2026-12-06 user list: 176 journals, 8 categories; J001-J171 stable; J172-J176 added. Classification and collection display order follow requested categories; preserve DOI history. 2026-12-10: 172 journals in automated DOI monitoring; four journals lacking verifiable current DOI feeds are preserved separately under publisher_only_journals, with original IDs and official URLs. The four do not count as successful automatic scans. 2026-12-23: J177 The Canadian Journal of Political Philosophy added to publisher-only monitoring; total roster 177 (172 automated DOI + 5 publisher-only). 2026-12-28: J178 Revus added to automated DOI monitoring (OpenEdition; official site fallback); roster 178 (173 automated DOI + 5 publisher-only).",
   "journals": [
     {
       "id": "J001",
@@ -2475,6 +2475,21 @@
       "last_check": null,
       "check_status": "not_checked",
       "last_new_doi": null
+    },
+    {
+      "id": "J178",
+      "category": "法哲学・法社会学",
+      "journal": "Revus",
+      "site": "https://journals.openedition.org/revus/",
+      "domain": "journals.openedition.org",
+      "platform": "OpenEdition Journals",
+      "issn": "1855-7112",
+      "openalex_id": "S4210187661",
+      "source_method": "crossref+openalex+publisher",
+      "last_check": null,
+      "check_status": "not_checked",
+      "last_new_doi": null,
+      "abbrev": "Revus"
     }
   ],
   "publisher_only_journals": [

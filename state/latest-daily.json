@@ -1,1316 +1,19 @@
 {
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
-  "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-27T19:57:50.546884+00:00",
-  "collected_on": "2026-12-28",
+  "book_review_candidate_count": 1,
+  "checked_at_utc": "2026-12-29T00:30:36.644204+00:00",
+  "collected_on": "2026-12-29",
   "counts": {
-    "checked": 172,
+    "checked": 173,
     "failed": 0,
     "truncated": 0,
     "unresolved": 0
   },
-  "eligible_candidate_count": 39,
+  "eligible_candidate_count": 15,
   "excluded_older_publications_count": 0,
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "At the 30th General Meeting of the Common Core of European Private law, organized in Stockholm on 15 and 16 May 2025, together with my co-editor Professor Mauro Bussani, I assumed honorary status, stepping down from the general editorship. 1 What follows below is a brief reflection on my experience over more than three decades organising this large collaborative scholarly effort – in fact, the oldest ongoing project of European private law.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/elo.2026.10089"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ugo Mattei"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/elo.2026.10089",
-      "first_seen_jst": "2026-12-22",
-      "journal": "European Law Open",
-      "journal_id": "J013",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10089",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/elo.2026.10089"
-      ],
-      "requires_manual_verification": false,
-      "title": "The common core of European private law in its thirties: d\n                    oing\n                    and\n                    talking about\n                    comparative law",
-      "url": "https://doi.org/10.1017/elo.2026.10089"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0031824826103225/resource/name/firstPage-pdf-S0031824826103225a.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/psa.2026.10322"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Marta Halina"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1017/psa.2026.10322",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10322",
-      "publisher_online_date": "2026-12-21",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/psa.2026.10322"
-      ],
-      "requires_manual_verification": true,
-      "title": "Unlimited Associative Learning as a Null Hypothesis – ERRATUM",
-      "url": "https://doi.org/10.1017/psa.2026.10322"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762465",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Hui Zhang",
-        "Rupeng Hao",
-        "Yuming Wang",
-        "Min Liu"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762465",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762465"
-      ],
-      "requires_manual_verification": true,
-      "title": "Disclosure of the Possibility of Early Trial Termination to Prospective Participants: A Quality by Design Perspective",
-      "url": "https://doi.org/10.1080/15265161.2026.2762465"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762466",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Fritz Allhoff",
-        "Emily Alberty"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762466",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762466"
-      ],
-      "requires_manual_verification": true,
-      "title": "Medical Error, Moral Luck, and the Limits of Blame",
-      "url": "https://doi.org/10.1080/15265161.2026.2762466"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762467",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Anna Kang Liu",
-        "Katrina A. Bramstedt"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762467",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762467"
-      ],
-      "requires_manual_verification": true,
-      "title": "An Industry Perspective on Early Study Termination: Finding Value in the Stop and Pivot",
-      "url": "https://doi.org/10.1080/15265161.2026.2762467"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762468",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Konrad Szocik"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762468",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762468"
-      ],
-      "requires_manual_verification": true,
-      "title": "Enough Evidence for Whom? The Patients Left Behind When Trials Stop Early",
-      "url": "https://doi.org/10.1080/15265161.2026.2762468"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762469",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Brandon Brown",
-        "Celia B. Fisher"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762469",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762469"
-      ],
-      "requires_manual_verification": true,
-      "title": "Beyond Transparency: Participant Welfare and the Ethics of Early Clinical Trial Termination",
-      "url": "https://doi.org/10.1080/15265161.2026.2762469"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762470",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Wong Sow Wei",
-        "G. Owen Schaefer"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762470",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762470"
-      ],
-      "requires_manual_verification": true,
-      "title": "A Final Test: The Need to Disclose Study Closeout Procedures When a Trial is Terminated Early",
-      "url": "https://doi.org/10.1080/15265161.2026.2762470"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762473",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Eman Ahmed"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762473",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762473"
-      ],
-      "requires_manual_verification": true,
-      "title": "Beyond the Possibility: Disclosing Social Value Implications of Premature Trial Termination",
-      "url": "https://doi.org/10.1080/15265161.2026.2762473"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762476",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Meaghann S. Weaver",
-        "Melanie Brooke Bernhardt",
-        "Daniel J. Benedetti",
-        "Brittany L. Greene",
-        "Jonathan M. Marron",
-        "Amy Caruso Brown"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762476",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762476"
-      ],
-      "requires_manual_verification": true,
-      "title": "Transparency or Exclusion? Addressing Drug Shortage-Related Risks of Trial Termination in Pediatric Oncology Research",
-      "url": "https://doi.org/10.1080/15265161.2026.2762476"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762477",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ally Sterling",
-        "Michael J. Young"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762477",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762477"
-      ],
-      "requires_manual_verification": true,
-      "title": "Continuing Responsibilities After Neurotechnology Trials End",
-      "url": "https://doi.org/10.1080/15265161.2026.2762477"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762480",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Francesca deFaria",
-        "Robert Steel",
-        "Holly A. Taylor",
-        "Sally Hunsberger",
-        "Saskia Hendriks",
-        "Annette Rid"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762480",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762480"
-      ],
-      "requires_manual_verification": true,
-      "title": "Communicating the Possibility of Early Trial Closure During Informed Consent: An Alternative Approach",
-      "url": "https://doi.org/10.1080/15265161.2026.2762480"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762484",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Erika Versalovic",
-        "Asad I. Beck",
-        "Amanda R. Merner",
-        "Megan S. Wright",
-        "Joseph J. Fins",
-        "Gabriel Lázaro-Muñoz"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762484",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762484"
-      ],
-      "requires_manual_verification": true,
-      "title": "On the Importance of Disclosing Risks of Early Trial Termination for Scientific Reasons",
-      "url": "https://doi.org/10.1080/15265161.2026.2762484"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2762485",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Neal W. Dickert",
-        "Allison Weiss"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2762485",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2762485"
-      ],
-      "requires_manual_verification": true,
-      "title": "Disclosing Potential for Early Termination: Setting Expectations and Focusing on Transparency",
-      "url": "https://doi.org/10.1080/15265161.2026.2762485"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763092",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Casey Hall"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763092",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763092"
-      ],
-      "requires_manual_verification": true,
-      "title": "(Mis)Interpreting Blame in Aged-Care Settings",
-      "url": "https://doi.org/10.1080/15265161.2026.2763092"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763093",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Masanori Oikawa",
-        "Yoshiyuki Takimoto"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763093",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763093"
-      ],
-      "requires_manual_verification": true,
-      "title": "Reconsidering the Comparative Privacy Advantage of the Atomic Approach",
-      "url": "https://doi.org/10.1080/15265161.2026.2763093"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763094",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Dylan S. Bailey"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763094",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763094"
-      ],
-      "requires_manual_verification": true,
-      "title": "Blame or Answerability? Rethinking Non-Punitive Blame in Aged Care",
-      "url": "https://doi.org/10.1080/15265161.2026.2763094"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763095",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Xavier Symons"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763095",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763095"
-      ],
-      "requires_manual_verification": true,
-      "title": "Theoretical and Practical Challenges for Non-Punative Blame in Aged Care Systems",
-      "url": "https://doi.org/10.1080/15265161.2026.2763095"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763096",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gabriela Olmedo",
-        "Jason Domogauer",
-        "Gwendolyn P. Quinn"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763096",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763096"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Ethics of Visibility: Trust and Stewardship in Sexual Orientation and Gender Identity Data Collection",
-      "url": "https://doi.org/10.1080/15265161.2026.2763096"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763097",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Bryan Pilkington"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763097",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763097"
-      ],
-      "requires_manual_verification": true,
-      "title": "Blame and Self-Regulation: On Professionalism and Accountability in Aged Care",
-      "url": "https://doi.org/10.1080/15265161.2026.2763097"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763098",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Laura Hermer"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763098",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763098"
-      ],
-      "requires_manual_verification": true,
-      "title": "For Reliable Moral Relationships, We Must First Reform the Financing and Provision of Long-Term Care",
-      "url": "https://doi.org/10.1080/15265161.2026.2763098"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763099",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Vikki Ann Entwistle"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763099",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763099"
-      ],
-      "requires_manual_verification": true,
-      "title": "Re-Thinking Blame for Safety’s Sake",
-      "url": "https://doi.org/10.1080/15265161.2026.2763099"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763100",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Clara Tardif",
-        "Béatrice Godard"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763100",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763100"
-      ],
-      "requires_manual_verification": true,
-      "title": "From Atoms to Decisions: Extending the Atomic Approach to Clinical Decision-Making",
-      "url": "https://doi.org/10.1080/15265161.2026.2763100"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763101",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ash B. Alpert"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763101",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763101"
-      ],
-      "requires_manual_verification": true,
-      "title": "Transgender Data—What Are They Good For?",
-      "url": "https://doi.org/10.1080/15265161.2026.2763101"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763102",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Daniel W. Tigard"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763102",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763102"
-      ],
-      "requires_manual_verification": true,
-      "title": "Just Self-Blame: A Comment on Fairness and Responsibility After Systemic Failures",
-      "url": "https://doi.org/10.1080/15265161.2026.2763102"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763103",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas Eugene Noah",
-        "Molly Sinderbrand"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763103",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763103"
-      ],
-      "requires_manual_verification": true,
-      "title": "Blameless Redress in Aged Care",
-      "url": "https://doi.org/10.1080/15265161.2026.2763103"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763104",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Samuel Reis-Dennis"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763104",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763104"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Value of Resentful Blame and Punishment as Responses to Medical Error",
-      "url": "https://doi.org/10.1080/15265161.2026.2763104"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763105",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Gabriella Agostaro"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763105",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763105"
-      ],
-      "requires_manual_verification": true,
-      "title": "Beyond Blame: Applying Systems-Based Patient Safety Principles to Aged Care",
-      "url": "https://doi.org/10.1080/15265161.2026.2763105"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763106",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Christina Pao"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763106",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763106"
-      ],
-      "requires_manual_verification": true,
-      "title": "Self-Identified and Atomic Approaches to Gender Measurement: Privacy Concerns and Different Use Cases for the Health Disparities Framework",
-      "url": "https://doi.org/10.1080/15265161.2026.2763106"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763107",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Clair Kronk"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763107",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763107"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is The Biomedical World Ready for Life Beyond the Two-Step?",
-      "url": "https://doi.org/10.1080/15265161.2026.2763107"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2763108",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Peter Maloy Koch"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2763108",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2763108"
-      ],
-      "requires_manual_verification": true,
-      "title": "Practical and Conceptual Challenges to Attitude-Based Accounts of Blame",
-      "url": "https://doi.org/10.1080/15265161.2026.2763108"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/15265161.2026.2775341",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ana S. Iltis"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1080/15265161.2026.2775341",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1080/15265161.2026.2775341"
-      ],
-      "requires_manual_verification": true,
-      "title": "Potentially Avoidable Early Termination of Clinical Trials: Beyond Disclosure and Consent",
-      "url": "https://doi.org/10.1080/15265161.2026.2775341"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1136/jme-2026-112957",
-        "publisher:https://jme.bmj.com/content/early/2026/12/20/jme-2026-112957.info",
-        "publisher:https://jme.bmj.com/content/early/2026/12/21/jme-2026-112957.info",
-        "openalex_doi",
-        "europepmc_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jennifer Hardes Dvorak"
-      ],
-      "crossref_online_date": "2026-12-21",
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "doi": "10.1136/jme-2026-112957",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Journal of Medical Ethics",
-      "journal_id": "J067",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1136/jme-2026-112957",
-        "https://jme.bmj.com/content/early/2026/12/20/jme-2026-112957.info",
-        "https://jme.bmj.com/content/early/2026/12/21/jme-2026-112957.info"
-      ],
-      "requires_manual_verification": true,
-      "title": "Is sport in the public interest? A reply to the commentaries",
-      "url": "https://doi.org/10.1136/jme-2026-112957"
-    },
-    {
-      "abstract": "Abstract I am very grateful to Carla Faralli and to Ratio Juris for making possible this exchange among philosophers of rights and right‐holding. I am likewise grateful to Andrew Halpin and Rowan Cruft and Gopal Sreenivasan for their responses to my article “Logical Quantification and the Hohfeldian Analysis of Rights” (Kramer 2026 [this issue]). I shall reply to each of them in turn.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/raju.70038",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/raju.70038",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/raju.70038"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Matthew H. Kramer"
-      ],
-      "crossref_online_date": "2026-12-22",
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "doi": "10.1111/raju.70038",
-      "first_seen_jst": "2026-12-24",
-      "journal": "Ratio Juris",
-      "journal_id": "J005",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/raju.70038",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/raju.70038",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/raju.70038"
-      ],
-      "requires_manual_verification": true,
-      "title": "More on Logical Quantification and the Hohfeldian Analysis: Replies to Halpin, Cruft, and Sreenivasan",
-      "url": "https://doi.org/10.1111/raju.70038"
-    },
-    {
-      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS073824802610217X/resource/name/firstPage-pdf-S073824802610217Xa.jpg",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/s073824802610217x"
-      ],
-      "abstract_review_status": "suspect_media_link",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Ka-chai Tam"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1017/s073824802610217x",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/s073824802610217x",
-      "publisher_online_date": "2026-12-24",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/s073824802610217x"
-      ],
-      "requires_manual_verification": true,
-      "title": "Tristan G. Brown , Laws of the Land: Fengshui and the State in Qing Dynasty China, Princeton: Princeton University Press, 2023. Pp 356 Hardcover ＄48 USD (ISBN 9780691246734)",
-      "url": "https://doi.org/10.1017/s073824802610217x"
-    },
     {
       "abstract": "",
       "abstract_attempts": [
@@ -1392,47 +95,6 @@
     {
       "abstract": "",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1136/jme-2026-112636",
-        "publisher:https://jme.bmj.com/content/early/2026/12/23/jme-2026-112636.info",
-        "publisher:https://jme.bmj.com/content/early/2026/12/24/jme-2026-112636.info",
-        "openalex_doi",
-        "europepmc_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Steven Dezort"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1136/jme-2026-112636",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Journal of Medical Ethics",
-      "journal_id": "J067",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1136/jme-2026-112636",
-        "https://jme.bmj.com/content/early/2026/12/23/jme-2026-112636.info",
-        "https://jme.bmj.com/content/early/2026/12/24/jme-2026-112636.info"
-      ],
-      "requires_manual_verification": true,
-      "title": "The principle of double effect and sport-related harm",
-      "url": "https://doi.org/10.1136/jme-2026-112636"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
         "publisher:https://doi.org/10.1093/icon/moag138",
         "openalex_doi"
       ],
@@ -1465,9 +127,452 @@
       "requires_manual_verification": true,
       "title": "Empirical constitutional studies, properly defined: A rejoinder",
       "url": "https://doi.org/10.1093/icon/moag138"
+    },
+    {
+      "abstract": "ABSTRACT Xenotransplantation (XT) raises substantial animal‐welfare concerns, and recent proposals to genetically reduce or eliminate pigs' capacity to experience pain—genetic pain disenhancement (GPD)—have been presented as a potential means of mitigating these concerns. This contribution examines the normative rationale, effectiveness, and moral costs of this innovative approach and argues that, based on currently available empirical data, GPD is likely to generate more health and welfare problems than it can resolve. The analysis begins by examining the basic normative premise underlying GPD: the moral imperative to minimize pain in genetically modified pigs bred as organ sources. The following critical examination of GPD pigs reveals several problems and addresses a previously unnoticed immanent ethical conflict of GPD, if it is put in actual research conditions. First, identifying key harmful procedures in XT provides, for the first time, a realistic basis for assessing the extent to which genetically pain‐reduced pigs could improve animal‐welfare outcomes. Since pig husbandry is not the primary source of pain and suffering in XT, the ethical obligation to reduce harm must also require extending GPD to other animals used in XT. However, developing GPD animals itself entails moral costs. Genome editing and existing pain‐reduced animal models indicate unintended health and welfare risks, and the combination of GPD‐related genomic modifications with the numerous modifications already required for XT increases the risk of unforeseen adverse effects. These potential harms are incompatible with the moral imperative to minimize and eliminate pain and suffering as far as possible and require independent ethical justification. Given the current empirical limitations and moral costs, there are substantial ethical reasons to question whether GPD constitutes an ethically defensible refinement strategy for XT.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/bioe.70225",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70225",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70225"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Samuel Camenzind"
+      ],
+      "crossref_online_date": "2026-12-27",
+      "crossref_subtype": "",
+      "date": "2026-12-27",
+      "doi": "10.1111/bioe.70225",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/bioe.70225",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70225",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70225"
+      ],
+      "requires_manual_verification": true,
+      "title": "Genetic Pain Disenhancement and Xenotransplantation. Empirical and Ethical Considerations",
+      "url": "https://doi.org/10.1111/bioe.70225"
+    },
+    {
+      "abstract": "Abstract Rawlsian ideal theory formulates principles of justice and a priority rule for weighting them. Rawls considers ideal theory more capable of guiding political practice than ‘intuitionist’ theories that identify principles but no general rule for ordering them. The present paper challenges this view by finding ideal theory to be indeterminate on two fronts. First, it cannot formulate a realistic long‐term target due to problems of making individuals behave in ways required for taking society closer to the ideal. And, second, ideal theory is shown to be no more capable than intuitionism of formulating priority rules for informing decision making when principles conflict.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1111/meta.70064",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70064",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70064"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Keith Dowding",
+        "Lars J. K. Moen"
+      ],
+      "crossref_online_date": "2026-12-27",
+      "crossref_subtype": "",
+      "date": "2026-12-27",
+      "doi": "10.1111/meta.70064",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/meta.70064",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/meta.70064",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/meta.70064"
+      ],
+      "requires_manual_verification": true,
+      "title": "The Indeterminacy of Ideal Theory",
+      "url": "https://doi.org/10.1111/meta.70064"
+    },
+    {
+      "abstract": "Abstract Trans prison policies promise to grant legal rights and recognition to incarcerated trans people based on gender identity, not sex. However, policies include exemptions to override trans rights requests if “health” and “safety” issues emerge that cannot be managed. In this paper, I argue that the policy exemptions offer an avenue for trans rights to be violated. Reviewing legal cases that engage trans women’s requests to be transferred to women’s institutions, I demonstrate how preconceived ideas about sexual risk condition decision-making practices and the subsequent treatment that trans women endure within the prison’s walls. I conclude that trans prison policies must be reformed to remove the exemptions, lest discrimination continue to occur. I also reorient the conversation on the topic of sexual violence away from scapegoating a minority of incarcerated people to instead take a critical look at the prison system itself, as a system incapable of keeping people safe.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/cls.2026.10061"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Leon Laidlaw"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/cls.2026.10061",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
+      "journal_id": "J015",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/cls.2026.10061",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/cls.2026.10061"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Trans Sexual Contradiction: Debunking Tropes about Trans Sex Offenders in Prisons",
+      "url": "https://doi.org/10.1017/cls.2026.10061"
+    },
+    {
+      "abstract": "Abstract Attempts to construct an EU unamendable core form a recurrent feature in the doctrinal-legal literature. In the absence of explicitly codified unamendable norms in the text of the EU Treaties or a judicially constructed unamendability doctrine in the case law of the Court of Justice, legal scholars have identified implicit constraints on the power of Member States to amend the Treaties. This article critically assesses the doctrinal construction of an EU Unamendability Doctrine. It challenges the functional comparison between EU primary law and national constitutional law that underpins this literature and argues that the idea of an unamendable core in EU law is doctrinally unconvincing, practically meaningless and normatively undesirable. By bringing these shortcomings into view, this article advocates for a more reflexive approach to the study of EU constitutional law that takes seriously the limits and weaknesses of doctrinal legal scholarship.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/elo.2026.10108"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jacob van de Beeten"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/elo.2026.10108",
+      "first_seen_jst": "2026-12-29",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/elo.2026.10108",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/elo.2026.10108"
+      ],
+      "requires_manual_verification": false,
+      "title": "Contesting the (new) core: questioning the construction of an EU unamendability doctrine",
+      "url": "https://doi.org/10.1017/elo.2026.10108"
+    },
+    {
+      "abstract": "Abstract To perform as experts, it is not sufficient that agents are recognised as experts. They must also be given the opportunity to make a contribution, and their contribution must be validated and attended to. The performance of experts who belong to marginalised or underrepresented groups may be pre-empted when their competence is undermined, resulting in silencing and exclusion. But obstruction is often subtler: the agent’s contribution is constrained or fails to attract attention and receive uptake. In this paper, I consider the case of women in philosophy as an illustration of how expertise can be made invisible. I argue that the epistemic injustice framework (broadly conceived) sheds light on how the performance of expertise is obstructed, helps identify unjust practices beyond silencing and exclusion, and inspires amelioration strategies at the interpersonal and cultural level.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/hyp.2026.10122"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Lisa Bortolotti"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/hyp.2026.10122",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Hypatia",
+      "journal_id": "J075",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/hyp.2026.10122",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/hyp.2026.10122"
+      ],
+      "requires_manual_verification": false,
+      "title": "Women in Philosophy’s Invisible Expertise",
+      "url": "https://doi.org/10.1017/hyp.2026.10122"
+    },
+    {
+      "abstract": "Abstract Theories of system avoidance suggest that exposure to longstanding socio-legal threat shapes whether and how marginalized groups engage government systems. Bridging this scholarship with studies of public policy, we ask how relationships between marginalized groups and the state shift when policy design recognizes and mitigates such antecedent threat. We theorize a relational framework of mutual adaptation, wherein marginalized groups engage in strategic system seeking , assessing risks and signals embedded in policy design as they decide whether and how to engage government programs. In turn, state actors seeking to engage disadvantaged groups signal receptiveness through administrative justice , a policy design approach that minimizes antecedent threat and administrative burden while employing universal framing. We apply this framework to Chicago’s municipal ID program, CityKey, using an enrollee survey ( N = 7,439), a question-order experiment, and follow-up interviews ( N = 196). Overall, respondents from marginalized groups identified and responded to CityKey’s administrative justice features. Taken together, evidence from the survey and interviews demonstrate that considering the program’s benefits was positively associated with increased perceptions of local political inclusion. These findings show how government efforts to signal receptiveness can motivate enrollment and recalibrate the relationship between marginalized groups and the state, altering the contours of engagement and inclusion.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/lsr.2026.10145"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Angela S. García",
+        "Yanilda M. González",
+        "Marci Ybarra"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/lsr.2026.10145",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Law &amp; Society Review",
+      "journal_id": "J020",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/lsr.2026.10145",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/lsr.2026.10145"
+      ],
+      "requires_manual_verification": false,
+      "title": "Administrative justice: how public policies signal safety to marginalized groups in threatening contexts",
+      "url": "https://doi.org/10.1017/lsr.2026.10145"
+    },
+    {
+      "abstract": "Abstract We highlight that superdeterminism is a more metaphysical than scientific proposition. First, we disambiguate two types of superdeterministic theories, naïve (NSD) and metaphysical (MSD) and argue NSD presents significant epistemic flaws. To avoid these, NSD justifies itself through claims to fundamentality, connoting itself as a metaphysical rather than scientific theory. We finally argue the most developed MSD model so far, Invariant Set Theory, implicitly proposes a confused form of priority monism. This reinforces that theories should demonstrate rather than assume fundamentality: it is methodologically flawed for a theory to assume its own fundamentality solely to defend against criticisms.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10279"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Gabriele Cafiero",
+        "Luca Molinari",
+        "Jonte R. Hance"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/psa.2026.10279",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10279",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10279"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Burden of Fundamentality: Metaphysical Ambiguities and the Issue of Superdeterminism",
+      "url": "https://doi.org/10.1017/psa.2026.10279"
+    },
+    {
+      "abstract": "Abstract Rational priors for imprecise credence have received limited analysis. Full credal intervals are intuitive, yet their extreme imprecision is controversial. Sharpening—the exclusion of sufficiently extremal probability functions—has been proposed as an alternative, but lacks an epistemic justification. This paper provides such a justification using epistemic decision theory. A well-known argument for the Principle of Indifference appeals to the Maximin norm for precise credences. We show that, when extended to imprecise credences and combined with inaccuracy measures encoding informativity attitudes, Maximin supports sharpening. We further show that full-interval priors and indifference may fail to be rational even under Dominance.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10312"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Minkyung Wang"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/psa.2026.10312",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10312",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10312"
+      ],
+      "requires_manual_verification": false,
+      "title": "Rational Priors for Imprecise Credence",
+      "url": "https://doi.org/10.1017/psa.2026.10312"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0031824826103195/resource/name/firstPage-pdf-S0031824826103195a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10319"
+      ],
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "book_review_candidate",
+      "authors": [
+        "Ryan J. O’Loughlin"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/psa.2026.10319",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10319",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10319"
+      ],
+      "requires_manual_verification": true,
+      "title": "Review of Douglas Allchin’s\n                    Toward a Philosophy of Error in Science",
+      "url": "https://doi.org/10.1017/psa.2026.10319"
+    },
+    {
+      "abstract": "Abstract Hudetz (2019a) has proposed a criterion of theoretical equivalence which aims to integrate model- and category-theoretic techniques of theory comparison. The idea is that category theoretic tools relate the ‘external’ content of theories and model-theoretic tools relate ‘internal’ content. In this article I demonstrate that model- and category-theoretic tools for theory com parison are more closely related than the internal/external distinction suggests. I show how Hudetz’s notion of a reconstruction functor can be reconstrued as an interpretation between theories and use this observation to demonstrate how manipulating the arrow structure of a model category can be recast in a model-theoretic framework.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/psa.2026.10328"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Antoine Mercier"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/psa.2026.10328",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/psa.2026.10328",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/psa.2026.10328"
+      ],
+      "requires_manual_verification": false,
+      "title": "Revisiting Definable Categorical Equivalence",
+      "url": "https://doi.org/10.1017/psa.2026.10328"
+    },
+    {
+      "abstract": "Abstract For years, legal scholars and courts have understood the erstwhile relationship between India and Jammu and Kashmir as a form of centrally granted and managed asymmetrical federalism, necessitated by special circumstances. This construction of Kashmir’s “exceptional” position in the Indian federal scheme relies on a legal history that centers the role of the Indian Constitution in cementing the relationship between the state and the Union, thereby understanding the state’s constitution as authorized by and subject to the Indian Constitution. This article challenges the orthodox narrative by highlighting the constitutional discourse originating in Kashmir during the period of decolonization and accession. Drawing on hitherto unexplored archival material, it examines the role of the state and its representatives in crafting its relationship with India. I argue that the constitutional relationship between the state and the Union, as envisioned by the representatives of the state, is best understood as a version of constitutional pluralism. Structured around the values of voice and rights, the Jammu and Kashmir Constituent Assembly envisioned two autonomous constitutional orders interacting with each other based on the principle of heterarchy.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/s0738248026102077"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Kushagr Bakshi"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1017/s0738248026102077",
+      "first_seen_jst": "2026-12-29",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/s0738248026102077",
+      "publisher_online_date": "2026-12-28",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/s0738248026102077"
+      ],
+      "requires_manual_verification": false,
+      "title": "The Country with a Post Office: Jammu and Kashmir and Imaginations of Freedom within a Federation",
+      "url": "https://doi.org/10.1017/s0738248026102077"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1093/icon/moag099",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Ashleigh Barnes"
+      ],
+      "crossref_online_date": "2026-12-28",
+      "crossref_subtype": "",
+      "date": "2026-12-28",
+      "doi": "10.1093/icon/moag099",
+      "first_seen_jst": "2026-12-29",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1093/icon/moag099"
+      ],
+      "requires_manual_verification": true,
+      "title": "Cora Chan.\n                    Deference in Human Rights Adjudication",
+      "url": "https://doi.org/10.1093/icon/moag099"
     }
   ],
-  "journal_total": 172,
+  "journal_total": 173,
   "likely_nonresearch_count": 0,
   "major_publishers": {
     "checked": 109,
@@ -1478,13 +583,13 @@
   },
   "political_backlog_unverified_count": 15,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 3,
-  "raw_candidate_count": 39,
-  "research_candidate_abstracts_available": 4,
-  "research_candidate_abstracts_missing": 35,
-  "research_candidate_suspect_abstracts": 2,
-  "research_candidate_unverified_count": 39,
+  "publisher_first_online_in_window_verified_count": 8,
+  "raw_candidate_count": 15,
+  "research_candidate_abstracts_available": 10,
+  "research_candidate_abstracts_missing": 4,
+  "research_candidate_suspect_abstracts": 0,
+  "research_candidate_unverified_count": 14,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-28",
-  "window_start_jst": "2026-12-21"
+  "window_end_jst": "2026-12-29",
+  "window_start_jst": "2026-12-22"
 }

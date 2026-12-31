@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31T09:54:31.038442+00:00",
+  "checked_at_utc": "2026-12-31T10:01:11.851299+00:00",
   "collected_on": "2026-12-31",
-  "commit_sha": "9ecbba79faa8d1705a60f64553e4fb85f7d83d76",
+  "commit_sha": "b9da928bd277af16c74a0cde91aa93e9b8ea9bfd",
   "coverage_status": "multiple_sources",
   "daily_integration": {
     "introduced_dois_excluded": [
@@ -15,23 +15,23 @@
   },
   "date_conflicts": [
     {
-      "doi": "10.16995/fe.17774",
-      "selected_date": "2026-08-12",
+      "doi": "10.16995/fe.17733",
+      "selected_date": "2025-06-24",
       "selected_source": "publisher_oai",
       "source_dates": {
-        "crossref": "2026-08-11",
-        "openalex": "2026-08-11",
-        "publisher_oai": "2026-08-12"
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
       }
     },
     {
-      "doi": "10.16995/fe.25873",
-      "selected_date": "2026-10-28",
+      "doi": "10.16995/fe.18626",
+      "selected_date": "2025-06-24",
       "selected_source": "publisher_oai",
       "source_dates": {
-        "crossref": "2026-10-27",
-        "openalex": "2026-10-27",
-        "publisher_oai": "2026-10-28"
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
       }
     }
   ],
@@ -124,7 +124,7 @@
       ]
     }
   },
-  "run_id": "52943285495",
+  "run_id": "52944168665",
   "sources": {
     "crossref": {
       "doi_count": 43,

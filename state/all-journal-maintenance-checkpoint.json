@@ -64,12 +64,14 @@
     "monitor": "b9da928bd277af16c74a0cde91aa93e9b8ea9bfd",
     "manifest": "6525962d789ec1a6cbd44e437e4b4611710be343",
     "registry": "44b4723e21557bfa56c0246d4007af77c7594c7c",
-    "audit": "e5e0a0570c625f4c8fb3a5060408826af9aadd1d",
-    "audit_workflow": "7cd137d40b5f12a3468347b5059ae886ef9fc5ec",
+    "audit": "b177a15cc5ab0a6c8fe4457286fd8d2e45ebf4c4",
+    "audit_workflow": "4403bc8ed8fdbcef7a0c43c0a9446d8ba08f9de5",
     "daily_integration": "665be283a70ec1118a7c1df1e82546e60bc85285",
-    "fallback_routes": "590781e34dbbb37096c14cf962b45fc78174c62d",
+    "fallback_routes": "49ad1419ea67569fcee41cedb70f294e919abc4c",
     "formal_introductions": "bd388c52a1fef6dd7df1caaaf48b0980b1a44e6c",
-    "verify_workflow": "ef979bea12f7e3169061710078a3f373097ca571"
+    "verify_workflow": "ef979bea12f7e3169061710078a3f373097ca571",
+    "quality_gate": "0794eae03deb3d114b8e4c649a39e0f09cdc7f98",
+    "formal_introductions_doi": "a74be62101bb9899e4c5f39633cfbaf55d5c17b2"
   },
   "active_tasks": {
     "daily": "6ad9568fd7a4819194dde295acaf35be",
@@ -77,10 +79,36 @@
     "schedules_unchanged": true
   },
   "current_live_runs": {
-    "full_followup": 52943710528,
-    "full_latest": 52944635856,
-    "normal_integration_validation": 52944970669
+    "full_followup": 52944635856,
+    "full_latest": 52945593171,
+    "additional_sources_validation": 52945631734
   },
   "coverage_caveat": "Initial cross-source audit 178/178 executed; 42 metadata-zero journals require independent current TOC checks (routes for all 42 plus 5 publisher-only). Targeted tests confirmed 14 affected journals and durable candidate carry-forward. Current comprehensive public TOC for Law Quarterly Review not confirmed; provider access failures are not zero publication. All unreviewed candidates retained, no claim of semantic complete coverage.",
-  "next_action": "Check the three live runs and actual state files, repair any failed gate; continue weekly and daily directly verifying official listing and unresolved candidates; do not declare semantic coverage for blocked journals merely because workflow passed."
+  "next_action": "Read actual new run outcomes and generated reports; repair any persistence or source gates that fail. Daily and weekly task updates verified, official fallback map for 47 journals, DOI and no-DOI recovery persistent. Current published LQR TOC not supplied by public publisher; institutional article discovery is not a complete issue inventory.",
+  "second_full_audit": {
+    "run_id": 52943710528,
+    "collection_and_partition_validation": "passed",
+    "audited_count": 178,
+    "recovery_count": 1084,
+    "persist_result": "failed due to stale queued checkout rebase add/add conflict; fixed checkout master after concurrency lock"
+  },
+  "targeted_test2": {
+    "run_id": 52944970669,
+    "workflow": "success",
+    "checks": {
+      "cjpp_publisher_leads": true,
+      "durable_doi_queue": true,
+      "durable_publisher_queue": true,
+      "ergo_actual_candidates": true,
+      "full_audit_178": true,
+      "lqr_not_falsely_complete": true,
+      "navigation_not_articles": true,
+      "normal_daily_integration": true,
+      "nyu_publisher_leads": true,
+      "recovery_recent_candidates_in_daily": 10,
+      "ucl_new_publisher_page": true,
+      "yale_article_leads": true
+    },
+    "retained_prior": 1072
+  }
 }

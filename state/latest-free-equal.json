@@ -1,0 +1,208 @@
+{
+  "checked_at_utc": "2026-12-31T04:04:46.570135+00:00",
+  "collected_on": "2026-12-31",
+  "commit_sha": "2fc74f24fccf12f094f45cb6020dfffc611deeb5",
+  "coverage_status": "multiple_sources",
+  "discovered_doi_count": 43,
+  "first_seen_jst": {
+    "10.16995/fe.17721": "2026-12-31",
+    "10.16995/fe.17722": "2026-12-31",
+    "10.16995/fe.17733": "2026-12-31",
+    "10.16995/fe.17735": "2026-12-31",
+    "10.16995/fe.17774": "2026-12-31",
+    "10.16995/fe.17777": "2026-12-31",
+    "10.16995/fe.17813": "2026-12-31",
+    "10.16995/fe.17899": "2026-12-31",
+    "10.16995/fe.17907": "2026-12-31",
+    "10.16995/fe.18015": "2026-12-31",
+    "10.16995/fe.18062": "2026-12-31",
+    "10.16995/fe.18068": "2026-12-31",
+    "10.16995/fe.18150": "2026-12-31",
+    "10.16995/fe.18353": "2026-12-31",
+    "10.16995/fe.18423": "2026-12-31",
+    "10.16995/fe.18469": "2026-12-31",
+    "10.16995/fe.18623": "2026-12-31",
+    "10.16995/fe.18626": "2026-12-31",
+    "10.16995/fe.18650": "2026-12-31",
+    "10.16995/fe.18681": "2026-12-31",
+    "10.16995/fe.18888": "2026-12-31",
+    "10.16995/fe.20008": "2026-12-31",
+    "10.16995/fe.20138": "2026-12-31",
+    "10.16995/fe.22987": "2026-12-31",
+    "10.16995/fe.23000": "2026-12-31",
+    "10.16995/fe.23191": "2026-12-31",
+    "10.16995/fe.23197": "2026-10-21",
+    "10.16995/fe.23643": "2026-12-31",
+    "10.16995/fe.23916": "2026-12-31",
+    "10.16995/fe.24252": "2026-12-31",
+    "10.16995/fe.24331": "2026-12-31",
+    "10.16995/fe.24433": "2026-12-31",
+    "10.16995/fe.24773": "2026-12-31",
+    "10.16995/fe.24779": "2026-12-31",
+    "10.16995/fe.24857": "2026-10-21",
+    "10.16995/fe.24867": "2026-12-31",
+    "10.16995/fe.24929": "2026-12-31",
+    "10.16995/fe.24996": "2026-12-31",
+    "10.16995/fe.25312": "2026-12-31",
+    "10.16995/fe.25530": "2026-12-31",
+    "10.16995/fe.25684": "2026-10-21",
+    "10.16995/fe.25873": "2026-10-28",
+    "10.16995/fe.27183": "2026-12-31"
+  },
+  "items": [
+    {
+      "abstract": "Traditions, from cultural holidays to personal rituals, have a certain place in many of our lives. On regular occasions, we interrupt our normal priorities to follow the dictates of some tradition, often without being able to explain why—and we’re glad to do so. Can such a role be justified? I argue that traditions are well-positioned to help solve a problem in human life. On some level, a good life involves balancing different values. But values must compete for our attention, and miscellaneous attentional pulls can lead to a life misspent. As regularized and sticky occurrences that prescribe specific actions, traditions can guide us into new normative perspectives even at moments when we’re unable to see the perspective’s appeal. Thus traditions can preserve space for normative perspectives at risk of being neglected—helping ensure that all the values we care about get their due. Where prior accounts explain traditions in terms of interpersonal coordination, this account is intrapersonal, capturing a new range of cases and accounting for the particularities of traditions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.16995/fe.25873"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jacob L. Blitz"
+      ],
+      "crossref_online_date": "2026-10-27",
+      "crossref_subtype": "",
+      "date": "2026-10-27",
+      "doi": "10.16995/fe.25873",
+      "first_seen_jst": "2026-10-28",
+      "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
+      "journal_id": "J028",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publication_year": "2026",
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.16995/fe.25873",
+      "publisher_metadata_url": "https://freeandequaljournal.org/api/oai/",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.16995/fe.25873"
+      ],
+      "requires_manual_verification": true,
+      "sources": [
+        "crossref",
+        "openalex",
+        "publisher_oai",
+        "doaj"
+      ],
+      "title": "Traditions and Perspectives",
+      "url": "https://doi.org/10.16995/fe.25873"
+    },
+    {
+      "abstract": "Though many theorists have argued that interpersonal shaming is typically morally impermissible, there remains much disagreement regarding the underlying explanation for its impermissibility. In this paper, I argue that the existing approaches overlook a key problem that accounts for many moral failures in our actual shaming practices. This is a problem of misalignment: though shaming is inherently character-focused, we tend to perform and respond to the practice as if it is governed by the same standards as act-focused criticisms. However, this is not a principled problem with shaming itself, but with how it is actually practiced by us. I conclude that one significant moral problem with shaming can be resolved or mitigated by improving the moral ecology that supports it, rather than abandoning the practice.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.16995/fe.24857"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Shawn Tinghao Wang"
+      ],
+      "crossref_online_date": "2026-10-07",
+      "crossref_subtype": "",
+      "date": "2026-10-07",
+      "doi": "10.16995/fe.24857",
+      "first_seen_jst": "2026-10-21",
+      "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
+      "journal_id": "J028",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publication_year": "2026",
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.16995/fe.24857",
+      "publisher_metadata_url": "https://freeandequaljournal.org/api/oai/",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.16995/fe.24857"
+      ],
+      "requires_manual_verification": true,
+      "sources": [
+        "crossref",
+        "openalex",
+        "publisher_oai",
+        "doaj"
+      ],
+      "title": "What’s Wrong With Shaming? The Misalignment Problem",
+      "url": "https://doi.org/10.16995/fe.24857"
+    }
+  ],
+  "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
+  "journal_id": "J028",
+  "meaning": "Independent candidate queue, not a formal introduction. Re-read introduced DOI ledger before delivery.",
+  "pending_count": 2,
+  "regression_evidence": {
+    "10.16995/fe.25312": {
+      "abstract_available": true,
+      "publisher_doi_matched": true,
+      "publisher_online_date": null,
+      "sources": [
+        "crossref",
+        "openalex",
+        "publisher_oai",
+        "doaj"
+      ]
+    },
+    "10.16995/fe.27183": {
+      "abstract_available": true,
+      "publisher_doi_matched": true,
+      "publisher_online_date": null,
+      "sources": [
+        "crossref",
+        "openalex",
+        "publisher_oai",
+        "doaj"
+      ]
+    }
+  },
+  "run_id": "52898432015",
+  "sources": {
+    "crossref": {
+      "doi_count": 43,
+      "status": "complete",
+      "test_dois_found": [
+        "10.16995/fe.25312",
+        "10.16995/fe.27183"
+      ]
+    },
+    "doaj": {
+      "doi_count": 38,
+      "status": "complete",
+      "test_dois_found": [
+        "10.16995/fe.25312",
+        "10.16995/fe.27183"
+      ]
+    },
+    "openalex": {
+      "doi_count": 42,
+      "status": "complete",
+      "test_dois_found": [
+        "10.16995/fe.25312",
+        "10.16995/fe.27183"
+      ]
+    },
+    "publisher_oai": {
+      "doi_count": 39,
+      "status": "complete",
+      "test_dois_found": [
+        "10.16995/fe.25312",
+        "10.16995/fe.27183"
+      ]
+    }
+  },
+  "unresolved_metadata": [],
+  "window_end": "2026-12-31",
+  "window_start": "2026-10-02"
+}

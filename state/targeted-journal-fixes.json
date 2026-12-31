@@ -14,11 +14,19 @@
     "ucl_new_publisher_page": true,
     "yale_article_leads": true
   },
-  "commit_sha": "41ba981c594daa935e3b8db0d9ce9c1f533fe07f",
+  "commit_sha": "4a067dfda37c254c9840d92ecd2811624c04dbcb",
   "journals": {
     "J017": {
       "article_links": 30,
       "crossref_unique": 14,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "status": "not_needed"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "Current Legal Problems",
@@ -68,6 +76,21 @@
     "J040": {
       "article_links": 150,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0037-802X": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "Social Theory and Practice",
@@ -112,6 +135,26 @@
     "J042": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0887-0373": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "2152-0542": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [
         {
           "error": "SSLError: HTTPSConnectionPool(host='www.press.uillinois.edu', port=443): Max retries exceeded with url: /journals/?id=paq (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAIL",
@@ -139,9 +182,25 @@
     "J044": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "error": "HTTPError: HTTP 500: https://api.datacite.org/dois",
+        "status": "failed"
+      },
+      "doaj": {
+        "candidate_count": 3,
+        "issns": {
+          "2190-6335": {
+            "records_seen": 150,
+            "status": "truncated",
+            "total": 381
+          }
+        },
+        "status": "partial_or_failed"
+      },
       "failures": [
         {
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f2f2",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f1b4",
           "url": "https://igjr.org/ojs/index.php/igjr"
         },
         {
@@ -166,12 +225,20 @@
       "openalex_unique": 0,
       "pages": [],
       "publisher_status": "unavailable",
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 3
     },
     "J096": {
       "article_links": 0,
-      "crossref_unique": 20,
+      "crossref_unique": 30,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "status": "not_needed"
+      },
       "failures": [],
       "feed_items": 10,
       "journal": "Ergo",
@@ -228,6 +295,22 @@
     "J109": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='api.datacite.org', port=443): Read timed out. (read timeout=25)",
+        "status": "failed"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "3052-914X": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [
         {
           "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi (Caused by ConnectTimeoutError(<HTTPSConnection(host='journals.ub.uni-koe",
@@ -261,6 +344,26 @@
     "J111": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0017-811X": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "2161-976X": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [
         {
           "status": 403,
@@ -296,6 +399,26 @@
     "J112": {
       "article_links": 150,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0044-0094": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "1939-8611": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "Yale Law Journal",
@@ -355,6 +478,26 @@
     "J117": {
       "article_links": 8,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0040-4411": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "1942-857X": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "Texas Law Review",
@@ -395,6 +538,21 @@
     "J122": {
       "article_links": 8,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0028-7881": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [],
       "feed_items": 10,
       "journal": "New York University Law Review",
@@ -441,9 +599,78 @@
       "status": "metadata_zero_needs_independent_confirmation",
       "union": 0
     },
+    "J127": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "latest_issued_day": "",
+        "status": "complete",
+        "total": 0
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "1431-5726": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "2366-7117": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
+      "failures": [
+        {
+          "status": 503,
+          "url": "https://www.zjapanr.de/index.php/zjapanr"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Journal of Japanese Law",
+      "ojs_oai": {
+        "count": 0,
+        "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.zjapanr.de/index.php/zjapanr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02",
+        "status": "failed",
+        "url": "https://www.zjapanr.de/index.php/zjapanr/oai"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S4306535602",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "ANJeL - Research",
+          "url": "https://www.anjel.net.au/research",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "article_listing_found",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
     "J163": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "status": "not_needed"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "The Law Quarterly Review",
@@ -484,6 +711,26 @@
     "J164": {
       "article_links": 0,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "issns": {
+          "0066-6564": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          },
+          "2428-7180": {
+            "records_seen": 0,
+            "status": "complete",
+            "total": 0
+          }
+        },
+        "status": "complete"
+      },
       "failures": [],
       "feed_items": 0,
       "journal": "Archives de philosophie du droit",
@@ -516,6 +763,14 @@
     "J165": {
       "article_links": 0,
       "crossref_unique": 9,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "status": "not_needed"
+      },
       "failures": [
         {
           "status": 403,
@@ -552,6 +807,14 @@
     "J177": {
       "article_links": 16,
       "crossref_unique": 0,
+      "datacite": {
+        "candidate_count": 0,
+        "status": "not_applicable"
+      },
+      "doaj": {
+        "candidate_count": 0,
+        "status": "not_needed"
+      },
       "failures": [],
       "feed_items": 16,
       "journal": "The Canadian Journal of Political Philosophy",
@@ -573,18 +836,18 @@
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
           "year_markers": [
+            "2025",
             "2026"
           ]
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
           "year_markers": [
-            "2025",
             "2026"
           ]
         }
@@ -596,6 +859,6 @@
   },
   "prior_pending": 1072,
   "retained_pending": 1072,
-  "run_id": "52944970669",
+  "run_id": "52945631734",
   "source_full_audit": "52942514700"
 }

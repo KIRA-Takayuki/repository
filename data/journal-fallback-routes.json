@@ -71,7 +71,8 @@
       "journal": "Public Affairs Quarterly",
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
-        "https://www.press.uillinois.edu/journals/?id=paq"
+        "https://www.press.uillinois.edu/journals/?id=paq",
+        "https://scholarlypublishingcollective.org/uip/paq"
       ],
       "note": "Official current volume 40; use publisher's latest issue links.",
       "initial_publisher_status": "unavailable"
@@ -84,7 +85,7 @@
         "https://igjr.org/ojs/index.php/igjr",
         "https://ethik-und-gesellschaft.de/ojs/index.php/igjr/index"
       ],
-      "note": "Official OJS 12(1), 2026-07-20 observed.",
+      "note": "Official OJS 12(1), 2026-07-20 observed. Official article DOI 10.24357/igjr.12.1.25903 verified; DataCite prefix fallback added.",
       "initial_publisher_status": "unavailable"
     },
     {
@@ -207,9 +208,10 @@
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
         "https://journals.ub.uni-koeln.de/index.php/xphi",
-        "https://journals.ub.uni-koeln.de/index.php/xphi/issue/view/665"
+        "https://journals.ub.uni-koeln.de/index.php/xphi/issue/view/665",
+        "https://journals.ub.uni-koeln.de/index.php/xphi/issue/current"
       ],
-      "note": "Corrected publisher URL; issue 1(1), 2026-06-02; explore most recent publications route.",
+      "note": "Corrected publisher URL; issue 1(1), 2026-06-02; explore most recent publications route. Official article DOI 10.18716/ojs/xphi/2026.1.11955 verified; DataCite prefix fallback added.",
       "initial_publisher_status": "unavailable"
     },
     {
@@ -457,9 +459,11 @@
       "metadata_status": "publisher_only_article_listing_found",
       "urls": [
         "https://access.heinonline.com/HOL/homeHolTitles?c=Law-Journal-Library&t=Law+Quarterly+Review",
-        "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223"
+        "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223",
+        "https://law.nus.edu.sg/repository/",
+        "https://www.law.cuhk.edu.hk/app/cuhk-law-alumnus-samuel-leung-has-published-a-case-note-entitled-harassment-duties-and-freestanding-injunctions-in-the-digital-age-in-the-law-quarterly-review/"
       ],
-      "note": "No confirmed comprehensive current public TOC; use legitimate institutional library if available, Oxford/KCL repositories and targeted exact journal/title search; do not treat old Hein index as current.",
+      "note": "No confirmed comprehensive current public TOC; use legitimate institutional library if available, Oxford/KCL repositories and targeted exact journal/title search; do not treat old Hein index as current. Actual 2026 volume 142 leads: NUS official repository lists Wayne Courtney, Liability in Contract for Mental Distress; CUHK official research announcement 14 Oct 2026 confirms Samuel Leung's case note. This is complementary discovery, not a complete TOC.",
       "initial_publisher_status": "article_listing_found"
     },
     {

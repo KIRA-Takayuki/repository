@@ -32,7 +32,13 @@ EXTRA={
  "J085":["https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/65008-revue-dhistoire-des-facultes-de-droit-et-de-la-culture-juridique-2"],
  "J129":["https://www.droitphilosophie.com/volumes/","https://www.droitphilosophie.com/publications/"],
  "J133":["https://juspoliticum.com/volumes"],
- "J122":["https://nyulawreview.org/issues/"],
+ "J009":["https://www.steiner-verlag.de/brand/Archiv-fuer-Rechts-und-Sozialphilosophie"],
+ "J044":["https://igjr.org/ojs/index.php/igjr","https://ethik-und-gesellschaft.de/ojs/index.php/igjr/index"],
+ "J046":["https://publicreason.ro/arhiva","https://publicreason.ro/home"],
+ "J112":["https://yalelawjournal.org/","https://yalelawjournal.org/forum"],
+ "J117":["https://texaslawreview.org/","https://texaslawreview.org/archive/"],
+ "J122":["https://nyulawreview.org/issues/","https://nyulawreview.org/"],
+ "J166":["https://www.mohrsiebeck.com/zeitschrift/juristenzeitung-jz/aktuelles-heft/","https://www.mohrsiebeck.com/zeitschrift/juristenzeitung-jz/volumes/"],
 }
 def load(path,default):
     try: return json.loads(path.read_text(encoding="utf-8"))
@@ -129,10 +135,12 @@ def official_probe(s,j):
                 doi=doi_from_href(h)
                 if doi:dois.add(doi)
                 if not t or not host_eq(h,r.url):continue
-                if len(t)>=14 and re.search(r"/(?:article|articles|essay|essays|forum|note|notes|comment|comments|content|publication)/[^/]+",path) and not re.search(r"/(?:download|pdf|galley|login|submit|search|about|archive|authors?)/",path):
+                heading_link=bool(a.find(["h2","h3","h4"]) or a.find_parent(["h2","h3","h4"]))
+                texas_slug=j["id"]=="J117" and heading_link and re.fullmatch(r"/[a-z0-9-]{12,}/?",path)
+                if len(t)>=14 and (texas_slug or re.search(r"/(?:article|articles|artikel|essay|essays|forum|note|notes|comment|comments|content|publication|publications)/[^/]+",path)) and not re.search(r"/(?:download|pdf|galley|login|submit|search|about|archive|authors?)/",path):
                     if len(links)<150:links.setdefault(h,{"url":h,"title":t,"listing_url":r.url})
                     articles+=1
-                if follow and re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I):
+                if follow and (re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I) or (j["id"]=="J122" and "/issues/volume-" in path) or (j["id"] in {"J177","J044","J127"} and "/issue/view/" in path)):
                     if len(t)<130 and h!=r.url:toc.append(h)
             for a in soup.find_all("link",href=True):
                 if "rss" in (a.get("type") or "").lower() or "atom" in (a.get("type") or "").lower():
@@ -335,7 +343,7 @@ def main():
     rows.sort(key=lambda x:x["id"])
     for row in rows:
         p=row.get("publisher",{})
-        if row["status"].startswith("publisher_only") or row.get("union",0)==0:
+        if row["status"].startswith("publisher_only") or row.get("union",0)==0 or row["id"] in EXTRA or row.get("publisher_unmatched_doi_count",0):
             direct.append({"journal_id":row["id"],"journal":row["journal"],"publisher_status":p.get("status"),"pages":p.get("pages",[]),"article_links":p.get("article_links",[]),"feed_items":p.get("feed_items",[])})
         # keep concise audit records; detailed listings are in separate queue.
         p.pop("article_links",None);p.pop("feed_items",None)
@@ -351,7 +359,12 @@ def main():
         name=f"journal-recovery-{i//shard_size+1:03d}.json";save(STATE/name,{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"items":recovery[i:i+shard_size]});shards.append(name)
     queue.pop("items");queue.update(count=len(recovery),shards=shards)
     save(STATE/"latest-journal-recovery.json",queue)
-    save(STATE/"latest-publisher-direct.json",{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"journals":direct})
+    direct_shards=[]
+    for i in range(0,len(direct),8):
+        name=f"journal-publisher-recovery-{i//8+1:03d}.json"
+        save(STATE/name,{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"journals":direct[i:i+8]})
+        direct_shards.append(name)
+    save(STATE/"latest-publisher-direct.json",{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"count":len(direct),"shards":direct_shards,"meaning":"Official publisher listing leads, including DOI-less articles; verify dates, authors and previous introductions before selection."})
     summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True,"prior_pending_count":len(prior),"disposition_excluded_count":len(excluded),"retained_prior_pending_count":sum(x["doi"] in prior for x in recovery),"persistent_recovery_test":"passed"}
     save(STATE/"latest-journal-audit.json",{"summary":summary,"journals":rows})
     # Structural gate only; source failures are explicit and must be resolved or carried as coverage gaps.

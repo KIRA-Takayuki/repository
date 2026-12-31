@@ -2,6 +2,7 @@
 from __future__ import annotations
 import concurrent.futures as cf
 import datetime as dt
+from email.utils import parsedate_to_datetime
 import html
 import json
 import os
@@ -119,16 +120,31 @@ def doi_from_href(href):
     return norm_doi(m.group(0)) if m else ""
 def host_eq(a,b):
     return (urlsplit(a).hostname or "").removeprefix("www.")==(urlsplit(b).hostname or "").removeprefix("www.")
+def candidate_link(jid,url,title):
+    path=urlsplit(url).path.lower()
+    if re.search(r"/(?:content/dam|download|pdf|galley|login|submit|search|about|archive|authors?)/|\.pdf$|guidelines|editorial-board|sample-issue",path):return False
+    if re.search(r"^(?:submit|read more|view all|access contributor guidelines|view the editorial board|view a sample issue|recommendations aux auteurs|contacter|statuts|shfd accueil|editorial board|supreme court collections)\b",title,re.I):return False
+    return bool(re.search(r"/(?:article|articles|artikel|essay|essays|forum|note|notes|comment|comments|content|publication|publications)/[^/]+",path) or (jid=="J122" and re.search(r"/issues/volume-[^/]+/[^/]+",path)) or (jid=="J117" and re.fullmatch(r"/[a-z0-9-]{12,}/?",path)))
+def feed_date(raw):
+    d=dval(raw)
+    if d:return d
+    try:return parsedate_to_datetime(raw).date().isoformat()
+    except (ValueError,TypeError):return ""
+def direct_routes(j):
+    route_data=load(ROOT/"data"/"journal-fallback-routes.json",{})
+    extra=next((x.get("urls",[]) for x in route_data.get("journals",[]) if x["id"]==j["id"]),[])
+    return list(dict.fromkeys([j["site"]]+EXTRA.get(j["id"],[])+extra))
 def official_probe(s,j):
-    roots=list(dict.fromkeys(EXTRA.get(j["id"],[])+[j["site"]]))
+    roots=direct_routes(j)
     pages=[];links={};dois=set();feeds=[];toc=[];failures=[]
     def visit(url,follow=True):
         try:
             r=s.get(url,timeout=12,headers={"Accept":"text/html,application/xhtml+xml,application/xml"})
             if r.status_code>=400:
                 failures.append({"url":url,"status":r.status_code});return
-            body=r.text[:1800000]
-            if re.search(r"Access Denied: error code|Anubis version|Just a moment\.\.\.|verify you are human|captcha challenge",body[:30000],re.I):
+            body=r.content[:1800000]
+            challenge=body[:30000].decode("utf-8",errors="replace")
+            if re.search(r"Access Denied: error code|Anubis version|Just a moment\.\.\.|verify you are human|captcha challenge",challenge,re.I):
                 failures.append({"url":url,"status":"access_challenge"});return
             soup=BeautifulSoup(body,"html.parser");txt=soup.get_text(" ",strip=True);page={"url":r.url,"title":clean(soup.title.get_text()) if soup.title else "","year_markers":sorted(set(re.findall(r"\b202[56]\b",txt)))}
             articles=0
@@ -139,7 +155,7 @@ def official_probe(s,j):
                 if not t or not host_eq(h,r.url):continue
                 heading_link=bool(a.find(["h2","h3","h4"]) or a.find_parent(["h2","h3","h4"]))
                 texas_slug=j["id"]=="J117" and heading_link and re.fullmatch(r"/[a-z0-9-]{12,}/?",path)
-                if len(t)>=14 and (texas_slug or re.search(r"/(?:article|articles|artikel|essay|essays|forum|note|notes|comment|comments|content|publication|publications)/[^/]+",path)) and not re.search(r"/(?:download|pdf|galley|login|submit|search|about|archive|authors?)/",path):
+                if len(t)>=14 and candidate_link(j["id"],h,t) and (j["id"]!="J117" or texas_slug or "/article/" in path):
                     if len(links)<150:links.setdefault(h,{"url":h,"title":t,"listing_url":r.url})
                     articles+=1
                 if follow and (re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I) or (j["id"]=="J122" and "/issues/volume-" in path) or (j["id"] in {"J177","J044","J127"} and "/issue/view/" in path)):
@@ -173,9 +189,14 @@ def official_probe(s,j):
                 d=doi_from_href(l) or doi_from_href(g)
                 if d:dois.add(d)
                 t=clean(txt("title","{http://www.w3.org/2005/Atom}title"))
-                if t and l:feed_items.append({"title":t,"url":l,"doi":d,"feed_url":u,"raw_date":txt("pubDate","{http://www.w3.org/2005/Atom}published","{http://www.w3.org/2005/Atom}updated")})
+                raw_date=txt("pubDate","{http://www.w3.org/2005/Atom}published","{http://www.w3.org/2005/Atom}updated")
+                datestr=feed_date(raw_date)
+                if t and l and (d or candidate_link(j["id"],l,t)) and (not datestr or START.isoformat()<=datestr<=NOW.isoformat()):
+                    feed_items.append({"title":t,"url":l,"doi":d,"feed_url":u,"raw_date":raw_date,"feed_date":datestr})
         except Exception as e:feed_errors.append(error(e))
     status="feed_items_found" if feed_items else "article_listing_found" if links or dois else "site_accessible_no_article_listing" if pages else "unavailable"
+    if j["id"]=="J163":status="no_confirmed_current_public_toc"
+    if j["id"]=="J085" and pages and not links and not feed_items:status="official_toc_requires_text_review"
     return {"status":status,"pages":pages,"doi_count":len(dois),"dois":sorted(dois),"article_link_count":len(links),"article_links":list(links.values()),"feed_items":feed_items,"failures":failures[:5],"feed_errors":feed_errors}
 def publisher_ojs(s,j):
     root=next((u for u in EXTRA.get(j["id"],[])+[j["site"]] if "/index.php/" in u and j["id"] in {"J044","J109","J127","J177"}),None)
@@ -312,6 +333,34 @@ def audit_one(j,reg,previous):
     if direct:status="publisher_only_"+("oai_complete" if oai["status"] in {"complete","complete_empty"} else publisher["status"])
     result={"id":jid,"journal":j["journal"],"status":status,"crossref":cr,"openalex":oa,"crossref_unique":len(pubs),"openalex_unique":len(oas),"union":len(target),"openalex_only":len(oas-pubs),"crossref_only":len(pubs-oas),"date_conflicts":len(conflicts),"date_conflict_samples":conflicts[:10],"new_same_45day_window":len(recent_new),"publisher":publisher,"publisher_unmatched_doi_count":len(pub_novel),"publisher_unmatched_dois":pub_novel[:100],"previous_count":len(old)}
     s.close();return result,list(target.values())
+def previous_direct_pending():
+    idx=load(STATE/"latest-publisher-direct.json",{})
+    rows=idx.get("journals",[])
+    if "shards" in idx:
+        rows=[]
+        for name in idx["shards"]:
+            part=load(STATE/name,{})
+            if part.get("run_id")!=idx.get("run_id"):raise ValueError("publisher shard/run mismatch")
+            rows+=part.get("journals",[])
+        if len(rows)!=idx.get("count"):raise ValueError("publisher recovery inventory incomplete")
+    return {x["journal_id"]:x for x in rows}
+def url_key(url):return (url or "").lower().replace("https://","").replace("http://","").removeprefix("www.").rstrip("/")
+def retain_direct(direct,prior):
+    delivered={url_key(x.get("url")) for x in load(STATE/"introduced-publisher-articles.json",{}).get("articles",[])}
+    rows={x["journal_id"]:x for x in direct}
+    for jid,old in prior.items():
+        row=rows.setdefault(jid,dict(old,publisher_status="prior_listing_retained"))
+        for key in ("article_links","feed_items"):
+            merged={}
+            for item in old.get(key,[])+row.get(key,[]):
+                url=item.get("url","");title=item.get("title","");k=url_key(url)
+                if not k or k in delivered or not (item.get("doi") or candidate_link(jid,url,title)):continue
+                merged[k]=item
+            row[key]=list(merged.values())
+    for jid,row in rows.items():
+        for key in ("article_links","feed_items"):
+            row[key]=[item for item in row.get(key,[]) if url_key(item.get("url")) not in delivered]
+    return sorted(rows.values(),key=lambda r:r["journal_id"])
 def previous_pending():
     index=load(STATE/"latest-journal-recovery.json",{})
     result={}
@@ -358,6 +407,7 @@ def test_recovery():
 def main():
     test_recovery()
     prior=previous_pending()
+    direct_prior=previous_direct_pending()
     excluded=valid_dispositions()
     manifest=load(ROOT/"data"/"journals.json",{});registry=load(STATE/"registry.json",{})
     journals=manifest["journals"]+manifest.get("publisher_only_journals",[])
@@ -385,6 +435,7 @@ def main():
             direct.append({"journal_id":row["id"],"journal":row["journal"],"publisher_status":p.get("status"),"pages":p.get("pages",[]),"article_links":p.get("article_links",[]),"feed_items":p.get("feed_items",[])})
         # keep concise audit records; detailed listings are in separate queue.
         p.pop("article_links",None);p.pop("feed_items",None)
+    direct=retain_direct(direct,direct_prior)
     old_dois={norm_doi(x["doi"]) for x in old.get("items",[])}
     recovery=list(retain_pending(unintroduced,prior,old.get("items",[]),ledger,excluded).values())
     recovery.sort(key=lambda x:(x.get("date",""),x["doi"]),reverse=True)

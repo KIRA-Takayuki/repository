@@ -30,13 +30,35 @@ jobs:
         run: |
           python -m py_compile audit_journals.py
           python audit_journals.py
+      - name: Verify the generated audit and all recovery partitions
+        run: |
+          python - <<'PY'
+          import json,os,pathlib
+          state=pathlib.Path('state')
+          def read(n): return json.loads((state/n).read_text())
+          report=read('latest-journal-audit.json'); summary=report['summary']
+          assert str(summary['run_id'])==os.environ['GITHUB_RUN_ID']
+          assert summary['audited_count']==summary['manifest_count']==178
+          assert len({j['id'] for j in report['journals']})==178
+          for name,key in [('latest-journal-recovery.json','items'),('latest-publisher-direct.json','journals')]:
+              idx=read(name); assert idx['run_id']==summary['run_id']
+              items=[]
+              for shard in idx['shards']:
+                  part=read(shard); assert part['run_id']==idx['run_id']; items.extend(part[key])
+              assert len(items)==idx['count']
+              if key=='items':
+                  known={d.lower().removeprefix('https://doi.org/') for d in read('introduced-dois.json')['introduced_dois']}
+                  assert len({i['doi'] for i in items})==len(items) and not any(i['doi'] in known for i in items)
+          print('178 journal coverage records, recovery partitions and DOI deduplication validated; source gaps remain explicit.')
+          PY
       - name: Persist real coverage and recovery inventory
         if: always()
         run: |
           test -f state/latest-journal-audit.json || exit 1
+          python -c 'import json,os; assert str(json.load(open("state/latest-journal-audit.json"))["summary"]["run_id"])==os.environ["GITHUB_RUN_ID"]'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- state/latest-journal-audit.json state/latest-journal-recovery.json state/latest-publisher-direct.json state/journal-recovery-*.json
+          git add -- state/latest-journal-audit.json state/latest-journal-recovery.json state/latest-publisher-direct.json state/journal-recovery-*.json state/journal-publisher-recovery-*.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update all-journal coverage diagnostics and candidate recovery'
             for attempt in 1 2 3; do

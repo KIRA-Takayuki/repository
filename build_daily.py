@@ -298,7 +298,7 @@ def enrich(item, session, start, end):
     return work
 
 
-def daily_candidates(source, targeted, now, known):
+def daily_candidates(source, targeted, now, known, recovery=None):
     """Keep the normal seven-day horizon; recover J028 late deposits for 90 days."""
     normal_start = (now - dt.timedelta(days=7)).isoformat()
     fe_start = (now - dt.timedelta(days=90)).isoformat()
@@ -306,7 +306,7 @@ def daily_candidates(source, targeted, now, known):
     merged = {}
     targeted_items = [x for x in targeted.get("items", []) if x.get("journal_id") == "J028"
                       and (x.get("doi") or "").lower().startswith("10.16995/fe.")]
-    for a in list(source.get("items", [])) + targeted_items:
+    for a in list(source.get("items", [])) + targeted_items + list(recovery or []):
         doi = (a.get("doi") or "").lower().removeprefix("https://doi.org/").strip()
         is_fe = a.get("journal_id") == "J028" and doi.startswith("10.16995/fe.")
         cutoff = fe_start if is_fe else normal_start
@@ -314,16 +314,31 @@ def daily_candidates(source, targeted, now, known):
             continue
         if doi not in merged:
             merged[doi] = dict(a)
-        elif is_fe:
+        else:
             for key in ("abstract", "authors", "title", "sources", "first_seen_jst", "source_dates"):
                 if not merged[doi].get(key) and a.get(key):
                     merged[doi][key] = a[key]
             if a.get("publisher_doi_matched") and a.get("publisher_online_date"):
                 merged[doi]["date"] = a["publisher_online_date"]
-            elif a.get("date_source") == "publisher_oai":
+            elif a.get("date_source") in {"publisher_oai","publisher_article"}:
                 merged[doi]["date"] = a["date"]
     return sorted(merged.values(), key=lambda a: (a.get("date", ""), a.get("doi", "")))
 
+
+def load_all_journal_recovery():
+    """Read actual indexed partitions, never count missing shards as empty."""
+    path=STATE/"latest-journal-recovery.json"
+    if not path.exists():return {},[]
+    index=json.loads(path.read_text(encoding="utf-8"))
+    items=[]
+    for name in index.get("shards",[]):
+        if not re.fullmatch(r"journal-recovery-\d{3}\.json",name):raise ValueError("Invalid recovery shard name")
+        part=load(name)
+        if part.get("run_id")!=index.get("run_id"):raise ValueError("Recovery partition belongs to another run")
+        items+=part["items"]
+    if len(items)!=index.get("count") or len({x["doi"] for x in items})!=len(items):
+        raise ValueError("All-journal recovery inventory incomplete or duplicated")
+    return index,items
 
 def build():
     report = load("latest-report.json")
@@ -337,7 +352,8 @@ def build():
     known = {d.lower().removeprefix("https://doi.org/") for d in ledger.get("introduced_dois", {})}
     targeted_path = STATE / "latest-free-equal.json"
     targeted = json.loads(targeted_path.read_text(encoding="utf-8")) if targeted_path.exists() else {}
-    data = daily_candidates(source, targeted, now, known)
+    recovery_index,recovery_items=load_all_journal_recovery()
+    data = daily_candidates(source, targeted, now, known, recovery_items)
     session = requests.Session()
     session.headers.update({"User-Agent": "JournalDigest-Metadata/1.1 (academic monitoring; contact: " + os.getenv("CROSSREF_MAILTO", "journal-monitor@example.org") + ")"})
     fe_start = (now - dt.timedelta(days=90)).isoformat()
@@ -363,6 +379,7 @@ def build():
         "counts": report.get("counts", {}),
         "major_publishers": report.get("major_publishers", {}),
         "free_equal_targeted": {k: targeted.get(k) for k in ("collected_on", "checked_at_utc", "coverage_status", "pending_count", "run_id")},
+        "all_journal_recovery": {k:recovery_index.get(k) for k in ("collected_on","run_id","count","window_start","shards")},
         "raw_candidate_count": len(data),
         "already_introduced_count": sum(x["already_introduced"] for x in enriched),
         "eligible_candidate_count": sum(not x["already_introduced"] for x in enriched),

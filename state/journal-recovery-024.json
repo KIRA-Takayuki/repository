@@ -1,6 +1,308 @@
 {
-  "collected_on": "2026-12-31",
+  "collected_on": "2027-01-01",
   "items": [
+    {
+      "abstract": "Abstract The hypothesis of extended cognition has reshaped our understanding of human mind as fluid and without fixed boundaries: certain suitably integrated technologies can become proper parts of the cognitive machinery that realises our thinking, memory, and problem-solving abilities. This paper zooms in on how the extension relation changes, when instead of a passive tool like a notebook the extension is actualised with AI technology. “AI-extenders” learn from each user’s habits and needs, and they adapt their responses over time. This process allows AI-extenders to integrate directly into daily thinking routines. Besides everyday use, they can be used for therapeutic purposes, such as for people suffering from Alzheimer’s. At the same time, they may undermine our mental autonomy through subtle manipulation. Even if AI-extenders meet the criteria for genuine cognitive extension, this ontological claim doesn’t settle the normative question of what we ought to do about it. The ethical risks they pose may give us reason to take practical measures to decouple the extended system.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Pii Telakivi"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-12",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11229-026-05831-3",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
+        "openalex": "2026-10-12"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Living with AI-extenders: ethical challenges to mental autonomy",
+      "url": "https://doi.org/10.1007/s11229-026-05831-3"
+    },
+    {
+      "abstract": "Abstract In this paper, I argue that we have epistemic obligations towards the doxastic attitudes of others. My point of departure will be an underappreciated response by Matthew Chrisman (2008, 2020) to the voluntarism puzzle about epistemic deontology. He argues that there are true epistemic oughts concerning our doxastic attitudes that don’t require voluntary control, namely evaluative epistemic oughts. However, Chrisman also points out that evaluative oughts can imply prescriptive obligations. Which ones? My unorthodox claim will be that a central candidate for such implied epistemic obligations concerns how third parties ought to interact with the beliefs of individual believers. I will then motivate and give an account of these interpersonal obligations by taking inspiration from legal theory, where structurally analogous obligations are well studied and have been systematically codified.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Roman Heil"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-12",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11229-026-05830-4",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
+        "openalex": "2026-10-12"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Interpersonal doxastic obligations",
+      "url": "https://doi.org/10.1007/s11229-026-05830-4"
+    },
+    {
+      "abstract": "Abstract This essay is about a variety of action errors I call “Mistaken Actions” and a puzzle they pose for Causal Theories of Action. I begin with Davidson’s version of the Causal Theory and pose the puzzle as a dilemma: if his theory explains what makes a mistaken action mistaken, then it can’t explain what makes it intentional; and if his theory explains what makes a mistaken action intentional, then it can’t explain what makes it mistaken. I then propose three ways in which more recent Causal Guidance Theories may be able to resolve the dilemma but argue that none yield a definitive solution.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Alison A. Springle"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-12",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11098-026-02609-8",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
+        "openalex": "2026-10-12"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Mistaken actions: Davidson’s enduring dilemma",
+      "url": "https://doi.org/10.1007/s11098-026-02609-8"
+    },
+    {
+      "abstract": "Abstract Floridi’s Certainty–Scope Conjecture holds that no artificial intelligence system can be simultaneously reliable on every input and broad enough to cover the full richness of unstructured data: reliability and breadth are in structural tension, imposed by the finite information-processing capacity of any mechanism implementing intelligence. The Conjecture has until now been a philosophical thesis without a proof. This article supplies one in the finite-classification regime—the simplest non-trivial setting in which the Conjecture admits an exact statement, a sharp converse, and a matching achievability result—and is the discrete half of a coordinated diptych whose continuous companion proves a matching rate–distortion converse for non-finite semantic spaces. The technical machinery is classical: taking certainty to be Bayes-optimal accuracy and scope to be the class count n , a Fano-type argument yields a converse binding certainty and scope against mechanism capacity, with the n -ary symmetric channel attaining the exact certainty form with equality; the simplified explicit upper bound has asymptotic slack $$\\ln 2/\\ln n$$ on the certainty scale. Six structural extensions carry the philosophical weight. Multi-task composition compounds scope multiplicatively, so joint certainty decays as O (1/ T ); fixed-bandwidth side information yields vanishing gains; static post-processing of the mechanism’s output adds zero augmented capacity, placing chain-of-thought (so idealised) on the wrong side of the bound; sequential tool use requires logarithmically growing query counts; routing does not lift the local constraint; and context-wise feasibility need not compose into global feasibility. A synthetic bottleneck experiment illustrates the bound’s bite, with an analytical account of harder regimes via the Bhattacharyya bound. The diptych’s discrete-side engagement with Lissack, Immediato, and Watson and Sterkenburg is recorded.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Yiyang Jia",
+        "Alberto Messina",
+        "Luciano Floridi"
+      ],
+      "date": "2026-10-12",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11023-026-09796-7",
+      "journal": "Minds and Machines",
+      "journal_id": "J152",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
+        "openalex": "2026-10-12"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "A Limit of AI, I: A Discrete Information-Theoretic Proof of the Certainty–Scope Conjecture",
+      "url": "https://doi.org/10.1007/s11023-026-09796-7"
+    },
+    {
+      "abstract": "Statute retrieval is essential for legal assistance and judicial decision support, yet real-world legal queries are often implicit, multi-issue, and expressed in colloquial or underspecified forms. These characteristics make it difficult for conventional retrieval-augmented generation pipelines to recover the statutory elements required for accurate retrieval. Dense retrievers focus primarily on the literal surface form of the query, whereas lightweight rerankers lack the legal-reasoning capacity needed to assess statutory applicability. We present LegalMALR, a retrieval framework that integrates a Multi-Agent Query Understanding System (MAS) with a zero-shot large-language-model-based reranking module (LLM Reranker). MAS generates diverse, legally grounded reformulations and conducts iterative dense retrieval to broaden candidate coverage. To stabilise the stochastic behaviour of LLM-generated rewrites, we optimise a unified MAS policy using Generalized Reinforcement Policy Optimization(GRPO). The accumulated candidate set is subsequently evaluated by the LLM Reranker, which performs natural-language legal reasoning to produce the final ranking. We further construct CSAID, a dataset of 118 difficult Chinese legal queries annotated with multiple statutory labels, and evaluate LegalMALR on both CSAID and the public STARD benchmark. Experiments show that LegalMALR substantially outperforms strong Retrieval-augmented generation(RAG) baselines in both in-distribution and out-of-distribution settings, demonstrating the effectiveness of combining multi-perspective query interpretation, reinforcement-based policy optimisation, and large-model reranking for statute retrieval.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Yunhan Li",
+        "Mingjie Xie",
+        "Gaoli Kang",
+        "Zihan Gong",
+        "Gengshen Wu",
+        "Min Yang"
+      ],
+      "date": "2026-10-12",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10506-026-09541-6",
+      "journal": "Artificial Intelligence and Law",
+      "journal_id": "J022",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
+        "openalex": "2026-10-12"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval",
+      "url": "https://doi.org/10.1007/s10506-026-09541-6"
+    },
+    {
+      "abstract": "ABSTRACT The aim of this paper is to investigate the justification of what I call policial obligation , a standing pro tanto moral obligation to obey police directives. I examine the philosophical importance of different theories of political obligation for the case of policing and argue that, in the United States, there are strong reasons to doubt that there is such an obligation.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Itzel Garcia"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-11",
+      "date_source": "crossref_online",
+      "doi": "10.1111/papq.70029",
+      "journal": "Pacific Philosophical Quarterly",
+      "journal_id": "J161",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-11",
+        "crossref_online": "2026-10-11",
+        "openalex": "2026-10-11"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Must We Obey Police? The Trouble With Grounding a Moral Obligation to Obey Police Directives",
+      "url": "https://doi.org/10.1111/papq.70029"
+    },
+    {
+      "abstract": "Abstract Bertrand Russell's notion of acquaintance—still influential in contemporary philosophy of mind and epistemology—promises an immediate and epistemically secure awareness of things, independent of conceptualization, predication, and other forms of cognitive activity. This paper reconstructs and assesses the largely neglected critique of that model developed by George Dawes Hicks (1862–1941). Hicks articulates a distinctive and underexplored source of a line of criticism that later became central to attacks on the Given. He argues that wholly passive and receptive awareness cannot serve as the basis of cognition. If discrimination, comparison, and the apprehension of relations are assigned to a subsequent, heterogeneous faculty, their emergence becomes psychologically unintelligible: such a view would supply no bridge from mere presentation to cognition. I show that this objection rests on a distinctive “reverse engineering” methodology, according to which basic mental phenomena are theoretical posits whose legitimacy depends, at least in part, on their capacity to explain mature cognition. I reconstruct Hicks's master argument and test it against an alternative framework developed from James Ward's theory of attention.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jacopo Pallagrosi"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-11",
+      "date_source": "crossref_online",
+      "doi": "10.1111/ejop.70127",
+      "journal": "European Journal of Philosophy",
+      "journal_id": "J102",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-11",
+        "crossref_online": "2026-10-11",
+        "openalex": "2026-10-11"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Mind Does Not Make Jumps",
+      "url": "https://doi.org/10.1111/ejop.70127"
+    },
+    {
+      "abstract": "The data that support the findings of this study are openly available in PubMed at https://pubmed.ncbi.nlm.nih.gov/38193233/.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Richard Jordan"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-11",
+      "date_source": "crossref_online",
+      "doi": "10.1111/bioe.70197",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-11",
+        "crossref_online": "2026-10-11",
+        "openalex": "2026-10-11"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Response to “Beneficial Bloodsucking”: The Moral Peril of Instrumentalizing Disease",
+      "url": "https://doi.org/10.1111/bioe.70197"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Seyma Yazici"
+      ],
+      "date": "2026-10-11",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11245-026-10496-1",
+      "journal": "Topoi",
+      "journal_id": "J088",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-11",
+        "crossref_online": "2026-10-11",
+        "openalex": "2026-10-11"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Philosophizing About “Religion” by Doing Social Ontology: The Islamic Philosophical Theology Tradition",
+      "url": "https://doi.org/10.1007/s11245-026-10496-1"
+    },
+    {
+      "abstract": "In English law, the following equation is used to compute damages awards: (a) loss sustained in consequence of the breach of duty (‘prima facie loss’) minus (b) benefits obtained as a result of the breach of duty = (c) net loss. This paper explores the manner in which prima facie loss is defined. It argues that prima facie losses are itemised; the description of a particular loss includes within it a reference to the transaction from which that loss arose and to the character of the loss. Further, it demonstrates that whilst a causal connection test is used to determine which gains (on the ‘b’ side of the net loss equation) are to be offset against prima facie losses on the ‘a’ side, a post‐breach event which diminishes or eradicates a claimant's prima facie loss will be taken into account irrespective of any causal connection between that event and the defendant's breach of duty (or the claimant's mitigating steps). The import of this is that some of the avoided loss case law simply does not involve an application of the causal connection test and those cases are therefore irrelevant to an understanding of the normative principles underlying that test.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Melody Hadfield"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-10",
+      "date_source": "crossref_online",
+      "doi": "10.1111/1468-2230.70074",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-10",
+        "crossref_online": "2026-10-10",
+        "openalex": "2026-10-10"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Post‐Breach Events, Itemisation and the Avoided Loss Rule",
+      "url": "https://doi.org/10.1111/1468-2230.70074"
+    },
+    {
+      "abstract": "Yuen v Li is the first English decision to consider the legal treatment of digital assets since the Property (Digital Assets etc) Act 2025 was enacted. The case shows that recognising digital assets as possible ‘third things’ does little to settle what legal consequences follow. In particular, it leaves unresolved whether: (i) interference with digital assets should constitute conversion, a conversion‐like tort, or should attract some other form of liability; (ii) whether such liability should be strict or fault‐based; (iii) how such liability can be reconciled with the rights of those who own the physical devices and ledgers through which digital assets are accessed or maintained; and (iv) how damages should be assessed in volatile and highly manipulated crypto‐markets. This note argues that the central issue is not whether digital assets can be labelled property, but rather what rights that label creates, against whom, and on what terms.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Hui Jing",
+        "Kelvin F. K. Low"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-10",
+      "date_source": "crossref_online",
+      "doi": "10.1111/1468-2230.70068",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-10",
+        "crossref_online": "2026-10-10",
+        "openalex": "2026-10-10"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Yuen\n                    v\n                    Li\n                    : So What if Digital Assets are Third Things?",
+      "url": "https://doi.org/10.1111/1468-2230.70068"
+    },
     {
       "abstract": "In times of crisis, science tends to move fast. However, speeding up science often involves deliberate compromises to the scientific norms that are meant to guarantee the reliability of scientific results in normal circumstances. Call this hurried science. Some of the compromises involved in hurried science can be kept track of and later revisited – say, by conducting a new study with larger sample sizes and proper randomization. However, I argue that hurried science may also involve untracked compromises to reliability-enhancing scientific norms, in which the negative epistemic effects of speeding up scientific research are not properly noticed or understood. I further argue that these are considerably more worrying for the overall reliability of scientific research, insofar as they are liable to lead both scientists and the general public to overestimate the trustworthiness of scientific results.",
       "abstract_review": "present_needs_content_review",
@@ -39,7 +341,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -139,16 +441,16 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Carol A. Heimer"
+        "Carol Heimer"
       ],
       "crossref_subtype": "",
       "date": "2026-10-10",
       "date_source": "crossref_online",
       "doi": "10.1017/lsr.2026.10120",
-      "journal": "Law & Society Review",
+      "journal": "Law &amp; Society Review",
       "journal_id": "J020",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -159,7 +461,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Policing Patients: Treatment and Surveillance on the Frontlines of the Opioid Crisis. By Elizabeth Chiarello. Princeton, NJ: Princeton University Press, 2024.",
+      "title": "Policing Patients: Treatment and Surveillance on the Frontlines of the Opioid Crisis.\n                    By Elizabeth Chiarello. Princeton, NJ: Princeton University Press, 2024.",
       "url": "https://doi.org/10.1017/lsr.2026.10120"
     },
     {
@@ -172,10 +474,10 @@
       "date": "2026-10-10",
       "date_source": "crossref_online",
       "doi": "10.1017/lsr.2026.10111",
-      "journal": "Law & Society Review",
+      "journal": "Law &amp; Society Review",
       "journal_id": "J020",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -186,7 +488,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Better Judgment: How Three Judges Are Bringing Justice Back to the Courts. By Reynolds Holding. Oakland: University of California Press, 2025.",
+      "title": "Better Judgment: How Three Judges Are Bringing Justice Back to the Courts.\n                    By Reynolds Holding. Oakland: University of California Press, 2025.",
       "url": "https://doi.org/10.1017/lsr.2026.10111"
     },
     {
@@ -236,7 +538,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -397,7 +699,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-09",
         "openalex": "2026-10-09"
@@ -421,7 +723,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-09",
         "openalex": "2026-10-09"
@@ -605,7 +907,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-09",
         "crossref_online": "2026-10-09",
@@ -772,7 +1074,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-09",
         "crossref_online": "2026-10-09",
@@ -785,286 +1087,7 @@
       ],
       "title": "Deep Learning Discovery Algorithms in High-Energy Physics and the Conflict Between Model-Independence and Robustness",
       "url": "https://doi.org/10.1007/s10670-026-01179-9"
-    },
-    {
-      "abstract": "ABSTRACT Sameer Bajaj and Thomas Christiano have provided a new case for a duty to vote grounded in moral equality, arguing that only voting promotes justice in a holistic way. Bajaj and Christiano contend that their argument overcomes what Jason Brennan has called the particularity problem – they allegedly show that voting is not merely one of many alternative ways to discharge some underlying moral duty, but rather that voting is special in some respect that makes it obligatory. We argue that Bajaj and Christiano have not established a duty to vote. We review various specifications of the duty to holistically promote justice and conclude that each of these specifications either yields implausible implications or allows that the duty can be met without voting. Lastly, their view does not adequately account for a moral division of labor, whereby some individuals specialize in activities other than voting and other individuals specialize in promoting political goods.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Jason Brennan",
-        "Christopher Freiman"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-09",
-      "date_source": "crossref_online",
-      "doi": "10.1002/japp.70136",
-      "journal": "Journal of Applied Philosophy",
-      "journal_id": "J053",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-09",
-        "crossref_online": "2026-10-09",
-        "openalex": "2026-10-09"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Does Moral Equality Imply a Duty to Vote?",
-      "url": "https://doi.org/10.1002/japp.70136"
-    },
-    {
-      "abstract": "In recent years, feminist politics have faced a renewed reactionary backlash. Drawing on Jilly Boyce Kay's articulation of the ‘femosphere’ and Asa Seresin's ‘heteropessimism’ as key theoretical frameworks, we explore how women in the femosphere advance reactionary politics by promoting bioessentialism, political fatalism, and neoliberal ideology. To do so, we explore the contours of ‘dark femininity,’ a digital feminine aesthetic blending femme-fatale imagery with advice promising women romantic and financial success if they ‘tap into’ their ‘dark side’ to attract a ‘high-value’ man. Using a critical thematic analysis of 1946 Instagram posts from a prominent (yet anonymous) dark feminine influencer, we investigate how this influencer participates in, and advances, gender regulation, heteropessimism, and neoliberal ideology in backlash times. We argue that the dark feminine influencer's aesthetics and discourse reveal mediated anger about heterosexual relationships but submit to the fatalistic belief, just like her manosphere counterparts, that heterosexual culture is beyond repair and must therefore be gamified and ‘beat.’ In closing, we propose hetero respair as an alternative social imaginary and political project that offers a caring, hopeful vision for heteroculture.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Meaghan Furlano",
-        "Emma Cowley"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1177/14647001261492095",
-      "journal": "Feminist Theory",
-      "journal_id": "J074",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Reactionary aesthetics and the politics of dark femininity",
-      "url": "https://doi.org/10.1177/14647001261492095"
-    },
-    {
-      "abstract": "This article examines two recently released films, Showing Up (Kelly Reichardt, 2023) and Anatomy of a Fall (Justine Triet, 2023), and argues that they exemplify a discourse of women’s creativity that departs markedly from the one that has been dominant in both mainstream cinema and much contemporary fiction, which has been beholden, at least since the publication of Jenny Offill's 2014 novel Dept. of Speculation , to the figure of the “art monster.” Rather than reify and repeat this trope—which I position as at once understandably popular and politically regressive—Reichardt and Triet model a different and more forcefully feminist vision of women’s artmaking on screen, one that presumes a far less contested relationship between creative work and caretaking, by representing the artist-protagonists of both films as successfully pursuing their work in the midst of and alongside domestic tasks. Through close analyses of both films, I illustrate the particular aesthetic strategies each uses to insist on the compatibility—rather than catastrophic incommensurability—of professional ambition and personal obligation. The result, I argue, is cinematic portraits of the artist that are less indebted to the ostensibly progressive figurations of millennial fiction and recent Hollywood film than the radical theorizations of earlier generations of feminist writers including Natalia Ginzburg, Audre Lorde, and Toni Morrison. Showing Up and Anatomy of a Fall , then, contribute to a feminist tradition of imagining otherwise, attending to the material conditions of their characters’ creative lives while refusing to insist on their determinism.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Elizabeth Alsop"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1177/14647001261484118",
-      "journal": "Feminist Theory",
-      "journal_id": "J074",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "After the art monster: Imagining women's creativity otherwise",
-      "url": "https://doi.org/10.1177/14647001261484118"
-    },
-    {
-      "abstract": "International non-governmental organisations rely on nationally embedded affiliates to advance global norms, yet relationships between headquarters and national chapters sometimes end in organisational rupture. Why do nationally embedded affiliates shift from voice to exit? This article addresses this question through a comparative study of Transparência Brasil and Uruguay Transparente, two former chapters of Transparency International (TI). Drawing on interviews, document analysis and a Most Different Systems Design, it shows that despite operating in markedly different contexts, both chapters followed a similar trajectory: persistent tensions over organisational priorities, modes of action and internal governance gradually eroded loyalty, while the absence of effective mechanisms to mediate these differences led to the disaffiliation of both chapters from TI’s network. These findings contribute to debates on the governance of international non-governmental organisations by showing how unresolved tensions between global coordination and local autonomy can lead nationally embedded affiliates to shift from voice to exit.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Germán Bidegaín",
-        "Fernanda Odilla"
-      ],
-      "date": "2026-10-08",
-      "date_source": "openalex",
-      "doi": "10.1177/00323217261491641",
-      "journal": "Political Studies",
-      "journal_id": "J032",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Diffusing norms, facing friction: International non-governmental organisations and the struggle of global governance efforts",
-      "url": "https://doi.org/10.1177/00323217261491641"
-    },
-    {
-      "abstract": "We explore the effect of political symbols on mass attitudes and partisan identities under conditions of political polarization. Politicians are motivated to select visible, simple, and salient symbols to influence a target audience. Some of the most potent symbols may further polarize attitudes and affect. We test our expectations using the case of border security. Two decades of polls, national panel surveys, and original conjoint experiments in the United States suggest that border barriers have become increasingly partisan over time. A final survey experiment suggests a likely mechanism: exposure to a key symbol (here, a border wall) enhances strong Republican identifiers’ nationalist attitudes. Moreover, increasing the border wall’s salience bolsters ingroup feelings among moderate Republicans and reduces strong Republicans’ warmth for Democrats (the outgroup). Political symbols that divide respondents along salient identity lines contribute to polarization, sometimes creating sharp disagreements alongside consensus in American public opinion.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Beth A. Simmons",
-        "Lauren E. Pinson"
-      ],
-      "date": "2026-10-08",
-      "date_source": "openalex",
-      "doi": "10.1177/00323217261486588",
-      "journal": "Political Studies",
-      "journal_id": "J032",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Symbolism and polarization in American public opinion: The case of border security",
-      "url": "https://doi.org/10.1177/00323217261486588"
-    },
-    {
-      "abstract": "ABSTRACT Symmetrical universes, such as Max Black's famous “two‐sphere” world, are often taken to pose a serious challenge to the universal‐based bundle theory. In response, metaphysicians have either developed more sophisticated versions of the universal‐based account or simply converted to the trope‐based bundle theory. I argue that neither approach is fully satisfactory, for there is a different kind of symmetrical universe, or an alternative interpretation of such universes, that generates comparable challenges to these views. It turns out that neither universal‐based nor trope‐based accounts can fully accommodate symmetrical universes. In light of this, I propose a novel bundle‐theoretic account based on what David Lewis calls “amphibians”—qualities that are neither universals nor tropes—and argue that it accommodates both kinds of symmetrical universes without incorporating unwanted entities, making it preferable to the universal‐based and trope‐based accounts.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Chiao‐Li Ou"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1111/nous.70071",
-      "journal": "Noûs",
-      "journal_id": "J086",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "How Should Bundle Theorists Account for Symmetrical Universes?",
-      "url": "https://doi.org/10.1111/nous.70071"
-    },
-    {
-      "abstract": "Abstract In this paper Calkins's work in philosophy is examined through two of her major books, and it is concluded that she was an early naturalizer and proponent of lines of thought that now receive greater attention. In general, Calkins refuses to accept the a priori patterns of theory of the traditional style; her work alludes to empirical lines of thought. One consequence of her work is that nineteenth‐century views on religion and religious practice may be further alembicated. In addition, Calkins's work clearly demonstrates the early ties between psychology and philosophy, now sometimes overlooked. Her thinking is decidedly an advance in terms of her era.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Jane Duran"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1111/meta.70044",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "The Thought of Mary Whiton Calkins, American Philosopher",
-      "url": "https://doi.org/10.1111/meta.70044"
-    },
-    {
-      "abstract": "Abstract This article critiques the controversial decision of the High Court R (on the Application of TTT) v. Michaela Community School ( Michaela ), where a school's ban on ritual prayers was upheld. Subjecting the case to postcolonial and critical race critique, I contend that Michaela should be understood as a worrying and harmful manifestation of legal Orientalism, a term that denotes how Orientalist ideas and discourses are constructed in and reproduced through law. The act of legal Orientalism represented by this particular case, and the racialized assumptions that it rests on and reproduces, revive (neo)colonial legacies through legal Orientalist technologies of othering, knowability, and unchilding. These technologies repurpose Orientalist tropes regarding the inherent threat supposedly posed by Islam to Western civilization, selectively turn to militant secularism, dismiss and flatten the complexities of Islamic jurisprudence, and unchild Muslim children in ways that simultaneously deny and vilify their religious and legal agency.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "FATIMA MOHAMED AHDASH"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1111/jols.70081",
-      "journal": "Journal of Law and Society",
-      "journal_id": "J018",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Traces of legal Orientalism: racialized othering and (neo)colonial legacies in\n                    R (on the Application of TTT)\n                    v.\n                    Michaela Community School",
-      "url": "https://doi.org/10.1111/jols.70081"
-    },
-    {
-      "abstract": "Abstract When some institutions are not doing their job, others often step in. In doing so, they frequently expand their own powers—and rely on arguments from failure to justify their unconventional intervention. From the British Post Office bill and structural reform litigation to the Uniting for Peace Resolution, such arguments are commonplace around the world and in many fields of public law. Traditionally, however, we have either not taken such arguments seriously as legal arguments and treated them as political, or we have relied on implied powers doctrines or emergency powers frameworks to justify such interventions. Neither of these approaches is convincing, however. Arguments from failure should be recognized as a distinct concept of public law—and interventions based on them can be justified, in some cases and under some circumstances. They should, in other words, be safe, legal, and rare. This article provides an introduction to arguments from failure, showing why and when we may need them. It also offers a framework for evaluating them from the perspective of comparative constitutional theory, engaging with existing scholarship on the separation of powers and judicial review. Ultimately, it suggests that such arguments have a place within broader collaborative systems of government, but only where there are no other comprehensive frameworks and/or more democratic means to address a problem, and where the interventions in question are proportional to the aim they pursue.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Michaela Hailbronner"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1093/icon/moag106",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Acting when others aren’t: Arguments from failure in public law",
-      "url": "https://doi.org/10.1093/icon/moag106"
-    },
-    {
-      "abstract": "Abstract In this article I conduct a comparative analysis of how constitutions, both within and across countries, entrench or repeal social rights. The literature on constitutionalism suggests that social rights are introduced in waves. I applied my Constitutional Social Score Model (CSSM) methodology to assess the social rights content of (currently in force and historical) constitutions of eighty-four countries, totaling 349 constitutional documents, including how they changed on account of amendments, and also to determine whether such social rights were diffused in waves and, should this be the case, to what extent. The sample is diverse in terms of global regions. The evidence shows how some constitutions and historical events drive such constitution-making waves, ultimately strengthening the constitutional diffusion hypothesis.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Lucas N F Costa"
-      ],
-      "date": "2026-10-08",
-      "date_source": "crossref_online",
-      "doi": "10.1093/icon/moag098",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-08",
-        "crossref_online": "2026-10-08",
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "The constitutional diffusion of social rights",
-      "url": "https://doi.org/10.1093/icon/moag098"
-    },
-    {
-      "abstract": "The Stoics are notorious for their claim that apatheia, or the complete elimination of passion, is a consequence of possessing virtue. Are they committed to the even stronger position that passion must always be avoided by the moral learner who is seeking to become virtuous? No, I argue here. By grieving his own state of vice, regretting his past vicious actions, and feeling shame at the prospect of acting badly, the moral trainee is not made worse in his progress toward virtue. To defend this interpretation I do not propose that the vice-directed passions consist in fully veridical beliefs. Rather, I suggest they are analogous to cases of morally improving deception.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Simon Shogry"
-      ],
-      "date": "2026-10-08",
-      "date_source": "openalex",
-      "doi": "10.1093/arisoc/aoag026",
-      "journal": "Proceedings of the Aristotelian Society (Hardback)",
-      "journal_id": "J160",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-08"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "XI—Stoic Apatheia Reconsidered: The Role of Vice-Directed Passion in Moral Progress",
-      "url": "https://doi.org/10.1093/arisoc/aoag026"
     }
   ],
-  "run_id": "52951084305"
+  "run_id": "53040128716"
 }

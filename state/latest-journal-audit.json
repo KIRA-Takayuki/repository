@@ -14,8 +14,8 @@
         },
         "1573-0522": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0522/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0522/works",
@@ -102,22 +102,22 @@
       "crossref": {
         "1352-3252": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1352-3252/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1352-3252/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1469-8048": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-8048/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-8048/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -194,27 +194,27 @@
       "crossref": {
         "0143-6503": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0143-6503/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0143-6503/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         },
         "1464-3820": {
           "created": {
-            "doi_count": 2,
+            "doi_count": 1,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1464-3820/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 2,
+      "crossref_unique": 9,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J003",
@@ -229,7 +229,7 @@
         "source_id": "S34110867",
         "status": "complete"
       },
-      "openalex_only": 7,
+      "openalex_only": 0,
       "openalex_unique": 9,
       "previous_count": 4,
       "publisher": {
@@ -372,8 +372,8 @@
       "crossref": {
         "1467-9337": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9337/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 6,
@@ -444,23 +444,23 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2040-3313/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         },
         "2040-3321": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2040-3321/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2040-3321/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 2,
+      "crossref_unique": 10,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J006",
@@ -475,7 +475,7 @@
         "source_id": "S4210200275",
         "status": "complete"
       },
-      "openalex_only": 8,
+      "openalex_only": 0,
       "openalex_unique": 10,
       "previous_count": 2,
       "publisher": {
@@ -610,8 +610,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1871-9805/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         }
       },
@@ -694,8 +694,8 @@
       "crossref": {
         "0001-2343": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0001-2343/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -704,11 +704,11 @@
         },
         "2363-5614": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -794,27 +794,27 @@
       "crossref": {
         "2633-6847": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2633-6847/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2633-6847/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           }
         },
         "2633-6855": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2633-6855/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2633-6855/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 8,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J010",
@@ -829,7 +829,7 @@
         "source_id": "S4210197007",
         "status": "complete"
       },
-      "openalex_only": 8,
+      "openalex_only": 0,
       "openalex_unique": 8,
       "previous_count": 0,
       "publisher": {
@@ -959,8 +959,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0957-8536/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1572-8617": {
@@ -1018,7 +1018,7 @@
           "status": "complete"
         },
         "doi_count": 5,
-        "doi_lead_errors": 3,
+        "doi_lead_errors": 1,
         "dois": [
           "10.1007/s10978-026-09435-1",
           "10.1007/s10978-026-09436-0",
@@ -1071,8 +1071,8 @@
       "crossref": {
         "2752-6135": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2752-6135/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 12,
@@ -1080,13 +1080,13 @@
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 12,
+      "crossref_only": 3,
+      "crossref_unique": 15,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J013",
       "journal": "European Law Open",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 3,
       "openalex": {
         "doi_count": 12,
         "no_doi_lead_count": 0,
@@ -1155,14 +1155,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 12
+      "union": 15
     },
     {
       "crossref": {
         "1528-8870": {
           "created": {
-            "doi_count": 4,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1528-8870/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 9,
@@ -1171,12 +1171,12 @@
         },
         "2049-7636": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-7636/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 9,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-7636/works",
+            "status": "failed"
           }
         }
       },
@@ -1260,17 +1260,17 @@
       "crossref": {
         "1911-0227": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1911-0227/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1911-0227/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 9,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J015",
@@ -1285,7 +1285,7 @@
         "source_id": "S163089634",
         "status": "complete"
       },
-      "openalex_only": 9,
+      "openalex_only": 0,
       "openalex_unique": 9,
       "previous_count": 7,
       "publisher": {
@@ -1354,8 +1354,8 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1876-4045/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1876-4053": {
@@ -1413,7 +1413,7 @@
           "status": "complete"
         },
         "doi_count": 5,
-        "doi_lead_errors": 3,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1007/s40803-026-00267-w",
           "10.1007/s40803-026-00274-x",
@@ -1466,8 +1466,8 @@
       "crossref": {
         "0070-1998": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0070-1998/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -1476,17 +1476,17 @@
         },
         "2044-8422": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2044-8422/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2044-8422/works",
+            "status": "failed"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 14,
+      "crossref_unique": 14,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J017",
@@ -1514,22 +1514,10 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "issns": {
-            "0070-1998": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            },
-            "2044-8422": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            }
-          },
-          "status": "complete"
+          "status": "not_needed"
         },
         "doi_count": 16,
-        "doi_lead_errors": 3,
+        "doi_lead_errors": 1,
         "dois": [
           "10.1093/clp/cuae011",
           "10.1093/clp/cuae013",
@@ -1605,14 +1593,14 @@
         "10.1093/clp/cuaf013",
         "10.1093/clp/cuaf014"
       ],
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 14
     },
     {
       "crossref": {
         "0263-323X": {
           "created": {
-            "doi_count": 17,
+            "doi_count": 14,
             "status": "complete"
           },
           "publication": {
@@ -1622,12 +1610,12 @@
         },
         "1467-6478": {
           "created": {
-            "doi_count": 17,
+            "doi_count": 14,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-6478/works",
-            "status": "failed"
+            "doi_count": 24,
+            "status": "complete"
           }
         }
       },
@@ -1690,8 +1678,8 @@
       "crossref": {
         "0261-3875": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0261-3875/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0261-3875/works",
@@ -1700,8 +1688,8 @@
         },
         "1748-121X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1748-121X/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 3,
@@ -1790,12 +1778,12 @@
       "crossref": {
         "0023-9216": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0023-9216/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0023-9216/works",
-            "status": "failed"
+            "doi_count": 18,
+            "status": "complete"
           }
         },
         "1540-5893": {
@@ -1804,13 +1792,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1540-5893/works",
-            "status": "failed"
+            "doi_count": 18,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 8,
+      "crossref_unique": 18,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J020",
@@ -1825,7 +1813,7 @@
         "source_id": "S44706263",
         "status": "complete"
       },
-      "openalex_only": 10,
+      "openalex_only": 0,
       "openalex_unique": 18,
       "previous_count": 8,
       "publisher": {
@@ -1891,8 +1879,8 @@
       "crossref": {
         "1535-685X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1535-685X/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -1901,12 +1889,12 @@
         },
         "1541-2601": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1541-2601/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1541-2601/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
@@ -1973,14 +1961,14 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0924-8463/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         },
         "1572-8382": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8382/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 3,
@@ -2020,7 +2008,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1007/s10506-026-09541-6",
           "10.1007/s10506-026-09542-5",
@@ -2080,12 +2068,12 @@
         },
         "2730-5961": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2730-5961/works",
-            "status": "failed"
+            "doi_count": 79,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2730-5961/works",
-            "status": "failed"
+            "doi_count": 165,
+            "status": "complete"
           }
         }
       },
@@ -2097,16 +2085,16 @@
       "journal": "AI and Ethics",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 169,
+        "doi_count": 168,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 169,
+        "records_seen": 168,
         "resolved_by": "registry",
         "source_id": "S4210170699",
         "status": "complete"
       },
-      "openalex_only": 6,
-      "openalex_unique": 169,
+      "openalex_only": 5,
+      "openalex_unique": 168,
       "previous_count": 79,
       "publisher": {
         "article_link_count": 5,
@@ -2152,7 +2140,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 171
+      "union": 170
     },
     {
       "crossref": {
@@ -2172,8 +2160,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2524-3985/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -2209,7 +2197,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 3,
+        "doi_lead_errors": 1,
         "dois": [
           "10.1007/s42439-026-00131-3",
           "10.1007/s42439-026-00132-2",
@@ -2260,8 +2248,8 @@
       "crossref": {
         "3070-8168": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/3070-8168/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -2269,8 +2257,8 @@
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 12,
+      "crossref_unique": 12,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J025",
@@ -2298,14 +2286,7 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "issns": {
-            "3070-8168": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            }
-          },
-          "status": "complete"
+          "status": "not_needed"
         },
         "doi_count": 0,
         "doi_lead_errors": 0,
@@ -2349,8 +2330,8 @@
       },
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 12
     },
     {
       "crossref": {
@@ -2360,13 +2341,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1088-4963/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 3,
+      "crossref_unique": 8,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J026",
@@ -2381,7 +2362,7 @@
         "source_id": "S15279844",
         "status": "complete"
       },
-      "openalex_only": 5,
+      "openalex_only": 0,
       "openalex_unique": 8,
       "previous_count": 3,
       "publisher": {
@@ -2428,29 +2409,29 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 6,
+            "doi_count": 4,
             "status": "complete"
           }
         }
       },
       "crossref_only": 2,
-      "crossref_unique": 8,
+      "crossref_unique": 6,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J027",
       "journal": "Political Philosophy",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 6,
+        "doi_count": 4,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 6,
+        "records_seen": 4,
         "resolved_by": "registry",
         "source_id": "S5407045934",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 6,
+      "openalex_unique": 4,
       "previous_count": 3,
       "publisher": {
         "article_link_count": 0,
@@ -2497,13 +2478,13 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 8
+      "union": 6
     },
     {
       "crossref": {
         "2977-5930": {
           "created": {
-            "doi_count": 1,
+            "doi_count": 0,
             "status": "complete"
           },
           "publication": {
@@ -2512,8 +2493,8 @@
           }
         }
       },
-      "crossref_only": 1,
-      "crossref_unique": 5,
+      "crossref_only": 0,
+      "crossref_unique": 4,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J028",
@@ -2580,7 +2561,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 5
+      "union": 4
     },
     {
       "crossref": {
@@ -2764,8 +2745,8 @@
       "crossref": {
         "0090-5917": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0090-5917/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -2774,12 +2755,12 @@
         },
         "1552-7476": {
           "created": {
-            "doi_count": 4,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1552-7476/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
@@ -2846,13 +2827,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9248/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 5,
+      "crossref_unique": 15,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J032",
@@ -2867,7 +2848,7 @@
         "source_id": "S90283396",
         "status": "complete"
       },
-      "openalex_only": 10,
+      "openalex_only": 0,
       "openalex_unique": 15,
       "previous_count": 5,
       "publisher": {
@@ -2910,11 +2891,11 @@
       "crossref": {
         "0032-3497": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0032-3497/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
+            "doi_count": 11,
             "status": "complete"
           }
         },
@@ -2924,19 +2905,83 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
+            "doi_count": 11,
             "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 4,
+      "crossref_unique": 11,
       "date_conflict_samples": [
+        {
+          "doi": "10.1086/743917",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-10-29"
+          }
+        },
+        {
+          "doi": "10.1086/743920",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-10-29"
+          }
+        },
+        {
+          "doi": "10.1086/744068",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-10-29"
+          }
+        },
+        {
+          "doi": "10.1086/744069",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-10-29"
+          }
+        },
+        {
+          "doi": "10.1086/744067",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-11-03"
+          }
+        },
+        {
+          "doi": "10.1086/743919",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-11-05"
+          }
+        },
+        {
+          "doi": "10.1086/744327",
+          "selected_date": "2027-01-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2027-01-01",
+            "openalex": "2026-11-09"
+          }
+        },
         {
           "doi": "10.1086/744070",
           "selected_date": "2027-01-01",
-          "selected_source": "crossref_created",
+          "selected_source": "crossref",
           "source_dates": {
+            "crossref": "2027-01-01",
             "crossref_created": "2027-01-01",
             "openalex": "2026-12-15"
           }
@@ -2944,8 +2989,9 @@
         {
           "doi": "10.1086/744131",
           "selected_date": "2027-01-01",
-          "selected_source": "crossref_created",
+          "selected_source": "crossref",
           "source_dates": {
+            "crossref": "2027-01-01",
             "crossref_created": "2027-01-01",
             "openalex": "2026-12-15"
           }
@@ -2953,26 +2999,18 @@
         {
           "doi": "10.1086/745394",
           "selected_date": "2027-01-01",
-          "selected_source": "crossref_created",
+          "selected_source": "crossref",
           "source_dates": {
-            "crossref_created": "2027-01-01",
-            "openalex": "2026-12-15"
-          }
-        },
-        {
-          "doi": "10.1086/745395",
-          "selected_date": "2027-01-01",
-          "selected_source": "crossref_created",
-          "source_dates": {
+            "crossref": "2027-01-01",
             "crossref_created": "2027-01-01",
             "openalex": "2026-12-15"
           }
         }
       ],
-      "date_conflicts": 4,
+      "date_conflicts": 11,
       "id": "J033",
       "journal": "Polity",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 11,
       "openalex": {
         "doi_count": 11,
         "no_doi_lead_count": 0,
@@ -2982,7 +3020,7 @@
         "source_id": "S72648116",
         "status": "complete"
       },
-      "openalex_only": 7,
+      "openalex_only": 0,
       "openalex_unique": 11,
       "previous_count": 0,
       "publisher": {
@@ -2991,7 +3029,7 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 4,
+        "date_conflicts_total": 11,
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
@@ -3025,12 +3063,12 @@
       "crossref": {
         "1474-8851": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1474-8851/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1474-8851/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         },
         "1741-2730": {
@@ -3039,13 +3077,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-2730/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 3,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J034",
@@ -3060,7 +3098,7 @@
         "source_id": "S14996309",
         "status": "complete"
       },
-      "openalex_only": 3,
+      "openalex_only": 0,
       "openalex_unique": 3,
       "previous_count": 0,
       "publisher": {
@@ -3113,8 +3151,8 @@
         },
         "1467-9833": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9833/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 8,
@@ -3281,8 +3319,8 @@
       "crossref": {
         "0011-2860": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0011-2860/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -3301,8 +3339,8 @@
         },
         "1461-734X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1461-734X/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1461-734X/works",
@@ -3369,7 +3407,7 @@
       "crossref": {
         "1369-8230": {
           "created": {
-            "doi_count": 15,
+            "doi_count": 12,
             "status": "complete"
           },
           "publication": {
@@ -3379,12 +3417,12 @@
         },
         "1743-8772": {
           "created": {
-            "doi_count": 15,
+            "doi_count": 12,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1743-8772/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           }
         }
       },
@@ -3451,23 +3489,23 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1470-594X/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         },
         "1741-3060": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-3060/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-3060/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 3,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J039",
@@ -3482,7 +3520,7 @@
         "source_id": "S195232068",
         "status": "complete"
       },
-      "openalex_only": 3,
+      "openalex_only": 0,
       "openalex_unique": 3,
       "previous_count": 1,
       "publisher": {
@@ -3610,12 +3648,12 @@
       "crossref": {
         "2194-5616": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2194-5616/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2194-5616/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         },
         "2194-5624": {
@@ -3624,13 +3662,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2194-5624/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 1,
-      "crossref_unique": 6,
+      "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J041",
@@ -3645,7 +3683,7 @@
         "source_id": "S4210215725",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 6,
       "previous_count": 5,
       "publisher": {
@@ -3688,8 +3726,8 @@
       "crossref": {
         "0887-0373": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0887-0373/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -3698,12 +3736,12 @@
         },
         "2152-0542": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2152-0542/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2152-0542/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -3786,8 +3824,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0971-7218/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         },
         "0973-0796": {
@@ -3796,13 +3834,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0973-0796/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 6,
+      "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J043",
@@ -3817,7 +3855,7 @@
         "source_id": "S202144432",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 7,
       "previous_count": 6,
       "publisher": {
@@ -3860,11 +3898,11 @@
       "crossref": {
         "2190-6335": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2190-6335/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -3892,8 +3930,9 @@
         "article_link_count": 0,
         "datacite": {
           "candidate_count": 0,
-          "error": "ValueError: DataCite unexpected DOI or duplicate",
-          "status": "failed"
+          "latest_issued_day": "2026-07-20",
+          "status": "complete",
+          "total": 283
         },
         "date_conflicts_total": 0,
         "date_conflicts_verified": 0,
@@ -3913,7 +3952,7 @@
         "dois": [],
         "failures": [
           {
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7fd95",
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f8b3",
             "url": "https://igjr.org/ojs/index.php/igjr"
           },
           {
@@ -3925,7 +3964,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02 (Caused by ConnectTimeoutE",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03 (Caused by ConnectTimeoutE",
           "status": "failed",
           "url": "https://igjr.org/ojs/index.php/igjr/oai"
         },
@@ -3942,8 +3981,8 @@
       "crossref": {
         "2643-4598": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2643-4598/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 3,
@@ -4022,21 +4061,21 @@
       "crossref": {
         "2065-7285": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2065-7285/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "2065-8958": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -4132,8 +4171,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0143-781X/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
@@ -4200,23 +4239,23 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1470-8914/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           }
         },
         "1476-9336": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1476-9336/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1476-9336/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 3,
+      "crossref_unique": 12,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J048",
@@ -4231,7 +4270,7 @@
         "source_id": "S113281486",
         "status": "complete"
       },
-      "openalex_only": 9,
+      "openalex_only": 0,
       "openalex_unique": 12,
       "previous_count": 3,
       "publisher": {
@@ -4285,17 +4324,17 @@
       "crossref": {
         "1467-8675": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-8675/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-8675/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 17,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J049",
@@ -4310,7 +4349,7 @@
         "source_id": "S64143016",
         "status": "complete"
       },
-      "openalex_only": 17,
+      "openalex_only": 0,
       "openalex_unique": 17,
       "previous_count": 6,
       "publisher": {
@@ -4353,18 +4392,18 @@
       "crossref": {
         "0034-6705": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0034-6705/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0034-6705/works",
-            "status": "failed"
+            "doi_count": 23,
+            "status": "complete"
           }
         },
         "1748-6858": {
           "created": {
-            "doi_count": 14,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1748-6858/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 23,
@@ -4457,18 +4496,18 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0014-1704/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1539-297X": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1539-297X/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -4543,8 +4582,8 @@
       "crossref": {
         "0953-8208": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0953-8208/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 16,
@@ -4553,8 +4592,8 @@
         },
         "1741-6183": {
           "created": {
-            "doi_count": 12,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-6183/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 16,
@@ -4643,18 +4682,18 @@
       "crossref": {
         "0264-3758": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0264-3758/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 20,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0264-3758/works",
+            "status": "failed"
           }
         },
         "1468-5930": {
           "created": {
-            "doi_count": 5,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-5930/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 20,
@@ -4725,39 +4764,39 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 8,
+            "doi_count": 7,
             "status": "complete"
           }
         },
         "1572-8447": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8447/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8447/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 8,
+      "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J054",
       "journal": "Ethical Theory and Moral Practice",
       "new_same_45day_window": 2,
       "openalex": {
-        "doi_count": 8,
+        "doi_count": 7,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 8,
+        "records_seen": 7,
         "resolved_by": "registry",
         "source_id": "S103146128",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 8,
+      "openalex_unique": 7,
       "previous_count": 1,
       "publisher": {
         "article_link_count": 5,
@@ -4813,24 +4852,24 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 8
+      "union": 7
     },
     {
       "crossref": {
         "1382-4554": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1382-4554/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1382-4554/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         },
         "1572-8609": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8609/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 7,
@@ -4921,23 +4960,23 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0022-5363/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           }
         },
         "1573-0492": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0492/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0492/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 1,
+      "crossref_unique": 2,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J056",
@@ -4952,7 +4991,7 @@
         "source_id": "S81604740",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 2,
       "previous_count": 1,
       "publisher": {
@@ -4968,7 +5007,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 2,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1007/s10790-026-10117-5",
           "10.1007/s10790-026-10118-4",
@@ -5010,8 +5049,8 @@
       "crossref": {
         "0167-4544": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0167-4544/works",
-            "status": "failed"
+            "doi_count": 42,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 71,
@@ -5108,12 +5147,12 @@
       "crossref": {
         "1052-150X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1052-150X/works",
-            "status": "failed"
+            "doi_count": 13,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1052-150X/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         },
         "2153-3326": {
@@ -5208,12 +5247,12 @@
       "crossref": {
         "1386-7415": {
           "created": {
-            "doi_count": 1,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1386-7415/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 3,
+            "status": "complete"
           }
         },
         "1573-1200": {
@@ -5222,8 +5261,8 @@
             "status": "failed"
           },
           "publication": {
-            "doi_count": 2,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-1200/works",
+            "status": "failed"
           }
         }
       },
@@ -5259,7 +5298,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1007/s11017-026-09769-y",
           "10.1007/s11017-026-09770-5",
@@ -5309,8 +5348,8 @@
       "crossref": {
         "0963-1801": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0963-1801/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -5323,8 +5362,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-2147/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -5520,18 +5559,18 @@
       "crossref": {
         "1526-5161": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1526-5161/works",
-            "status": "failed"
+            "doi_count": 69,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1526-5161/works",
-            "status": "failed"
+            "doi_count": 112,
+            "status": "complete"
           }
         },
         "1536-0075": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1536-0075/works",
-            "status": "failed"
+            "doi_count": 69,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 112,
@@ -5598,8 +5637,8 @@
       "crossref": {
         "0269-9702": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0269-9702/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 39,
@@ -5608,8 +5647,8 @@
         },
         "1467-8519": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-8519/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 39,
@@ -5690,8 +5729,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8439/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           }
         }
       },
@@ -5769,23 +5808,23 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0892-6794/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         },
         "1747-7093": {
           "created": {
-            "doi_count": 8,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1747-7093/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 8,
+      "crossref_unique": 9,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J065",
@@ -5800,7 +5839,7 @@
         "source_id": "S60902712",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 9,
       "previous_count": 8,
       "publisher": {
@@ -5880,8 +5919,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-9634/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -5944,17 +5983,17 @@
       "crossref": {
         "0306-6800": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0306-6800/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 30,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0306-6800/works",
+            "status": "failed"
           }
         },
         "1473-4257": {
           "created": {
-            "doi_count": 21,
+            "doi_count": 20,
             "status": "complete"
           },
           "publication": {
@@ -6022,8 +6061,8 @@
       "crossref": {
         "1748-720X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1748-720X/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1748-720X/works",
@@ -6032,23 +6071,23 @@
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 15,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J068",
       "journal": "Journal of Law, Medicine & Ethics",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 36,
+        "doi_count": 34,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 36,
+        "records_seen": 34,
         "resolved_by": "registry",
         "source_id": "S171945920",
         "status": "complete"
       },
-      "openalex_only": 36,
-      "openalex_unique": 36,
+      "openalex_only": 19,
+      "openalex_unique": 34,
       "previous_count": 15,
       "publisher": {
         "article_link_count": 62,
@@ -6107,23 +6146,23 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 36
+      "union": 34
     },
     {
       "crossref": {
         "1744-5019": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5019/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5019/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 11,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J069",
@@ -6138,7 +6177,7 @@
         "source_id": "S166373307",
         "status": "complete"
       },
-      "openalex_only": 11,
+      "openalex_only": 0,
       "openalex_unique": 11,
       "previous_count": 9,
       "publisher": {
@@ -6181,8 +6220,8 @@
       "crossref": {
         "1740-4681": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1740-4681/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1740-4681/works",
@@ -6191,19 +6230,103 @@
         },
         "1745-5243": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1745-5243/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1745-5243/works",
-            "status": "failed"
+            "doi_count": 41,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
-      "date_conflict_samples": [],
-      "date_conflicts": 0,
+      "crossref_only": 3,
+      "crossref_unique": 43,
+      "date_conflict_samples": [
+        {
+          "doi": "10.1163/17455243-bja10195",
+          "selected_date": "2026-11-23",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-23",
+            "crossref_created": "2026-11-23",
+            "openalex": "2026-11-22"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10236",
+          "selected_date": "2026-11-23",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-23",
+            "crossref_created": "2026-11-23",
+            "openalex": "2026-11-22"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10216",
+          "selected_date": "2026-10-05",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-10-05",
+            "openalex": "2026-10-04"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10217",
+          "selected_date": "2026-10-05",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-10-05",
+            "openalex": "2026-10-04"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10218",
+          "selected_date": "2026-10-05",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-10-05",
+            "openalex": "2026-10-04"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10227",
+          "selected_date": "2026-10-05",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-10-05",
+            "openalex": "2026-10-04"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10225",
+          "selected_date": "2026-10-12",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-10-12",
+            "openalex": "2026-10-10"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-20263064",
+          "selected_date": "2026-11-05",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-05",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10221",
+          "selected_date": "2026-11-09",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-09",
+            "openalex": "2026-11-08"
+          }
+        }
+      ],
+      "date_conflicts": 9,
       "id": "J070",
       "journal": "Journal of Moral Philosophy",
       "new_same_45day_window": 0,
@@ -6216,7 +6339,7 @@
         "source_id": "S96509893",
         "status": "complete"
       },
-      "openalex_only": 40,
+      "openalex_only": 0,
       "openalex_unique": 40,
       "previous_count": 5,
       "publisher": {
@@ -6225,7 +6348,7 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 0,
+        "date_conflicts_total": 9,
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
@@ -6253,23 +6376,23 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 40
+      "union": 43
     },
     {
       "crossref": {
         "1559-3061": {
           "created": {
-            "doi_count": 4,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1559-3061/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 11,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 4,
+      "crossref_unique": 11,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J071",
@@ -6284,7 +6407,7 @@
         "source_id": "S149017889",
         "status": "complete"
       },
-      "openalex_only": 7,
+      "openalex_only": 0,
       "openalex_unique": 11,
       "previous_count": 4,
       "publisher": {
@@ -6300,7 +6423,7 @@
           "status": "not_needed"
         },
         "doi_count": 10,
-        "doi_lead_errors": 3,
+        "doi_lead_errors": 1,
         "dois": [
           "10.26556/jesp.v12i2.224",
           "10.26556/jesp.v1i1.1",
@@ -6365,14 +6488,14 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1353-3452/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1471-5546": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1471-5546/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 14,
@@ -6452,17 +6575,17 @@
       "crossref": {
         "1760-7507": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1760-7507/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1760-7507/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 20,
+      "crossref_unique": 20,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J073",
@@ -6519,14 +6642,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 1
+      "union": 21
     },
     {
       "crossref": {
         "1464-7001": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1464-7001/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 13,
@@ -6535,8 +6658,8 @@
         },
         "1741-2773": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-2773/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 13,
@@ -6617,8 +6740,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 15,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1527-2001/works",
+            "status": "failed"
           }
         }
       },
@@ -6707,13 +6830,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2051-655X/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 9,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J076",
@@ -6728,7 +6851,7 @@
         "source_id": "S4210211652",
         "status": "complete"
       },
-      "openalex_only": 10,
+      "openalex_only": 1,
       "openalex_unique": 10,
       "previous_count": 4,
       "publisher": {
@@ -6784,8 +6907,8 @@
       "crossref": {
         "1086-3249": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1086-3249/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -6882,8 +7005,8 @@
         },
         "1874-5504": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1874-5504/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 15,
@@ -6961,8 +7084,8 @@
       "crossref": {
         "0002-9319": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0002-9319/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0002-9319/works",
@@ -6975,8 +7098,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2161-797X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -7051,8 +7174,8 @@
       "crossref": {
         "0738-2480": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0738-2480/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0738-2480/works",
@@ -7061,33 +7184,58 @@
         },
         "1939-9022": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1939-9022/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1939-9022/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
-      "date_conflict_samples": [],
-      "date_conflicts": 0,
+      "crossref_only": 2,
+      "crossref_unique": 17,
+      "date_conflict_samples": [
+        {
+          "doi": "10.1017/s0738248025101211",
+          "selected_date": "2026-12-23",
+          "selected_source": "publisher_article",
+          "source_dates": {
+            "crossref": "2026-12-23",
+            "crossref_created": "2026-12-23",
+            "crossref_online": "2026-12-23",
+            "openalex": "2026-11-01",
+            "publisher_article": "2026-12-23"
+          }
+        },
+        {
+          "doi": "10.1017/s0738248025101223",
+          "selected_date": "2026-12-23",
+          "selected_source": "publisher_article",
+          "source_dates": {
+            "crossref": "2026-12-23",
+            "crossref_created": "2026-12-23",
+            "crossref_online": "2026-12-23",
+            "openalex": "2026-11-01",
+            "publisher_article": "2026-12-23"
+          }
+        }
+      ],
+      "date_conflicts": 2,
       "id": "J080",
       "journal": "Law and History Review",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 4,
       "openalex": {
-        "doi_count": 16,
+        "doi_count": 15,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 16,
+        "records_seen": 15,
         "resolved_by": "registry",
         "source_id": "S197491701",
         "status": "complete"
       },
-      "openalex_only": 16,
-      "openalex_unique": 16,
+      "openalex_only": 0,
+      "openalex_unique": 15,
       "previous_count": 8,
       "publisher": {
         "article_link_count": 64,
@@ -7095,8 +7243,8 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 0,
-        "date_conflicts_verified": 0,
+        "date_conflicts_total": 2,
+        "date_conflicts_verified": 2,
         "doaj": {
           "candidate_count": 0,
           "status": "not_needed"
@@ -7146,14 +7294,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 16
+      "union": 17
     },
     {
       "crossref": {
         "0144-0365": {
           "created": {
-            "doi_count": 2,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0144-0365/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 1,
@@ -7162,8 +7310,8 @@
         },
         "1744-0564": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-0564/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 1,
@@ -7230,8 +7378,8 @@
       "crossref": {
         "2049-677X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-677X/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-677X/works",
@@ -7240,22 +7388,22 @@
         },
         "2049-6788": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-6788/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-6788/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 1,
+      "crossref_unique": 1,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J082",
       "journal": "Comparative Legal History",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 1,
       "openalex": {
         "doi_count": 0,
         "no_doi_lead_count": 0,
@@ -7278,19 +7426,7 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "issns": {
-            "2049-677X": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            },
-            "2049-6788": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            }
-          },
-          "status": "complete"
+          "status": "not_needed"
         },
         "doi_count": 0,
         "doi_lead_errors": 0,
@@ -7313,15 +7449,15 @@
       },
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 1
     },
     {
       "crossref": {
         "0040-7585": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0040-7585/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 18,
@@ -7334,8 +7470,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1571-8190/works",
-            "status": "failed"
+            "doi_count": 18,
+            "status": "complete"
           }
         }
       },
@@ -7539,8 +7675,8 @@
       "crossref": {
         "0029-4624": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0029-4624/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 14,
@@ -7617,18 +7753,18 @@
       "crossref": {
         "0039-7857": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0039-7857/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0039-7857/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1573-0964": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0964/works",
-            "status": "failed"
+            "doi_count": 41,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 74,
@@ -7706,22 +7842,35 @@
       "crossref": {
         "1572-8749": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8749/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8749/works",
-            "status": "failed"
+            "doi_count": 38,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
-      "date_conflict_samples": [],
-      "date_conflicts": 0,
+      "crossref_only": 1,
+      "crossref_unique": 39,
+      "date_conflict_samples": [
+        {
+          "doi": "10.1007/s11245-026-10532-0",
+          "selected_date": "2026-12-11",
+          "selected_source": "publisher_article",
+          "source_dates": {
+            "crossref": "2026-12-11",
+            "crossref_created": "2026-12-11",
+            "crossref_online": "2026-12-11",
+            "openalex": "2026-11-01",
+            "publisher_article": "2026-12-11"
+          }
+        }
+      ],
+      "date_conflicts": 1,
       "id": "J088",
       "journal": "Topoi",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 3,
       "openalex": {
         "doi_count": 38,
         "no_doi_lead_count": 0,
@@ -7731,7 +7880,7 @@
         "source_id": "S40710572",
         "status": "complete"
       },
-      "openalex_only": 38,
+      "openalex_only": 0,
       "openalex_unique": 38,
       "previous_count": 17,
       "publisher": {
@@ -7740,8 +7889,8 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 0,
-        "date_conflicts_verified": 0,
+        "date_conflicts_total": 1,
+        "date_conflicts_verified": 1,
         "doaj": {
           "candidate_count": 0,
           "status": "not_needed"
@@ -7788,14 +7937,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 38
+      "union": 39
     },
     {
       "crossref": {
         "0020-174X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0020-174X/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 16,
@@ -7804,8 +7953,8 @@
         },
         "1502-3923": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1502-3923/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 16,
@@ -7872,12 +8021,12 @@
       "crossref": {
         "0026-9662": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-9662/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 12,
+            "status": "complete"
           }
         },
         "2153-3601": {
@@ -7950,8 +8099,8 @@
       "crossref": {
         "0026-4423": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-4423/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 20,
@@ -7964,8 +8113,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1460-2113/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           }
         }
       },
@@ -8028,17 +8177,17 @@
       "crossref": {
         "1572-8420": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8420/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8420/works",
-            "status": "failed"
+            "doi_count": 26,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 26,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J092",
@@ -8053,7 +8202,7 @@
         "source_id": "S63151042",
         "status": "complete"
       },
-      "openalex_only": 26,
+      "openalex_only": 0,
       "openalex_unique": 26,
       "previous_count": 10,
       "publisher": {
@@ -8116,18 +8265,18 @@
       "crossref": {
         "0034-0006": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0034-0006/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0034-0006/works",
-            "status": "failed"
+            "doi_count": 13,
+            "status": "complete"
           }
         },
         "1467-9329": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9329/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 13,
@@ -8194,33 +8343,33 @@
       "crossref": {
         "1755-2567": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1755-2567/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 26,
+            "doi_count": 25,
             "status": "complete"
           }
         }
       },
       "crossref_only": 1,
-      "crossref_unique": 26,
+      "crossref_unique": 25,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J094",
       "journal": "Theoria",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 27,
+        "doi_count": 26,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 27,
+        "records_seen": 26,
         "resolved_by": "registry",
         "source_id": "S162880254",
         "status": "complete"
       },
       "openalex_only": 2,
-      "openalex_unique": 27,
+      "openalex_unique": 26,
       "previous_count": 17,
       "publisher": {
         "article_link_count": 0,
@@ -8256,38 +8405,38 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 28
+      "union": 27
     },
     {
       "crossref": {
         "1742-3600": {
           "created": {
+            "doi_count": 6,
+            "status": "complete"
+          },
+          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1742-3600/works",
             "status": "failed"
+          }
+        },
+        "1750-0117": {
+          "created": {
+            "doi_count": 6,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 24,
             "status": "complete"
           }
-        },
-        "1750-0117": {
-          "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1750-0117/works",
-            "status": "failed"
-          },
-          "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1750-0117/works",
-            "status": "failed"
-          }
         }
       },
-      "crossref_only": 1,
-      "crossref_unique": 24,
+      "crossref_only": 2,
+      "crossref_unique": 25,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J095",
       "journal": "Episteme",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 1,
       "openalex": {
         "doi_count": 23,
         "no_doi_lead_count": 0,
@@ -8356,28 +8505,28 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 24
+      "union": 25
     },
     {
       "crossref": {
         "2330-4014": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2330-4014/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2330-4014/works",
-            "status": "failed"
+            "doi_count": 30,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 11,
+      "crossref_unique": 30,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J096",
       "journal": "Ergo",
-      "new_same_45day_window": 19,
+      "new_same_45day_window": 30,
       "openalex": {
         "doi_count": 19,
         "no_doi_lead_count": 0,
@@ -8387,7 +8536,7 @@
         "source_id": "S2738534934",
         "status": "complete"
       },
-      "openalex_only": 19,
+      "openalex_only": 0,
       "openalex_unique": 19,
       "previous_count": 0,
       "publisher": {
@@ -8453,23 +8602,23 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 19
+      "union": 30
     },
     {
       "crossref": {
         "1467-8284": {
           "created": {
-            "doi_count": 9,
+            "doi_count": 8,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-8284/works",
-            "status": "failed"
+            "doi_count": 22,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 9,
+      "crossref_unique": 22,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J097",
@@ -8484,7 +8633,7 @@
         "source_id": "S121299002",
         "status": "complete"
       },
-      "openalex_only": 13,
+      "openalex_only": 0,
       "openalex_unique": 22,
       "previous_count": 12,
       "publisher": {
@@ -8531,8 +8680,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2153-9596/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           }
         },
         "2153-960X": {
@@ -8541,8 +8690,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 4,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2153-960X/works",
+            "status": "failed"
           }
         }
       },
@@ -8615,12 +8764,12 @@
         },
         "1874-6349": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1874-6349/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1874-6349/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         }
       },
@@ -8694,17 +8843,17 @@
       "crossref": {
         "1573-0883": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0883/works",
-            "status": "failed"
+            "doi_count": 23,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0883/works",
-            "status": "failed"
+            "doi_count": 56,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 56,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J100",
@@ -8719,7 +8868,7 @@
         "source_id": "S147022693",
         "status": "complete"
       },
-      "openalex_only": 56,
+      "openalex_only": 0,
       "openalex_unique": 56,
       "previous_count": 23,
       "publisher": {
@@ -8786,14 +8935,14 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8094/works",
-            "status": "failed"
+            "doi_count": 21,
+            "status": "complete"
           }
         },
         "1467-9213": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9213/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 22,
@@ -8860,7 +9009,7 @@
       "crossref": {
         "0966-8373": {
           "created": {
-            "doi_count": 4,
+            "doi_count": 3,
             "status": "complete"
           },
           "publication": {
@@ -8870,7 +9019,7 @@
         },
         "1468-0378": {
           "created": {
-            "doi_count": 4,
+            "doi_count": 3,
             "status": "complete"
           },
           "publication": {
@@ -8938,18 +9087,18 @@
       "crossref": {
         "0026-1068": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-1068/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-1068/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           }
         },
         "1467-9973": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9973/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 11,
@@ -9016,22 +9165,22 @@
       "crossref": {
         "0031-8108": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8108/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8108/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1558-1470": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1558-1470/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1558-1470/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -9121,17 +9270,17 @@
       "crossref": {
         "0022-362X": {
           "created": {
-            "doi_count": 6,
+            "doi_count": 5,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0022-362X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 6,
-      "crossref_unique": 6,
+      "crossref_only": 5,
+      "crossref_unique": 5,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J105",
@@ -9176,9 +9325,7 @@
             "article_links": 0,
             "title": "The Journal of Philosophy",
             "url": "https://www.journalofphilosophy.org/",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 0,
@@ -9193,7 +9340,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 6
+      "union": 5
     },
     {
       "crossref": {
@@ -9203,13 +9350,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1533-628X/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 2,
-      "crossref_unique": 3,
+      "crossref_unique": 13,
       "date_conflict_samples": [
         {
           "doi": "10.3998/phimp.10959",
@@ -9235,7 +9382,7 @@
         "source_id": "S988140095",
         "status": "complete"
       },
-      "openalex_only": 13,
+      "openalex_only": 3,
       "openalex_unique": 14,
       "previous_count": 0,
       "publisher": {
@@ -9295,8 +9442,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2053-4477/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2053-4485": {
@@ -9305,8 +9452,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2053-4485/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -9403,8 +9550,8 @@
       "crossref": {
         "0048-3931": {
           "created": {
-            "doi_count": 5,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0048-3931/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 10,
@@ -9413,12 +9560,12 @@
         },
         "1552-7441": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1552-7441/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1552-7441/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         }
       },
@@ -9481,11 +9628,11 @@
       "crossref": {
         "3052-914X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/3052-914X/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/3052-914X/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -9551,7 +9698,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02 (Caused by Con",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03 (Caused by Con",
           "status": "failed",
           "url": "https://journals.ub.uni-koeln.de/index.php/xphi/oai"
         },
@@ -9568,8 +9715,8 @@
       "crossref": {
         "2371-2570": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2371-2570/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -9658,8 +9805,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0017-811X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2161-976X": {
@@ -9668,8 +9815,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2161-976X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -9762,12 +9909,12 @@
       "crossref": {
         "0044-0094": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0044-0094/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "1939-8611": {
@@ -9776,7 +9923,7 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -10103,12 +10250,12 @@
         },
         "1942-6542": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1942-6542/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1942-6542/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -10159,7 +10306,9 @@
         "doi_lead_errors": 0,
         "dois": [],
         "failures": [],
-        "feed_errors": [],
+        "feed_errors": [
+          "ParseError: undefined entity: line 409, column 39857"
+        ],
         "indexed_official_article_lead_count": 0,
         "matched_doi_leads": 0,
         "ojs_oai": {
@@ -10215,7 +10364,7 @@
             "year_markers": []
           }
         ],
-        "status": "feed_items_found",
+        "status": "article_listing_found",
         "unmatched_doi_leads_to_review": 0
       },
       "publisher_unmatched_doi_count": 0,
@@ -10227,8 +10376,8 @@
       "crossref": {
         "0041-9907": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0041-9907/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -10322,17 +10471,17 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "1942-857X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1942-857X/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1942-857X/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -10546,12 +10695,12 @@
       "crossref": {
         "0026-2234": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-2234/works",
-            "status": "failed"
+            "doi_count": 54,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-2234/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         },
         "1939-8557": {
@@ -10560,15 +10709,70 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1939-8557/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 54,
-      "crossref_unique": 54,
-      "date_conflict_samples": [],
-      "date_conflicts": 0,
+      "crossref_unique": 60,
+      "date_conflict_samples": [
+        {
+          "doi": "10.36644/mlr125.2.private",
+          "selected_date": "2026-11-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-01",
+            "openalex": "2026-10-15"
+          }
+        },
+        {
+          "doi": "10.36644/mlr125.2.tribal",
+          "selected_date": "2026-11-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-01",
+            "openalex": "2026-10-15"
+          }
+        },
+        {
+          "doi": "10.36644/mlr125.3.waiting",
+          "selected_date": "2026-12-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-12-01",
+            "openalex": "2026-11-12"
+          }
+        },
+        {
+          "doi": "10.36644/mlr125.3.liquidating",
+          "selected_date": "2026-12-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-12-01",
+            "openalex": "2026-11-12"
+          }
+        },
+        {
+          "doi": "10.36644/mlr125.3.bank",
+          "selected_date": "2026-12-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-12-01",
+            "openalex": "2026-11-12"
+          }
+        },
+        {
+          "doi": "10.36644/mlr125.3.top",
+          "selected_date": "2026-12-01",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-12-01",
+            "openalex": "2026-11-12"
+          }
+        }
+      ],
+      "date_conflicts": 6,
       "id": "J119",
       "journal": "Michigan Law Review",
       "new_same_45day_window": 0,
@@ -10581,7 +10785,7 @@
         "source_id": "S69429964",
         "status": "complete"
       },
-      "openalex_only": 6,
+      "openalex_only": 0,
       "openalex_unique": 6,
       "previous_count": 4,
       "publisher": {
@@ -10590,7 +10794,7 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 0,
+        "date_conflicts_total": 6,
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
@@ -10715,18 +10919,18 @@
       "crossref": {
         "0008-1973": {
           "created": {
-            "doi_count": 3,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0008-1973/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 10,
+            "status": "complete"
           }
         },
         "1469-2139": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-2139/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 10,
@@ -10815,11 +11019,11 @@
       "crossref": {
         "0028-7881": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0028-7881/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -10918,8 +11122,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0042-6601/works",
+            "status": "failed"
           }
         }
       },
@@ -11063,12 +11267,12 @@
       "crossref": {
         "1744-5523": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5523/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5523/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           }
         },
         "1744-5531": {
@@ -11077,13 +11281,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5531/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 9,
+      "crossref_unique": 17,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J125",
@@ -11098,7 +11302,7 @@
         "source_id": "S53946526",
         "status": "complete"
       },
-      "openalex_only": 8,
+      "openalex_only": 0,
       "openalex_unique": 17,
       "previous_count": 9,
       "publisher": {
@@ -11164,22 +11368,22 @@
       "crossref": {
         "2071-8322": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2071-8322/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2071-8322/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 1,
+      "crossref_unique": 11,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J126",
       "journal": "German Law Journal",
-      "new_same_45day_window": 0,
+      "new_same_45day_window": 1,
       "openalex": {
         "doi_count": 10,
         "no_doi_lead_count": 0,
@@ -11189,7 +11393,7 @@
         "source_id": "S117224066",
         "status": "complete"
       },
-      "openalex_only": 10,
+      "openalex_only": 0,
       "openalex_unique": 10,
       "previous_count": 7,
       "publisher": {
@@ -11248,27 +11452,27 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 10
+      "union": 11
     },
     {
       "crossref": {
         "1431-5726": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1431-5726/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "2366-7117": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -11333,7 +11537,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.zjapanr.de/index.php/zjapanr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02",
+          "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.zjapanr.de/index.php/zjapanr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03",
           "status": "failed",
           "url": "https://www.zjapanr.de/index.php/zjapanr/oai"
         },
@@ -11362,12 +11566,12 @@
       "crossref": {
         "0766-3838": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0766-3838/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0766-3838/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2426-5519": {
@@ -11376,8 +11580,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2426-5519/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -11554,8 +11758,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2494-5757/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -11648,18 +11852,18 @@
       "crossref": {
         "1151-2385": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1151-2385/works",
-            "status": "failed"
+            "doi_count": 23,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1151-2385/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2105-2867": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2105-2867/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -11667,8 +11871,8 @@
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 23,
+      "crossref_unique": 23,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J131",
@@ -11696,19 +11900,7 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "issns": {
-            "1151-2385": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            },
-            "2105-2867": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            }
-          },
-          "status": "complete"
+          "status": "not_needed"
         },
         "doi_count": 0,
         "doi_lead_errors": 0,
@@ -11731,19 +11923,19 @@
       },
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 23
     },
     {
       "crossref": {
         "2647-6614": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2647-6614/works",
-            "status": "failed"
-          },
-          "publication": {
             "doi_count": 0,
             "status": "complete"
+          },
+          "publication": {
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2647-6614/works",
+            "status": "failed"
           }
         },
         "3001-963X": {
@@ -11752,8 +11944,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 15,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/3001-963X/works",
+            "status": "failed"
           }
         }
       },
@@ -11899,12 +12091,12 @@
       "crossref": {
         "1291-1941": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1291-1941/works",
-            "status": "failed"
-          },
-          "publication": {
             "doi_count": 11,
             "status": "complete"
+          },
+          "publication": {
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1291-1941/works",
+            "status": "failed"
           }
         },
         "1950-6708": {
@@ -11913,8 +12105,8 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1950-6708/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -11977,12 +12169,12 @@
       "crossref": {
         "0770-2310": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0770-2310/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0770-2310/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2406-4742": {
@@ -11991,8 +12183,8 @@
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2406-4742/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -12096,12 +12288,12 @@
         },
         "1969-6876": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1969-6876/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1969-6876/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -12164,8 +12356,8 @@
       "crossref": {
         "1488-0946": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1488-0946/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -12174,8 +12366,8 @@
         },
         "1929-7017": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1929-7017/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -12257,8 +12449,8 @@
         },
         "2101-0390": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2101-0390/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -12337,8 +12529,8 @@
       "crossref": {
         "0777-3579": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0777-3579/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0777-3579/works",
@@ -12415,12 +12607,12 @@
         },
         "1865-519X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1865-519X/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1865-519X/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           }
         }
       },
@@ -12456,7 +12648,7 @@
           "status": "not_needed"
         },
         "doi_count": 10,
-        "doi_lead_errors": 4,
+        "doi_lead_errors": 2,
         "dois": [
           "10.3790/rth.50.1",
           "10.3790/rth.50.2",
@@ -12510,12 +12702,12 @@
       "crossref": {
         "1869-3016": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1869-3016/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1869-3016/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2196-2103": {
@@ -12573,7 +12765,7 @@
           "status": "complete"
         },
         "doi_count": 1,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 0,
         "dois": [
           "10.3224/zpth.v16i2"
         ],
@@ -12634,17 +12826,17 @@
       "crossref": {
         "2409-9961": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2409-9961/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2409-9961/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 1,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J142",
@@ -12659,7 +12851,7 @@
         "source_id": "S4210236619",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 1,
       "previous_count": 0,
       "publisher": {
@@ -12714,12 +12906,12 @@
       "crossref": {
         "2522-0063": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2522-0063/works",
-            "status": "failed"
-          },
-          "publication": {
             "doi_count": 0,
             "status": "complete"
+          },
+          "publication": {
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2522-0063/works",
+            "status": "failed"
           }
         },
         "2522-0071": {
@@ -12728,13 +12920,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2522-0071/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 3,
+      "crossref_unique": 5,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J143",
@@ -12749,7 +12941,7 @@
         "source_id": "S4210214489",
         "status": "complete"
       },
-      "openalex_only": 2,
+      "openalex_only": 0,
       "openalex_unique": 5,
       "previous_count": 3,
       "publisher": {
@@ -12812,8 +13004,8 @@
         },
         "1865-5203": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1865-5203/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -12853,7 +13045,7 @@
           "status": "not_needed"
         },
         "doi_count": 8,
-        "doi_lead_errors": 5,
+        "doi_lead_errors": 0,
         "dois": [
           "10.3790/staa.59.4",
           "10.3790/staa.60.1",
@@ -12907,39 +13099,39 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8191/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         },
         "1469-817X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-817X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "doi_count": 7,
+            "doi_count": 6,
             "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 7,
+      "crossref_unique": 6,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J145",
       "journal": "Philosophy",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 15,
+        "doi_count": 14,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 15,
+        "records_seen": 14,
         "resolved_by": "registry",
         "source_id": "S69970347",
         "status": "complete"
       },
       "openalex_only": 8,
-      "openalex_unique": 15,
+      "openalex_unique": 14,
       "previous_count": 0,
       "publisher": {
         "article_link_count": 61,
@@ -12998,28 +13190,106 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 15
+      "union": 14
     },
     {
       "crossref": {
         "1747-9991": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1747-9991/works",
-            "status": "failed"
+            "doi_count": 10,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1747-9991/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
-      "date_conflict_samples": [],
-      "date_conflicts": 0,
+      "crossref_only": 2,
+      "crossref_unique": 14,
+      "date_conflict_samples": [
+        {
+          "doi": "10.1111/phc3.70146",
+          "selected_date": "2026-12-02",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-02",
+            "crossref_created": "2026-12-02",
+            "crossref_online": "2026-12-02",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70143",
+          "selected_date": "2026-12-03",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-03",
+            "crossref_created": "2026-12-03",
+            "crossref_online": "2026-12-03",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70147",
+          "selected_date": "2026-12-12",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-12",
+            "crossref_created": "2026-12-12",
+            "crossref_online": "2026-12-12",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70148",
+          "selected_date": "2026-12-14",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-14",
+            "crossref_created": "2026-12-14",
+            "crossref_online": "2026-12-14",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70150",
+          "selected_date": "2026-12-14",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-14",
+            "crossref_created": "2026-12-14",
+            "crossref_online": "2026-12-14",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70149",
+          "selected_date": "2026-12-14",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-14",
+            "crossref_created": "2026-12-14",
+            "crossref_online": "2026-12-14",
+            "openalex": "2026-11-01"
+          }
+        },
+        {
+          "doi": "10.1111/phc3.70152",
+          "selected_date": "2026-12-22",
+          "selected_source": "crossref_online",
+          "source_dates": {
+            "crossref": "2026-12-22",
+            "crossref_created": "2026-12-22",
+            "crossref_online": "2026-12-22",
+            "openalex": "2026-11-01"
+          }
+        }
+      ],
+      "date_conflicts": 7,
       "id": "J146",
       "journal": "Philosophy Compass",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 10,
       "openalex": {
         "doi_count": 12,
         "no_doi_lead_count": 0,
@@ -13029,7 +13299,7 @@
         "source_id": "S34011028",
         "status": "complete"
       },
-      "openalex_only": 12,
+      "openalex_only": 0,
       "openalex_unique": 12,
       "previous_count": 0,
       "publisher": {
@@ -13038,7 +13308,7 @@
           "candidate_count": 0,
           "status": "not_applicable"
         },
-        "date_conflicts_total": 0,
+        "date_conflicts_total": 7,
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
@@ -13066,14 +13336,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 12
+      "union": 14
     },
     {
       "crossref": {
         "1757-997X": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1757-997X/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -13151,17 +13421,17 @@
       "crossref": {
         "2155-0093": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2155-0093/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2155-0093/works",
-            "status": "failed"
+            "doi_count": 13,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 13,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J148",
@@ -13176,7 +13446,7 @@
         "source_id": "S4210176103",
         "status": "complete"
       },
-      "openalex_only": 13,
+      "openalex_only": 0,
       "openalex_unique": 13,
       "previous_count": 3,
       "publisher": {
@@ -13233,8 +13503,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1752-7015/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
@@ -13297,8 +13567,8 @@
       "crossref": {
         "0163-4275": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0163-4275/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -13306,8 +13576,8 @@
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 7,
+      "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J150",
@@ -13335,14 +13605,7 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "issns": {
-            "0163-4275": {
-              "records_seen": 0,
-              "status": "complete",
-              "total": 0
-            }
-          },
-          "status": "complete"
+          "status": "not_needed"
         },
         "doi_count": 0,
         "doi_lead_errors": 0,
@@ -13388,8 +13651,8 @@
       },
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
-      "status": "metadata_zero_needs_independent_confirmation",
-      "union": 0
+      "status": "metadata_candidates",
+      "union": 7
     },
     {
       "crossref": {
@@ -13399,23 +13662,23 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2210-5433/works",
-            "status": "failed"
+            "doi_count": 50,
+            "status": "complete"
           }
         },
         "2210-5441": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2210-5441/works",
-            "status": "failed"
+            "doi_count": 17,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2210-5441/works",
-            "status": "failed"
+            "doi_count": 50,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 17,
+      "crossref_unique": 50,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J151",
@@ -13430,7 +13693,7 @@
         "source_id": "S23735784",
         "status": "complete"
       },
-      "openalex_only": 33,
+      "openalex_only": 0,
       "openalex_unique": 50,
       "previous_count": 16,
       "publisher": {
@@ -13483,17 +13746,17 @@
       "crossref": {
         "1572-8641": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8641/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8641/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 6,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J152",
@@ -13508,7 +13771,7 @@
         "source_id": "S160466889",
         "status": "complete"
       },
-      "openalex_only": 6,
+      "openalex_only": 0,
       "openalex_unique": 6,
       "previous_count": 0,
       "publisher": {
@@ -13562,8 +13825,8 @@
       "crossref": {
         "0951-5666": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0951-5666/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 18,
@@ -13661,13 +13924,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2398-0648/works",
-            "status": "failed"
+            "doi_count": 6,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 4,
+      "crossref_unique": 6,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J154",
@@ -13682,7 +13945,7 @@
         "source_id": "S4210205184",
         "status": "complete"
       },
-      "openalex_only": 2,
+      "openalex_only": 0,
       "openalex_unique": 6,
       "previous_count": 4,
       "publisher": {
@@ -13751,18 +14014,18 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2304-4861/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2304-4896": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2304-4896/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2304-4896/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2304-4934": {
@@ -13875,12 +14138,12 @@
         },
         "2195-9617": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2195-9617/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2195-9617/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -14043,17 +14306,17 @@
       "crossref": {
         "1471-6828": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1471-6828/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1471-6828/works",
-            "status": "failed"
+            "doi_count": 16,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 2,
+      "crossref_unique": 16,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J158",
@@ -14068,7 +14331,7 @@
         "source_id": "S98189702",
         "status": "complete"
       },
-      "openalex_only": 14,
+      "openalex_only": 0,
       "openalex_unique": 14,
       "previous_count": 11,
       "publisher": {
@@ -14105,7 +14368,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 14
+      "union": 16
     },
     {
       "crossref": {
@@ -14125,8 +14388,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1911-0820/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -14138,16 +14401,16 @@
       "journal": "Canadian Journal of Philosophy",
       "new_same_45day_window": 8,
       "openalex": {
-        "doi_count": 20,
+        "doi_count": 18,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 20,
+        "records_seen": 18,
         "resolved_by": "registry",
         "source_id": "S41191225",
         "status": "complete"
       },
-      "openalex_only": 12,
-      "openalex_unique": 20,
+      "openalex_only": 10,
+      "openalex_unique": 18,
       "previous_count": 0,
       "publisher": {
         "article_link_count": 51,
@@ -14204,7 +14467,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 20
+      "union": 18
     },
     {
       "crossref": {
@@ -14288,12 +14551,12 @@
         },
         "1468-0114": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-0114/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-0114/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           }
         }
       },
@@ -14486,7 +14749,7 @@
           "status": "not_needed"
         },
         "doi_count": 24,
-        "doi_lead_errors": 2,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1002/9781394250592.ch37",
           "10.1007/978-3-031-87993-7_414-1",
@@ -14598,21 +14861,21 @@
       "crossref": {
         "0066-6564": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0066-6564/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0066-6564/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2428-7180": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2428-7180/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -14703,11 +14966,11 @@
         },
         "2942-3341": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2942-3341/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -14780,27 +15043,27 @@
       "crossref": {
         "0022-6882": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0022-6882/works",
-            "status": "failed"
+            "doi_count": 29,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0022-6882/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           }
         },
         "1868-7067": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-created-date%3A2026-11-16%2Cuntil-created-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A2026-10-02%2Cuntil-pub-date%3A2026-12-31%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
       },
-      "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_only": 28,
+      "crossref_unique": 29,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J166",
@@ -14815,7 +15078,7 @@
         "source_id": "S157638965",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 1,
       "previous_count": 0,
       "publisher": {
@@ -14879,14 +15142,14 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 1
+      "union": 29
     },
     {
       "crossref": {
         "0897-6546": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0897-6546/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 8,
@@ -14895,8 +15158,8 @@
         },
         "1747-4469": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1747-4469/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 8,
@@ -15062,12 +15325,12 @@
       "crossref": {
         "0093-0334": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0093-0334/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0093-0334/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         },
         "1552-146X": {
@@ -15076,8 +15339,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1552-146X/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         }
       },
@@ -15089,6 +15352,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15099,6 +15363,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15109,6 +15374,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15119,6 +15385,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15129,6 +15396,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15139,6 +15407,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15149,6 +15418,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15159,6 +15429,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15169,6 +15440,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15179,6 +15451,7 @@
           "selected_date": "2026-12-03",
           "selected_source": "crossref_online",
           "source_dates": {
+            "crossref": "2026-12-03",
             "crossref_created": "2026-12-03",
             "crossref_online": "2026-12-03",
             "openalex": "2026-11-01"
@@ -15251,12 +15524,12 @@
         },
         "2192-1482": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2192-1482/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2192-1482/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -15497,8 +15770,8 @@
       "crossref": {
         "0269-1728": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0269-1728/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 11,
@@ -15511,8 +15784,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1464-5297/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           }
         }
       },
@@ -15575,18 +15848,18 @@
       "crossref": {
         "0031-8248": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8248/works",
-            "status": "failed"
+            "doi_count": 18,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8248/works",
-            "status": "failed"
+            "doi_count": 29,
+            "status": "complete"
           }
         },
         "1539-767X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1539-767X/works",
-            "status": "failed"
+            "doi_count": 18,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 29,
@@ -15602,16 +15875,16 @@
       "journal": "Philosophy of Science",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 31,
+        "doi_count": 29,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 31,
+        "records_seen": 29,
         "resolved_by": "registry",
         "source_id": "S147691735",
         "status": "complete"
       },
-      "openalex_only": 2,
-      "openalex_unique": 31,
+      "openalex_only": 0,
+      "openalex_unique": 29,
       "previous_count": 18,
       "publisher": {
         "article_link_count": 77,
@@ -15669,7 +15942,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 31
+      "union": 29
     },
     {
       "crossref": {
@@ -15685,8 +15958,8 @@
         },
         "1464-3537": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1464-3537/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 3,
@@ -15763,12 +16036,12 @@
         },
         "1468-5914": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-5914/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-5914/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           }
         }
       },
@@ -15860,7 +16133,7 @@
       "openalex_unique": 8,
       "previous_count": 0,
       "publisher": {
-        "article_link_count": 0,
+        "article_link_count": 13,
         "datacite": {
           "candidate_count": 0,
           "status": "not_applicable"
@@ -15874,20 +16147,41 @@
         "doi_count": 0,
         "doi_lead_errors": 0,
         "dois": [],
-        "failures": [
-          {
-            "error": "ReadTimeout: HTTPSConnectionPool(host='journalofsocialontology.org', port=443): Read timed out. (read timeout=12)",
-            "url": "https://journalofsocialontology.org/index.php/jso"
-          }
-        ],
+        "failures": [],
         "feed_errors": [],
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
           "status": "not_applicable"
         },
-        "pages": [],
-        "status": "unavailable",
+        "pages": [
+          {
+            "article_links": 13,
+            "title": "Journal of Social Ontology",
+            "url": "https://journalofsocialontology.org/index.php/jso",
+            "year_markers": [
+              "2026"
+            ]
+          },
+          {
+            "article_links": 13,
+            "title": "Journal of Social Ontology",
+            "url": "https://journalofsocialontology.org/index.php/jso#homepageIssue",
+            "year_markers": [
+              "2026"
+            ]
+          },
+          {
+            "article_links": 0,
+            "title": "Archives | Journal of Social Ontology",
+            "url": "https://journalofsocialontology.org/index.php/jso/issue/archive",
+            "year_markers": [
+              "2025",
+              "2026"
+            ]
+          }
+        ],
+        "status": "article_listing_found",
         "unmatched_doi_leads_to_review": 0
       },
       "publisher_unmatched_doi_count": 0,
@@ -15944,18 +16238,18 @@
           },
           {
             "article_links": 8,
-            "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
-            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+            "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
             "year_markers": [
+              "2025",
               "2026"
             ]
           },
           {
             "article_links": 8,
-            "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
-            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+            "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
             "year_markers": [
-              "2025",
               "2026"
             ]
           }
@@ -15974,27 +16268,27 @@
       "crossref": {
         "1581-7652": {
           "created": {
-            "doi_count": 8,
+            "doi_count": 10,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
+            "doi_count": 3,
             "status": "complete"
           }
         },
         "1855-7112": {
           "created": {
-            "doi_count": 8,
+            "doi_count": 10,
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1855-7112/works",
-            "status": "failed"
+            "doi_count": 3,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 5,
-      "crossref_unique": 8,
+      "crossref_only": 7,
+      "crossref_unique": 10,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J178",
@@ -16075,46 +16369,46 @@
         "10.4000/revus.3544"
       ],
       "status": "metadata_candidates",
-      "union": 10
+      "union": 12
     }
   ],
   "summary": {
     "audited_count": 178,
-    "checked_on_jst": "2026-12-31",
-    "commit_sha": "6a8e03bbff84a28c38d27518bc7e15c0b90687bc",
-    "date_conflict_count": 28,
+    "checked_on_jst": "2027-01-01",
+    "commit_sha": "afe14cf0ebf6184ecb0233af256bffac32f973d2",
+    "date_conflict_count": 60,
     "disposition_excluded_count": 18,
     "manifest_count": 178,
     "new_openalex_identifiers": 1,
-    "new_same_45day_window": 111,
-    "openalex_only_count": 565,
+    "new_same_45day_window": 154,
+    "openalex_only_count": 90,
     "openalex_status_counts": {
       "complete": 173,
       "publisher_only": 5
     },
     "persistent_recovery_test": "passed",
-    "prior_pending_count": 1326,
+    "prior_pending_count": 1329,
     "publisher_only_count": 5,
     "publisher_status_counts": {
-      "article_listing_found": 77,
-      "feed_items_found": 12,
+      "article_listing_found": 79,
+      "feed_items_found": 11,
       "no_confirmed_current_public_toc": 1,
       "official_toc_requires_text_review": 1,
       "site_accessible_no_article_listing": 15,
-      "unavailable": 72
+      "unavailable": 71
     },
-    "recovery_count": 1329,
-    "retained_prior_pending_count": 1326,
-    "run_id": "52951084305",
+    "recovery_count": 1349,
+    "retained_prior_pending_count": 1329,
+    "run_id": "53040128716",
     "source_coverage_not_semantically_verified": true,
     "status_counts": {
-      "metadata_candidates": 137,
-      "metadata_zero_needs_independent_confirmation": 36,
+      "metadata_candidates": 142,
+      "metadata_zero_needs_independent_confirmation": 31,
       "publisher_only_article_listing_found": 2,
       "publisher_only_no_confirmed_current_public_toc": 1,
       "publisher_only_oai_complete": 1,
       "publisher_only_official_toc_requires_text_review": 1
     },
-    "unintroduced_90day_count": 1263
+    "unintroduced_90day_count": 1342
   }
 }

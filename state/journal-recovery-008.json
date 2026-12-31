@@ -1,6 +1,569 @@
 {
-  "collected_on": "2026-12-31",
+  "collected_on": "2027-01-01",
   "items": [
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Nicolas Cuneen",
+        "Amaël Maskens"
+      ],
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1111/1467-8675.70098",
+      "first_seen_jst": "2026-11-25",
+      "journal": "Constellations",
+      "journal_id": "J049",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Introduction to the Special Section: The Political Potential of Resonance",
+      "url": "https://doi.org/10.1111/1467-8675.70098"
+    },
+    {
+      "abstract": "Anticipatory governance attempts to manage emerging technologies by forecasting trajectories to mitigate future risks. However, it requires confidence in the direction of the technology and what that direction requires of us. Because biotechnological development is highly processual, decentralized, and dual-use-properties compounded by artificial intelligence-we argue that achieving the epistemic consensus required for anticipatory governance is inherently constrained. In turn, we introduce \"defensive steering\" as a necessary complementary framework. Instead of requiring policymakers to predict uncertain futures, defensive steering leans into the polycentricity of biotechnology governance and demands that actors across the biotechnology regime complex continuously steer the present technological landscape toward greater defense-dominance on the margin. Through market-shaping, subsidies, innovation, and regulations, actors can influence the timing, rate, properties, deployment, and diffusion of defensive tools. While legitimacy under polycentricity is contested, it is also collectively conferred. Ultimately, this framework offers a practical, real-time strategy to mitigate risks from emerging biotechnologies.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Conrad Kunadu",
+        "Doni Bloomfield",
+        "Jassi Pannu"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2756651",
+      "first_seen_jst": "2026-11-24",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Beyond Anticipatory Governance: Defensive Steering for the Life Sciences in the Era of Artificial Intelligence",
+      "url": "https://doi.org/10.1080/15265161.2026.2756651"
+    },
+    {
+      "abstract": "Debates on majority rights commonly invoke language as part of their conceptions of cultural majorities and, consequently, articulate a normative position on the preferential status of the majority language(s) that aligns with the preferential status accorded to the majority culture(s). A key problem with this common habit, however, is that it seems to be grounded in a reductive notion of language that tends to be conceived primarily in national and ethnic terms, which is problematic on both empirical and analytic grounds. Consequently, putative notions of majority language rights offer a thin systematic and principled account of what this notion actually means in practice, and therefore of what it entails and requires as a matter of ethical practice. As such, these understandings of majority language rights in practice and as a matter of ethical practice offer little guidance on the question of what constitutes a permissible majority language regime, and how it may be delineated from its impermissible counterpart(s). In this paper, I consider the question of how a more empirically informed notion of majority language rights, grounded in a conceptually reflective interdisciplinary approach, could ultimately advance its systematic and principled normative understanding. To this end, I focus on four keywords that comprise the ‘vocabulary’ of the notion of a majority language rights theory: ‘normative’, ‘majority’, ‘language’ and ‘accommodation’. Exploring the intrinsic polysemy of each of these keywords, elicited through an empirically informed normative assessment by means of an interdisciplinary conceptual reflexivity, I outline a number of salient conceptual precisions to the normative theorising of ‘majority language rights’ by proponents and skeptics alike, in particular, by those seeking to produce a practical and action-guiding normative account of permissible majority language regimes. I conclude by outlining three preliminary considerations that are central to an empirically informed normative theory of majority language rights: (1) the limited utility of an administrative conception of language; (2) the significance of normative attention to linguistic culture; and (3) self-silencing as an indicator of a permissibility boundary.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Yael Peled"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1080/13698230.2026.2763279",
+      "first_seen_jst": "2026-11-24",
+      "journal": "Critical Review of International Social and Political Philosophy",
+      "journal_id": "J038",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The vocabulary of ‘majority language rights’",
+      "url": "https://doi.org/10.1080/13698230.2026.2763279"
+    },
+    {
+      "abstract": "The aim of this article is to contribute to a deeper understanding of expert disagreement within the context of public scientific-technological controversies. In this context, the relevance of addressing disagreement studies together with controversy studies from an science and technology studies (STS) perspective is examined. To identify sources of disagreement in such controversies, an analysis of case studies published in relevant STS journals between 2000 and 2020 is presented. Based on this analysis, a typology of disagreement involving actors regarded as experts in public scientific-technological controversies is proposed. Finally, several contributions and emerging challenges derived from this typology are discussed.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Camila López Echagüe"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1080/02691728.2026.2747050",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Social Epistemology",
+      "journal_id": "J172",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Types of Expert Disagreement in Public Scientific-Technological Controversies: Insights from STS Case Studies",
+      "url": "https://doi.org/10.1080/02691728.2026.2747050"
+    },
+    {
+      "abstract": "Dominant frameworks of American patriotism often treat military service as unambiguous evidence of civic loyalty while overlooking the unequal conditions under which that service is recognised and narrated. This article argues that patriotism is best understood as an epistemic object: a socially organised field of knowledge that governs whose sacrifices count, whose testimony is believed, and which experiences can be intelligibly incorporated into national narratives of service. Drawing on the Black Veteranality framework, work on moral injury, and social-epistemic accounts of testimonial and hermeneutical injustice, the article shows how Black veterans are positioned at the limit of dominant patriotic discourse. Their service is demanded as proof of national belonging, yet their accounts of racism, betrayal, and institutional exclusion are frequently discounted or rendered unintelligible. Reframing patriotism in epistemic terms clarifies why this exclusion is not merely political but also testimonial and hermeneutical. The article concludes that a more adequate account of patriotism must include institutional responsibility for how military organisations credit, suppress, and circulate knowledge about service, sacrifice, and belonging. Engaging Nathanson, the 2015 debate among Kleinig, Keller, and Primoratz, and Sardoč, the article argues that morally defensible patriotism requires epistemically just practices of testimony, interpretation, and institutional memory.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Bryon L. Garner"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1080/02691728.2026.2747033",
+      "first_seen_jst": "2026-12-07",
+      "journal": "Social Epistemology",
+      "journal_id": "J172",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Patriotism as an Epistemic Object: Black Veteranality and the Limits of American Patriotic Discourse",
+      "url": "https://doi.org/10.1080/02691728.2026.2747033"
+    },
+    {
+      "abstract": "Abstract In this paper I present two presumptive considerations in favor of extensive content moderation rights for digital platforms. I first develop a defense of this system as implementing a close realization of Robert Nozick’s conception of a utopian society. I argue that granting digital platforms such rights approximates Nozick’s picture of utopia on normatively relevant metrics. Second, I present a presumptive, partly Nozickian, humility-based case against the regulation of content moderation. Surprisingly, the Nozickian framework will turn out to be in principle compatible with some powerful regulatory tools, and thus does not entail a thoroughgoing cyberlibertarianism without additional assumptions, which I briefly discuss in closing.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Bartlomiej Chomanski"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s13347-026-01246-7",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Utopia of Ideas - A Nozickian Utopian Defense of the Right to Moderate Digital Content",
+      "url": "https://doi.org/10.1007/s13347-026-01246-7"
+    },
+    {
+      "abstract": "Abstract Robots are increasingly found in public spaces such as sidewalks, parks, and transportation hubs. Delivery robots cross urban streets to transport food and goods; maintenance robots clean public parks; and service robots provide information at museums, train stations and airports. In principle, public spaces are open and accessible to all and are characterized by diverse and plural encounters. As such, robots operating in these environments encounter a wide range of individuals of different ages, physical and mental abilities, and backgrounds. Unlike many forms of social human-robot interaction which presuppose familiarity, shared interests, or repeated engagement, interactions between robots and humans in public spaces are typically brief and incidental and occur without any shared purpose. Despite the growing presence of robots in public environments, existing research lacks a comprehensive conceptualization of human-robot interaction in public spaces and an ethical evaluation of such interaction. This paper makes three main contributions to address this research gap: First, it establishes a framework of “ passing by” human-robot interaction in public spaces, identifying it as a paradigmatic and undertheorized form of encounter between robots and people incidentally co-present with the robot. Second, it argues that passing by interaction can harm passersby when the robot’s behavior is not sufficiently legible to them. Hence, taking the principle of non-maleficence as an ethical baseline, the paper argues that robots operating in public spaces should be designed such that their behavior is intuitively understandable to a sufficient degree. As one possible means of achieving such intuitive understandability, the paper suggests that robots adhere to social rules that humans typically follow when navigating public spaces. However, conforming to these norms also carries the ethical risk of reproducing and reinforcing discriminatory practices, thereby undermining the diversity and openness that are constitutive of public spaces. Third, the paper examines this tension and translates its normative argument into three design ideals intended to guide the ethically responsible design of robots in public spaces.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Lena Fiedler",
+        "Sabine Ammon"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-23",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s13347-026-01243-w",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-23",
+        "crossref_created": "2026-11-23",
+        "crossref_online": "2026-11-23",
+        "openalex": "2026-11-23"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Robots: Passing by in Public Spaces",
+      "url": "https://doi.org/10.1007/s13347-026-01243-w"
+    },
+    {
+      "abstract": "Scientists from the People’s Republic of China have become increasingly active in global climate change research. Using a mix of quantitative and qualitative sources, we show that the international scientific publications in the field of climate change by Chinese scholars increased rapidly after 2010 and overtook publications by scientists from the United States in 2023. This rise in international publications was related to important policies of support by the Chinese government, including improved access to research funding. It was also reflected in Chinese policies addressing the challenges of climate change and air pollution, such as reductions in carbon emissions via carbon capture technologies, which promise to mitigate future effects of climate change in China.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Xinggu Budian",
+        "Erik Baark"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-21",
+      "date_source": "crossref_online",
+      "doi": "10.1177/09717218261503739",
+      "first_seen_jst": "2026-11-22",
+      "journal": "Science, Technology and Society",
+      "journal_id": "J043",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-21",
+        "crossref_created": "2026-11-21",
+        "crossref_online": "2026-11-21",
+        "openalex": "2026-11-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "China’s Climate Change Science and Policies",
+      "url": "https://doi.org/10.1177/09717218261503739"
+    },
+    {
+      "abstract": "Environmental research has generated extensive debate over how different kinds of values should be conceptualised. In this context, ‘relational values’ – understood as values grounded in relationships that contribute to human and ecological well-being – have become especially influential. I argue, first from a conceptual standpoint, that what are described as ‘relational’ and ‘constitutive’ values are more coherently understood as ‘complementary’ values, best expressed under a single underlying principle: To be valuable is to be a constitutive part of a complementary whole . Second, regarding policy, although the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES) presents itself as including diverse worldviews, I question whether its engagement with Indigenous and Local Knowledge systems is sufficient. Specifically, I highlight the risk of misrepresentation arising from the dominance of Western interpretive frameworks in global academia and international organisations. Third, from an intercultural perspective, I challenge recent suggestions that relational values gained prominence in environmental-policy discourse from 2016, demonstrating why this view reflects a broader pattern of insufficient engagement with Indigenous and Global Majority intellectual traditions. I anticipate that recognising complementarity as the unifying foundation of environmental valuing relations can direct attention to complementary relationships as the primary unit of concern in future sustainability-policy research and governance. This underscores the need for more integrative, interdisciplinary, and intercultural approaches in sustainability studies.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Patrick Effiong Ben"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-21",
+      "date_source": "crossref_online",
+      "doi": "10.1177/09632719261509521",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Environmental Values",
+      "journal_id": "J149",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-21",
+        "crossref_created": "2026-11-21",
+        "crossref_online": "2026-11-21",
+        "openalex": "2026-11-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Complementarity as a unifying framework for environmental values",
+      "url": "https://doi.org/10.1177/09632719261509521"
+    },
+    {
+      "abstract": "Mirror biology is drawing urgent calls for governance, from the WHO to the UN Scientific Advisory Board. Yet the term \"mirror life\" lumps together phenomena with very different risk-benefit profiles. We distinguish three levels. Mirror molecules already deliver therapeutic benefits at manageable risk; mirror organisms threaten catastrophic and irreversible harm and warrant prohibition; mirror subsystems occupy contested middle ground. For this last category, we propose three conditions that any research with a plausible pathway to catastrophic harm should meet: necessity, commensurate benefit, and intolerable cost of delay. Applied to the mirror ribosome, the principal bottleneck on the path to mirror organisms, none of the three is currently satisfied. Much apparent disagreement in the literature dissolves once we recognize that commentators are addressing different levels of complexity.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Sebastian Porsdam Mann",
+        "Brian D. Earp",
+        "Julian Savulescu"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-20",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2741293",
+      "first_seen_jst": "2026-11-21",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-20",
+        "crossref_created": "2026-11-20",
+        "crossref_online": "2026-11-20",
+        "openalex": "2026-11-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Mirror Life, Thrice: Three Levels of Mirror Biology and Three Ethical Conditions",
+      "url": "https://doi.org/10.1080/15265161.2026.2741293"
+    },
+    {
+      "abstract": "Abstract Michelle Charette’s account of presence as embodied access provides a valuable framework for examining how clinical virtual reality structures opportunities for perception, action, and interaction. This commentary draws on cognitive science, psychology, and neurology, focusing on the hypothesis that repeated virtual encounters may influence clinical attention and conduct. Three proposed experiments would distinguish the effects of visual realism and tactile contact, examine responses to contingent patient behavior, and assess transfer to standardized patient encounters outside virtual reality. Qualitative descriptions would complement behavioral measures to characterize how trainees experience these environments. Considering trainees’ sensory capacities and patients’ communication needs extends the framework to accessible training and responsive care. The commentary proposes evaluating simulations through the clinical orientations they enable learners to practice and potentially carry into patient care.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Philipp Kellmeyer"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-20",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s13347-026-01244-9",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-20",
+        "crossref_created": "2026-11-20",
+        "crossref_online": "2026-11-20",
+        "openalex": "2026-11-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Embodied Access and the Formation of Clinical Attention",
+      "url": "https://doi.org/10.1007/s13347-026-01244-9"
+    },
+    {
+      "abstract": "Abstract Readers of the philosophical literature on artificial intelligence (AI) will encounter an unexpected word, one that medicine has carried for two and a half millennia: pharmakon . Revitalised by Derrida and elaborated by Bernard Stiegler into a general theory of technology, the figure has lately been carried over to generative AI to capture the simultaneous enhancement and diminishment of cognition this technology produces in its users. The present paper argues that when philosophy borrows this word it should borrow it in full, in the sense it has acquired since Plato. The phármakon of contemporary clinical medicine is a relational object whose therapeutic or toxic character emerges in a specified encounter between substance, subject, and context. Stiegler’s pharmacology is itself relational, locating ambivalence in the process of transindividuation; but it does not provide an operational vocabulary for specifying how effects vary systematically between individual subjects. Clinical pharmacology provides such a vocabulary. Its accumulated learning — pharmacokinetic variability, pharmacogenetic polymorphism, idiosyncratic susceptibility, drug–drug interaction, therapeutic window, tolerance, withdrawal, and expectancy effects — has cognitive analogues in human interaction with large language models (LLMs) that have not yet been developed into a coherent pharmacological vocabulary and that early empirical research is beginning to measure. The paper proposes a reframing from the generic to the respondent pharmakon , not as a refutation of Stiegler’s pharmacology but as its specification at a level where clinical, pedagogical, and policy decisions can be made.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Wilhelm Haverkamp",
+        "Philipp Lacour",
+        "Ursula Plöckinger"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-20",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s13347-026-01240-z",
+      "first_seen_jst": "2026-12-06",
+      "journal": "Philosophy &amp; Technology",
+      "journal_id": "J151",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-20",
+        "crossref_created": "2026-11-20",
+        "crossref_online": "2026-11-20",
+        "openalex": "2026-11-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Rethinking the AI Pharmakon - What Modern Medicine Has to Say to a Philosophical Figure",
+      "url": "https://doi.org/10.1007/s13347-026-01240-z"
+    },
+    {
+      "abstract": "In Cognitive Science and the Reconceptualization of Social Theory , Stephen P. Turner naturalizes the social sciences, replacing concepts like culture and norms with a deflationary neurobiological approach. This review acknowledges the rigor of his critique against disembodied entities but argues his sociological eliminativism encounters a severe epistemological limit. By reducing human thought to sub-discursive pattern recognition, Turner dismisses the essential explanatory role of symbolically mediated meaning. Dispensing with the semantic nature of understanding renders the genesis of culture, language, and social action incomprehensible. By sacrificing subjectivity, this attempt to ground social theory in neurobiology fails to account for social life.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Nathalie Bulle"
+      ],
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1177/00483931261510390",
+      "first_seen_jst": "2026-11-20",
+      "journal": "Philosophy of the Social Sciences",
+      "journal_id": "J108",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Squirrel, the Symbol, and the Social: On Stephen Turner’s Naturalistic Reconstruction of Social Theory",
+      "url": "https://doi.org/10.1177/00483931261510390"
+    },
+    {
+      "abstract": "Abstract This article pays tribute to Robert Alexy (1945–2026), examining both his intellectual and personal legacy. It traces the development of his philosophical system through his seminal contributions to legal argumentation, constitutional rights, and the nature of law, highlighting their enduring significance for contemporary legal philosophy. Particular attention is devoted to the untapped metaphysical potential of his discourse‐theoretical account of law. The article also reflects on Alexy's extraordinary contribution to the international community of legal philosophy, especially through his teaching and mentorship in Kiel. It concludes with the author's personal appreciation of Alexy's intellectual generosity, moral integrity, and unwavering devotion to his students, colleagues, and loved ones.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "George Pavlakos"
+      ],
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1111/raju.70040",
+      "first_seen_jst": "2026-11-21",
+      "journal": "Ratio Juris",
+      "journal_id": "J005",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Robert Alexy (1945–2026): In Memory and Tribute",
+      "url": "https://doi.org/10.1111/raju.70040"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Adrian Kind",
+        "Sam Fellowes",
+        "Douglas W Heinrichs"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1093/analys/anag089",
+      "first_seen_jst": "2026-11-20",
+      "journal": "Analysis",
+      "journal_id": "J097",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Case for Models and Modeling in Philosophy of Psychiatry",
+      "url": "https://doi.org/10.1093/analys/anag089"
+    },
+    {
+      "abstract": "The publication of the third edition of the Core Competencies for Healthcare Ethics Consultation reflects the growing professionalization of clinical ethics consultation and marks an important advancement of the field. However, clinical ethics work extends beyond consultation to include education, policy development, liaison work, moral distress support, and institutional leadership. In many settings, these activities are undertaken not only by trained ethicists but also by \"ethics-interested\" individuals without formal training. This raises questions about appropriate roles and how institutions can ensure adequate expertise across ethics-related activities. This paper argues that ethics programs should align clinical ethics activities with required competencies, using ethical risk as a guiding concept. Clinical ethics consultation carries the highest ethical risk and requires specialized training and oversight, while lower-risk activities may involve ethics-interested contributors with support. We propose a framework that uses example activities to differentiate proficiency levels and clarify when specialized ethics expertise is warranted.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Olivia Schuman",
+        "Lindsay Semler",
+        "Eleanor Gilmore-Szott",
+        "Marjorie Hodges Shaw",
+        "Janet Malek"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2756640",
+      "first_seen_jst": "2026-11-20",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Who Should Do Clinical Ethics Work? Defining Appropriate Roles for the “Ethics-Interested”",
+      "url": "https://doi.org/10.1080/15265161.2026.2756640"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Cora Han",
+        "Naomi Lefkovitz",
+        "Julie Nethery Snyder",
+        "Deven McGraw",
+        "Gary Isaac",
+        "Leila Mureebe",
+        "Doug Williams",
+        "Alya Sulaiman",
+        "Richard Eng",
+        "Uttam Ghosh",
+        "Matthew Elmore",
+        "Nicoleta J. Economou Zavlanos"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2754686",
+      "first_seen_jst": "2026-11-20",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Privacy and Cybersecurity Guardrails for AI in Healthcare: Consensus-Based Guidance",
+      "url": "https://doi.org/10.1080/15265161.2026.2754686"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Todd J. B. Blayone"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-19",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03353-7",
+      "first_seen_jst": "2026-12-06",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-19",
+        "crossref_created": "2026-11-19",
+        "crossref_online": "2026-11-19",
+        "openalex": "2026-11-19"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Positioning the Indigenous Protocol and Artificial Intelligence Position Paper: an adaptive human–LLM inquiry",
+      "url": "https://doi.org/10.1007/s00146-026-03353-7"
+    },
     {
       "abstract": "",
       "abstract_review": "missing",
@@ -166,7 +729,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-18",
         "crossref_created": "2026-11-18",
@@ -661,507 +1224,7 @@
       ],
       "title": "From Epistemic Governance to Reviewing AI-Supported Clinical Decisions: Contemporaneous Records and the Assessment of Responsibility",
       "url": "https://doi.org/10.1007/s13347-026-01247-6"
-    },
-    {
-      "abstract": "Abstract Can technologies continue to improve indefinitely, or is there an upper limit beyond which further improvement is no longer possible? The Limit of Progress Hypothesis holds that such a limit exists. This paper presents an argument for this hypothesis grounded in Peter Gärdenfors’s theory of conceptual spaces: progress requires change, but if a technology changes too much, it will eventually fall under a different concept. Furthermore, if an old technology is replaced by a fundamentally different one, described by different concepts, the new technology will be incomparable to the original one. Technological improvement, therefore, cannot continue indefinitely. There is a limit beyond which further change ceases to constitute an improvement of the original technology, since the new technology will be incomparable, not better, than the original.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Martin Peterson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-17",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01237-8",
-      "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy &amp; Technology",
-      "journal_id": "J151",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-17",
-        "crossref_created": "2026-11-17",
-        "crossref_online": "2026-11-17",
-        "openalex": "2026-11-17"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "The Limit of Technological Progress",
-      "url": "https://doi.org/10.1007/s13347-026-01237-8"
-    },
-    {
-      "abstract": "As one of Houston's most famous strip clubs, Club Onyx has gained notoriety as one of the bastions of the Black South's erotic culture and hip-hop scene. By effectively capturing the commercial desire that surrounds the Black femme body on display, Club Onyx, and other erotic cities in the Black South, have long relied on strippers to promote and solidify their cultural and economic successes. Adrienne Raquel's exhibition ONYX, however, offers a critique of how observers encounter strippers, using a non-objectifying gaze she describes as the “female gaze” - an attempt to capture strippers who are dancing for themselves. “The s(trip club) got something to say!” pursues the visual vocabularies offered beneath Raquel's female gaze. The practice of Raquel's female gaze perhaps provides a way to queer how we, as scholars and admirers of Black feminist sex study, linger with, rather than merely observe, the strip club and its dancers. As a demonstration of lingering with, I sit with Raquel's silhouettes in ONYX, which draw viewers into the shadows of Houston's strip club and the aesthetic maintenance that creates sensorial and embodied intimacy among dancers.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Endia Hayes"
-      ],
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1177/14647001261490884",
-      "first_seen_jst": "2026-11-17",
-      "journal": "Feminist Theory",
-      "journal_id": "J074",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "“The S(trip Club) Got Something to Say!”: Adrienne Raquel's\n                    ONYX\n                    and the female gaze",
-      "url": "https://doi.org/10.1177/14647001261490884"
-    },
-    {
-      "abstract": "This project explores the roles that non-epistemic values play in the use of highly idealized models in social science contexts. Focusing on the use of bargaining models for predictions about interventions, I argue that epistemological challenges for such inferences highlight the need for inductive risk assessments: we must normatively evaluate the consequences of over-confidence and under-confidence in the relevant conclusions. However, I also show that evaluating these consequences is complex, so that inferences from these models to predictive inferences may be difficult to support. I then consider broader implications for recent research on the epistemic risks of using models.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Patricia Marino"
-      ],
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1177/00483931261505202",
-      "first_seen_jst": "2026-11-17",
-      "journal": "Philosophy of the Social Sciences",
-      "journal_id": "J108",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Idealized Models, Counterfactual Reasoning, and Inductive Risk in Social Science Contexts: The Case of Minimal Models for Inequity",
-      "url": "https://doi.org/10.1177/00483931261505202"
-    },
-    {
-      "abstract": "Abstract The mechanics of claims (MOC) provides a framework for taking people’s pro tanto rights, or claims, into account and determining who has a right to do what or to get what treatment from others. It is grounded on three principles: the Autonomy Principle, the Equality Principle, and the Welfare Principle. Thomas Sinclair and Yuan Yuan argue in different ways that the Welfare Principle raises problems for the plausibility of the MOC. Sinclair highlights an important distinction between two kinds of permissions agents can have to act: clean permissions that require no justifications and carry no moral residue, and conflict permissions that require justifications and do carry a moral residue. He points out that the Welfare Principle makes it hard to see how these can be distinguished. Yuan argues that the Welfare Principle makes it seem that property rights are quite unreliable, and that the occasions for unilateral enforcement of rights are too pervasive under the MOC. In response to Sinclair, I argue that we can distinguish clean from conflict permissions by paying attention to agent claims not to have to serve the welfare of others. And in response to Yuan, I argue that property rights are actually about as reliable as they should be on the MOC, and that it does not too often allow for unilateral enforcement of rights.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Alec Walen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-16",
-      "date_source": "crossref",
-      "doi": "10.1163/17455243-bja10196",
-      "first_seen_jst": "2026-11-16",
-      "journal": "Journal of Moral Philosophy",
-      "journal_id": "J070",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16"
-      },
-      "sources": [
-        "crossref"
-      ],
-      "title": "Welfare’s Role in the Mechanics of Claims: Reply to Sinclair and Yuan",
-      "url": "https://doi.org/10.1163/17455243-bja10196"
-    },
-    {
-      "abstract": "Abstract The long “Introduction” to the Phenomenology of Perception begins with a rejection of the classical notion of sensation as “the most confused notion there is.” And yet Merleau‐Ponty continues to speak of sensation throughout the Phenomenology , and indeed, throughout his corpus. This poses an obvious interpretive puzzle, and one which has not received a focal treatment in the literature. In this paper, I consider three questions: 1) What view of sensing does Merleau‐Ponty reject in the Introduction? 2) On the other hand, what view of sensation does he wish to maintain? 3) How exactly does sensation, on his view, differ from perception? By working through these questions, I propose an interpretation on which sensation is conceived as a kind of perception, and one which is expressively basic (in a sense to be explained), such that in being given, it discloses other phenomena that are not properly given.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Peter Antich"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1111/ejop.70132",
-      "first_seen_jst": "2026-11-17",
-      "journal": "European Journal of Philosophy",
-      "journal_id": "J102",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Sensation and Perception in Merleau‐Ponty",
-      "url": "https://doi.org/10.1111/ejop.70132"
-    },
-    {
-      "abstract": "While constituting a majority in a territory historically sufficed to protect a cultural group, globalization raises distinct threats such that some groups constitute majorities in particular territories yet face forms of cultural vulnerability analogous to those viewed as justifying minority rights. Under these conditions, parity of reasoning suggests that the interests grounding majority rights provide at least some cultural majorities with plausible claims for cultural protections (consistent with liberal-democratic strictures). Existing attempts to address this vulnerability either pose significant risks of illiberalism or avoid illiberal conclusions at the cost of redescribing the underlying problem in ways that fail to address plausible majority cultural protection claims. This article rejects the ‘domestic assumption’ common to proposals on each horn of this dilemma under which solutions must be implemented within nation-states. Some valid majority cultural protection claims should instead be addressed at the level of global institutions. Viewing majority cultural vulnerability as an issue of global concern is, we argue, consistent with existing international law; supported by standard views on international legal rights’ purpose and justification; and can help foster a fair distribution of globalization’s benefits and burdens.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Michael Da Silva",
-        "Daniel Weinstock"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1080/13698230.2026.2763278",
-      "first_seen_jst": "2026-11-17",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Majority cultural vulnerability as an issue of global concern",
-      "url": "https://doi.org/10.1080/13698230.2026.2763278"
-    },
-    {
-      "abstract": "Debates on diversity and citizenship in Europe have shifted from disagreements over the content of equal citizenship to doubts about whether certain groups – especially citizens with migration backgrounds and Muslims – can ever fully belong to the liberal-democratic community. This article argues that a framework of equal citizenship, understood as equality in democratic status, is better suited than multicultural citizenship to understand and contest these developments. Drawing on the Dutch context, it, first, argues that multiculturalism has become so politically discredited that it no longer provides an effective language through which to defend inclusion and equality. Second, it shows that contemporary anti-multiculturalism should not primarily be understood as a critique of multicultural policies, but rather as part of a broader populist and illiberal challenge to liberal-democratic constitutionalism itself. Third, it argues multiculturalism’s cultural vocabulary is relatively ill-equipped to confront contemporary forms of integrationism, culturalization, and nativism that currently construct hierarchies of citizenship. Fourth, the article argues that equal citizenship is not merely an alternative to multicultural citizenship but can also deepen and refine multicultural theory itself, particularly with regard to immigrant integration. Fifth, the article shows that an equal citizenship lens also sharpens critiques of recent theories of ‘majority rights,’ which wrongly presume that ethnocultural majorities are uniquely reliable carriers of liberal democracy, while casting minorities as distinctive threats to it. In an anti-multicultural era, insisting on equal citizenship is therefore the most precise and urgent way to defend democratic equality.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Tamar de Waal"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1080/13698230.2026.2763277",
-      "first_seen_jst": "2026-11-17",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Equal citizenship vs. multiculturalism: navigating challenges of civic equality in an anti-multicultural era",
-      "url": "https://doi.org/10.1080/13698230.2026.2763277"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Lior Erez"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-16",
-      "date_source": "crossref_online",
-      "doi": "10.1080/13698230.2026.2763272",
-      "first_seen_jst": "2026-11-17",
-      "journal": "Critical Review of International Social and Political Philosophy",
-      "journal_id": "J038",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-16",
-        "crossref_created": "2026-11-16",
-        "crossref_online": "2026-11-16",
-        "openalex": "2026-11-16"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Cultural majorities in political theory: theoretical, conceptual, and normative puzzles",
-      "url": "https://doi.org/10.1080/13698230.2026.2763272"
-    },
-    {
-      "abstract": "In this paper I make two contributions to recent developments in the science and values debate by analyzing a social epidemiological research project and its guiding research question. First, I extend the adequacy-for-purpose framework, which was introduced for assessment of scientific models, to the process of asking and answering research questions. Insofar as the purposes of asking questions are both epistemic and non-epistemic, their assessment has to be responsive to both types of considerations. Second, the analysis suggests that research questions straddle the supposed boundary between “internal” and “external” stages of research, thus putting further pressure on the value-free ideal.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Victoria Min-Yi Wang"
-      ],
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1177/00483931261505203",
-      "journal": "Philosophy of the Social Sciences",
-      "journal_id": "J108",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Can Research Questions Be Adequate-For-Purpose? A Lesson From Social Epidemiology",
-      "url": "https://doi.org/10.1177/00483931261505203"
-    },
-    {
-      "abstract": "Classical political economists identified the three factors of production: land, labor, and capital. However, neoclassical economists reduced them to two by treating land as a subset of capital. We argue that this was a mistake and develop our own version of the three-factor model through a hylomorphic account of capital goods and by integrating the Austrian analysis of interest as arising from time preference. The revised three-factor model provides a more realistic picture of the production process and tracks important economic, political, and normative patterns.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Martin Jacobson",
-        "Paul Forrester"
-      ],
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1177/00483931261505201",
-      "journal": "Philosophy of the Social Sciences",
-      "journal_id": "J108",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "In Defense of the Three-Factor Model of Production: Land, Labor, and Capital in Political Economy and Philosophy",
-      "url": "https://doi.org/10.1177/00483931261505201"
-    },
-    {
-      "abstract": "I challenge forms of social normativism that treat social normative entities—deontic statuses, deontic powers, and social norms—as indispensable to the explanation of action. I distinguish two roles these entities are said to play: causal and justificatory. Against the causal role, I argue that every causal explanation invoking social normative entities has a corresponding explanation that does not. Against the justificatory role, I argue that social scientists can adopt a methodological fictionalist stance toward justificatory explanations without thereby incurring ontological commitment. Realists therefore owe an account of why ontological commitment remains necessary for explanation.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Erim Bakkal"
-      ],
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1177/00483931261505199",
-      "journal": "Philosophy of the Social Sciences",
-      "journal_id": "J108",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Social Normativity Without Realism: A Fictionalist Challenge",
-      "url": "https://doi.org/10.1177/00483931261505199"
-    },
-    {
-      "abstract": "Abstract This article proposes a granular reading of contemporary authoritarianism in Latin America. Against frameworks that identify the phenomenon with open constitutional ruptures, already extensively identified and problematized in the literature, the article shows how authoritarianism frequently operates through law: through decrees, referenda, presidential vetoes, and constitutional reforms that progressively erode institutional checks without formally dismantling them. The article distinguishes between classical authoritarianism, focused on the erosion of civil and political rights, and extended authoritarianism, oriented toward insulating economic organization from democratic deliberation. Building on this framework, it identifies gender as a cross-cutting dimension that operates as a vehicle for political mobilization and legal intervention. The central contribution is to show that the ideological orientation of reforms does not determine the institutional nature of the mechanism driving them. Cases from Colombia and Argentina illustrate how this authoritarian legal grammar cuts across ideologically opposed political projects.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Helena Alviar García",
-        "Anamaría Muñoz Rincón"
-      ],
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1093/icon/moag117",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Autoritarismo(s) en América Latina: Una visión granular",
-      "url": "https://doi.org/10.1093/icon/moag117"
-    },
-    {
-      "abstract": "Polls indicate a marked decline in trust in political institutions across Western democracies, alongside declining trust in specific areas of science and sharp ideological polarisation in attitudes toward science, most notably in the United States. This paper investigates a common factor in the breakdown of trust in both domains: seemingly intractable disagreement. The argument proceeds in three stages. First, I distinguish three sources of disagreement – factual, value-based and identity-based – and examine their bearing on politics and on science. Factual and value disagreements are, in principle, open to resolution through evidence and reasoning; identity-based disagreements resist such remedies. Second, drawing on Bernard Williams and Christine Korsgaard, I develop the idea of identity-constituting commitments: commitments central to constructing our personal and social identities. Third, using a modified version of Katherine Hawley's commitment-based account of trust, I argue that where disagreements stem from such commitments, not only are the preconditions for trust absent, but there are also identity-based reasons for distrust. The breakdown of trust in contexts of strong polarisation is centrally linked with clashes of identities and is not merely epistemic. This also explains why appeals to “follow the science”, fact-checking and improved communication have failed to rebuild trust.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Maria Baghramian"
-      ],
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1080/0020174x.2026.2755743",
-      "journal": "Inquiry",
-      "journal_id": "J089",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Disagreement and trust: the case from democracy and science",
-      "url": "https://doi.org/10.1080/0020174x.2026.2755743"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "João Miguel Alves Ferreira"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01242-x",
-      "journal": "Philosophy & Technology",
-      "journal_id": "J151",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Emotional Authorship is Not Solitary Authorship: A Contestability Test for Generative AI",
-      "url": "https://doi.org/10.1007/s13347-026-01242-x"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Be Andr"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-14",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01241-y",
-      "journal": "Philosophy & Technology",
-      "journal_id": "J151",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-11-14",
-        "crossref_online": "2026-11-14",
-        "openalex": "2026-11-14"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "From the Locus to the Route: Subjectivity Assessment and Human Responsibility in Embodied AI",
-      "url": "https://doi.org/10.1007/s13347-026-01241-y"
-    },
-    {
-      "abstract": "Abstract Kant claims that every lie is as grave as perjury. Kant also believed in the opacity of the self. Even if under the impression of telling the truth, the testifier might be lying. Every declaration therefore incurs the risk of being gravely wrong. But instead of being a man of few words, Kant has a career total of two million words. Augustine and Aquinas also forbid all lies. These two prefigurers of Kant rank some lies as far less wrong than other lies. Augustine and Aquinas are also less pessimistic about authors' ability to detect their own lying. Nevertheless, the risk of grave lying remains too high to reconcile with the volubility of Augustine and Aquinas. These giants among the never‐liars exhibit a quantitative weakness that is also present among less prolific and more qualified prohibitors of lying, such as W. D. Ross.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Roy Sorensen"
-      ],
-      "date": "2026-11-13",
-      "date_source": "crossref_online",
-      "doi": "10.1111/meta.70055",
-      "journal": "Metaphilosophy",
-      "journal_id": "J103",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-13",
-        "crossref_online": "2026-11-13",
-        "openalex": "2026-11-13"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Quantitative Self‐Defeat Among the Never‐Liars: Kant, Augustine, and Aquinas",
-      "url": "https://doi.org/10.1111/meta.70055"
-    },
-    {
-      "abstract": "ABSTRACT The assessment of “irremediability” in mental health constitutes the most complex bioethical challenge within medical assistance in dying laws, given the structural uncertainty inherent in psychiatry. This article proposes a four‐level analytical framework designed to transform diagnostic ambiguity into a prudent and auditable decision. In the first level (technical), “incurability” is delimited as a nosographic judgment based on treatment futility and traceability, as opposed to “irremediability” as a clinical‐pragmatic judgment. The second level (phenomenological) defines irremediability as a ‘frozen temporality’ and a closure of the biographical horizon, where suffering becomes structural. The third level (ethical) advocates for “relational autonomy” and the two‐track approach as safeguards against both therapeutic obstinacy and abandonment, ensuring that intensive rehabilitation coexists with the request. Finally, the fourth level (legal) analyzes how certain euthanasia legislations integrate biographical functionality, moving beyond a purely biological paradigm. It is concluded that the transition from a nosographic model to a biographical one allows for the respect of individual autonomy and life history without abdicating clinical responsibility, offering a decision‐making standard that harmonizes technical rigor with compassion.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Sergio Ramos‐Pozón",
-        "Silvia Poveda‐Moral"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-13",
-      "date_source": "crossref_online",
-      "doi": "10.1111/bioe.70215",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-13",
-        "crossref_online": "2026-11-13",
-        "openalex": "2026-11-13"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "From Nosography to Biography: A Four‐Level Framework for Evaluating Irremediability in Medical Assistance in Dying for Mental Health",
-      "url": "https://doi.org/10.1111/bioe.70215"
-    },
-    {
-      "abstract": "Abstract The involuntary confinement of persons with disabilities during psychiatric crises is one of the most intractable debates in international human rights law. The interpretation of article 14 of the Convention on the Rights of Persons with Disabilities has produced an impasse: whereas the CRPD Committee holds that commitment grounded in disability is prohibited, other bodies and courts continue to admit exceptions premised on risk. The Inter-American system has drawn remarkably little attention in this debate. This article maps the competing interpretations in international law and examines the Inter-American response through Guachalá Chimbó v. Ecuador. We argue that the Inter-American Commission and Court have generated an institutional ambiguity: they combined incompatible models —absolute prohibition, a risk-based exception, and a functional reading of consent— without acknowledging the underlying normative disagreement, thereby generating legal uncertainty.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Renata Anahí Bregaglio Lazarte",
-        "Renato Antonio Constantino Caycho"
-      ],
-      "date": "2026-11-13",
-      "date_source": "crossref_online",
-      "doi": "10.1093/icon/moag110",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-13",
-        "crossref_online": "2026-11-13",
-        "openalex": "2026-11-13"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Ambigüedad institucional: la enredada respuesta del Sistema interamericano al internamiento involuntario en situaciones de crisis psiquiátricas",
-      "url": "https://doi.org/10.1093/icon/moag110"
     }
   ],
-  "run_id": "52951084305"
+  "run_id": "53040128716"
 }

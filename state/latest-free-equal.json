@@ -1,8 +1,24 @@
 {
-  "checked_at_utc": "2026-12-31T04:08:31.579510+00:00",
+  "checked_at_utc": "2026-12-31T04:10:32.551420+00:00",
   "collected_on": "2026-12-31",
-  "commit_sha": "857bc880a1c2d6c7a1f38cf94e35e09b68864794",
+  "commit_sha": "d991460a05d98e2735688e5e76da872100d9c649",
   "coverage_status": "multiple_sources",
+  "daily_integration": {
+    "introduced_dois_excluded": [
+      "10.16995/fe.25312",
+      "10.16995/fe.27183"
+    ],
+    "main_collected_on": "2026-12-31",
+    "passed": true,
+    "pending_included": [
+      "10.16995/fe.24857",
+      "10.16995/fe.25873"
+    ],
+    "selected_fe_dois": [
+      "10.16995/fe.24857",
+      "10.16995/fe.25873"
+    ]
+  },
   "date_conflicts": [
     {
       "doi": "10.16995/fe.17733",
@@ -123,7 +139,7 @@
       "publisher_doi_matched": true,
       "publisher_evidence_url": "https://doi.org/10.16995/fe.25873",
       "publisher_metadata_url": "https://freeandequaljournal.org/api/oai/",
-      "publisher_online_date": "2026-10-27",
+      "publisher_online_date": "2026-10-28",
       "publisher_pages_attempted": [
         "https://doi.org/10.16995/fe.25873"
       ],
@@ -235,7 +251,7 @@
       ]
     }
   },
-  "run_id": "52898934881",
+  "run_id": "52899148408",
   "sources": {
     "crossref": {
       "doi_count": 43,

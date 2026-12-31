@@ -284,7 +284,20 @@ def main():
                 "pending_count": len(pending), "items": pending, "unresolved_metadata": unresolved,
                 "first_seen_jst": first_seen, "regression_evidence": evidence, "date_conflicts": date_conflicts,
                 "meaning": "Independent candidate queue, not a formal introduction. Re-read introduced DOI ledger before delivery."}
+    # Test the actual scheduled-digest consumer on this real run's output
+    # (not only on a synthetic fixture). Introduced DOI ledger remains read-only.
+    main_source = read(ROOT / "state" / "latest-candidates.json", {})
+    selected = daily_candidates(main_source, snapshot, today, known)
+    selected_fe = {doi_norm(x["doi"]): x for x in selected if x.get("journal_id") == "J028"}
+    expected_pending = {doi_norm(x["doi"]) for x in pending}
+    integration_passed = expected_pending <= set(selected_fe) and not (set(selected_fe) & known)
+    snapshot["daily_integration"] = {"passed": integration_passed,
+                                     "selected_fe_dois": sorted(selected_fe),
+                                     "pending_included": sorted(expected_pending & set(selected_fe)),
+                                     "introduced_dois_excluded": sorted(KNOWN_TEST & known),
+                                     "main_collected_on": main_source.get("collected_on")}
     OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    assert integration_passed, "Real-data daily shortlist integration failed"
     print(json.dumps({k: snapshot[k] for k in ("coverage_status", "sources", "discovered_doi_count", "pending_count", "regression_evidence")}, ensure_ascii=False))
     if "--assert-known" in sys.argv:
         assert KNOWN_TEST <= set(target), "Current 2026-12-30 control articles not recovered"

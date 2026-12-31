@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31T04:12:00.955375+00:00",
+  "checked_at_utc": "2026-12-31T09:50:12.083532+00:00",
   "collected_on": "2026-12-31",
-  "commit_sha": "0ab2c1d5bd0e132fadabebbadbcb377e37732b04",
+  "commit_sha": "136e09ee1ce1864687fc6ef30fb39f9bd8ea32dd",
   "coverage_status": "multiple_sources",
   "daily_integration": {
     "introduced_dois_excluded": [
@@ -15,43 +15,362 @@
   },
   "date_conflicts": [
     {
-      "doi": "10.16995/fe.17733",
-      "selected_date": "2025-06-24",
+      "doi": "10.16995/fe.17721",
+      "selected_date": "2025-10-04",
       "selected_source": "publisher_oai",
       "source_dates": {
-        "crossref": "2025-06-25",
-        "openalex": "2025-06-25",
-        "publisher_oai": "2025-06-24"
+        "crossref": "2025-10-03",
+        "openalex": "2025-10-03",
+        "publisher_oai": "2025-10-04"
       }
     },
     {
-      "doi": "10.16995/fe.18626",
-      "selected_date": "2025-06-24",
+      "doi": "10.16995/fe.17722",
+      "selected_date": "2025-05-21",
       "selected_source": "publisher_oai",
       "source_dates": {
-        "crossref": "2025-06-25",
-        "openalex": "2025-06-25",
-        "publisher_oai": "2025-06-24"
+        "crossref": "2025-05-20",
+        "openalex": "2025-05-20",
+        "publisher_oai": "2025-05-21"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17735",
+      "selected_date": "2025-02-05",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-02-04",
+        "openalex": "2025-02-04",
+        "publisher_oai": "2025-02-05"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17774",
+      "selected_date": "2026-08-12",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-08-11",
+        "openalex": "2026-08-11",
+        "publisher_oai": "2026-08-12"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17777",
+      "selected_date": "2025-10-02",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-10-01",
+        "openalex": "2025-10-01",
+        "publisher_oai": "2025-10-02"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17813",
+      "selected_date": "2025-03-14",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-03-13",
+        "openalex": "2025-03-13",
+        "publisher_oai": "2025-03-14"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17899",
+      "selected_date": "2025-01-07",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-01-06",
+        "openalex": "2025-01-06",
+        "publisher_oai": "2025-01-07"
+      }
+    },
+    {
+      "doi": "10.16995/fe.17907",
+      "selected_date": "2025-01-07",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-01-06",
+        "openalex": "2025-01-06",
+        "publisher_oai": "2025-01-07"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18015",
+      "selected_date": "2025-06-21",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-20",
+        "openalex": "2025-06-20",
+        "publisher_oai": "2025-06-21"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18062",
+      "selected_date": "2025-06-07",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-06",
+        "openalex": "2025-06-06",
+        "publisher_oai": "2025-06-07"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18068",
+      "selected_date": "2025-10-15",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-10-14",
+        "openalex": "2025-10-14",
+        "publisher_oai": "2025-10-15"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18150",
+      "selected_date": "2025-05-31",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-05-30",
+        "openalex": "2025-05-30",
+        "publisher_oai": "2025-05-31"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18353",
+      "selected_date": "2025-11-19",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-11-18",
+        "openalex": "2025-11-18",
+        "publisher_oai": "2025-11-19"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18423",
+      "selected_date": "2026-04-29",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-04-28",
+        "openalex": "2026-04-28",
+        "publisher_oai": "2026-04-29"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18469",
+      "selected_date": "2026-06-04",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-06-03",
+        "openalex": "2026-06-03",
+        "publisher_oai": "2026-06-04"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18623",
+      "selected_date": "2026-02-11",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-02-10",
+        "openalex": "2026-02-10",
+        "publisher_oai": "2026-02-11"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18650",
+      "selected_date": "2025-06-07",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-06",
+        "openalex": "2025-06-06",
+        "publisher_oai": "2025-06-07"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18888",
+      "selected_date": "2026-01-20",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-01-19",
+        "openalex": "2026-01-19",
+        "publisher_oai": "2026-01-20"
+      }
+    },
+    {
+      "doi": "10.16995/fe.20008",
+      "selected_date": "2026-09-01",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-08-31",
+        "openalex": "2026-08-31",
+        "publisher_oai": "2026-09-01"
+      }
+    },
+    {
+      "doi": "10.16995/fe.20138",
+      "selected_date": "2025-12-27",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-12-26",
+        "openalex": "2025-12-26",
+        "publisher_oai": "2025-12-27"
+      }
+    },
+    {
+      "doi": "10.16995/fe.22987",
+      "selected_date": "2026-04-03",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-04-02",
+        "openalex": "2026-04-02",
+        "publisher_oai": "2026-04-03"
+      }
+    },
+    {
+      "doi": "10.16995/fe.23000",
+      "selected_date": "2026-02-25",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-02-24",
+        "openalex": "2026-02-24",
+        "publisher_oai": "2026-02-25"
+      }
+    },
+    {
+      "doi": "10.16995/fe.23191",
+      "selected_date": "2025-10-30",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-10-29",
+        "publisher_oai": "2025-10-30"
+      }
+    },
+    {
+      "doi": "10.16995/fe.23197",
+      "selected_date": "2026-09-29",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-09-28",
+        "openalex": "2026-09-28",
+        "publisher_oai": "2026-09-29"
+      }
+    },
+    {
+      "doi": "10.16995/fe.23916",
+      "selected_date": "2026-02-12",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-02-11",
+        "openalex": "2026-02-11",
+        "publisher_oai": "2026-02-12"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24252",
+      "selected_date": "2026-06-09",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-06-08",
+        "openalex": "2026-06-08",
+        "publisher_oai": "2026-06-09"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24331",
+      "selected_date": "2026-07-28",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-07-27",
+        "openalex": "2026-07-27",
+        "publisher_oai": "2026-07-28"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24433",
+      "selected_date": "2026-07-04",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-07-03",
+        "openalex": "2026-07-03",
+        "publisher_oai": "2026-07-04"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24773",
+      "selected_date": "2026-06-09",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-06-08",
+        "openalex": "2026-06-08",
+        "publisher_oai": "2026-06-09"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24779",
+      "selected_date": "2026-07-28",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-07-27",
+        "openalex": "2026-07-27",
+        "publisher_oai": "2026-07-28"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24857",
+      "selected_date": "2026-10-08",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "openalex": "2026-10-07",
+        "publisher_oai": "2026-10-08"
+      }
+    },
+    {
+      "doi": "10.16995/fe.24867",
+      "selected_date": "2026-06-19",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-06-18",
+        "openalex": "2026-06-18",
+        "publisher_oai": "2026-06-19"
       }
     },
     {
       "doi": "10.16995/fe.25312",
-      "selected_date": "2026-12-30",
+      "selected_date": "2026-12-31",
       "selected_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
-        "openalex": "2026-01-01",
-        "publisher_oai": "2026-12-30"
+        "openalex": "2026-12-30",
+        "publisher_oai": "2026-12-31"
+      }
+    },
+    {
+      "doi": "10.16995/fe.25684",
+      "selected_date": "2026-09-18",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-09-17",
+        "openalex": "2026-09-17",
+        "publisher_oai": "2026-09-18"
+      }
+    },
+    {
+      "doi": "10.16995/fe.25873",
+      "selected_date": "2026-10-28",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "openalex": "2026-10-27",
+        "publisher_oai": "2026-10-28"
       }
     },
     {
       "doi": "10.16995/fe.27183",
-      "selected_date": "2026-12-30",
+      "selected_date": "2026-12-31",
       "selected_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
-        "openalex": "2026-01-01",
-        "publisher_oai": "2026-12-30"
+        "openalex": "2026-12-30",
+        "publisher_oai": "2026-12-31"
       }
     }
   ],
@@ -110,13 +429,13 @@
     "10.16995/fe.25312": {
       "abstract_available": true,
       "publisher_doi_matched": true,
-      "publisher_online_date": "2026-12-30",
-      "selected_date": "2026-12-30",
+      "publisher_online_date": "2026-12-31",
+      "selected_date": "2026-12-31",
       "selected_date_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
-        "openalex": "2026-01-01",
-        "publisher_oai": "2026-12-30"
+        "openalex": "2026-12-30",
+        "publisher_oai": "2026-12-31"
       },
       "sources": [
         "crossref",
@@ -128,13 +447,13 @@
     "10.16995/fe.27183": {
       "abstract_available": true,
       "publisher_doi_matched": true,
-      "publisher_online_date": "2026-12-30",
-      "selected_date": "2026-12-30",
+      "publisher_online_date": "2026-12-31",
+      "selected_date": "2026-12-31",
       "selected_date_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
-        "openalex": "2026-01-01",
-        "publisher_oai": "2026-12-30"
+        "openalex": "2026-12-30",
+        "publisher_oai": "2026-12-31"
       },
       "sources": [
         "crossref",
@@ -144,7 +463,7 @@
       ]
     }
   },
-  "run_id": "52899334045",
+  "run_id": "52942708505",
   "sources": {
     "crossref": {
       "doi_count": 43,

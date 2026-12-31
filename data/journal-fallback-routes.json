@@ -1,0 +1,508 @@
+{
+  "checked_on_jst": "2026-12-31",
+  "audit_run": "52942514700",
+  "meaning": "Targeted source routes located in web search or actual audit. A route is a lead, not evidence that all current articles were verified. Recheck current issue/online first, all articles and dates; use official indexed pages when automated HTML is restricted.",
+  "journals": [
+    {
+      "id": "J009",
+      "journal": "Archiv für Rechts- und Sozialphilosophie (ARSP)",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://elteajk.klog.hu/category/cim/archiv-fur-rechts-und-sozialphilosophie/"
+      ],
+      "note": "University law library TOC, 2026/3 observed; latest issue 4 not confirmed.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J011",
+      "journal": "Journal of Legal Analysis",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://academic.oup.com/jla/issue",
+        "https://academic.oup.com/jla/issue-archive/2026"
+      ],
+      "note": "Publisher volume 18 issue 1 and article DOI links observed; check original publication dates.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J012",
+      "journal": "Law and Critique",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://link.springer.com/journal/10978"
+      ],
+      "note": "Official article pages verified; several 2026 issue entries first published 2024–2025, so do not report as new issue date.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J016",
+      "journal": "Hague Journal on the Rule of Law",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://link.springer.com/journal/40803"
+      ],
+      "note": "Official Springer article records verified; Cambridge is historical archive.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J017",
+      "journal": "Current Legal Problems",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://currentlegalproblems.org/",
+        "https://currentlegalproblems.org/volume/79/",
+        "https://uclpress.co.uk/book/current-legal-problems-2026/"
+      ],
+      "note": "Publisher migrated from OUP to UCL Press yearbook in 2026; monitor chapter publication as well.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J040",
+      "journal": "Social Theory and Practice",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.pdcnet.org/soctheory"
+      ],
+      "note": "Florida State editor's official notice points to corrected PDC path; former path 404.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J042",
+      "journal": "Public Affairs Quarterly",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.press.uillinois.edu/journals/?id=paq"
+      ],
+      "note": "Official current volume 40; use publisher's latest issue links.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J044",
+      "journal": "Intergenerational Justice Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://igjr.org/ojs/index.php/igjr",
+        "https://ethik-und-gesellschaft.de/ojs/index.php/igjr/index"
+      ],
+      "note": "Official OJS 12(1), 2026-07-20 observed.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J046",
+      "journal": "Public Reason",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://publicreason.ro/arhiva",
+        "https://publicreason.ro/home"
+      ],
+      "note": "Official archive observed; home lists 17(1), 2025.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J051",
+      "journal": "Ethics",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.journals.uchicago.edu/toc/et/current"
+      ],
+      "note": "Official TOC 137(1), October 2026 observed.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J060",
+      "journal": "Cambridge Quarterly of Healthcare Ethics",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.cambridge.org/core/journals/cambridge-quarterly-of-healthcare-ethics/latest-issue"
+      ],
+      "note": "Official latest issue route observed.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J077",
+      "journal": "Kennedy Institute of Ethics Journal",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://kiej.georgetown.edu/read-the-kiej/"
+      ],
+      "note": "Editor’s read-current-journal route.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J079",
+      "journal": "American Journal of Legal History",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://academic.oup.com/ajlh"
+      ],
+      "note": "Official home lists vol. 65 issue 1–2 March–June 2025; check advance articles separately.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J084",
+      "journal": "Clio@Themis – Revue électronique d’histoire du droit",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://journals.openedition.org/cliothemis/",
+        "https://www.publications-prairial.fr/catalogue-des-revues/"
+      ],
+      "note": "Publisher journal and hosting catalog; current issue date requires confirmation.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J085",
+      "journal": "Revue d’histoire des facultés de droit et de la culture juridique",
+      "metadata_status": "publisher_only_feed_items_found",
+      "urls": [
+        "https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/65008-revue-dhistoire-des-facultes-de-droit-et-de-la-culture-juridique-2"
+      ],
+      "note": "Official Nov 2026 issue contents.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J096",
+      "journal": "Ergo",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://journals.publishing.umich.edu/ergo/",
+        "https://services.publishing.umich.edu/Journals/Ergo"
+      ],
+      "note": "ISSN Portal 2330-4014 verified; former ISSNs incorrect.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J104",
+      "journal": "The Philosophical Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.dukeupress.edu/philreview",
+        "https://read.dukeupress.edu/the-philosophical-review"
+      ],
+      "note": "Publisher journal site current vol. 135; exact issue inventory through content site.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J105",
+      "journal": "The Journal of Philosophy",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.journalofphilosophy.org/"
+      ],
+      "note": "Official journal site confirmed; follow actual current issue link, not generic submission page.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J107",
+      "journal": "Journal of the American Philosophical Association",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association/latest-issue"
+      ],
+      "note": "Official latest issue.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J109",
+      "journal": "Experimental Philosophy",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://journals.ub.uni-koeln.de/index.php/xphi",
+        "https://journals.ub.uni-koeln.de/index.php/xphi/issue/view/665"
+      ],
+      "note": "Corrected publisher URL; issue 1(1), 2026-06-02; explore most recent publications route.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J111",
+      "journal": "Harvard Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://harvardlawreview.org/explore-by-volume-issue/",
+        "https://harvardlawreview.org/print/",
+        "https://harvardlawreview.org/archives/vol-140-no-2/"
+      ],
+      "note": "Official vol. 140(2) December 2026, substantive articles.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J112",
+      "journal": "Yale Law Journal",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://yalelawjournal.org/",
+        "https://yalelawjournal.org/issue/article",
+        "https://yalelawjournal.org/forum"
+      ],
+      "note": "Official article inventory; Markovits 30 November 2026 recovered and introduced.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J113",
+      "journal": "Columbia Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.columbialawreview.org/",
+        "https://www.columbialawreview.org/wp-content/uploads/2026/12/CLR126n8_issue_low.pdf#page=3"
+      ],
+      "note": "Official December 2026 issue 126(8) TOC PDF observed.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J114",
+      "journal": "Stanford Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.stanfordlawreview.org/"
+      ],
+      "note": "Official journal current home observed.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J115",
+      "journal": "California Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.californialawreview.org/",
+        "https://www.law.berkeley.edu/library/ir/clr/"
+      ],
+      "note": "Publisher and Berkeley repository route; vol. 114 Oct 2026 observed.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J116",
+      "journal": "University of Pennsylvania Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://pennlawreview.com/print/"
+      ],
+      "note": "Official print inventory.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J117",
+      "journal": "Texas Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://texaslawreview.org/",
+        "https://texaslawreview.org/archive/"
+      ],
+      "note": "Official volume 105 issue 1; root-path article slugs, not /article/.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J118",
+      "journal": "Duke Law Journal",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://dlj.law.duke.edu/",
+        "https://scholarship.law.duke.edu/dlj/"
+      ],
+      "note": "Official current issue and university repository.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J122",
+      "journal": "New York University Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://nyulawreview.org/issues/",
+        "https://nyulawreview.org/issues/volume-101-number-5/"
+      ],
+      "note": "Official issue 101(5) November 2026; Cox/Kaufman recovered and introduced.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J123",
+      "journal": "Virginia Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://virginialawreview.org/"
+      ],
+      "note": "Official journal; verify current issue and online articles, not submissions.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J127",
+      "journal": "Journal of Japanese Law",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.zjapanr.de/index.php/zjapanr",
+        "https://www.anjel.net.au/research"
+      ],
+      "note": "Official journal and formal research collaboration current-issue TOC reference. Special issue 2026 DOI verified.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J128",
+      "journal": "Droits",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://droit.cairn.info/revue-droits",
+        "https://www.lgdj.fr/editeurs/presses-universitaires-de-france-p-u-f-51/droits-revue-francaise-de-theorie-de-philosophie-et-de-culture-juridiques-5114.html"
+      ],
+      "note": "Official archive and distributor 24 Sep 2026 volume; confirm contents.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J129",
+      "journal": "Droit & Philosophie",
+      "metadata_status": "publisher_only_article_listing_found",
+      "urls": [
+        "https://www.droitphilosophie.com/volumes/",
+        "https://www.droitphilosophie.com/publications/"
+      ],
+      "note": "Official volume and article lists.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J130",
+      "journal": "Revue française d’éthique appliquée",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.espace-ethique.org/revue",
+        "https://www.editions-eres.com/ouvrage/5505/la-fin-des-metiers"
+      ],
+      "note": "Editor and publisher issue 17 2026.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J133",
+      "journal": "Jus Politicum",
+      "metadata_status": "publisher_only_article_listing_found",
+      "urls": [
+        "https://juspoliticum.com/volumes"
+      ],
+      "note": "Official vol.34 October 2026.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J135",
+      "journal": "Revue interdisciplinaire d’études juridiques",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://siej.uclouvain.be/fr/publications-2/la-revue-riej/",
+        "https://shs.cairn.info/revue-interdisciplinaire-d-etudes-juridiques?lang=fr"
+      ],
+      "note": "Editorial institution and Cairn route.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J141",
+      "journal": "Zeitschrift für Politische Theorie",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://budrich-journals.de/index.php/zpth",
+        "https://zpth.de/"
+      ],
+      "note": "Official journal and publisher 2026 volume.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J147",
+      "journal": "Law, Innovation and Technology",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.tandfonline.com/toc/rlit20/current"
+      ],
+      "note": "Official current issue 18(2) 2026.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J150",
+      "journal": "Environmental Ethics",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://cep.unt.edu/environmental-ethics/environmental-ethics-journal",
+        "https://www.pdcnet.org/enviroethics"
+      ],
+      "note": "Editorial institution and publisher; current issue not established from search.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J155",
+      "journal": "Zeitschrift der Savigny-Stiftung für Rechtsgeschichte",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/zrgr-2026-frontmatter1/pdf#page=3",
+        "https://www.degruyterbrill.com/document/doi/10.1515/zrgg-2026-frontmatter1/html"
+      ],
+      "note": "Official annual volume 143 (2026), check all three divisions separately.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J156",
+      "journal": "Rechtsgeschichte – Legal History (Rg)",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://rg.lhlt.mpg.de/",
+        "https://rg.lhlt.mpg.de/index.php/rg/issue/view/53"
+      ],
+      "note": "Official annual vol. 34, 2026-09-09.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J162",
+      "journal": "University of Chicago Law Review",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://chicagounbound.uchicago.edu/uclrev/",
+        "https://lawreview.uchicago.edu/"
+      ],
+      "note": "Official university repository lists vol.93(7) 2026.",
+      "initial_publisher_status": "feed_items_found"
+    },
+    {
+      "id": "J163",
+      "journal": "The Law Quarterly Review",
+      "metadata_status": "publisher_only_article_listing_found",
+      "urls": [
+        "https://access.heinonline.com/HOL/homeHolTitles?c=Law-Journal-Library&t=Law+Quarterly+Review",
+        "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223"
+      ],
+      "note": "No confirmed comprehensive current public TOC; use legitimate institutional library if available, Oxford/KCL repositories and targeted exact journal/title search; do not treat old Hein index as current.",
+      "initial_publisher_status": "article_listing_found"
+    },
+    {
+      "id": "J164",
+      "journal": "Archives de philosophie du droit",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://boutique.lefebvre-dalloz.fr/droit-et-intelligence-artificielle-tome-66.html"
+      ],
+      "note": "Publisher collection tome 66 on AI, ethics and justice; annual book format; search catalog for successor.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J165",
+      "journal": "Rechtsphilosophie – Zeitschrift für Grundlagen des Rechts (RphZ)",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.inlibra.com/de/journal/view/issn/2364-1355/volumes",
+        "https://www.nomos.de/zeitschriften/rphz/"
+      ],
+      "note": "Public current edition inventory vol. 12(4) observed; no unauthorized full-text access.",
+      "initial_publisher_status": "site_accessible_no_article_listing"
+    },
+    {
+      "id": "J170",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "metadata_status": "metadata_zero_needs_independent_confirmation",
+      "urls": [
+        "https://www.degruyterbrill.com/journal/key/dzph/74/5/html",
+        "https://www.degruyterbrill.com/document/doi/10.1515/dzph-2026-frontmatter5/html"
+      ],
+      "note": "Official current vol.74(5), print 27 Nov 2026.",
+      "initial_publisher_status": "unavailable"
+    },
+    {
+      "id": "J177",
+      "journal": "The Canadian Journal of Political Philosophy",
+      "metadata_status": "publisher_only_feed_items_found",
+      "urls": [
+        "https://journals.library.brocku.ca/index.php/CJPP/issue/archive"
+      ],
+      "note": "Official OJS volume and article list.",
+      "initial_publisher_status": "feed_items_found"
+    }
+  ]
+}

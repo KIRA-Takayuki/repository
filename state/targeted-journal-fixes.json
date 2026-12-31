@@ -8,11 +8,13 @@
     "full_audit_178": true,
     "lqr_not_falsely_complete": true,
     "navigation_not_articles": true,
+    "normal_daily_integration": true,
     "nyu_publisher_leads": true,
+    "recovery_recent_candidates_in_daily": 10,
     "ucl_new_publisher_page": true,
     "yale_article_leads": true
   },
-  "commit_sha": "ef979bea12f7e3169061710078a3f373097ca571",
+  "commit_sha": "41ba981c594daa935e3b8db0d9ce9c1f533fe07f",
   "journals": {
     "J017": {
       "article_links": 30,
@@ -66,12 +68,7 @@
     "J040": {
       "article_links": 150,
       "crossref_unique": 0,
-      "failures": [
-        {
-          "status": 404,
-          "url": "https://www.pdcnet.org/soctheorpract"
-        }
-      ],
+      "failures": [],
       "feed_items": 0,
       "journal": "Social Theory and Practice",
       "ojs_oai": {
@@ -144,7 +141,7 @@
       "crossref_unique": 0,
       "failures": [
         {
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f2de",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f2f2",
           "url": "https://igjr.org/ojs/index.php/igjr"
         },
         {
@@ -174,7 +171,7 @@
     },
     "J096": {
       "article_links": 0,
-      "crossref_unique": 30,
+      "crossref_unique": 20,
       "failures": [],
       "feed_items": 10,
       "journal": "Ergo",
@@ -576,18 +573,18 @@
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
           "year_markers": [
-            "2025",
             "2026"
           ]
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
           "year_markers": [
+            "2025",
             "2026"
           ]
         }
@@ -599,6 +596,6 @@
   },
   "prior_pending": 1072,
   "retained_pending": 1072,
-  "run_id": "52944760528",
+  "run_id": "52944970669",
   "source_full_audit": "52942514700"
 }

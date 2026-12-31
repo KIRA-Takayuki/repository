@@ -40,6 +40,7 @@ def main():
             results[row["id"]]={"journal":row["journal"],"status":row["status"],"union":row["union"],"crossref_unique":row["crossref_unique"],"openalex_unique":row["openalex_unique"],"openalex":row["openalex"],"publisher_status":p["status"],"pages":p["pages"],"feed_items":len(p["feed_items"]),"article_links":p["article_link_count"],"ojs_oai":p.get("ojs_oai"),"datacite":p.get("datacite"),"doaj":p.get("doaj"),"failures":p["failures"]}
     checks={"full_audit_178":True,"durable_doi_queue":True,"durable_publisher_queue":True,"navigation_not_articles":True,"normal_daily_integration":True,"recovery_recent_candidates_in_daily":len(expected),
         "ergo_actual_candidates":results["J096"]["union"]>0,
+        "igjr_alternative_candidate_discovery":results["J044"]["union"]>0 or (results["J044"]["ojs_oai"] or {}).get("status") in {"complete","complete_empty"},
         "ucl_new_publisher_page":any("currentlegalproblems.org" in p["url"] or "uclpress.co.uk" in p["url"] for p in results["J017"]["pages"]),
         "yale_article_leads":results["J112"]["article_links"]>0,
         "nyu_publisher_leads":results["J122"]["article_links"]+results["J122"]["feed_items"]>0,

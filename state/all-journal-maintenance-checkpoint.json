@@ -80,12 +80,21 @@
     "schedules_unchanged": true
   },
   "current_live_runs": {
-    "full_followup": 52944635856,
-    "full_latest": 52946227971,
-    "additional_sources_validation": 52946271170
+    "full_latest": {
+      "run_id": 52946227971,
+      "status": "in_progress"
+    },
+    "full_followup": {
+      "run_id": 52944635856,
+      "status": "success and persisted"
+    },
+    "additional_sources_validation": {
+      "run_id": 52946271170,
+      "status": "success"
+    }
   },
-  "coverage_caveat": "Initial cross-source audit 178/178 executed; 42 metadata-zero journals require independent current TOC checks (routes for all 42 plus 5 publisher-only). Targeted tests confirmed 14 affected journals and durable candidate carry-forward. Current comprehensive public TOC for Law Quarterly Review not confirmed; provider access failures are not zero publication. All unreviewed candidates retained, no claim of semantic complete coverage.",
-  "next_action": "Read actual new run outcomes and generated reports; repair any persistence or source gates that fail. Daily and weekly task updates verified, official fallback map for 47 journals, DOI and no-DOI recovery persistent. Current published LQR TOC not supplied by public publisher; institutional article discovery is not a complete issue inventory.",
+  "coverage_caveat": "Full 178-journal audit repeated successfully and persisted; 38 metadata-zero journals in third audit need independent confirmation; publisher auto-fetch unavailable for 70, alternative official/indexed discovery routes maintained. LQR complete current public TOC not confirmed; public institutional records are not a complete issue inventory. Recovery candidates are not all formally eligible; all unreviewed candidates retained; no claim of semantic complete coverage.",
+  "next_action": "Scheduled daily audit and daily/weekly task prompts use persistent unreviewed queue; latest full run pending with fully paginated DOAJ alternate path tested successfully; check full run and continue unresolved-source discovery without treating access failure as zero publications.",
   "second_full_audit": {
     "run_id": 52943710528,
     "collection_and_partition_validation": "passed",
@@ -135,5 +144,71 @@
     }
   },
   "exclusion_dispositions": 18,
-  "formal_new_introductions": 3
+  "formal_new_introductions": 3,
+  "third_full_audit": {
+    "run_id": "52944635856",
+    "workflow": "success",
+    "persistence": "verified on master",
+    "summary": {
+      "audited_count": 178,
+      "checked_on_jst": "2026-12-31",
+      "commit_sha": "e5e0a0570c625f4c8fb3a5060408826af9aadd1d",
+      "date_conflict_count": 36,
+      "disposition_excluded_count": 0,
+      "manifest_count": 178,
+      "new_openalex_identifiers": 1,
+      "new_same_45day_window": 119,
+      "openalex_only_count": 666,
+      "openalex_status_counts": {
+        "complete": 173,
+        "publisher_only": 5
+      },
+      "persistent_recovery_test": "passed",
+      "prior_pending_count": 1072,
+      "publisher_only_count": 5,
+      "publisher_status_counts": {
+        "article_listing_found": 80,
+        "feed_items_found": 9,
+        "no_confirmed_current_public_toc": 1,
+        "official_toc_requires_text_review": 1,
+        "site_accessible_no_article_listing": 17,
+        "unavailable": 70
+      },
+      "recovery_count": 1162,
+      "retained_prior_pending_count": 1072,
+      "run_id": "52944635856",
+      "source_coverage_not_semantically_verified": true,
+      "status_counts": {
+        "metadata_candidates": 135,
+        "metadata_zero_needs_independent_confirmation": 38,
+        "publisher_only_article_listing_found": 2,
+        "publisher_only_no_confirmed_current_public_toc": 1,
+        "publisher_only_oai_complete": 1,
+        "publisher_only_official_toc_requires_text_review": 1
+      },
+      "unintroduced_90day_count": 1140
+    }
+  },
+  "targeted_test4": {
+    "run_id": "52946271170",
+    "workflow": "success",
+    "checks": {
+      "cjpp_publisher_leads": true,
+      "durable_doi_queue": true,
+      "durable_publisher_queue": true,
+      "ergo_actual_candidates": true,
+      "full_audit_178": true,
+      "igjr_alternative_candidate_discovery": true,
+      "lqr_not_falsely_complete": true,
+      "navigation_not_articles": true,
+      "normal_daily_integration": true,
+      "nyu_publisher_leads": true,
+      "recovery_recent_candidates_in_daily": 9,
+      "ucl_new_publisher_page": true,
+      "yale_article_leads": true
+    },
+    "retained_pending": 1071,
+    "prior_pending": 1072,
+    "j044_doaj": "381/381 records paginated; 12 candidates"
+  }
 }

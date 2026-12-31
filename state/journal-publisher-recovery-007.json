@@ -2,6 +2,14 @@
   "collected_on": "2026-12-31",
   "journals": [
     {
+      "article_links": [],
+      "feed_items": [],
+      "journal": "Law, Innovation and Technology",
+      "journal_id": "J147",
+      "pages": [],
+      "publisher_status": "unavailable"
+    },
+    {
       "article_links": [
         {
           "listing_url": "https://www.pdcnet.org/enviroethics/onlinefirst",
@@ -868,7 +876,7 @@
           ]
         }
       ],
-      "publisher_status": "article_listing_found"
+      "publisher_status": "prior_listing_retained"
     },
     {
       "article_links": [
@@ -1863,7 +1871,7 @@
           ]
         }
       ],
-      "publisher_status": "article_listing_found"
+      "publisher_status": "prior_listing_retained"
     },
     {
       "article_links": [],
@@ -1928,10 +1936,27 @@
         },
         {
           "article_links": 0,
+          "title": "Repository - NUS Law",
+          "url": "https://law.nus.edu.sg/repository/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
           "title": "Search results | Sweet & Maxwell, part of Thomson Reuters | Thomson Reuters",
           "url": "https://www.sweetandmaxwell.co.uk/en-gb/products?sortCriteria=tr_estore_pubdate+desc",
           "year_markers": [
             "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Publications - NUS Law Alumni",
+          "url": "https://law.nus.edu.sg/alumni/publications/",
+          "year_markers": [
+            "2025"
           ]
         }
       ],
@@ -1954,24 +1979,7 @@
         }
       ],
       "publisher_status": "site_accessible_no_article_listing"
-    },
-    {
-      "article_links": [],
-      "feed_items": [],
-      "journal": "Rechtsphilosophie – Zeitschrift für Grundlagen des Rechts (RphZ)",
-      "journal_id": "J165",
-      "pages": [
-        {
-          "article_links": 0,
-          "title": "RphZ - Rechtsphilosophie - Zeitschrift | Nomos Verlag",
-          "url": "https://www.nomos.de/zeitschriften/rphz/",
-          "year_markers": [
-            "2026"
-          ]
-        }
-      ],
-      "publisher_status": "site_accessible_no_article_listing"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

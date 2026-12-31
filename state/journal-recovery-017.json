@@ -2,419 +2,6 @@
   "collected_on": "2026-12-31",
   "items": [
     {
-      "abstract": "Abstract This paper examines the role of public interest litigation in promoting accountability for AI and automated decision-making (ADM) in Australia. Since ADM regulation faces political and geopolitical headwinds, effective governance will have to rely on the enforcement of existing laws. Drawing on interviews with Australian public interest litigators, technology policy activists, and technology law scholars, the paper positions public interest litigation as part of a larger ecosystem for transparency, accountability, and justice with respect to ADM. The paper explores the tactics and strategies of what one participant described as “retrofitting” old laws to ADM. These go beyond creative legal argumentation to encompass practices of community-building, collaboration on theories of change, canny selection of clients and causes of action, and careful alignment of the interests of stakeholders in litigation. Naturally, the paper also contends with the limits of these strategies, and of the Australian legal system. Where limits are, however, capable of being overcome, the paper presents findings on urgent needs: the enabling institutional arrangements without which effective litigation and accountability will falter. The paper is relevant to law and technology scholars; individuals and groups harmed by ADM; public interest litigators and technology lawyers; civil society and advocacy organizations; and policymakers.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Henry Fraser",
-        "Zahra Zsuzsanna Stardust"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1017/lsr.2026.10124",
-      "journal": "Law & Society Review",
-      "journal_id": "J020",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Retrofitters, pragmatists, and activists: public interest litigation for accountable automated decision-making",
-      "url": "https://doi.org/10.1017/lsr.2026.10124"
-    },
-    {
-      "abstract": "Abstract This comment assesses the evidence from four papers on the development process for four breakthrough drugs or treatments. The comment notes that the papers show all the key breakthroughs in the development process were financed either through the National Institutes of Health or various foundations or charities, not drug companies looking to be compensated through patent monopolies. It argues that this evidence suggests patent monopolies are an unnecessary distortion that results in high drug prices and creates perverse incentives. Expanded public funding could replace patent monopolies, allowing new drugs to be sold at free market prices, ending the problem of high drug prices blocking access.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Dean Baker"
-      ],
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1017/jme.2026.10299",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "What Have We Learned About Incentive Mechanisms?",
-      "url": "https://doi.org/10.1017/jme.2026.10299"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Mahmoud Soliman",
-        "Samer Saber",
-        "Mohamed Hatem",
-        "Ibrahim Habib"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s43681-026-01429-0",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Ethical and safe by construction: a unified assurance pipeline for physical AI",
-      "url": "https://doi.org/10.1007/s43681-026-01429-0"
-    },
-    {
-      "abstract": "Abstract Nicholas Vrousalis recognizes that shopping can help train recommendation systems, but denies that shoppers thereby perform labor. An engineer clicks to train a system, whereas a shopper clicks to buy socks. He also considers the labor account redundant because its protections can be justified without classifying shopping as labor. I defend the classification and its usefulness. Organized shopping can reasonably count as labor, and labor institutions offer a developed model for securing fair contracts through collective bargaining. A counterintuitive conclusion deserves scrutiny, although its counterintuitiveness alone cannot settle whether the proposed revision is justified.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Tae Wan Kim"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01220-3",
-      "journal": "Philosophy &amp; Technology",
-      "journal_id": "J151",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Shopping Can Be Labor: A Reply to Nicholas Vrousalis",
-      "url": "https://doi.org/10.1007/s13347-026-01220-3"
-    },
-    {
-      "abstract": "Abstract Computational or machine ethics examines how morality could be implemented in machines and represented computationally. In the cognitive sciences, different architectures (rule-based and connectionist) have been proposed. Nevertheless, such approaches have limitations when incorporating ethical claims. With the rise of artificial intelligence, new ways of simulating moral expertise seem possible, where chatbots can serve as dialogue partners for moral orientation. However, as I will argue, such systems lack a theoretical grounding in metaethics, as do the former approaches. In order to align such systems ethically and ground them conceptually, a topography of moral competence must be developed. By outlining this topography, I will show some directions for further research and how such systems might enhance us morally.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Florian Richter"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11948-026-00634-8",
-      "journal": "Science and Engineering Ethics",
-      "journal_id": "J072",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Limitations of Computational Morality: Can We Morally Enhance Ourselves via AI?",
-      "url": "https://doi.org/10.1007/s11948-026-00634-8"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Cristina Barés Gómez",
-        "Matthieu Fontaine"
-      ],
-      "date": "2026-10-22",
-      "date_source": "openalex",
-      "doi": "10.1007/s11245-026-10508-0",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Abduction by Analogy in Bio-Medical Inquiry",
-      "url": "https://doi.org/10.1007/s11245-026-10508-0"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Keota Fields"
-      ],
-      "date": "2026-10-22",
-      "date_source": "openalex",
-      "doi": "10.1007/s11245-026-10498-z",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Discrimination Without Phenomenal Difference in Schellenberg’s Capacitism",
-      "url": "https://doi.org/10.1007/s11245-026-10498-z"
-    },
-    {
-      "abstract": "This paper aims to show that a neo-Aristotelian version of capacity-first philosophy of mind is fruitfully applied to a question which is specific to philosophy of psychology, namely: What counts as an adequate explanation in psychology? Drawing on Kenny, Glock and Schellenberg, the paper argues that the neo-Aristotelian capacity view is built around a set of criteria for the classification of capacities. All capacities are classified according to (1) possession-, (2) exercise-, (3) vehicle-, (4) opportunity-, (5) enablement- and (6) successful employment- criteria. These classification criteria are used to reconstruct the process of de-intellectualizing explanations of psychological phenomena. De-intellectualization targets theoretical assumptions about the circumstances in which the various criteria for classifying capacities are satisfied. The capacity approach offers a tool for regimenting the process of de-intellectualization. It also illustrates the contrast between de-intellectualization and Dennett’s homuncular functionalism. Rather than offering nothing more than conceptual clarity for debates about the metaphysics and epistemology of mind, the neo-Aristotelian capacity view explains why de-intellectualizing explanations is a feature of adequate explanations in psychology.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Cameron Alexander"
-      ],
-      "date": "2026-10-22",
-      "date_source": "openalex",
-      "doi": "10.1007/s11245-026-10497-0",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Capacity-First Philosophy of Psychology",
-      "url": "https://doi.org/10.1007/s11245-026-10497-0"
-    },
-    {
-      "abstract": "Debates about the extended mind and extended cognition typically focus on the boundaries of cognitive processes and the mechanisms responsible for their realization. This paper develops a different perspective, one that foregrounds the role of dispositional properties such as beliefs, capacities, and abilities. According to the dispositional hypothesis, cases of cognitive extension share a common structure: an entity is credited with a dispositional property whose manifestation is realized by a mechanism that extends beyond the boundaries of that entity. This provides a unified way of understanding otherwise disparate cases of cognitive extension. The dispositional perspective also sheds new light on several familiar issues in the active externalist literature, including cognitive bloat and the criteria used to evaluate putative cases of cognitive extension. More generally, it draws attention to the importance of disposition ascription and the identification of disposition bearers: whether a mechanism qualifies as extended depends not simply on whether it crosses an organismic boundary, but on whether it extends beyond the boundaries of the entity credited with the relevant dispositional property. The resulting framework provides a common basis for understanding both natural and artificial forms of cognitive extension.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Paul Richard Smart"
-      ],
-      "date": "2026-10-22",
-      "date_source": "openalex",
-      "doi": "10.1007/s11245-026-10491-6",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Beyond Skin and Skull: A Dispositional Approach to the Extended Mind",
-      "url": "https://doi.org/10.1007/s11245-026-10491-6"
-    },
-    {
-      "abstract": "In a recent paper, ‘Transcendental Philosophy As Capacities-First Philosophy’ (Schafer 2021 ), Karl Schafer argues that Kant’s critical philosophy places capacities first in both epistemic and explanatory orders of priority. While Schafer remains neutral on the ultimate specification of the explanatory order, he describes Kant as committed to “some sort of metaphysical dependence of the form of the sensible world on the form of our cognitive faculties ” (2020: 676–677; emphasis in the original). This is his reading of such claims as that “nature itself” is “possible in general in the material sense…by means of the constitution of our sensibility”, and “in the formal sense…by means of the constitution of our understanding” [ Prolegomena 4:318].",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "T. A. Pendlebury"
-      ],
-      "date": "2026-10-22",
-      "date_source": "openalex",
-      "doi": "10.1007/s11245-026-10488-1",
-      "journal": "Topoi",
-      "journal_id": "J088",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Capacities-First Philosophy as First Philosophy",
-      "url": "https://doi.org/10.1007/s11245-026-10488-1"
-    },
-    {
-      "abstract": "Abstract Autobiographical memory and the self are closely connected. Autobiographical memories provide the information needed to form and maintain a stable self-model (memory-to-self). The self, in turn, modulates the construction of autobiographical memories during retrieval (self-to-memory). Past research has mainly focused on the former direction of influence. However, self-to-memory dynamics are being increasingly investigated both in neurotypical and neurodivergent individuals. We contribute to this line of research in two ways. First, we elaborate on the self-memory system framework focusing on self-related processes involved in autobiographical memory retrieval. In particular, we distinguish between long-term and situationally activated aspects of the self, as well as between its representational and agentive aspects. Second, we propose a general framework for understanding self-to-memory dynamics in major depressive disorder based on four dimensions of the self: self-coherence (comprising self-coherence proper and self-congruence); self-valence; self-knowledge; and self-control. Based on the characteristics of the self in depression, we propose an outline of the self-to-memory dynamics in individuals with depression, drawing on existing empirical evidence. Additionally, we suggest that our framework, adjusted as needed, could be employed to describe self-to-memory dynamics in other mental health conditions.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Francesco Fanti Rovetta",
-        "Nikolai Axmacher",
-        "Albert Newen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05857-7",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Varieties of self-to-memory dynamics in autobiographical memory: the case of depression",
-      "url": "https://doi.org/10.1007/s11229-026-05857-7"
-    },
-    {
-      "abstract": "Abstract This article draws on the cross-disciplinary literature on risk, uncertainty and precaution to address a central dilemma put forward against precautionary principles. According to this dilemma, weak versions of precautionary principles, which hold that policymakers can justifiably adopt precautionary measures even when they lack certainty of impending harm, fail to justify adopting any precautionary measures. Conversely, strong versions of precautionary principles, which hold that policymakers must adopt precautionary measures whenever they face significant risks of harm, yield contradictory policy prescriptions. The article argues that the proffered defences of precautionary principles provide only a partial solution to this dilemma. The article then demonstrates that a meta-precautionary approach, which applies precautionary reasoning to the prescriptions of precautionary principles, can resolve the dilemma and successfully address further prominent objections put forward against precautionary principles.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Roberto Fumagalli"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05856-8",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "A meta-precautionary solution to the dilemma of precaution",
-      "url": "https://doi.org/10.1007/s11229-026-05856-8"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Douglas Ehring"
-      ],
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11158-026-09802-w",
-      "journal": "Res Publica",
-      "journal_id": "J030",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Against the Anti-History Principle",
-      "url": "https://doi.org/10.1007/s11158-026-09802-w"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Bryanna Moore",
-        "Amy E. Caruso Brown"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11017-026-09772-3",
-      "journal": "Metamedicine",
-      "journal_id": "J059",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Parental reason-giving obligations in pediatrics: who owes what to whom and why?",
-      "url": "https://doi.org/10.1007/s11017-026-09772-3"
-    },
-    {
-      "abstract": "Abstract In philosophical work on the ethics of video games, ludic amoralists argue that acts players perform in games are beyond moral scrutiny. This is chiefly supported by the following arguments: the fictional harm argument, the consequentialist rebuttal, and the moral exploration argument. The fictional harm argument supports ludic amoralism in principle: if all game actions are fictional, none can be immoral. The consequentialist rebuttal supports a defeasible default: if violent games do not reliably produce harmful outcomes, amoralism is the default position. The moral exploration argument provides an aesthetic reason for amoralism: play is beyond moral criticism insofar as the player engages with the game in an aesthetic, exploratory way. Drawing on Waltonian theories of fiction, I argue that players often imagine themselves as performing the fictional acts represented in games, ranging from heroic exploits to morally abhorrent deeds. When players do this, they can come to identify with, to varying degrees, their fictional exploits. Strong identification occurs when players interpret their fictional actions as satisfying real desires, such as the desire to harm others. Using examples from players of violent extremist games, as well as mainstream violent games, I show how such identification can arise in practice. Most importantly, I show that in cases of strong identification, all three justifications for ludic amoralism fail.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Joshua Kelsall"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s10676-026-09931-z",
-      "journal": "Ethics and Information Technology",
-      "journal_id": "J064",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Imagining evil: from violent imaginings to violent extremist video games",
-      "url": "https://doi.org/10.1007/s10676-026-09931-z"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Parker Crutchfield"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s10676-026-09925-x",
-      "journal": "Ethics and Information Technology",
-      "journal_id": "J064",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-22",
-        "crossref_online": "2026-10-22",
-        "openalex": "2026-10-22"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Digital restraints: when AI may override human decisions",
-      "url": "https://doi.org/10.1007/s10676-026-09925-x"
-    },
-    {
       "abstract": "Abstract Many authors who reject the vacuous truth of counterpossibles still adopt a strangeness of impossibility condition (SIC): possible worlds are always closer than impossible ones. Others doubt that SIC holds across the board. I situate the debate between linguistics and other disciplines. Then I weigh considerations of conservativity, systematicity and intuitiveness against counterexamples to SIC and purported theoretical benefits of abandoning SIC. My result is that neither the supporting nor the opposing evidence so far is compelling. The most plausible hypothesis is that SIC holds for a ‘standard resolution’ of the vagueness of counterpossibles, but that it can be overridden by context and pragmatic considerations even when counterpossibles are assessed ‘out of the blue’.",
       "abstract_review": "present_needs_content_review",
       "authors": [
@@ -427,7 +14,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -454,7 +41,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -472,7 +59,7 @@
       "abstract": "Abstract We often support our moral judgements by appealing to independent considerations. According to some approaches in moral epistemology, the best way to understand this support is as evidential . However, it is unclear how some metaethical positions, like expressivism, can be compatible with such a view. For expressivists, moral judgements are desire-like states, which ostensibly are not the sorts of states which can be evidentially supported. In this paper, I argue that expressivists can indeed make sense of relations of evidential support for moral judgements. Drawing on a common sides-stepping expressivist strategy, I argue that expressivists should first focus not on evidential relations themselves but on our thought and talk of the form ‘ e is evidence for p ’. I then appeal to a form of epistemic expressivism, according to which such claims express complex non-cognitive attitudes or normative perspectives about standards that make it permissible to judge that p given e . This approach allows expressivists to reinterpret questions about what evidential relations between evidence e and moral judgements that p are as first-order normative questions about which standards not ruled out by acceptable normative perspectives make it permissible to judge that p given e . Responses to these first-order questions should be, in principle, compatible with expressivist second-order accounts of moral thought and talk. Finally, to show that this first-order interpretation is plausible, I outline a version of evidential explanationism along those lines.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Rosiane Dantas Pacheco"
+        "Rodrigo Valencia Pacheco"
       ],
       "crossref_subtype": "",
       "date": "2026-10-22",
@@ -481,7 +68,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -508,7 +95,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -535,7 +122,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -562,7 +149,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -589,7 +176,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -616,7 +203,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -643,7 +230,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -716,6 +303,33 @@
       "journal": "Zeitschrift für Praktische Philosophie",
       "journal_id": "J142",
       "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Sexueller Zugang aus der Ferne",
+      "url": "https://doi.org/10.22613/zfpp/13.1.1"
+    },
+    {
+      "abstract": "Kristeva’s abjection theory is a popular framework for grappling with leaking bodies. Yet while exploring the significance of women's involuntary urination during sport, abject theory's insistence that pissing oneself must be identity shattering failed to convince us. Indeed, some women find pissing themselves to be identity forming as it marks the threshold beyond which one becomes a ‘serious’ athlete. Drawing on Sedgwick, we frame abjection as strong theory—able to explain some aspects of the experience well but unable to account for other aspects. To supplement our approach, we draw on sexuality studies for inspiration regarding how to approach involuntary urination during sport through weak theory. Rather than trying to proffer a totalizing explanation, weak theory foregrounds near and specific phenomena, allowing for variation and complexity. In this case, weak theory is analytically useful as it allows us to consider women's diverse responses to urinary leakages alongside mainstream cultural responses (disgust at the leaky body) and subcultural sporting norms (prioritization of sport performance). Further, weak theory allows us to attend to the gendered specificities of peeing in sport. Drawing on interviews with women strength athletes, we question what women's responses to their nuanced, specific experience of peeing themselves while resistance training tells us about women's place in sport and their bodily capacities. Ultimately, we argue that far from being abject, bodily leaks can be transformative, creating new subjectivities and new understandings of what women's bodies are capable of: namely, being simultaneously strong, beautiful, and leaky. This article contributes a grounded exploration of the limits of abjection theory by highlighting the necessity of considering cultural context and specific phenomena, arguing that weak theory is a useful lens through which to do so.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Bridgette Desjardins",
+        "Jean Ketterling"
+      ],
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1177/14647001261491251",
+      "journal": "Feminist Theory",
+      "journal_id": "J074",
+      "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-21",
@@ -727,30 +341,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Sexueller Zugang aus der Ferne Sexual access from a distance",
-      "url": "https://doi.org/10.22613/zfpp/13.1.1"
-    },
-    {
-      "abstract": "Kristeva’s abjection theory is a popular framework for grappling with leaking bodies. Yet while exploring the significance of women's involuntary urination during sport, abject theory's insistence that pissing oneself must be identity shattering failed to convince us. Indeed, some women find pissing themselves to be identity forming as it marks the threshold beyond which one becomes a ‘serious’ athlete. Drawing on Sedgwick, we frame abjection as strong theory—able to explain some aspects of the experience well but unable to account for other aspects. To supplement our approach, we draw on sexuality studies for inspiration regarding how to approach involuntary urination during sport through weak theory. Rather than trying to proffer a totalizing explanation, weak theory foregrounds near and specific phenomena, allowing for variation and complexity. In this case, weak theory is analytically useful as it allows us to consider women's diverse responses to urinary leakages alongside mainstream cultural responses (disgust at the leaky body) and subcultural sporting norms (prioritization of sport performance). Further, weak theory allows us to attend to the gendered specificities of peeing in sport. Drawing on interviews with women strength athletes, we question what women's responses to their nuanced, specific experience of peeing themselves while resistance training tells us about women's place in sport and their bodily capacities. Ultimately, we argue that far from being abject, bodily leaks can be transformative, creating new subjectivities and new understandings of what women's bodies are capable of: namely, being simultaneously strong, beautiful, and leaky. This article contributes a grounded exploration of the limits of abjection theory by highlighting the necessity of considering cultural context and specific phenomena, arguing that weak theory is a useful lens through which to do so.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Bridgette M. Desjardins",
-        "Jean Ketterling"
-      ],
-      "date": "2026-10-21",
-      "date_source": "openalex",
-      "doi": "10.1177/14647001261491251",
-      "journal": "Feminist Theory",
-      "journal_id": "J074",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-21"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "‘Why are girls lifting that heavy if it makes that happen?’: From abjection to a weak theory of ‘pissing yourself’ in sport",
+      "title": "‘Why are girls lifting that heavy if it makes\n                    that\n                    happen?’: From abjection to a weak theory of ‘pissing yourself’ in sport",
       "url": "https://doi.org/10.1177/14647001261491251"
     },
     {
@@ -926,7 +517,7 @@
       "journal": "Analytic Philosophy",
       "journal_id": "J098",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-21",
         "crossref_online": "2026-10-21",
@@ -944,9 +535,9 @@
       "abstract": "ABSTRACT The determination of death by neurologic criteria (brain death) has increasingly become a topic of controversy. Here we address a question that provokes clinical ethics consultations and scholarly debate: “how should objections to the declaration of neurologic death be handled?” While much of the discourse on this question has focused on the legitimacy of the criteria for brain death determinations or the motivations of individuals' objections to declarations of death, our analysis addresses a deeper issue inherent in the conflicts in clinical settings. We argue that some objections to brain death cannot be explained away as grief, misunderstanding, or different religious beliefs. Rather, tensions between worldviews—fundamental standpoints or lenses through which humans experience and conceptualize the world around them—may drive conflicts around brain death. In what follows, we introduce the concept of worldview silencing as a means of recognizing the injustice that can occur when brain death objections grounded in alternative ontologies of death are unfairly dismissed or disrespected. Ultimately, we contend that the concept of worldview silencing offers moral guidance for just recognition of objections to brain death in practice, education, and policy.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Jennifer L. McCurdy",
+        "J. H. McCurdy",
         "Amanda Hine",
-        "Georgina Campelia"
+        "Georgina D. Campelia"
       ],
       "crossref_subtype": "",
       "date": "2026-10-21",
@@ -955,7 +546,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-21",
         "crossref_online": "2026-10-21",
@@ -980,10 +571,10 @@
       "date": "2026-10-21",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70076",
-      "journal": "The Modern Law Review",
+      "journal": "Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-21",
         "crossref_online": "2026-10-21",
@@ -1002,19 +593,23 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Anil Gupta",
-        "Raja Rosenhagen"
+        "T. Raja Rosenhagen"
       ],
       "date": "2026-10-21",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/0020174x.2026.2751143",
       "journal": "Inquiry",
       "journal_id": "J089",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
         "openalex": "2026-10-21"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Ori Beck on reformed empiricism",
@@ -1027,21 +622,450 @@
         "Fintan Mallory"
       ],
       "date": "2026-10-21",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/0020174x.2026.2751136",
       "journal": "Inquiry",
       "journal_id": "J089",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
         "openalex": "2026-10-21"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Abstraction and the Value Form",
       "url": "https://doi.org/10.1080/0020174x.2026.2751136"
+    },
+    {
+      "abstract": "This article investigates the relationship between democracy and science and explores its significance for philosophical debate. We argue that questions concerning democracy-science affinities are not merely conceptual but frequently rest on causal assumptions. To clarify these assumptions, we distinguish between conceptual and causal arguments, positive and negative accounts of democracy's effects on science, and competing explanations of the mechanisms linking the two. We then subject these claims to empirical scrutiny through a large-N quantitative study employing advanced social scientific methods and different operationalisations of democracy. Our findings reveal a robust positive causal relationship between democracy and science across democracy indices. Moreover, scientific development is associated not only with particular democratic features but with all major measures, suggesting that the effect is attributable to democracy broadly rather than to isolated institutional components. These results lend support to philosophical positions that regard democracy as conducive to scientific advancement while challenging accounts that emphasise negative democracy-science relations. More broadly, the article demonstrates the value of integrating philosophical analysis with rigorous empirical research. We contend that philosophers should take causal evidence seriously when advancing their arguments and that social scientists can contribute to philosophical inquiry by developing measures tailored to testing its empirical premises.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Cathrine Holst",
+        "Tore Wig"
+      ],
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1080/0020174x.2026.2744691",
+      "journal": "Inquiry",
+      "journal_id": "J089",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The affinities between democracy and science",
+      "url": "https://doi.org/10.1080/0020174x.2026.2744691"
+    },
+    {
+      "abstract": "Abstract Disabled people continue to experience social exclusion and denial of meaningful belonging despite legal commitments to independent living and autonomy. This paper brings disability studies, legal scholarship and philosophical debates around a right against social deprivation into conversation. We argue that the concepts of social access needs and social contribution needs provide a valuable framework for identifying harms that existing disability rights and human rights approaches often fail to recognise or adequately address. At the same time, rather than simply applying the right against social deprivation to disability, we contend that disability offers a critical lens through which the right itself must be rethought. Drawing on critical disability studies, we foreground interdependence, care, relationality and vulnerability, while exposing ableist assumptions that may shape theorising in this area. Through engagement with disability law and rights frameworks, we explore the potential of this dialogue to reconfigure understandings of rights, responsibility and justice.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Beverley Clough",
+        "Jonathan Herring"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s1744552326100688",
+      "journal": "International Journal of Law in Context",
+      "journal_id": "J125",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Disability, relationships and a right against social deprivation",
+      "url": "https://doi.org/10.1017/s1744552326100688"
+    },
+    {
+      "abstract": "Abstract Bernard Williams’s account of regret contains a lacuna with respect to the appropriate emotion for contributors to feel in response to faultless group harms. While he delineates ‘agent-regret’ for agents faultlessly causing harm and ‘spectator-regret’ for observers, neither suffices for individuals who unintentionally or unforeseeably contribute to harms resulting from group actions. This paper investigates the fitting emotion for such cases. I contend that contributors occupy ‘as-if positions’ in that they are quasi-agents in virtue of their own contributions and quasi-spectators owing to others’ roles. This dual standpoint generates a ‘biperspective’ that calls for a distinct form of regret, which is reducible to neither agent-regret nor spectator-regret but synthesises elements of both. I term this distinct form ‘biperspectival regret’. Taking the appropriateness of emotions to depend on their formal objects, I formulate the formal object of biperspectival regret as the ‘comparative disvalue of group harm to which one faultlessly contributed’. Because this formal object corresponds to the defining features of faultless group harms, I argue that biperspectival regret is the warranted emotion for contributors to experience in such scenarios.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ahmet Gönüllü"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s003181912610165x",
+      "journal": "Philosophy",
+      "journal_id": "J145",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Biperspectival Regret: The Appropriate Emotion for Faultless Group Harm",
+      "url": "https://doi.org/10.1017/s003181912610165x"
+    },
+    {
+      "abstract": "Abstract This article develops the concept of delegated gatekeeping to explain regulatory systems where a primary gatekeeper (the “principal”) delegates revocable roles of support withholder or provider to other gatekeepers (“agents”). Delegation requires that agents assume non-traditional gatekeeping roles such as reputational stewardship (safeguarding the principal’s reputational capital). To illustrate delegated gatekeeping concretely, this article conducts a detailed case study of the London Stock Exchange’s Alternative Investment Market (“AIM”). It argues that reputational incentives can partially alleviate agent gatekeepers’ conflicts of interest, and that these incentives have strengthened on AIM relative to historic levels.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jonathan Chan"
+      ],
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0008197326101755",
+      "journal": "The Cambridge Law Journal",
+      "journal_id": "J121",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Delegated Gatekeeping: A Study of the Alternative Investment Market (“AIM”)",
+      "url": "https://doi.org/10.1017/s0008197326101755"
+    },
+    {
+      "abstract": "Abstract Socio-legal scholarship increasingly conceptualizes legal consciousness as relational, yet research has focused primarily on how individuals’ understandings of law are shaped through interpersonal interactions and social relationships. Less attention has been paid to how broader cultural beliefs circulating within political-economic systems shape whether – and how – individuals invoke or refrain from invoking law when interpreting everyday experiences. We extend relational legal consciousness scholarship by examining how macro-level cultural beliefs structure meaning-making about digital data privacy in the United States. We analyze data from a survey experiment in which 600 respondents evaluated vignettes describing secondary uses of personal data by government and private corporations for different motives. Quantitative analyses of 2,555 vignette evaluations show that perceived acceptability varies systematically by both actor and motive. Interpretive analysis of open-ended responses reveals that participants draw on multiple cultural beliefs – including everyday expectations of legality, market logics, institutional trust, and narratives of technological inevitability – when evaluating these practices. By showing how cultural beliefs related and unrelated to law and legality work together to shape everyday interpretations of privacy encroachments, we extend relational legal consciousness scholarship beyond interpersonal relationships to encompass the broader cultural environment in which legal meaning-making occurs. We further demonstrate that this relational dynamic has political-economic consequences: a diverse range of cultural beliefs – not only narratives of commodification and technological inevitability – can normalize, conditionally legitimate, or challenge the data practices associated with informational capitalism.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Vasundhara Kaul",
+        "Robin Stryker"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/lsr.2026.10128",
+      "journal": "Law &amp; Society Review",
+      "journal_id": "J020",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Relational legal consciousness in the age of informational capitalism: how Americans make sense of data privacy",
+      "url": "https://doi.org/10.1017/lsr.2026.10128"
+    },
+    {
+      "abstract": "Abstract This article documents changes in the racial taxonomies that shaped how Canadian state institutions governed the immigration and citizenship of South Asian populations between 1900 and 1960. Drawing on extensive archival research, it analyzes three bodies of bureaucratic correspondence to illustrate how these practices of governance were conditioned by racial and legal categories that acquired their varied logics and scales from the shifting dynamics of anti-Asian racism as well as the exigencies of governing anti-colonial Indian groups in Canada. This article documents how bureaucratic actors interpreted and deployed an array of legal categories to negotiate the complex political status of Indians in Canada, who were, until 1947, classified as British subjects but legally precluded from entering Canada or acquiring citizenship there. By tracking changes in how South Asian populations have been classified and governed as “Asiatic,” “Oriental,” and “Asian,” it also reveals the contingent scale and dimensions of such racial categories as they have been embedded in law. This article ultimately demonstrates that correspondence between bureaucratic officials was not incidental to the state’s legal authority over immigration but, rather, was formative of how state institutions undertook and negotiated the racial governance of South Asian populations in Canada.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Bonar Buffam"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/lsi.2026.10174",
+      "journal": "Law &amp; Social Inquiry",
+      "journal_id": "J167",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Differences of Scale: Racial Taxonomies and the Legal Governance of South Asian Populations in British Columbia, 1900–60",
+      "url": "https://doi.org/10.1017/lsi.2026.10174"
+    },
+    {
+      "abstract": "Abstract Modern shareholder primacy is commonly justified by reference to an equilibrium famously articulated by Milton Friedman: business may pursue profits provided it operates “within the rules of the game.” The legitimacy of shareholder–oriented governance thus depends on effective legal mechanisms capable of constraining harmful profit-seeking. This Article argues that corporate sanctioning regimes play a constitutive role in sustaining that equilibrium and in structuring the relationship between shareholder-oriented corporate purpose and stakeholder protection. Drawing on examples from EU competition enforcement, benefit–based attribution models of corporate criminal liability in the United States and Finland, and the organizational failure-to-prevent regime exemplified by the UK Bribery Act, the Article shows how sanctioning regimes institutionalize competing conceptions of the corporation as an economic instrument or as an organizational actor. Economically calibrated liability models reflect a conception of the corporation primarily as an economic instrument, framing compliance in instrumental terms and narrowing the boundaries of corporate accountability. By contrast, organizationally informed liability models embed responsibility in internal governance structures and preventive capacities. The Article conceptualizes this development as an emerging organizational turn in corporate sanctioning in which liability increasingly serves to shape internal corporate governance, encourage the prevention of harm, and protect stakeholders. It thereby conditions the legitimacy of corporate profit-seeking and redefines the institutional role of corporate sanctions in shaping corporate responsibility.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Heli Korkka-Knuts"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/glj.2026.10249",
+      "journal": "German Law Journal",
+      "journal_id": "J126",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Organizational Turn in Corporate Sanctioning Regimes: Rebalancing Profit–Seeking and Stakeholder Protection",
+      "url": "https://doi.org/10.1017/glj.2026.10249"
+    },
+    {
+      "abstract": "Abstract I argue that questions can be transmitted through asking just as beliefs are transmitted through testimony. Just as we rely on testifiers to assert only when their epistemic position is good enough, so (I argue) we rely on queriers to ask questions only if they are in a position to know that the question is sound, which guarantees that the asked question has an answer. Along the way, I argue against the view that we can only ask questions of people who (we know) know the answer to our questions. A recurring theme of the paper is that we learn about the norms for asking not just in those cases in which we straightforwardly comply with or violate them, but also by the ways we creatively deviate from the norms to accomplish our conversational goals.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Christopher Willard-Kyle"
+      ],
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2026.10144",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Asking Questions Aloud: A Case for Interrogative Transmission",
+      "url": "https://doi.org/10.1017/epi.2026.10144"
+    },
+    {
+      "abstract": "Abstract The question who (or which things) are the agents has attracted a very wide range of different answers. For some, only humans can satisfy the necessary conditions for agency; others extend the concept to a wide range of animals or even plants; and some believe there are also agents outside the biological realm. Do these different answers constitute substantively different views about the same question? Or are the disagreements really terminological ones, at root, owed to different ‘definitions’ of agency? In this paper, I try to provide examples both of disputes which do, and disputes which do not seem amenable to this sort of terminological deflation. I then try to diagnose the difference, by offering a view about how we must think about the concept of agency if it is to play a role in genuinely substantive disagreement, combining Susan Carey’s idea that agency is a ‘core concept’ with an externalist account of how the concept must work, if it is to figure in thoroughly substantive disputes about who the agents are.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Helen Steward"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-21",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11229-026-05863-9",
+      "journal": "Synthese",
+      "journal_id": "J087",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-21",
+        "crossref_online": "2026-10-21",
+        "openalex": "2026-10-21"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Who are the agents?",
+      "url": "https://doi.org/10.1007/s11229-026-05863-9"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Jean-Marc Durand-Gasselin"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0189",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Habermas et ses perspectives. Une nécrologie pour l’avenir",
+      "url": "https://doi.org/10.3917/cite.107.0189"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Gérard Raulet"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0185",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Un dialogue interrompu",
+      "url": "https://doi.org/10.3917/cite.107.0185"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Valéry Pratt"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0181",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Une rencontre avec le penseur cosmopolitique",
+      "url": "https://doi.org/10.3917/cite.107.0181"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Clotilde Nouët"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0177",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Défendre la démocratie, avec et au-delà d’Habermas",
+      "url": "https://doi.org/10.3917/cite.107.0177"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Marie-Anne Lescourret"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0175",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "« 50 ans de philosophie allemande… »",
+      "url": "https://doi.org/10.3917/cite.107.0175"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Stéphane Haber"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0171",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Une trajectoire qui éveille certaines perplexités",
+      "url": "https://doi.org/10.3917/cite.107.0171"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Jean-Marc Ferry"
+      ],
+      "date": "2026-10-20",
+      "date_source": "crossref",
+      "doi": "10.3917/cite.107.0167",
+      "journal": "Cités",
+      "journal_id": "J136",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-20",
+        "crossref_created": "2026-10-20",
+        "openalex": "2026-10-20"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Hommages « anecdotiques » à mon maître en philosophie",
+      "url": "https://doi.org/10.3917/cite.107.0167"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

@@ -2,6 +2,23 @@
   "collected_on": "2026-12-31",
   "journals": [
     {
+      "article_links": [],
+      "feed_items": [],
+      "journal": "Rechtsphilosophie – Zeitschrift für Grundlagen des Rechts (RphZ)",
+      "journal_id": "J165",
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "RphZ - Rechtsphilosophie - Zeitschrift | Nomos Verlag",
+          "url": "https://www.nomos.de/zeitschriften/rphz/",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "site_accessible_no_article_listing"
+    },
+    {
       "article_links": [
         {
           "listing_url": "https://www.mohrsiebeck.com/zeitschrift/juristenzeitung-jz/aktuelles-heft/",
@@ -112,7 +129,7 @@
           ]
         }
       ],
-      "publisher_status": "article_listing_found"
+      "publisher_status": "prior_listing_retained"
     },
     {
       "article_links": [],
@@ -147,7 +164,7 @@
           ]
         }
       ],
-      "publisher_status": "article_listing_found"
+      "publisher_status": "prior_listing_retained"
     },
     {
       "article_links": [
@@ -441,5 +458,5 @@
       "publisher_status": "article_listing_found"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

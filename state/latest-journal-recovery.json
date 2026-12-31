@@ -1,8 +1,8 @@
 {
   "collected_on": "2026-12-31",
-  "count": 1162,
+  "count": 1326,
   "meaning": "Candidate recovery inventory, not formal introductions. Apply current DOI and publisher-only ledger, substantive selection, and content verification.",
-  "run_id": "52944635856",
+  "run_id": "52946227971",
   "shards": [
     "journal-recovery-001.json",
     "journal-recovery-002.json",
@@ -33,7 +33,11 @@
     "journal-recovery-027.json",
     "journal-recovery-028.json",
     "journal-recovery-029.json",
-    "journal-recovery-030.json"
+    "journal-recovery-030.json",
+    "journal-recovery-031.json",
+    "journal-recovery-032.json",
+    "journal-recovery-033.json",
+    "journal-recovery-034.json"
   ],
   "window_start": "2026-10-02"
 }

@@ -2,474 +2,6 @@
   "collected_on": "2026-12-31",
   "items": [
     {
-      "abstract": "Abstract While Sweden’s sociotechnical identity relies on a firm foundation of the welfare state and a frontrunner status, its artificial intelligence (AI) trajectory increasingly clashes with global market realities. Analyzing interviews with 13 professionals across the industrial, governmental, and security sectors, this article investigates the reconfiguration of competing Swedish sociotechnical imaginaries. Findings demonstrate a shift from an administrative welfare focus toward a security-driven enclosure. Navigating the friction between mundane “weak” regulations and speculative “strong” futures, practitioners engage in “strategic oscillation”, alternating between framing AI as an unstoppable, deterministic force and as a neutral, steerable tool. Within this evolving imaginary, “ethicalization” functions as a performative speech act engineered to establish normative legitimacy. By mapping the discursive mechanisms driving the European debate on digital sovereignty versus digital resilience, this article contributes to the broader empirical study of AI practitioners within sociotechnical frameworks. Specifically, it advances research on competing Nordic imaginaries by exposing the structural friction between geopolitical technological acceleration and the preservation of a high-trust welfare state.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Irja Malmio",
-        "Misse Wester"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03383-1",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Death by a thousand papercuts: professionals’ imaginaries on ethicalization and technological determinism of AI in Sweden",
-      "url": "https://doi.org/10.1007/s00146-026-03383-1"
-    },
-    {
-      "abstract": "Abstract Debates surrounding generative AI and creativity have largely focused on artifacts: who or what produced a given image or text, whether machine outputs qualify as art, and how authorship and value should be understood. Drawing on aesthetics, craft theory, anthropology, human–computer interaction, hybrid craft, digital fabrication, and rematerialization, this article argues that art has historically involved two intertwined dimensions. Artistic forms stabilize and transmit meaning through artifacts, whereas artistic becoming refers to the developmental and transformative processes through which new possibilities of perception, interpretation, and experience emerge, in makers, in recipients, and in cultures. The article’s central claim is a decoupling thesis: for most of history these dimensions were contingently coupled, since producing sophisticated forms required the maker’s becoming, and generative AI loosens this coupling by enabling such forms to emerge without the specific developmental pathways that traditionally conditioned them. Rather than signaling the disappearance of creativity, the decoupling relocates to new sites and makes visible dimensions of artistic practice that the demands of production long obscured. The article situates generative AI within a longer history of hybridization and distributed creativity, develops the decoupling thesis across these three levels, and defends a normative orientation: under conditions of symbolic abundance, the creative practices most worth pursuing are those that route generative fluency back into embodied, situated experience.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Amit Raphael Zoran"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03379-x",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "More than we can make: generative AI, artistic forms, and artistic becoming",
-      "url": "https://doi.org/10.1007/s00146-026-03379-x"
-    },
-    {
-      "abstract": "Abstract As news organisations adopt artificial intelligence (AI), they face growing pressure to be transparent about when and how it is used—yet practical approaches remain uneven. This paper examines AI transparency through an in-depth case study of the Financial Times (FT). Drawing on 13 semi-structured interviews with 12 senior managers across editorial, product, data science, and communications, together with internal documents, we show that the FT approaches transparency as a hybrid of policy, process, and practice, framed by a desire to safeguard both internal and external trust. Transparency is calibrated to context: internally, AI use is signposted in tools and reinforced through training and personal accountability; externally, the prominence of disclosure scales with system autonomy and editorial oversight, with stronger labelling for no-human-in-the-loop features than for AI-assisted, journalist-edited outputs. We identify nine factors that shape audience-facing disclosure—legal/provider requirements, industry benchmarking, nature of the task, human oversight, system novelty, audience expectations, perceived risk, commercial sensitivities, and design constraints—and five crosscutting challenges, including site-wide consistency (especially on mobile) and potential “transparency backfire.” Conceptually, our analysis links AI transparency to isomorphic pressures and to intersecting institutional logics. We argue that AI transparency in news is best understood as a spectrum, evolving with technological advancements, commercial, professional and ethical considerations and shifting audience attitudes.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Liz Lohn",
-        "Felix M. Simon"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03369-z",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Tricky trade-offs on a transparency spectrum: how the Financial Times approaches transparency about AI use in news",
-      "url": "https://doi.org/10.1007/s00146-026-03369-z"
-    },
-    {
-      "abstract": "Abstract As millions of users increasingly incorporate artificial intelligence (AI) chatbots into their daily lives, scholars have begun to explore the relationships users form with these AI companions. Research on these synthetic relationships suffers from a lack of knowledge about the features of AI companions and how these features may contribute to the development of synthetic relationships. Guided by a theory-driven feature inventory that was based on stage models of relationship formation, this study employed systematic observations and structured interviews with the 20 most popular AI companions to determine how their features may relate to various stages in the formation of synthetic relationships. The results revealed differences between AI companions based on the distinct roles they fulfill. While friendbots displayed more features that are aimed at establishing new behavioral routines for users to engage with the AI companion, assistantbots had more features that integrate the AI companion in users’ digital lives to allow engagement during users’ established routines. The present work suggests that having features to support all stages of the relationship formation can theoretically make AI companions more suitable for intimate interactions.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Ezgi Dede",
-        "Hande Sungur",
-        "Jeroen S. Lemmens",
-        "Jochen Peter"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03368-0",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Interview with the AI: a quantitative analysis of AI companions’ relationship formation features",
-      "url": "https://doi.org/10.1007/s00146-026-03368-0"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Uğur Kocager",
-        "Ebru Yetiskin"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03361-7",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Algorithmic canonization: AI and art history through an Asian lens",
-      "url": "https://doi.org/10.1007/s00146-026-03361-7"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Valeriu Ungureanu"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03352-8",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "The 3×2A framework: a profile-based interpretive approach to human–AI coevolution and adaptive governance",
-      "url": "https://doi.org/10.1007/s00146-026-03352-8"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Niti Khandelwal Garg",
-        "Geethanjali Kher"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-03",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03347-5",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-03",
-        "crossref_online": "2026-10-03",
-        "openalex": "2026-10-03"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Understanding the AI and subjective well-being relationship: the influence of macroeconomic factors in Asian economies",
-      "url": "https://doi.org/10.1007/s00146-026-03347-5"
-    },
-    {
-      "abstract": "In interpersonal morality, the so-called “right to do wrong” does not provide one moral cover to violate the rights of others. Many believe, however, that one’s institutional role can change this. In particular, leading political philosophers such as David Estlund, Anna Stilz, and Jonathan Quong argue that public officials acting on behalf of a legitimate state can have a more robust right to do wrong than if they were merely acting in their capacity as private individuals. After reviewing the boundaries of the right to self-determination, I critically assess their arguments and conclude that state officials have no more of a right to do wrong than the rest of us.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Christopher Heath Wellman"
-      ],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.16995/pp.29183",
-      "journal": "Political Philosophy",
-      "journal_id": "J027",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Self-Determination and the Right to Do Wrong",
-      "url": "https://doi.org/10.16995/pp.29183"
-    },
-    {
-      "abstract": "When citizens deliberate, they aim at truth, weighing reasons and evidence to figure out which decisions are correct. Many theorists infer that the justification of deliberative democracy must therefore be, at least partly, epistemic. I call this the “epistemic inference” and argue that it fails. It conflates the aim of an activity (i.e., what participants intend to achieve within a practice) with its purpose (i.e., what makes the practice worth having). Deliberators must aim at truth, yet the point of deliberation need not be epistemic. Instead, it can lie in purely procedural values such as respect, equality, and freedom. Proceduralists can thus accept that deliberation aims at truth without conceding that its justification must be epistemic.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Michael Hannon"
-      ],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.16995/pp.27807",
-      "journal": "Political Philosophy",
-      "journal_id": "J027",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Debate: Why Exchange Reasons? Rejecting the Epistemic Inference",
-      "url": "https://doi.org/10.16995/pp.27807"
-    },
-    {
-      "abstract": "ABSTRACT The syntactic interpretation of mathematics (SIM) refers to the view that interprets mathematical propositions as true expressions solely by virtue of the syntactical conventions governing the use of those expressions and not by corresponding to objective mathematical facts. This view, exemplified by the Vienna Circle and particularly Rudolf Carnap, is the target of Gödel's sustained critique and his defence of mathematical realism and intuition. I analyse Gödel's central arguments against SIM: the arbitrariness and asymmetry arguments, which challenge the notion that mathematics is contentless, and the circularity argument, which concerns the role of consistency proofs. I also examine two contemporary defences of Carnap: one appealing to dependable rather than provable consistency, and another recasting Carnap's project as transforming justificatory questions into pragmatic choices of linguistic frameworks. I contend that both defences fail to fulfil the original philosophical ambitions of the syntactic view, and that this failure indirectly bolsters the case for mathematical realism.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Long Chen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-02",
-      "date_source": "crossref_online",
-      "doi": "10.1111/theo.70124",
-      "journal": "Theoria",
-      "journal_id": "J094",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-02",
-        "crossref_online": "2026-10-02",
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Syntax and Intuition: On Gödel's Critique of Carnap",
-      "url": "https://doi.org/10.1111/theo.70124"
-    },
-    {
-      "abstract": "Abstract In prominent legal historical works, Michael Clanchy and Stephen D. White constructed an important paradigm for medieval dispute settlement by adapting the phrase “law and love” from the Anglo-Norman Leges Henrici Primi . Yet, rarely has this aphorism’s background been explored. This article argues that “love or law” has roots in Viking-Age Scandinavia, where this Old Norse terminology represented a unique dynamic of dispute resolution revolving around harsh “law” pressuring parties to make “love” settlements outside of court. Contrasting sharply with Anglo-Saxon disputing norms centered on formal compensation tariffs, “love or law” found its way to England’s tenth-century Danelaw, first recorded in the Wantage Code. This alliterative pair continues in English writings, while “love-days” become a major cultural feature, and more broadly, the dynamic of threateningly punitive “law” inducing “love” agreements appears in action within early common law case records. In ways that recollect Icelandic and Danelaw practices, negotiated compensation occurring “under the shadow of law” may have been a major feature of medieval English dispute as hinted by our surviving sources. Scandinavian dispute concepts, occasionally coined by unique “love or law” vocabulary, may have had a subtle yet profound influence on some of the grounding assumptions of English common law.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Jake A. Stattel"
-      ],
-      "date": "2026-10-02",
-      "date_source": "crossref_online",
-      "doi": "10.1017/s0738248026101850",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-02",
-        "crossref_online": "2026-10-02",
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Love or Law: Viking Foundations of Medieval English Dispute Settlement",
-      "url": "https://doi.org/10.1017/s0738248026101850"
-    },
-    {
-      "abstract": "Abstract Rachael Wiseman (2019) has challenged the standard understanding of Wittgenstein’s Blue Book discussion of ‘two different cases in the use of the word “I”’. Wittgenstein is standardly read as identifying an important distinction between the use of ‘I’ as object, which involves the recognition of a person and is vulnerable to errors of misidentification, and the use of ‘I’ as subject, which involves no recognition of a person and is immune to error through misidentification. Wiseman argues that Wittgenstein does not in fact endorse such a distinction but warns against it. She contends that the standard interpretation ignores the context of the passage in the Blue Book discussion of solipsism and that it misunderstands the nature of self-consciousness. This paper defends the standard reading of Wittgenstein against Wiseman’s revisionary interpretation. It shows how it fits with his discussion of solipsism. And it defends the conception of self-consciousness it involves.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "William Child"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-02",
-      "date_source": "crossref_online",
-      "doi": "10.1017/s0031819126101557",
-      "journal": "Philosophy",
-      "journal_id": "J145",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-02",
-        "crossref_online": "2026-10-02",
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Wittgenstein and Immunity to Error Through Misidentification",
-      "url": "https://doi.org/10.1017/s0031819126101557"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.1017/psa.2025.10170",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "PSA volume 93 issue 4 Cover and Back matter",
-      "url": "https://doi.org/10.1017/psa.2025.10170"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.1017/psa.2025.10169",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "PSA volume 93 issue 4 Cover and Front matter",
-      "url": "https://doi.org/10.1017/psa.2025.10169"
-    },
-    {
-      "abstract": "Abstract Patents listed in the US Food and Drug Administration’s (FDA) Orange Book can delay generic competition, yet little is known about how often patents are removed before expiration or why these delistings occur. We reviewed Orange Book records from 1998 through 2024 to identify patents removed before their expiration dates, classified patents according to the subject matter of their claims and assessed potential reasons for delisting using patent litigation and prosecution databases, FDA records, and Federal Trade Commission (FTC) actions. Among 9,980 patents listed during the study period, 535 (5%) were delisted before expiration. Only 71 (13%) claimed active ingredients; most delisted patents instead covered methods of use (177, 38%), formulations (167, 36%), or delivery devices (75, 16%). Potential reasons for delisting included potential invalidation in litigation (226, 42%), product discontinuation (207, 39%), and patent reexamination or reissue (60,11%). Orange Book patent delistings predominantly involved secondary patents rather than active-ingredient patents. Greater clarity and oversight regarding Orange Book listing requirements could reduce questionable listings and unnecessary barriers to generic competition.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Lily Kirby-Rivera",
-        "William Feldman",
-        "Myongjin Kim",
-        "Georgia Kosmopoulou",
-        "Aaron Seth Kesselheim",
-        "S. Sean Tu"
-      ],
-      "date": "2026-10-02",
-      "date_source": "crossref_online",
-      "doi": "10.1017/jme.2026.10292",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-02",
-        "crossref_online": "2026-10-02",
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Delisted Patents on Pharmaceuticals, 1998–2024",
-      "url": "https://doi.org/10.1017/jme.2026.10292"
-    },
-    {
-      "abstract": "Abstract The US Food and Drug Administration (FDA) has historically exercised substantial regulatory flexibility to adjust the type, amount, and quality of evidence necessary to support drug approval for areas of unmet need. Our objective was to characterize how FDA officials described and justified regulatory flexibility in recent public statements. We conducted a thematic analysis of quotations related to regulatory flexibility from 31 FDA officials published in Pink Sheet and STAT, two leading news sources covering FDA, from January 2021 to June 2024. In these statements, FDA officials typically justified prioritizing patient access to promising treatments over certainty regarding efficacy at the time of approval, even outside the accelerated approval pathway. Regulators also highlighted confirmatory studies conducted after accelerated approval as important for establishing drug efficacy. However, they recognized challenges to their completion, including insufficient industry incentives and FDA enforcement, and were reticent to interpret failed studies as evidence of failed drugs. Overall, in public statements from 2021–2024, FDA officials acknowledged challenges posed by regulatory flexibility but publicly justified its broad use to improve patient access for serious diseases despite even extended uncertainty. Under the Trump Administration, many officials have changed but efforts to advance regulatory flexibility continue.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Tiffany E. Jiang",
-        "Julia S. Etkin",
-        "Kennedy Caldwell",
-        "Emily Zhang",
-        "Sejin Lee",
-        "Joseph S. Ross",
-        "Reshma Ramachandran",
-        "Holly Fernandez Lynch"
-      ],
-      "date": "2026-10-02",
-      "date_source": "crossref_online",
-      "doi": "10.1017/jme.2026.10290",
-      "journal": "Journal of Law, Medicine &amp; Ethics",
-      "journal_id": "J068",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-02",
-        "crossref_online": "2026-10-02",
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "US Food and Drug Administration Officials’ Public Statements on Regulatory Flexibility in New Drug Approval, 2021–2024",
-      "url": "https://doi.org/10.1017/jme.2026.10290"
-    },
-    {
-      "abstract": "Attempts have been made to naturalize Kant’s account of the rational will and good willing by way of Freud’s account of the superego. This paper argues that such efforts ignore the infantile legacy of the superego, although its origin story is nonetheless congenial to Kant’s larger moral project. Some more speculative points of contact between Freud and Kant are then explored.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Barbara Herman"
-      ],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.1017/can.2026.10119",
-      "journal": "Canadian Journal of Philosophy",
-      "journal_id": "J159",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Is “Good Enough” Good Enough?—Bringing Freud to Kant Without Anachronism",
-      "url": "https://doi.org/10.1017/can.2026.10119"
-    },
-    {
-      "abstract": "A Kantian reconstruction of racialized moral psychology can illuminate the late Charles Mills’s account of white complicity. Unfortunately, philosophers have comparatively less to say about the incentive structure of the oppressed to participate in the systems that oppress them. Drawing on W. E. B. Du Bois’s notion of double consciousness, this article argues that the oppressed might participate in injustice out of a misguided sense of self-respect that rationalizes their disregard of the unmet claims of fellow oppressed people. Self-respect gone too far is, in effect, the normative basis of Du Bois’s critique of the black middle class’s failure to forge intragroup black political solidarity.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Elvira Basevich"
-      ],
-      "date": "2026-10-02",
-      "date_source": "openalex",
-      "doi": "10.1017/can.2026.10117",
-      "journal": "Canadian Journal of Philosophy",
-      "journal_id": "J159",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-02"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Resistance and Racism: On Moral Psychology and Moral Incentive in Nonideal Circumstances",
-      "url": "https://doi.org/10.1017/can.2026.10117"
-    },
-    {
       "abstract": "The exponential rise of Artificial Intelligence (AI) has seamlessly woven intelligent systems into nearly every sphere of human life from smart homes and healthcare to transportation and entertainment. Yet, beneath this technological revolution lies a deeper psychological question: are humans truly benefiting from AI, or gradually examining the implications of increasing reliance on intelligent systems. Preliminary data suggests that over 78% of individuals in developed societies engage with AI-driven devices at least 12 times a day, while 62% admit to relying on automated systems for decisions once made intuitively. This study employs quantitative performance metrics and psychological dependency assessments across a diverse sample of 80 + participants to analyze the cognitive, emotional, and social implications of daily AI exposure. Comparative experiments between AI-assisted and manual task environments will measure productivity, satisfaction, and creative independence to determine whether constant AI support enhances or inhibits human potential. While the findings are expected to reveal fascinating insights into how humans psychologically adapt to machine intelligence, one crucial question remains unresolved does AI genuinely enrich human life, or subtly condition it for convenience at the cost of individuality. The answer, as the forthcoming analysis will uncover, may challenge the very foundation of our belief in progress.",
       "abstract_review": "present_needs_content_review",
       "authors": [
@@ -495,7 +27,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Jun-Hyeok Kwak"
+        "Jun‐Hyeok Kwak"
       ],
       "crossref_subtype": "",
       "date": "2026-10-02",
@@ -504,7 +36,7 @@
       "journal": "Ethical Theory and Moral Practice",
       "journal_id": "J054",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-02",
         "crossref_online": "2026-10-02",
@@ -517,6 +49,27 @@
       ],
       "title": "From Remonstrance to the Ethics of Public Office: Democratic Persuasion Under Reversed Verticality",
       "url": "https://doi.org/10.1007/s10677-026-10584-6"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/soctheorpract2026524280",
+      "journal": "Social Theory and Practice",
+      "journal_id": "J040",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Referees",
+      "url": "https://doi.org/10.5840/soctheorpract2026524280"
     },
     {
       "abstract": "",
@@ -884,68 +437,432 @@
       "url": "https://doi.org/10.4000/17a5j"
     },
     {
-      "abstract": "La teoría del derecho ofrece explicaciones sólidas de por qué los actos jurídicos defectuosos fracasan. Ofrece, en cambio, una explicación más débil de por qué los sistemas jurídicos responden a ese fracaso de maneras categorialmente distintas. La teoría de los actos de habla aborda la primera cuestión y los teóricos del derecho han recurrido a ella porque converge con una tesis central de Hart según la cual la nulidad no es una sanción. Pero estos enfoques comparten una limitación estructural: producen resultados binarios. El derecho civil distingue diferentes categorías de invalidez —inexistencia, nulidad absoluta y nulidad relativa—, cada una de ellas asociada a consecuencias procesales propias. Este artículo sostiene que la teoría de los actos de habla no puede dar cuenta de estas categorías. En primer lugar, muestra que tanto las concepciones clásicas como la cooperativa producen resultados booleanos. En segundo lugar, demuestra que el derecho civil asigna los defectos a categorías discretas. En tercer lugar, establece que esta asignación responde a juicios normativos acerca de los valores protegidos y no a características estructurales. En cuarto lugar, responde a diversas objeciones, incluida la posibilidad de concebir actos de habla graduados. Incluso los enfoques no binarios son incapaces de proporcionar los juicios evaluativos que exige la taxonomía jurídica de la invalidez.",
+      "abstract": "Cet avant-propos revient sur l’héritage de la Libération animale de Peter Singer cinquante ans après sa parution originelle (1975). Il rappelle le principe d’égale considération des intérêts formulé par l’auteur, fondement de sa critique du spécisme, et situe cette pensée dans le contexte contemporain de l’exploitation animale à grande échelle (élevage industriel intensif, expérimentation), tout en relevant des signes encourageants tels que la reconnaissance constitutionnelle des animaux, l’essor de l’animalisme politique, ou encore les avancées scientifiques sur la sentience. Il présente ensuite la structure du présent volume collectif, issu d’un colloque international qui s’est tenu à l’Université Rennes 2 en juin 2025. Ce volume est organisé en trois parties : 1. Continuités et refondations, 2. Valeur des vies animales, 3. Généalogie, stratégies, typologies. Il réunit des contributions en philosophie, histoire, science politique, psychologie, et en études animales. Toutes interrogent, de près ou de loin, la portée et les limites de l’héritage singerien, un demi-siècle après la publication de La Libération animale.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Seren Ataoğlu"
+        "Émilie Dardenne",
+        "Antonin Broi",
+        "Romain Espinosa"
       ],
       "crossref_subtype": "",
       "date": "",
       "date_source": "",
-      "doi": "10.4000/177qq",
-      "journal": "Revus",
-      "journal_id": "J178",
+      "doi": "10.4000/179zt",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {},
       "sources": [
         "crossref_created"
       ],
-      "title": "Cómo (no) hacer cosas con un contrato",
-      "url": "https://doi.org/10.4000/177qq"
+      "title": "La libération animale, naissance et postérité d’une idée. Avant-propos",
+      "url": "https://doi.org/10.4000/179zt"
     },
     {
-      "abstract": "El objetivo del presente artículo es discutir la tesis de la inviolabilidad de las reglas constitutivas a partir del marco propuesto por Alchourrón y Bulygin, lo que exige remitirse a la tesis de la dependencia necesaria de las reglas constitutivas (o TDN). El argumento que propone el artículo es simple: dada la ambigüedad que afecta a los términos institucionales, la TDN admite al menos dos lecturas, una analíticamente verdadera y otra sintéticamente falsa. La demostración de la falsedad de la lectura sintética de la TDN hará explícito un sentido plausible en el que cabe hablar de “instancias institucionales incorrectas” y, por tanto, también de “infracción de reglas constitutivas”.",
-      "abstract_review": "present_needs_content_review",
+      "abstract": "",
+      "abstract_review": "missing",
       "authors": [
-        "Mirko Bustos Fuentes"
+        "Malik Bozzo-Rey",
+        "Benjamin Bourcier",
+        "Anne Brunon-Ernst",
+        "Emmanuelle de Champs",
+        "Guillaume Tusseau",
+        "Claire Wrobel"
       ],
       "crossref_subtype": "",
       "date": "",
       "date_source": "",
-      "doi": "10.4000/177co",
-      "journal": "Revus",
-      "journal_id": "J178",
+      "doi": "10.4000/179zs",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {},
       "sources": [
         "crossref_created"
       ],
-      "title": "Un dogma de las reglas constitutivas",
-      "url": "https://doi.org/10.4000/177co"
+      "title": "Jean-Pierre Cléro (1946-2026)",
+      "url": "https://doi.org/10.4000/179zs"
     },
     {
-      "abstract": "Legal scholars frequently discuss legal specificity and discretion, but rarely focus on action verbs. In this paper I will examine action specificity and referentiality as scalar concepts. I argue that action specificity, relations of sense, and the inclusion of referential scope are to be understood within the framework of the linguistic rules in force. Subsequently, I explore the relation between hypernymic actions, legal indifference, and discretion and distinguish between type-discretion and token-discretion. I conclude that my main propositions can be fruitfully applied to central discussions in legal theory and legisprudence, notably as stepping stones for the distinction between rules and principles and consideration of the variables for better regulation.",
+      "abstract": "Cet article propose une nouvelle perspective analytique pour évaluer la légitimité de la décision de la Cour constitutionnelle de Roumanie d’annuler les élections présidentielles de 2024. Il commence par reconstituer le contexte juridique et politique des élections, en mobilisant le texte de la décision n° 32/2024 de la Cour et le rapport urgent de la Commission de Venise sur la question de savoir si les cours constitutionnelles peuvent annuler des élections et pour quels motifs. Il poursuit en reconstruisant un cadre benthamien cohérent en mobilisant les concepts d’utilité, d’intérêts sinistres, de sécurité contre les abus de pouvoir, de tribunal de l’opinion publique et de corruption pour réinterpréter l’annulation comme une solution intermédiaire possible à un processus électoral structurellement corrompu qui aurait produit une volonté déformée du publique, rejetant le récit selon lequel la décision s’apparente davantage à un coup d’État judiciaire. En essence, l’article fait valoir que, selon les propres principes de Bentham, les juges peuvent exceptionnellement exercer une fonction sistitive et émendative, en mettant temporairement fin à l’exécution de règles défectueuses lorsque leur respect entraînerait une injustice plus grande, à condition que cette intervention soit motivée et orientée vers une correction législative. Enfin, en effectuant un calcul benthamien des plaisirs et des peines comparant les conséquences du maintien ou de l’annulation des élections, l’article montre qu'annuler les élections protège les intérêts communs de sécurité et de souveraineté relativement mieux, en termes benthamiens, que ne le ferait leur validation. Dans des conditions empiriques et procédurales exigeantes, la décision peut donc être défendue comme une garantie exceptionnelle mais légitime contre une mauvaise administration.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Pedro Moniz Lopes"
+        "David Niculae"
       ],
       "crossref_subtype": "",
       "date": "",
       "date_source": "",
-      "doi": "10.4000/177cn",
-      "journal": "Revus",
-      "journal_id": "J178",
+      "doi": "10.4000/179zr",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {},
       "sources": [
         "crossref_created"
       ],
-      "title": "How action specificity shapes legal discretion",
-      "url": "https://doi.org/10.4000/177cn"
+      "title": "A Benthamian Defense of Romania’s 2024 Presidential Election Annulment",
+      "url": "https://doi.org/10.4000/179zr"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zp",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Call for Papers : Utilitarian Democracy",
+      "url": "https://doi.org/10.4000/179zp"
+    },
+    {
+      "abstract": "Avec La Libération animale (1975), Peter Singer a implicitement contribué à élargir la considération morale aux êtres sentients du futur lointain. Cette approche, aujourd’hui connue sous le nom de longtermisme, invite à évaluer nos actions à l’aune de leurs effets à très long terme. Compte tenu de l’intensité des souffrances subies par les animaux sauvages, cet article montre qu’elle conduit à envisager des interventions sur les écosystèmes, voire des modifications génétiques destinées à réduire les souffrances de ces animaux. Il suggère également qu’il y a lieu de douter de la valeur d’un monde densément peuplé si le bien-être animal ne peut y être garanti. Ainsi, replacés dans une telle perspective, les principes de la libération animale pourraient bien mener à envisager une diminution radicale du nombre d’animaux.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Thomas Lepeltier"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zm",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Libération animale ou disparition animale ?",
+      "url": "https://doi.org/10.4000/179zm"
+    },
+    {
+      "abstract": "Depuis l’Angleterre du XIXe siècle où elle trouve ses origines, la physionomie de la cause animale s’est progressivement transformée. Les années 1960-1970 marquent notamment l’essor d’un courant animaliste caractérisé par une critique systémique dénonçant le système généralisé d’exploitation qui s’applique sur les animaux. Cette redéfinition s’est accompagnée de la diffusion d’un nouvel appareillage intellectuel, de nouveaux mots d’ordre et de nouvelles façons de s’engager dans le mouvement. Afin de saisir les logiques qui régissent cette nouvelle conception de la cause animale, plusieurs études de sciences sociales ont cherché à construire des outils analytiques permettant de rendre compte de la diversité de ces paramètres et de les ordonner. Dans cet article, nous revenons sur quelques-unes de ces catégorisations en tenant compte de la posture épistémologique qu’elles reflètent. En mobilisant une distinction analytique en termes d’approches émiques et étiques, nous proposons de comprendre ces catégorisations à l’aune de la relation qu’entretiennent les auteurs de ces recherches avec cet objet d’étude. C’est ce qui nous donnera aussi l’occasion de souligner l’intérêt de ces différentes perspectives pour la compréhension du mouvement animaliste contemporain.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Nolwenn Veillard"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zl",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Categorizing animalist engagement: an epistemological analysis of some of the typological tools available for studying the movement",
+      "url": "https://doi.org/10.4000/179zl"
+    },
+    {
+      "abstract": "Depuis l’Angleterre du XIXe siècle où elle trouve ses origines, la physionomie de la cause animale s’est progressivement transformée. Les années 1960-1970 marquent notamment l’essor d’un courant animaliste caractérisé par une critique systémique dénonçant le système généralisé d’exploitation qui s’applique sur les animaux. Cette redéfinition s’est accompagnée de la diffusion d’un nouvel appareillage intellectuel, de nouveaux mots d’ordre et de nouvelles façons de s’engager dans le mouvement. Afin de saisir les logiques qui régissent cette nouvelle conception de la cause animale, plusieurs études de sciences sociales ont cherché à construire des outils analytiques permettant de rendre compte de la diversité de ces paramètres et de les ordonner. Dans cet article, nous revenons sur quelques-unes de ces catégorisations en tenant compte de la posture épistémologique qu’elles reflètent. En mobilisant une distinction analytique en termes d’approches émiques et étiques, nous proposons de comprendre ces catégorisations à l’aune de la relation qu’entretiennent les auteurs de ces recherches avec cet objet d’étude. C’est ce qui nous donnera aussi l’occasion de souligner l’intérêt de ces différentes perspectives pour la compréhension du mouvement animaliste contemporain.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Nolwenn Veillard"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zk",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Catégoriser les engagements animalistes : une analyse épistémologique de quelques outils typologiques disponibles pour l’étude du mouvement",
+      "url": "https://doi.org/10.4000/179zk"
+    },
+    {
+      "abstract": "Si Animal Liberation a fait l’objet de nombreuses analyses philosophiques, et est régulièrement considéré comme un ouvrage fondateur pour le mouvement des animal rights aux Etats-Unis, il n’a cependant que rarement été analysé à l’aune de ses propositions tactiques et stratégiques. C’est ce que cet article se propose de faire, en commençant par revenir sur le parcours de Peter Singer et son camarade Henry Spira au sein de la cause animale, en déterminant précisément quelle a été la doctrine stratégique qu’ils ont portée dans ce mouvement, et enfin en présentant les effets observables de cette stratégie à l’aide de deux études de cas, les campagnes contre la vivisection de Procter & Gamble et le boycott végétarien de la viande aux Etats-Unis.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Mathis Poupelin"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zj",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Le philosophe et le stratège. Analyse critique de l’héritage de Peter Singer et Henry Spira au sein du mouvement des animal rights états-uniens (1975-2025)",
+      "url": "https://doi.org/10.4000/179zj"
+    },
+    {
+      "abstract": "L’article se propose de montrer que le spécisme n’est pas un invariant historique mais qu’il relève d’un choix culturel effectué en Occident durant l’Antiquité grecque et romaine et préparé (et seulement préparé) par le Néolithique et les millénaires qui ont suivi. En effet, si le poids de la domestication ne doit pas être négligé dans l’élaboration de ce choix, ce dernier a répondu à une logique plus complexe, largement commandée par une approche utilitariste du monde théorisée à partir des Ve et IVe siècles avant n. è. en dépit d’un substrat intellectuel qui aurait permis la mise en place de relations interspécifiques plus favorables aux animaux non humains.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Philippe Le Doze"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zi",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Aux origines d’un choix : les racines historiques du spécisme en Occident",
+      "url": "https://doi.org/10.4000/179zi"
+    },
+    {
+      "abstract": "Categorical desires, originally described by Bernard Williams, are desires that answer the question of why one lives, as opposed to desires that are conditional on one’s continued life. According to Williams, categorical desires are what make death bad for us, and what give our lives meaning. Non-human animals are often regarded as lacking categorical desires due to a supposed inability to conceptualize, imagine, or project themselves into the future. It is argued, therefore, that death is not bad for them. As a result, accepting a categorical-desires view of the significance of life is going to be less successful in establishing the meaning and value of animals’ lives than an approach that rejects the necessity of categorical desires. I argue that categorical desires are unnecessary to explain either the badness of death or the meaningfulness of life. A deprivation view is sufficient to establish the badness of death. I consider Moritz Schlick’s theory that the meaning of life is to be found not in activity directed toward an external goal but in play. Play behavior has been documented in a great diversity of animal species including fish, reptiles, and even some invertebrates. Play, according to Schlick, is an activity that contains its own purpose, and so a creature would not need to be future-oriented or project-driven to experience the joy of play. If play makes life meaningful, then animals can have meaningful lives whether or not they have categorical desires.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Heather M. N. Kendrick"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zh",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Categorical Desires, Play, and the Meaning of Animals’ Lives",
+      "url": "https://doi.org/10.4000/179zh"
+    },
+    {
+      "abstract": "Cet article défend l’idée selon laquelle la sentience d’un être vivant constitue une raison suffisante pour interdire qu’il soit traité comme un bien (comme c’est le cas dans l’élevage), indépendamment de ce dont cet être fait réellement l’expérience. Mon propos n’est pas de m’interroger sur la capacité, pour des êtres sentients, d’éprouver ou non la souffrance – j’estime que cette question n’est pas normativement pertinente dans le cadre de ce travail. Si les approches utilitaristes de l’éthique animale laissent ouverte la possibilité de consommer des produits issus d’animaux non humains dès lors que la souffrance des animaux d’élevage demeure inférieure à un certain seuil, cette façon d’encadrer le bien-être animal échoue, selon moi, à saisir la violence morale infligée à tout être sentient lorsqu’il est traité comme une propriété, comme un bien que l’on possède.Posséder un bien présuppose un ensemble de droits auxquels on peut choisir de recourir. Ces droits trahissent une relation qui est selon moi inappropriée pour les êtres sentients, en raison de leur non-fongibilité. Je fonde mon argumentation sur la non-fongibilité des êtres sentients, qui sont des êtres moralement distincts des objets fongibles que l’on peut, en principe, détenir comme propriété. Cela me permet de préserver un espace légitime pour l’agriculture, et donc pour le développement et l’épanouissement humains, tout en proscrivant certains traitements des êtres sentients (y compris les animaux humains).",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Aloysius Ventham"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zg",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Sentience and the Moral Limits of Ownership: Beyond the Consequentialist Framework",
+      "url": "https://doi.org/10.4000/179zg"
+    },
+    {
+      "abstract": "Les philosophes soutiennent depuis longtemps l’idée que nos cercles moraux se sont élargis pour inclure un large éventail de personnes, et même certains animaux non humains. Ces dernières années, les psychologues ont approfondi cette question, cherchant à comprendre les facteurs qui façonnent nos cercles de considération morale. Dans cet article, je présente quatre projets de recherche qui apportent des éléments de réponse à cette question.Dans le premier, mes collaborateurs et moi-même montrons que les facteurs liés au juge (c’est-à-dire à la personne qui porte le jugement) sont tout aussi déterminants que les facteurs liés à la cible du jugement (c’est-à-dire l’entité faisant l’objet du jugement), malgré l’attention historiquement accordée à ces derniers. Cette variabilité au niveau du juge est illustrée par les deuxième et troisième projets, qui portent respectivement sur les jugements moraux des enfants et sur ceux des personnes végétariennes et végétaliennes. À travers plusieurs expériences menées dans différents pays, mes collaborateurs et moi-même montrons que, par rapport aux adultes, les enfants accordent beaucoup moins la priorité aux êtres humains par rapport aux animaux. Nous mettons également en évidence un schéma comparable chez les personnes végétariennes et végétaliennes, qui semblent accorder une valeur beaucoup plus similaire aux vies humaines et animales que les personnes qui consomment de la viande.Il importe de noter que, dans les deux cas, cette considération s’étend au-delà des animaux et pourrait refléter une disposition plus généralement expansive. Dans le quatrième projet, mes collaborateurs et moi-même constatons que les enfants qui embrassent le végétarisme de leur propre initiative, ainsi que ceux qui grandissent dans des familles végétariennes, ont des conceptions morales différentes et sont généralement plus empathiques que les enfants qui consomment de la viande.Ces résultats suggèrent que la considération accordée aux animaux pourrait refléter un cercle moral plus généralement expansif et soulignent la nécessité d’une défense de la cause animale attentive aux différences individuelles en matière de valeurs et de traits de personnalité.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Matti Wilks"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zf",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Psychological approaches to moral consideration for non-human animals",
+      "url": "https://doi.org/10.4000/179zf"
+    },
+    {
+      "abstract": "Cet article aborde une énigme centrale en éthique animale : comment comparer le bien-être d’individus de différentes espèces ? Dans le monde réel, de nombreux choix nécessitent implicitement ce type de comparaison, sans qu’il existe de cadres conceptuels généralement reconnus pour l’effectuer. Dans cet article, je commence par exposer une méthode standard d’étude du problème. Ceci fait apparaître la difficulté d’estimer la capacité de bien-être propre à chaque espèce (l’intervalle entre son meilleur et son pire état de bien-être momentané possible). J’examine ensuite deux grandes stratégies d’estimation de ces capacités. La première s’appuie sur des théories philosophiques du bien-être pour identifier des traits susceptibles d’affecter l’intensité des expériences possibles ; la seconde repose sur des proxys neurophysiologiques approximatifs (masse cérébrale, volume cérébral, nombre de neurones) comme indicateurs pragmatiques de ces amplitudes. Je compare leurs résultats respectifs pour des mammifères, oiseaux et poissons représentatifs (cochons, poules et carpes), en soutenant que si ces méthodes divergent en théorie, leurs estimations effectives convergent davantage qu’on ne pourrait s’y attendre. Par conséquent, nous n’avons pas à attendre un consensus avant de pouvoir prendre des décisions liées au bien-être. Nous pouvons traiter les estimations d’amplitude de bien-être comme des paramètres contestés en économie du climat : des variables d’analyse de sensibilité qui structurent, plutôt qu’elles n’empêchent, l’évaluation morale.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Bob Fischer"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179ze",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "How to Estimate Welfare Ranges (When Necessary)",
+      "url": "https://doi.org/10.4000/179ze"
+    },
+    {
+      "abstract": "Cinquante ans après La Libération animale, la prise en compte morale des animaux non humains s’est accrue, mais les changements de pratique restent difficiles à mettre en place. Cet article propose la notion de zooinclusivité, cadre souple et pragmatique visant à favoriser une transition incrémentale vers de meilleures relations entre humains et animaux non humains et une meilleure prise en compte de leurs intérêts. S’appuyant sur la philosophie morale, les études animales et la psychologie sociale, la zooinclusivité reconnaît les freins psychologiques, culturels et structurels qui entravent les transformations radicales. Elle considère également l’acceptabilité sociale et valorise divers efforts qui intègrent les animaux non humains dans la vie éthique, sociale et politique humaine.La zooinclusivité élargit la notion d’inclusivité, jusqu’ici limitée aux groupes humains marginalisés, à d’autres animaux. Elle soutient les réformes totales ou partielles, aux niveaux micro, méso ou macro, qu’il s’agisse d’améliorer des pratiques individuelles, de développer de nouveaux labels pour mesurer l’impact concret à l’échelle d’une entreprise ou d’un établissement scolaire, ou encore de mettre en pratique des changements sociétaux plus larges. L’approche zooinclusive cherche à combler le value-action gap, en valorisant le changement progressif et en reconnaissant le rôle des contextes et des structures sociales dans la formation des comportements. Sa force réside dans la promotion d’un ethos de coexistence et de responsabilité partagée, et dans la promotion d’actions positives, pas seulement de prescriptions.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Émilie Dardenne"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zd",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "From Animal Liberation to Zooinclusivity",
+      "url": "https://doi.org/10.4000/179zd"
+    },
+    {
+      "abstract": "This article examines the possibility of reconciling utilitarian animal ethics, as articulated by Peter Singer, with the ecosophical framework developed by Arne Naess. Although these approaches are generally regarded as philosophically distant, the article argues that they are not mutually exclusive and may coexist within a single, coherent system of values. The analysis proceeds along three comparative dimensions. First, it examines the relationship between Naess’s nonanthropocentrism and Singer’s anti-speciesism, showing that both reject assumptions of human superiority while differing in their underlying justificatory strategies. Second, it turns to attitudes toward animals and harm, with particular attention to food practices. By reconstructing largely overlooked remarks by Naess concerning vegetarianism and nonhuman welfare, the article argues that his position is more closely aligned with Singer’s concern for animal suffering than it may initially appear. Third, it examines Naess’s engagement with utilitarianism, which is more complex than is usually acknowledged. By distinguishing between the different senses in which Naess employs the term, the article argues that his criticisms are directed primarily against narrowly anthropocentric and instrumental interpretations, while leaving room for a more nuanced assessment of the relationship between ecosophy and utilitarian moral thought.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Joanna Nowakowska"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zc",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Can I Be a Utilitarian Ecosopher? Arne Naess’s Ecological Ideal vs. Peter Singer’s Ethical Stance",
+      "url": "https://doi.org/10.4000/179zc"
+    },
+    {
+      "abstract": "This paper challenges Peter Singer’s claim that the arguments for animal equality and for a radical change in our attitude towards animals need not engage with philosophical controversies about rights. I defend two central claims. First, rights discourse is not merely a politically expedient shorthand but represents the proper framework for describing the moral rules, social norms, and political institutions that utilitarianism recommends regarding animals. Act utilitarianism entails an expansive rights-based moral code that applies to all sentient beings, not only cognitively complex individuals. Contrary to some utilitarian authors, the ideal moral code is not deontological for humans and consequentialist for animals. The maxim “Kantianism for humans, utilitarianism for animals” (and its variants) is fundamentally misleading. Second, I argue that utilitarian principles recommend institutional arrangements aimed at eliminating domination rather than merely preventing wrongful interference. Although utilitarian thinkers from Bentham to contemporary philosophers are typically associated with liberal conceptions of freedom as non-interference, the principle of utility actually supports a republican approach. Drawing on republican theorists, I contend that ideally institutions should deprive humans of the power of uncontrolled interference over animals’ basic interests and choices. Finally, I sketch the contours of a republican system of rights and liberties for animals.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Eze Paez"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179zb",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Republican Animal Liberation",
+      "url": "https://doi.org/10.4000/179zb"
+    },
+    {
+      "abstract": "This paper marked the fiftieth anniversary of Animal Liberation (1975), reflecting on the book’s origins, its central philosophical argument, as well as the progress and also the persistent failures of the animal movement since then. I revisit the intellectual climate of 1975, when animal welfare was widely dismissed as a conservative, marginal, and female concern disconnected from progressive politics. Factory farming as well as the term “vegan” were largely unknown to the public. I restate Animal Liberation’s central argument against speciesism, tracing the concept from Richard Ryder against the background of the utilitarian tradition of Jeremy Bentham. I defend the principle of equal consideration of interests grounded in sentience rather than rationality or species membership. The paper then surveys practical examples of change across five decades: early activist campaigns against animal experimentation (notably Henry Spira’s work against the American Museum of Natural History and Revlon’s testing of cosmetics on the eyes of unanesthetized rabbits), the Catholic Church’s 2015 doctrinal shift away from Thomistic dominion theology, partial regulatory advances in the European Union regarding veal crates, sow stalls, and battery cages for laying hens, as well as growing scientific recognition of sentience in fish and some invertebrates (cephalopods and decapod crustaceans) which directly influenced UK legislation. I touch upon an emerging research field at the intersection of artificial intelligence and animal welfare, particularly in autonomous vehicle design and industrial agriculture. Despite these gains, the paper acknowledges that factory farming continues to inflict suffering at an unprecedented scale with practices such as broiler chicken production (possibly the most severe systematic example of cruelty to animals) and intensive dairy farming remaining largely unregulated. I conclude by outlining the central challenges for the global animal movement over the next 25 years: ending intensive animal production, advancing cultivated meat alternatives, and addressing the expansion of industrial farming in China.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Peter Singer"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179za",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Animal Liberation: To 50 and Beyond",
+      "url": "https://doi.org/10.4000/179za"
+    },
+    {
+      "abstract": "This paper marked the fiftieth anniversary of Animal Liberation (1975), reflecting on the book’s origins, its central philosophical argument, as well as the progress and also the persistent failures of the animal movement since then. I revisit the intellectual climate of 1975, when animal welfare was widely dismissed as a conservative, marginal, and female concern disconnected from progressive politics. Factory farming as well as the term “vegan” were largely unknown to the public. I restate Animal Liberation’s central argument against speciesism, tracing the concept from Richard Ryder against the background of the utilitarian tradition of Jeremy Bentham. I defend the principle of equal consideration of interests grounded in sentience rather than rationality or species membership. The paper then surveys practical examples of change across five decades: early activist campaigns against animal experimentation (notably Henry Spira’s work against the American Museum of Natural History and Revlon’s testing of cosmetics on the eyes of unanesthetized rabbits), the Catholic Church’s 2015 doctrinal shift away from Thomistic dominion theology, partial regulatory advances in the European Union regarding veal crates, sow stalls, and battery cages for laying hens, as well as growing scientific recognition of sentience in fish and some invertebrates (cephalopods and decapod crustaceans) which directly influenced UK legislation. I touch upon an emerging research field at the intersection of artificial intelligence and animal welfare, particularly in autonomous vehicle design and industrial agriculture. Despite these gains, the paper acknowledges that factory farming continues to inflict suffering at an unprecedented scale with practices such as broiler chicken production (possibly the most severe systematic example of cruelty to animals) and intensive dairy farming remaining largely unregulated. I conclude by outlining the central challenges for the global animal movement over the next 25 years: ending intensive animal production, advancing cultivated meat alternatives, and addressing the expansion of industrial farming in China.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Peter Singer"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179z9",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "La libération animale : 50 ans et au-delà",
+      "url": "https://doi.org/10.4000/179z9"
+    },
+    {
+      "abstract": "This foreword revisits the legacy of Peter Singer’s Animal Liberation, fifty years after its original publication (1975). It recalls the principle of equal consideration of interests formulated by the author, the foundation of his critique of speciesism, and situates this thinking within the contemporary context of large-scale animal exploitation (intensive factory farming, animal experimentation), while also noting encouraging signs such as the constitutional recognition of animals, the rise of political animal advocacy, and recent scientific advances on sentience. It then presents the structure of this collective volume, which grew out of an international conference held at Université Rennes 2 in June 2025. The volume is organized into three sections: 1. Continuities and Refoundations, 2. The Value of Animal Lives, 3. Genealogy, Strategies, Typologies. It brings together contributions from philosophy, history, political science, psychology, and animal studies, all of which directly or indirectly examine the scope and limits of Singer’s legacy half a century after the publication of Animal Liberation.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Émilie Dardenne",
+        "Antonin Broi",
+        "Romain Espinosa"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179z8",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Animal Liberation, the Birth and Legacy of an Idea. Foreword",
+      "url": "https://doi.org/10.4000/179z8"
+    },
+    {
+      "abstract": "Si l’utilitarisme tient à deux composantes fondamentales : d’abord, le plaisir et la douleur qui prennent une importance ontologique, au point que : être, c’est être capable de les ressentir et de les organiser et réorganiser sans cesse par art et science ; ensuite, le calcul, alors nous voudrions montrer que cet agencement entre le vernaculaire et le symbolique – qui est la langue même des calculs – ; car cet agencement n’a pas seulement lieu dans les sciences et dans les arts, mais il a lieu aussi en droit. Le devenir-démocrate de Bentham, dont nous savons qu’il ne s’est pas fait en un jour, passe par une réflexion exigeante sur la façon dont s’expriment l’algèbre, la géométrie, dans leur production et dans leur enseignement ; du moins, si l’utilitarisme est un calcul, l’évolution des convictions politiques et la réflexion épistémologique ne sont-elles pas étrangères l’une à l’autre. Nous proposerons ainsi de rapprocher le primat accordé en mathématiques à l’opération plutôt qu’à la chose, de ce qu’il en est en droit, puisque comme le note Cauchy : en algèbre, « le signe + ou - placé devant un nombre en modifiera la signification, à peu près comme un adjectif modifie celle d’un substantif » ; c’est-à-dire à peu près dans les mêmes termes que Bentham distinguera les lois adjectives des lois substantives. L’utilitarisme démocratique de Bentham repose ainsi sur un lien très profond entre lois et mathématiques.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jean-Pierre Cléro"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/179z7",
+      "journal": "Revue d’études benthamiennes",
+      "journal_id": "J073",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Calcul, Loi, Démocratie",
+      "url": "https://doi.org/10.4000/179z7"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

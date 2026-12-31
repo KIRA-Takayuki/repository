@@ -5,73 +5,6 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [],
-      "crossref_subtype": "",
-      "date": "2026-12-16",
-      "date_source": "crossref_online",
-      "doi": "10.1017/s073824802510120x",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref_created": "2026-12-16",
-        "crossref_online": "2026-12-16"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online"
-      ],
-      "title": "LHR volume 44 issue 3 Cover and Back matter",
-      "url": "https://doi.org/10.1017/s073824802510120x"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
-      "crossref_subtype": "",
-      "date": "2026-12-16",
-      "date_source": "crossref_online",
-      "doi": "10.1017/s0738248025101193",
-      "journal": "Law and History Review",
-      "journal_id": "J080",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref_created": "2026-12-16",
-        "crossref_online": "2026-12-16"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online"
-      ],
-      "title": "LHR volume 44 issue 3 Cover and Front matter",
-      "url": "https://doi.org/10.1017/s0738248025101193"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
-      "date": "2026-12-15",
-      "date_source": "openalex",
-      "doi": "10.1111/1467-8675.70099",
-      "first_seen_jst": "2026-12-16",
-      "journal": "Constellations",
-      "journal_id": "J049",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-12-15"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/1467-8675.70099"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
       "date": "2026-12-15",
       "date_source": "openalex",
       "doi": "10.1086/745395",
@@ -292,7 +225,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-12",
         "crossref_created": "2026-12-12",
@@ -312,59 +245,8 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Sven Neth"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-12",
-      "date_source": "openalex",
-      "doi": "10.1007/s10670-026-01188-8",
-      "journal": "Erkenntnis",
-      "journal_id": "J092",
-      "kind_guess": "likely_nonresearch",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-12-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Correction: Variance Normalization and Disagreement",
-      "url": "https://doi.org/10.1007/s10670-026-01188-8"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [],
-      "date": "2026-12-11",
-      "date_source": "crossref_online",
-      "doi": "10.1093/icon/moag121",
-      "journal": "International Journal of Constitutional Law",
-      "journal_id": "J124",
-      "kind_guess": "likely_nonresearch",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-11",
-        "crossref_created": "2026-12-11",
-        "crossref_online": "2026-12-11",
-        "openalex": "2026-12-11"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Correction to: David Schneiderman. Constitutional Review and International Investment Law: Deference or Defiance?",
-      "url": "https://doi.org/10.1093/icon/moag121"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Zoe A. Lewczak",
-        "Arthur L. Caplan"
+        "Zoe Lewczak",
+        "Arthur Caplan"
       ],
       "crossref_subtype": "",
       "date": "2026-12-11",
@@ -374,7 +256,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-11",
         "crossref_online": "2026-12-11",
@@ -452,10 +334,10 @@
       "date": "2026-12-10",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70088",
-      "journal": "The Modern Law Review",
+      "journal": "Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-12-10",
@@ -480,10 +362,10 @@
       "date": "2026-12-10",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70083",
-      "journal": "The Modern Law Review",
+      "journal": "Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-12-10",
@@ -516,11 +398,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-10",
         "crossref_created": "2026-12-10",
         "crossref_online": "2026-12-10",
         "openalex": "2026-12-10"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1017,7 +901,132 @@
       ],
       "title": "Ein umstrittenes Erbe",
       "url": "https://doi.org/10.1515/dzph-2026-0048"
+    },
+    {
+      "abstract": "Abstract Michel Foucault did not develop an aesthetics in the sense of a theory of beauty or a systematic theory of the arts. That does not, however, mean that he was not interested in ‘aesthetic’ questions, even beyond the omnipresent discussion of an “aesthetic of existence”. The present text only addresses such ideas in passing, emphasising instead a differentiation between two perspectives in which questions of aesthetics in the broader sense are relevant to Foucault’s thinking, (1) as conditions of the possibility of the visible and the sayable in the sense of an aisthesis that permeates Foucault’s analyses of power and knowledge, (2) with regard to specific artistic works that feature at key points in Foucault’s oeuvre, but which are also discussed particularly in the shorter texts that Foucault published in response to current events. Thus, in the discussion surrounding Gérard Fromanger’s ‘photogenic painting’, Foucault describes Fromanger’s images as ‘hermaphrodites’ that are neither painting nor photography and which embody the desire for an ‘other’ image that resists media categorisation by operating on the boundary between painting and photography, art and technology, original and copy. These pictorial techniques also resonate with textual gestures, such as those Foucault exemplified in his analysis of the texts of the ‘infamous men’, which he interprets as the unleashing of an intensity that pits the ordinary, the serial and the anonymous against the hierarchies of the original and the significant. It is at this point that the two aesthetic perspectives converge in Foucault’s thought and open up to a political dimension because the artistic practices he draws upon participate in the aisthetic questioning of established orders of discourse and visibility, and they are political precisely insofar as they form part of regimes of power whose classifications and categorisations they subvert, shift, block, disrupt and redistribute.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Maria Muhle"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-04",
+      "date_source": "crossref_online",
+      "doi": "10.1515/dzph-2026-0047",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "journal_id": "J170",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-04",
+        "crossref_online": "2026-12-04"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "„Glissements des images“",
+      "url": "https://doi.org/10.1515/dzph-2026-0047"
+    },
+    {
+      "abstract": "Abstract A century after Michel Foucault’s birth, his work remains indispensable as a model for reflexive inquiry into the conditions that make particular forms of knowledge, power and subjectivity possible. Yet Foucault’s own commitment to self-critique was limited by his treatment of the Enlightenment as a discourse of European modernity. Drawing on post- and decolonial thought, this paper argues that critique must extend Foucault’s project by problematising and pluralising this understanding of the Enlightenment. Foucault’s limitations are not a reason to abandon his work but rather present opportunities to radicalise its central insight: that critique must continuously reflect on its own assumptions if it is to challenge rather than reproduce existing relations of power. Thus, Foucault remains a vital resource for contemporary efforts to diversify and decolonise philosophy and the academy.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Verena Erlenbusch-Anderson"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-04",
+      "date_source": "crossref_online",
+      "doi": "10.1515/dzph-2026-0046",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "journal_id": "J170",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-04",
+        "crossref_online": "2026-12-04"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Mit Foucault über Foucault hinaus",
+      "url": "https://doi.org/10.1515/dzph-2026-0046"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Frieder Vogelmann"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-04",
+      "date_source": "crossref_online",
+      "doi": "10.1515/dzph-2026-0045",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "journal_id": "J170",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-04",
+        "crossref_online": "2026-12-04"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Schwerpunkt: Philosophische Anschlüsse an Michel Foucault",
+      "url": "https://doi.org/10.1515/dzph-2026-0045"
+    },
+    {
+      "abstract": "Abstract Although a surprisingly large number of writings by Moses Mendelssohn, Lazarus Bendavid and Marcus Herz are devoted to aesthetics, this aspect of the Jewish Enlightenment has received little attention to date. This essay aims to help close this research gap: the primary focus of the paper is the socio-political role of aesthetics in the Jewish Enlightenment of the 18th and early 19th centuries. An interpretation of the three authors shall reveal how closely the aesthetic theory of the Jewish Enlightenment is linked to its socio-political goals: the function of aesthetics lies in theoretically understanding and practically transforming the “whole” human being. The focus, however, is not only on the individual but also on humanity as a whole. The contemporary situation of Judaism is addressed, and a political programme is outlined that consists of combining cultural and religious diversity with legal equality, thereby creating a unity of diversity. Considering that the controversies and conflicts of the Jewish Enlightenment thinkers recur to this day whenever questions of intercultural and interreligious coexistence are discussed, the paper concludes with a brief examination of the systematic significance of the theories presented.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Tatjana Noemi Tömmel"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-04",
+      "date_source": "crossref_online",
+      "doi": "10.1515/dzph-2026-0044",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "journal_id": "J170",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-04",
+        "crossref_online": "2026-12-04"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Vielfalt, Gleichheit, Einheit",
+      "url": "https://doi.org/10.1515/dzph-2026-0044"
+    },
+    {
+      "abstract": "Abstract The founder of phenomenology Edmund Husserl called for a return to the “things themselves ( Sachen selbst )”. But what are these things and how do we gain access to them? In her inaugural lecture at the University of Freiburg, Inga Römer addresses this question: “What is the thing ( Sache ) of phenomenology?” Her proposed answer is that it is that which manifests itself in the resistance of the experiential sense to the expression of the experience – an expression which seeks to establish its appropriateness by moving beyond everyday language towards textual interpretations and which must be tested within the intersubjective process of call and response. She arrives at this proposition by (1) discussing the two risks of naivety and mere textual hermeneutics, (2) outlining the idea of a critical-hermeneutic phenomenology and (3) situating this concept within the field of contemporary phenomenological research.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Inga Römer"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-04",
+      "date_source": "crossref_online",
+      "doi": "10.1515/dzph-2026-0043",
+      "journal": "Deutsche Zeitschrift für Philosophie",
+      "journal_id": "J170",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-04",
+        "crossref_online": "2026-12-04"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Was ist die Sache der Phänomenologie?",
+      "url": "https://doi.org/10.1515/dzph-2026-0043"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

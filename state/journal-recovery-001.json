@@ -173,10 +173,12 @@
       "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-30",
+        "crossref_created": "2026-12-30",
         "crossref_online": "2026-12-30"
       },
       "sources": [
         "crossref",
+        "crossref_created",
         "crossref_online"
       ],
       "title": "A “Good Person” in African Philosophy: The Hausa\n                    Mutumin Kirki\n                    in Comparative Perspective",
@@ -196,10 +198,12 @@
       "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-30",
+        "crossref_created": "2026-12-30",
         "crossref_online": "2026-12-30"
       },
       "sources": [
         "crossref",
+        "crossref_created",
         "crossref_online"
       ],
       "title": "Issue Information",
@@ -210,7 +214,7 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Ahmet Karakaya",
-        "Geoffrey Hughes"
+        "Geoffrey Fitzgibbon Hughes"
       ],
       "crossref_subtype": "",
       "date": "2026-12-30",
@@ -220,7 +224,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-30",
         "crossref_online": "2026-12-30",
@@ -248,7 +252,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-30",
         "crossref_online": "2026-12-30",
@@ -307,11 +311,13 @@
       "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-29",
+        "crossref_created": "2026-12-29",
         "crossref_online": "2026-12-29",
         "openalex": "2026-12-29"
       },
       "sources": [
         "crossref",
+        "crossref_created",
         "crossref_online",
         "openalex"
       ],
@@ -448,17 +454,21 @@
       "authors": [],
       "crossref_subtype": "",
       "date": "2026-12-28",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1111/theo.70153",
       "first_seen_jst": "2026-12-30",
       "journal": "Theoria",
       "journal_id": "J094",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-28",
+        "crossref_online": "2026-12-28",
         "openalex": "2026-12-28"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Issue Information",
@@ -495,32 +505,6 @@
       "url": "https://doi.org/10.1017/s0738248026102077"
     },
     {
-      "abstract": "Abstract This article offers an explanation and defense of what has come to be called Kant’s rigorism. This is the idea that there are no exceptions to what duty demands. I argue that at the core of his rigorism is a commitment to the causal union of the good will and the moral world as its effect. In what I call “dark times,” however, the good will makes us complicit in cosmic injustice. Kant would argue that reaffirming the hope that only the good will can effect the moral world is the proper anti-cynical and anti-nihilistic response to such dark times.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Kristi Sweet"
-      ],
-      "date": "2026-12-28",
-      "date_source": "crossref_online",
-      "doi": "10.1017/can.2026.10142",
-      "journal": "Canadian Journal of Philosophy",
-      "journal_id": "J159",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref_created": "2026-12-28",
-        "crossref_online": "2026-12-28",
-        "openalex": "2026-12-28"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "In Defense of Kant’s Rigorism, or, Hope in Dark Times",
-      "url": "https://doi.org/10.1017/can.2026.10142"
-    },
-    {
       "abstract": "",
       "abstract_review": "missing",
       "authors": [],
@@ -534,11 +518,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-24",
         "crossref_created": "2026-12-24",
         "crossref_online": "2026-12-24",
         "openalex": "2026-12-24"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -550,7 +536,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Udo Schuklenk"
+        "Udo Schüklenk"
       ],
       "crossref_subtype": "",
       "date": "2026-12-24",
@@ -560,7 +546,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-24",
         "crossref_online": "2026-12-24",
@@ -720,14 +706,16 @@
       "journal": "Philosophy Compass",
       "journal_id": "J146",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-22",
+        "crossref_created": "2026-12-22",
         "crossref_online": "2026-12-22",
         "openalex": "2026-11-01"
       },
       "sources": [
         "crossref",
+        "crossref_created",
         "crossref_online",
         "openalex"
       ],
@@ -759,41 +747,6 @@
       ],
       "title": "Self-Knowledge of Sexual Orientation: A Constitutive-Interpretation Account",
       "url": "https://doi.org/10.1017/can.2026.10143"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Christina Chwyl",
-        "Alissa Bazinet",
-        "Adrianne R. Wilson-Poe",
-        "Kim Hoffman",
-        "Kellie Pertl",
-        "Sara McCrimmon",
-        "R. Cameron Wolf",
-        "P. Todd Korthuis",
-        "Jason B. Luoma"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-22",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s12152-026-09690-0",
-      "journal": "Neuroethics",
-      "journal_id": "J078",
-      "kind_guess": "likely_nonresearch",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref_created": "2026-12-22",
-        "crossref_online": "2026-12-22",
-        "openalex": "2026-12-22"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Correction to: Ethical Complexities and Best Practices in Informed Consent Processes for Psilocybin Services: A Qualitative Study",
-      "url": "https://doi.org/10.1007/s12152-026-09690-0"
     },
     {
       "abstract": "",
@@ -839,7 +792,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -867,7 +820,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -885,7 +838,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Clair A. Kronk"
+        "Clair Kronk"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -895,7 +848,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -923,7 +876,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -951,7 +904,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -969,7 +922,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Samuel Reis‐Dennis"
+        "Samuel Reis-Dennis"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -979,7 +932,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -1008,7 +961,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -1036,7 +989,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -1049,7 +1002,64 @@
       ],
       "title": "Just Self-Blame: A Comment on Fairness and Responsibility After Systemic Failures",
       "url": "https://doi.org/10.1080/15265161.2026.2763102"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Ash B. Alpert"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2763101",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-21",
+        "crossref_online": "2026-12-21",
+        "openalex": "2026-12-21"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Transgender Data—What Are They Good For?",
+      "url": "https://doi.org/10.1080/15265161.2026.2763101"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Clara Tardif",
+        "Béatrice Godard"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-21",
+      "date_source": "crossref_online",
+      "doi": "10.1080/15265161.2026.2763100",
+      "first_seen_jst": "2026-12-22",
+      "journal": "The American Journal of Bioethics",
+      "journal_id": "J062",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-21",
+        "crossref_online": "2026-12-21",
+        "openalex": "2026-12-21"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "From Atoms to Decisions: Extending the Atomic Approach to Clinical Decision-Making",
+      "url": "https://doi.org/10.1080/15265161.2026.2763100"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

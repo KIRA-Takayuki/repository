@@ -212,6 +212,14 @@
       "publisher_status": "article_listing_found"
     },
     {
+      "article_links": [],
+      "feed_items": [],
+      "journal": "Revue française de droit constitutionnel",
+      "journal_id": "J131",
+      "pages": [],
+      "publisher_status": "unavailable"
+    },
+    {
       "article_links": [
         {
           "listing_url": "https://juspoliticum.com/",
@@ -394,12 +402,42 @@
       "publisher_status": "article_listing_found"
     },
     {
-      "article_links": [],
+      "article_links": [
+        {
+          "listing_url": "https://siej.uclouvain.be/fr/publications-2/",
+          "title": "La Revue interdisciplinaire d’études juridiques",
+          "url": "http://siej.uclouvain.be/publications/la-revue-riej/"
+        },
+        {
+          "listing_url": "https://siej.uclouvain.be/fr/publications-2/",
+          "title": "Autres publications",
+          "url": "http://siej.uclouvain.be/publications/autres-publications/"
+        }
+      ],
       "feed_items": [],
       "journal": "Revue interdisciplinaire d’études juridiques",
       "journal_id": "J135",
-      "pages": [],
-      "publisher_status": "unavailable"
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "La Revue interdisciplinaire d’études juridiques (RIEJ) | Le Séminaire interdisciplinaire d'études juridiques",
+          "url": "https://siej.uclouvain.be/fr/publications-2/la-revue-riej/",
+          "year_markers": []
+        },
+        {
+          "article_links": 2,
+          "title": "Publications | Le Séminaire interdisciplinaire d'études juridiques",
+          "url": "https://siej.uclouvain.be/fr/publications-2/",
+          "year_markers": []
+        },
+        {
+          "article_links": 0,
+          "title": "Autres publications | Le Séminaire interdisciplinaire d'études juridiques",
+          "url": "https://siej.uclouvain.be/fr/publications-2/autres-publications/",
+          "year_markers": []
+        }
+      ],
+      "publisher_status": "article_listing_found"
     },
     {
       "article_links": [],
@@ -493,12 +531,12 @@
         },
         {
           "listing_url": "https://budrich-journals.de/index.php/zpth",
-          "title": "Zugang für Abonnent/innen oder durch Zahlung einer Gebühr PDF (Englisch) (EUR 10)",
+          "title": "Zugang für Abonnent/innen oder durch Zahlung einer Gebühr PDF (English) (EUR 10)",
           "url": "https://budrich-journals.de/index.php/zpth/article/view/46885/40476"
         },
         {
           "listing_url": "https://budrich-journals.de/index.php/zpth",
-          "title": "Leseprobe (Englisch)",
+          "title": "Leseprobe (English)",
           "url": "https://budrich-journals.de/index.php/zpth/article/view/46885/40477"
         },
         {
@@ -757,15 +795,7 @@
         }
       ],
       "publisher_status": "article_listing_found"
-    },
-    {
-      "article_links": [],
-      "feed_items": [],
-      "journal": "Law, Innovation and Technology",
-      "journal_id": "J147",
-      "pages": [],
-      "publisher_status": "unavailable"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

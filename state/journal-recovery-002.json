@@ -2,63 +2,6 @@
   "collected_on": "2026-12-31",
   "items": [
     {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Ash Blythe Alpert"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2763101",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Transgender Data—What Are They Good For?",
-      "url": "https://doi.org/10.1080/15265161.2026.2763101"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Clara Tardif",
-        "Béatrice Godard"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2763100",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "From Atoms to Decisions: Extending the Atomic Approach to Clinical Decision-Making",
-      "url": "https://doi.org/10.1080/15265161.2026.2763100"
-    },
-    {
       "abstract": "Open Access via the SpringerNature agreement",
       "abstract_review": "present_needs_content_review",
       "authors": [
@@ -72,7 +15,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -90,7 +33,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Laura D. Hermer"
+        "Laura Hermer"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -100,7 +43,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -128,7 +71,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -158,7 +101,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -186,7 +129,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -214,7 +157,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -243,7 +186,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -271,7 +214,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -290,7 +233,7 @@
       "abstract_review": "missing",
       "authors": [
         "Neal W. Dickert",
-        "Allison R. Weiss"
+        "Allison Weiss"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -300,7 +243,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -322,8 +265,8 @@
         "Asad I. Beck",
         "Amanda R. Merner",
         "Megan S. Wright",
-        "Joseph Jack Fins",
-        "Gabriel Lázaro‐Muñoz"
+        "Joseph J. Fins",
+        "Gabriel Lázaro-Muñoz"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -333,7 +276,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -352,7 +295,7 @@
       "abstract_review": "missing",
       "authors": [
         "Francesca deFaria",
-        "Robert K. Steel",
+        "Robert Steel",
         "Holly A. Taylor",
         "Sally Hunsberger",
         "Saskia Hendriks",
@@ -366,7 +309,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -395,7 +338,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -413,12 +356,12 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Meaghann Shaw Weaver",
+        "Meaghann S. Weaver",
         "Melanie Brooke Bernhardt",
         "Daniel J. Benedetti",
         "Brittany L. Greene",
-        "Jonathan Michael Marron",
-        "Amy E. Caruso Brown"
+        "Jonathan M. Marron",
+        "Amy Caruso Brown"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -428,7 +371,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -456,7 +399,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -475,7 +418,7 @@
       "abstract_review": "missing",
       "authors": [
         "Wong Sow Wei",
-        "Gerald Owen Schaefer"
+        "G. Owen Schaefer"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -485,7 +428,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -503,7 +446,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Brandon J. Brown",
+        "Brandon Brown",
         "Celia B. Fisher"
       ],
       "crossref_subtype": "",
@@ -514,7 +457,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -542,7 +485,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -560,8 +503,8 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Anna Kang",
-        "Katrina Andrea Bramstedt"
+        "Anna Kang Liu",
+        "Katrina A. Bramstedt"
       ],
       "crossref_subtype": "",
       "date": "2026-12-21",
@@ -571,7 +514,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -600,7 +543,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -620,7 +563,7 @@
       "authors": [
         "Hui Zhang",
         "Rupeng Hao",
-        "Wang Yu-ming",
+        "Yuming Wang",
         "Min Liu"
       ],
       "crossref_subtype": "",
@@ -631,7 +574,7 @@
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
@@ -659,7 +602,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
@@ -704,36 +647,6 @@
       ],
       "title": "The common core of European private law in its thirties: d\n                    oing\n                    and\n                    talking about\n                    comparative law",
       "url": "https://doi.org/10.1017/elo.2026.10089"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Erik Nelson",
-        "Sofie Vlaad"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01249-4",
-      "journal": "Philosophy &amp; Technology",
-      "journal_id": "J151",
-      "kind_guess": "likely_nonresearch",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Correction to: The Artificial View from Somewhere: Or How AI Could Undermine Scientific Objectivity",
-      "url": "https://doi.org/10.1007/s13347-026-01249-4"
     },
     {
       "abstract": "",
@@ -853,7 +766,7 @@
       "journal": "Theoria",
       "journal_id": "J094",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-20",
         "crossref_created": "2026-12-20",
@@ -874,17 +787,21 @@
       "abstract_review": "missing",
       "authors": [],
       "date": "2026-12-19",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1111/jols.70102",
       "first_seen_jst": "2026-12-21",
       "journal": "Journal of Law and Society",
       "journal_id": "J018",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref_created": "2026-12-19",
+        "crossref_online": "2026-12-19",
         "openalex": "2026-12-19"
       },
       "sources": [
+        "crossref_created",
+        "crossref_online",
         "openalex"
       ],
       "title": "Issue Information",
@@ -909,35 +826,6 @@
       ],
       "title": "Varia",
       "url": "https://doi.org/10.4000/17cet"
-    },
-    {
-      "abstract": "This article investigates the evolution, function, and eventual decline of friendly societies in nineteenth-century Britain. Initially autonomous mutual aid organizations rooted in working-class self-help and communal identity, friendly societies provided economic security and social cohesion through insurance, savings, and ritualized affiliation. During the nineteenth and early twentieth centuries, however, increasing regulation transformed these organizations into extensions of the British state. This study argues that the regulation of friendly societies—ostensibly a negotiated process aimed at improving security and efficiency—ultimately led to their displacement by the welfare state. Drawing on historical legislation and contemporary accounts, this article shows how both the state and societies perceived regulation as mutually beneficial yet underestimated its long-term consequences. The gradual erosion of autonomy and identity among societies facilitated their integration into a state-led welfare system, dissolving their role as civic institutions and contributing to the reorientation of working-class identity toward trade unions and class-based politics. The case highlights how incremental policy change and negotiated co-option can obscure high systemic costs and unintended transformations.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Henrique Schneider"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-18",
-      "date_source": "crossref_online",
-      "doi": "10.35297/001c.177263",
-      "journal": "Journal of Libertarian Studies",
-      "journal_id": "J045",
-      "kind_guess": "likely_nonresearch",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-18",
-        "crossref_created": "2026-12-18",
-        "crossref_online": "2026-12-18",
-        "openalex": "2026-12-18"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Corrigendum: Unfriendly to Friendly Societies",
-      "url": "https://doi.org/10.35297/001c.177263"
     },
     {
       "abstract": "Insbesondere im Kontext häuslicher Gewalt gewinnt der polizeiliche Einsatz von Bodycams zusehends an Bedeutung. Damit rückt die durch Art. 13 GG gewährleistete Unverletzlichkeit der Wohnung in den Fokus. Der Beitrag untersucht die verfassungsrechtlichen Grenzen des Bodycam-Einsatzes in Wohnungen und zeigt auf, dass die Anfertigung von Bild- und Tonaufzeichnungen mittels körpernah getragener Aufnahmegeräte nicht den besonderen Eingriffsvorbehalten des Art. 13 Abs. 2 bis 5 GG unterfällt, sondern an Art. 13 Abs. 7 GG zu messen ist.",
@@ -988,6 +876,29 @@
       ],
       "title": "Confucian Conception of Family and Public Policy: Socio-Cultural Legacy in Hong Kong Policy-Making",
       "url": "https://doi.org/10.1177/01914537261518774"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2025.10073",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-18",
+        "crossref_online": "2026-12-18"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "EPI volume 23 issue 3 Cover and Front matter",
+      "url": "https://doi.org/10.1017/epi.2025.10073"
     },
     {
       "abstract": "",
@@ -1051,7 +962,7 @@
       "abstract": "Introduction to the special section by guest editors Hilkje C. Hänel and Breno Santos.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Hilkje C. Hänel",
+        "Hilkje Charlotte Hänel",
         "Breno Santos"
       ],
       "crossref_subtype": "",
@@ -1062,7 +973,7 @@
       "journal": "Feminist Philosophy Quarterly",
       "journal_id": "J110",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-17",
         "crossref_created": "2026-12-17",
@@ -1127,7 +1038,78 @@
       ],
       "title": "Revue d’études benthamiennes",
       "url": "https://doi.org/10.4000/etudes-benthamiennes"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s073824802510120x",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-16",
+        "crossref_online": "2026-12-16"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "LHR volume 44 issue 3 Cover and Back matter",
+      "url": "https://doi.org/10.1017/s073824802510120x"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-16",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0738248025101193",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-16",
+        "crossref_online": "2026-12-16"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "LHR volume 44 issue 3 Cover and Front matter",
+      "url": "https://doi.org/10.1017/s0738248025101193"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "date": "2026-12-15",
+      "date_source": "crossref_online",
+      "doi": "10.1111/1467-8675.70099",
+      "first_seen_jst": "2026-12-16",
+      "journal": "Constellations",
+      "journal_id": "J049",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-12-15",
+        "crossref_online": "2026-12-15",
+        "openalex": "2026-12-15"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Issue Information",
+      "url": "https://doi.org/10.1111/1467-8675.70099"
     }
   ],
-  "run_id": "52944635856"
+  "run_id": "52946227971"
 }

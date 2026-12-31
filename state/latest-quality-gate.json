@@ -1,9 +1,9 @@
 {
-  "status": "structurally_valid_not_semantically_verified",
+  "status": "failed",
   "checked_on_jst": "2026-12-31",
   "raw_candidates": 16,
-  "already_introduced": 0,
-  "eligible_candidates": 16,
+  "already_introduced": 8,
+  "eligible_candidates": 8,
   "publisher_date_evidence_counts": {
     "publisher_doi_matched": 2,
     "crossref_published_online_only": 14,
@@ -101,7 +101,18 @@
     }
   ],
   "ready_for_automatic_formal_introduction": false,
-  "errors": [],
+  "errors": [
+    "item 2: introduced DOI not marked for exclusion",
+    "item 5: introduced DOI not marked for exclusion",
+    "item 7: introduced DOI not marked for exclusion",
+    "item 8: introduced DOI not marked for exclusion",
+    "item 12: introduced DOI not marked for exclusion",
+    "item 13: introduced DOI not marked for exclusion",
+    "item 14: introduced DOI not marked for exclusion",
+    "item 15: introduced DOI not marked for exclusion",
+    "introduced count inconsistent: expected=8 found=0",
+    "eligible candidate count inconsistent"
+  ],
   "warnings": [
     "item 1: missing title or authors",
     "item 4: missing title or authors",

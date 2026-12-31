@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master   # queued run must start from latest durable state after prior audit completes
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -28,6 +31,7 @@ jobs:
           CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
+          export AUDIT_SOURCE_SHA=$(git rev-parse HEAD)
           python -m py_compile audit_journals.py
           python audit_journals.py
       - name: Verify the generated audit and all recovery partitions

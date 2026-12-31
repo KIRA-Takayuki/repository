@@ -120,16 +120,36 @@ def doi_from_href(href):
     return norm_doi(m.group(0)) if m else ""
 def host_eq(a,b):
     return (urlsplit(a).hostname or "").removeprefix("www.")==(urlsplit(b).hostname or "").removeprefix("www.")
+LAW_REVIEWS={"J111","J112","J113","J114","J115","J116","J117","J118","J122","J123","J162"}
+LAW_PATTERNS={
+    "J111":r"/(?:print|forum)/vol-\d+/[^/]+/?",
+    "J115":r"/(?:print|online)/[^/]+/?",
+    "J116":r"/20\d{2}/\d{2}/\d{2}/[^/]+/?",
+    "J118":r"/dlj/vol\d+/iss\d+/\d+/?",
+    "J162":r"/(?:print-archive|online-archive)/(?!volume/)[^/]+/?|/uclrev/vol\d+/iss\d+/\d+/?",
+}
 def candidate_link(jid,url,title):
     path=urlsplit(url).path.lower()
     if re.search(r"/(?:content/dam|download|pdf|galley|login|submit|search|about|archive|authors?)/|\.pdf$|guidelines|editorial-board|sample-issue",path):return False
     if re.search(r"^(?:submit|read more|view all|access contributor guidelines|view the editorial board|view a sample issue|recommendations aux auteurs|contacter|statuts|shfd accueil|editorial board|supreme court collections)\b",title,re.I):return False
+    if jid in LAW_PATTERNS and re.fullmatch(LAW_PATTERNS[jid],path):
+        if not re.search(r"/(?:category|tag|author|search|about|archive)/",path):return True
     return bool(re.search(r"/(?:article|articles|artikel|essay|essays|forum|note|notes|comment|comments|content|publication|publications)/[^/]+",path) or (jid=="J122" and re.search(r"/issues/volume-[^/]+/[^/]+",path)) or (jid=="J117" and re.fullmatch(r"/[a-z0-9-]{12,}/?",path)))
 def feed_date(raw):
     d=dval(raw)
     if d:return d
     try:return parsedate_to_datetime(raw).date().isoformat()
     except (ValueError,TypeError):return ""
+def law_review_no_doi(w,j):
+    """Matched OpenAlex source, not proof of publisher date or identity; keep as a discovery lead."""
+    wid=w.get("id") or ""; title=clean(w.get("title") or "")
+    if not re.fullmatch(r"https://openalex\.org/W\d+",wid) or not title or not dval(w.get("publication_date")):return None
+    loc=w.get("primary_location") or {};url=loc.get("landing_page_url") or ""
+    if not (any(host_eq(url,r) for r in direct_routes(j)) and candidate_link(j["id"],url,title)):url=wid
+    return {"title":title,"url":url,"openalex_id":wid,"date":dval(w.get("publication_date")),"date_source":"openalex_unverified","authors":[(a.get("author") or {}).get("display_name","") for a in w.get("authorships",[])],"origin":"openalex_no_doi","listing_url":wid}
+def valid_direct_lead(jid,item):
+    if item.get("doi") or candidate_link(jid,item.get("url",""),item.get("title","")):return True
+    return jid in LAW_REVIEWS and item.get("origin")=="openalex_no_doi" and bool(item.get("title")) and bool(re.fullmatch(r"https://openalex\.org/W\d+",item.get("openalex_id","")))
 def direct_routes(j):
     route_data=load(ROOT/"data"/"journal-fallback-routes.json",{})
     extra=next((x.get("urls",[]) for x in route_data.get("journals",[]) if x["id"]==j["id"]),[])
@@ -158,7 +178,7 @@ def official_probe(s,j):
                 if len(t)>=14 and candidate_link(j["id"],h,t) and (j["id"]!="J117" or texas_slug or "/article/" in path):
                     if len(links)<150:links.setdefault(h,{"url":h,"title":t,"listing_url":r.url})
                     articles+=1
-                if follow and (re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I) or (j["id"]=="J122" and "/issues/volume-" in path) or (j["id"] in {"J177","J044","J127"} and "/issue/view/" in path)):
+                if follow and (re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I) or (j["id"]=="J122" and "/issues/volume-" in path) or (j["id"] in {"J177","J044","J127"} and "/issue/view/" in path) or (j["id"]=="J111" and re.fullmatch(r"/archives/vol-\d+-no-\d+/?",path)) or (j["id"] in {"J118","J162"} and re.fullmatch(r"/(?:dlj|uclrev)/vol\d+/iss\d+/?",path)) or (j["id"]=="J162" and "/print-archive/volume/volume-" in path)):
                     if len(t)<130 and h!=r.url:toc.append(h)
             for a in soup.find_all("link",href=True):
                 if "rss" in (a.get("type") or "").lower() or "atom" in (a.get("type") or "").lower():
@@ -170,7 +190,7 @@ def official_probe(s,j):
                     if DOI_RE.fullmatch(d):dois.add(d)
             page["article_links"]=articles;pages.append(page)
         except Exception as e:failures.append({"url":url,"error":error(e)})
-    for url in roots[:3]:visit(url)
+    for url in roots[:(6 if j["id"] in LAW_REVIEWS else 3)]:visit(url)
     visited={p["url"] for p in pages}
     for u in list(dict.fromkeys(toc))[:2]:
         if u not in visited:visit(u,False)
@@ -290,7 +310,7 @@ def audit_one(j,reg,previous):
     s=Session();s.headers.update({"User-Agent":UA})
     jid=j["id"];r=reg.get(jid,{})
     issns=list(dict.fromkeys(x for x in [j.get("issn"),r.get("issn")]+(r.get("issns") or []) if x))
-    target={};cr={};oa={};old=previous.get(jid,[])
+    target={};cr={};oa={};old=previous.get(jid,[]);no_doi_leads=[]
     direct=j.get("source_method")=="publisher" or bool(j.get("automatic_exclusion"))
     if not direct:
         for issn in issns:
@@ -324,10 +344,20 @@ def audit_one(j,reg,previous):
                 for w in rs:
                     x=openalex_to_item(w,jid)
                     if x:ids.add(x["doi"]);merge(target,x,"openalex")
-                oa.update(status="truncated" if overflow else "complete",doi_count=len(ids))
+                    elif jid in LAW_REVIEWS and not w.get("doi"):
+                        lead=law_review_no_doi(w,j)
+                        if lead:no_doi_leads.append(lead)
+                oa.update(status="truncated" if overflow else "complete",doi_count=len(ids),records_seen=len(rs),no_doi_record_count=sum(not w.get("doi") for w in rs),no_doi_lead_count=len(no_doi_leads))
             except Exception as e:oa.update(status="failed",error=error(e))
         else:oa["status"]="unresolved"
     publisher=official_probe(s,j)
+    if jid in LAW_REVIEWS:
+        route=next((r for r in load(ROOT/"data"/"journal-fallback-routes.json",{}).get("journals",[]) if r["id"]==jid),{})
+        indexed=[x for x in route.get("verified_article_leads",[]) if candidate_link(jid,x.get("url",""),x.get("title",""))]
+        publisher["indexed_official_article_lead_count"]=len(indexed)
+        publisher["openalex_no_doi_lead_count"]=len(no_doi_leads)
+        merged={url_key(x["url"]):x for x in publisher["article_links"]+no_doi_leads+indexed}
+        publisher["article_links"]=list(merged.values())
     dc=additional_datacite(s,j)
     for item in dc['items']:merge(target,item,'datacite')
     doaj=additional_doaj(s,j,issns) if not target and not direct and issns else {'status':'not_needed','items':[]}
@@ -420,7 +450,7 @@ def retain_direct(direct,prior):
             merged={}
             for item in old.get(key,[])+row.get(key,[]):
                 url=item.get("url","");title=item.get("title","");k=url_key(url)
-                if not k or k in delivered or not (item.get("doi") or candidate_link(jid,url,title)):continue
+                if not k or k in delivered or not valid_direct_lead(jid,item):continue
                 merged[k]=item
             row[key]=list(merged.values())
     for jid,row in rows.items():
@@ -470,8 +500,23 @@ def test_recovery():
     assert doi in retain_pending({},old,[],set(),set())
     assert not retain_pending(new,old,[],{doi},set())
     assert not retain_pending(new,old,[],set(),{doi})
+def test_law_review_routes():
+    from pathlib import Path
+    routes=load(ROOT/"data"/"journal-fallback-routes.json",{})
+    checked=[(r["id"],x) for r in routes.get("journals",[]) for x in r.get("verified_article_leads",[])]
+    assert len(checked)>=12 and sum(jid=="J111" for jid,_ in checked)==8
+    assert all(candidate_link(jid,x["url"],x["title"]) for jid,x in checked)
+    assert not candidate_link("J111","https://harvardlawreview.org/archives/vol-140-no-2/","Volume 140 Issue 2")
+    assert not candidate_link("J118","https://scholarship.law.duke.edu/dlj/vol76/iss3/","Volume 76 Issue 3")
+    mock={"id":"https://openalex.org/W123456789","title":"Example DOI-free article","publication_date":"2026-12-01","primary_location":{"landing_page_url":"https://harvardlawreview.org/print/vol-140/example/"}}
+    lead=law_review_no_doi(mock,{"id":"J111","site":"https://harvardlawreview.org/"})
+    assert lead and valid_direct_lead("J111",lead)
+    mock["primary_location"]={}
+    lead=law_review_no_doi(mock,{"id":"J111","site":"https://harvardlawreview.org/"})
+    assert lead["url"]==mock["id"] and valid_direct_lead("J111",lead)
 def main():
     test_recovery()
+    test_law_review_routes()
     prior=previous_pending()
     direct_prior=previous_direct_pending()
     excluded=valid_dispositions()
@@ -497,7 +542,7 @@ def main():
     rows.sort(key=lambda x:x["id"])
     for row in rows:
         p=row.get("publisher",{})
-        if row["status"].startswith("publisher_only") or row.get("union",0)==0 or row["id"] in EXTRA or row.get("publisher_unmatched_doi_count",0):
+        if row["status"].startswith("publisher_only") or row.get("union",0)==0 or row["id"] in EXTRA or row["id"] in LAW_REVIEWS or row.get("publisher_unmatched_doi_count",0):
             direct.append({"journal_id":row["id"],"journal":row["journal"],"publisher_status":p.get("status"),"pages":p.get("pages",[]),"article_links":p.get("article_links",[]),"feed_items":p.get("feed_items",[])})
         # keep concise audit records; detailed listings are in separate queue.
         p.pop("article_links",None);p.pop("feed_items",None)

@@ -219,12 +219,129 @@
       "journal": "Harvard Law Review",
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
-        "https://harvardlawreview.org/explore-by-volume-issue/",
+        "https://harvardlawreview.org/archives/vol-140-no-2/",
         "https://harvardlawreview.org/print/",
-        "https://harvardlawreview.org/archives/vol-140-no-2/"
+        "https://harvardlawreview.org/forum/",
+        "https://harvardlawreview.org/explore-by-volume-issue/",
+        "https://harvardlawreview.org/category/articles/"
       ],
-      "note": "Official vol. 140(2) December 2026, substantive articles.",
-      "initial_publisher_status": "unavailable"
+      "note": "Official vol. 140(2) December 2026, substantive articles. Official issue TOC has 2 Articles, 4 Notes, 2 Forum items. Indexed official TOC and each article page retrieved despite GitHub runner HTTP 403. Match /print/vol-N/slug and /forum/vol-N/slug; DOI absence is not a reason to drop.",
+      "initial_publisher_status": "unavailable",
+      "verified_article_leads": [
+        {
+          "title": "Pulp Fiction? A Reappraisal of Ex parte Young",
+          "url": "https://harvardlawreview.org/print/vol-140/pulp-fiction-a-reappraisal-of-ex-parte-young/",
+          "authors": [
+            "James E. Pfander",
+            "Samy Abdelsalam"
+          ],
+          "kind": "Article",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "CASA, Young, and Affirmative Relief",
+          "url": "https://harvardlawreview.org/print/vol-140/casa-young-and-affirmative-relief/",
+          "authors": [
+            "Mila Sohoni"
+          ],
+          "kind": "Article",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "At the Punitive Edge: Due Process Right to an Immigration Bond Hearing Under 8 U.S.C. § 1226(c)",
+          "url": "https://harvardlawreview.org/print/vol-140/at-the-punitive-edge-due-process-right-to-an-immigration-bond-hearing-under-8-u-s-c-%C2%A7-1226c/",
+          "authors": [],
+          "kind": "Note",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "Defensive Decisionmaking",
+          "url": "https://harvardlawreview.org/print/vol-140/defensive-decisionmaking/",
+          "authors": [],
+          "kind": "Note",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "Anticompetitive Gerrymandering",
+          "url": "https://harvardlawreview.org/print/vol-140/anticompetitive-gerrymandering/",
+          "authors": [],
+          "kind": "Note",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "Reconceiving the Ministerial Exception: The Case for Community Entrustment",
+          "url": "https://harvardlawreview.org/print/vol-140/reconceiving-the-ministerial-exception-the-case-for-community-entrustment/",
+          "authors": [],
+          "kind": "Note",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "Judicial Writing for Democratic Accountability",
+          "url": "https://harvardlawreview.org/forum/vol-140/judicial-writing-for-democratic-accountability/",
+          "authors": [
+            "Stephanos Bibas"
+          ],
+          "kind": "Essay",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "Carrying Justice",
+          "url": "https://harvardlawreview.org/forum/vol-140/carrying-justice/",
+          "authors": [
+            "Judith Resnik"
+          ],
+          "kind": "Response",
+          "publication_month": "2026-12",
+          "volume": 140,
+          "issue": 2,
+          "listing_url": "https://harvardlawreview.org/archives/vol-140-no-2/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        }
+      ]
     },
     {
       "id": "J112",
@@ -264,10 +381,12 @@
       "journal": "California Law Review",
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
+        "https://www.californialawreview.org/print",
+        "https://www.californialawreview.org/online",
         "https://www.californialawreview.org/",
         "https://www.law.berkeley.edu/library/ir/clr/"
       ],
-      "note": "Publisher and Berkeley repository route; vol. 114 Oct 2026 observed.",
+      "note": "Publisher and Berkeley repository route; vol. 114 Oct 2026 observed. Article paths include /print/slug and /online/slug.",
       "initial_publisher_status": "feed_items_found"
     },
     {
@@ -277,8 +396,52 @@
       "urls": [
         "https://pennlawreview.com/print/"
       ],
-      "note": "Official print inventory.",
-      "initial_publisher_status": "feed_items_found"
+      "note": "Official print inventory. Individual articles use /YYYY/MM/DD/slug/; no DOI required.",
+      "initial_publisher_status": "feed_items_found",
+      "verified_article_leads": [
+        {
+          "title": "What We Owe the Innocent",
+          "url": "https://pennlawreview.com/2026/12/01/what-we-owe-the-innocent/",
+          "authors": [
+            "Kimberly Kessler Ferzan",
+            "Rachel Harmon"
+          ],
+          "kind": "Article",
+          "publication_month": "2026-12",
+          "volume": 175,
+          "issue": 1,
+          "listing_url": "https://pennlawreview.com/print/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "In Search of University Democracy",
+          "url": "https://pennlawreview.com/2026/12/01/in-search-of-university-democracy/",
+          "authors": [],
+          "kind": "Article",
+          "publication_month": "2026-12",
+          "volume": 175,
+          "issue": 1,
+          "listing_url": "https://pennlawreview.com/print/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        },
+        {
+          "title": "A Right to Resist Masked Arrest",
+          "url": "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/",
+          "authors": [],
+          "kind": "Essay",
+          "publication_month": "2026-12",
+          "volume": 175,
+          "issue": null,
+          "listing_url": "https://pennlawreview.com/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        }
+      ]
     },
     {
       "id": "J117",
@@ -296,11 +459,30 @@
       "journal": "Duke Law Journal",
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
+        "https://scholarship.law.duke.edu/dlj/",
+        "https://scholarship.law.duke.edu/dlj/vol76/iss3/",
         "https://dlj.law.duke.edu/",
-        "https://scholarship.law.duke.edu/dlj/"
+        "https://scholarship.law.duke.edu/dlj/all_issues.html"
       ],
-      "note": "Official current issue and university repository.",
-      "initial_publisher_status": "feed_items_found"
+      "note": "Official current issue and university repository. Official repository volume/issue/article numeric path; current issue December 2026 includes two Articles and two Notes, not zero.",
+      "initial_publisher_status": "feed_items_found",
+      "verified_article_leads": [
+        {
+          "title": "The End of Ambiguity (in Statutory Interpretation)",
+          "url": "https://scholarship.law.duke.edu/dlj/vol76/iss3/2/",
+          "authors": [
+            "Abbe R. Gluck"
+          ],
+          "kind": "Article",
+          "publication_month": "2026-12",
+          "volume": 76,
+          "issue": 3,
+          "listing_url": "https://scholarship.law.duke.edu/dlj/vol76/iss3/",
+          "origin": "indexed_official_publisher",
+          "verified_on": "2026-12-31",
+          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage"
+        }
+      ]
     },
     {
       "id": "J122",
@@ -447,10 +629,11 @@
       "journal": "University of Chicago Law Review",
       "metadata_status": "metadata_zero_needs_independent_confirmation",
       "urls": [
-        "https://chicagounbound.uchicago.edu/uclrev/",
-        "https://lawreview.uchicago.edu/"
+        "https://lawreview.uchicago.edu/",
+        "https://lawreview.uchicago.edu/print-archive/volume/volume-938",
+        "https://chicagounbound.uchicago.edu/uclrev/"
       ],
-      "note": "Official university repository lists vol.93(7) 2026.",
+      "note": "Official university repository lists vol.93(7) 2026. Current December 2026 vol.93(8) publisher link; university repository numeric article paths.",
       "initial_publisher_status": "feed_items_found"
     },
     {
@@ -508,5 +691,6 @@
       "note": "Official OJS volume and article list.",
       "initial_publisher_status": "feed_items_found"
     }
-  ]
+  ],
+  "law_review_note": "11 registered US law reviews (J111–J118,J122,J123,J162) had zero DOI-bearing records in run 52946227971. Search publisher issue and online edition even when DOI query reports zero. Use official article URL and title/author/volume/issue identity; distinguish verified article leads from introductions."
 }

@@ -1,0 +1,53 @@
+name: Free & Equal independent metadata monitor
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'monitor_free_equal.py'
+      - '.github/workflows/free-equal-monitor.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 15 * * *'  # 00:23 JST
+    - cron: '43 20 * * *'  # 05:43 JST, independent morning refresh
+permissions:
+  contents: write
+concurrency:
+  group: free-equal-metadata
+  cancel-in-progress: false
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Fetch and reconcile independent sources
+        env:
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python -m py_compile monitor_free_equal.py
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python monitor_free_equal.py --assert-known
+          else
+            python monitor_free_equal.py
+          fi
+      - name: Persist targeted report without touching shared DOI ledger
+        if: always()
+        run: |
+          test -f state/latest-free-equal.json || exit 1
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state/latest-free-equal.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update Free & Equal targeted metadata snapshot'
+            for attempt in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+              git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+              sleep "$((attempt * 2))"
+            done
+            exit 1
+          fi

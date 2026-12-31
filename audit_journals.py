@@ -236,7 +236,9 @@ def additional_datacite(s,j):
     output=[];seen=set();total=None;latest=""
     try:
         for page in range(1,9):
-            r=get(s,"https://api.datacite.org/dois",{"query":"doi:"+prefix+"*","page[size]":100,"page[number]":page})
+            registrant,suffix=prefix.split("/",1)
+            query="prefix:"+registrant+" AND suffix:"+suffix.replace("/",r"\/")+"*"
+            r=get(s,"https://api.datacite.org/dois",{"query":query,"page[size]":100,"page[number]":page})
             records=r.get("data",[]);count=r.get("meta",{}).get("total")
             if not isinstance(records,list) or not isinstance(count,int):raise ValueError("DataCite missing count")
             if total is not None and total!=count:raise ValueError("DataCite total changed during pagination")
@@ -264,7 +266,7 @@ def additional_doaj(s,j,issns):
         try:
             endpoint="https://doaj.org/api/search/articles/"+quote("issn:"+issn,safe=":")
             seen=set();total=None
-            for p in range(1,4):
+            for p in range(1,21 if j["id"] in DATACITE_PREFIX else 6):
                 b=get(s,endpoint,{"page":p,"pageSize":100})
                 rs=b.get("results");n=b.get("total")
                 if not isinstance(n,int) or not isinstance(rs,list) or (total is not None and n!=total):raise ValueError("DOAJ invalid or changed total")

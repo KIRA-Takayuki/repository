@@ -1,0 +1,951 @@
+{
+  "collected_on": "2026-12-31",
+  "items": [
+    {
+      "abstract": "Abstract While Sweden’s sociotechnical identity relies on a firm foundation of the welfare state and a frontrunner status, its artificial intelligence (AI) trajectory increasingly clashes with global market realities. Analyzing interviews with 13 professionals across the industrial, governmental, and security sectors, this article investigates the reconfiguration of competing Swedish sociotechnical imaginaries. Findings demonstrate a shift from an administrative welfare focus toward a security-driven enclosure. Navigating the friction between mundane “weak” regulations and speculative “strong” futures, practitioners engage in “strategic oscillation”, alternating between framing AI as an unstoppable, deterministic force and as a neutral, steerable tool. Within this evolving imaginary, “ethicalization” functions as a performative speech act engineered to establish normative legitimacy. By mapping the discursive mechanisms driving the European debate on digital sovereignty versus digital resilience, this article contributes to the broader empirical study of AI practitioners within sociotechnical frameworks. Specifically, it advances research on competing Nordic imaginaries by exposing the structural friction between geopolitical technological acceleration and the preservation of a high-trust welfare state.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Irja Malmio",
+        "Misse Wester"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03383-1",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Death by a thousand papercuts: professionals’ imaginaries on ethicalization and technological determinism of AI in Sweden",
+      "url": "https://doi.org/10.1007/s00146-026-03383-1"
+    },
+    {
+      "abstract": "Abstract Debates surrounding generative AI and creativity have largely focused on artifacts: who or what produced a given image or text, whether machine outputs qualify as art, and how authorship and value should be understood. Drawing on aesthetics, craft theory, anthropology, human–computer interaction, hybrid craft, digital fabrication, and rematerialization, this article argues that art has historically involved two intertwined dimensions. Artistic forms stabilize and transmit meaning through artifacts, whereas artistic becoming refers to the developmental and transformative processes through which new possibilities of perception, interpretation, and experience emerge, in makers, in recipients, and in cultures. The article’s central claim is a decoupling thesis: for most of history these dimensions were contingently coupled, since producing sophisticated forms required the maker’s becoming, and generative AI loosens this coupling by enabling such forms to emerge without the specific developmental pathways that traditionally conditioned them. Rather than signaling the disappearance of creativity, the decoupling relocates to new sites and makes visible dimensions of artistic practice that the demands of production long obscured. The article situates generative AI within a longer history of hybridization and distributed creativity, develops the decoupling thesis across these three levels, and defends a normative orientation: under conditions of symbolic abundance, the creative practices most worth pursuing are those that route generative fluency back into embodied, situated experience.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Amit Raphael Zoran"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03379-x",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "More than we can make: generative AI, artistic forms, and artistic becoming",
+      "url": "https://doi.org/10.1007/s00146-026-03379-x"
+    },
+    {
+      "abstract": "Abstract As news organisations adopt artificial intelligence (AI), they face growing pressure to be transparent about when and how it is used—yet practical approaches remain uneven. This paper examines AI transparency through an in-depth case study of the Financial Times (FT). Drawing on 13 semi-structured interviews with 12 senior managers across editorial, product, data science, and communications, together with internal documents, we show that the FT approaches transparency as a hybrid of policy, process, and practice, framed by a desire to safeguard both internal and external trust. Transparency is calibrated to context: internally, AI use is signposted in tools and reinforced through training and personal accountability; externally, the prominence of disclosure scales with system autonomy and editorial oversight, with stronger labelling for no-human-in-the-loop features than for AI-assisted, journalist-edited outputs. We identify nine factors that shape audience-facing disclosure—legal/provider requirements, industry benchmarking, nature of the task, human oversight, system novelty, audience expectations, perceived risk, commercial sensitivities, and design constraints—and five crosscutting challenges, including site-wide consistency (especially on mobile) and potential “transparency backfire.” Conceptually, our analysis links AI transparency to isomorphic pressures and to intersecting institutional logics. We argue that AI transparency in news is best understood as a spectrum, evolving with technological advancements, commercial, professional and ethical considerations and shifting audience attitudes.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Liz Lohn",
+        "Felix M. Simon"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03369-z",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Tricky trade-offs on a transparency spectrum: how the Financial Times approaches transparency about AI use in news",
+      "url": "https://doi.org/10.1007/s00146-026-03369-z"
+    },
+    {
+      "abstract": "Abstract As millions of users increasingly incorporate artificial intelligence (AI) chatbots into their daily lives, scholars have begun to explore the relationships users form with these AI companions. Research on these synthetic relationships suffers from a lack of knowledge about the features of AI companions and how these features may contribute to the development of synthetic relationships. Guided by a theory-driven feature inventory that was based on stage models of relationship formation, this study employed systematic observations and structured interviews with the 20 most popular AI companions to determine how their features may relate to various stages in the formation of synthetic relationships. The results revealed differences between AI companions based on the distinct roles they fulfill. While friendbots displayed more features that are aimed at establishing new behavioral routines for users to engage with the AI companion, assistantbots had more features that integrate the AI companion in users’ digital lives to allow engagement during users’ established routines. The present work suggests that having features to support all stages of the relationship formation can theoretically make AI companions more suitable for intimate interactions.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ezgi Dede",
+        "Hande Sungur",
+        "Jeroen S. Lemmens",
+        "Jochen Peter"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03368-0",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Interview with the AI: a quantitative analysis of AI companions’ relationship formation features",
+      "url": "https://doi.org/10.1007/s00146-026-03368-0"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Uğur Kocager",
+        "Ebru Yetiskin"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03361-7",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Algorithmic canonization: AI and art history through an Asian lens",
+      "url": "https://doi.org/10.1007/s00146-026-03361-7"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Valeriu Ungureanu"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03352-8",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The 3×2A framework: a profile-based interpretive approach to human–AI coevolution and adaptive governance",
+      "url": "https://doi.org/10.1007/s00146-026-03352-8"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Niti Khandelwal Garg",
+        "Geethanjali Kher"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-03",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s00146-026-03347-5",
+      "journal": "AI &amp; SOCIETY",
+      "journal_id": "J153",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-03",
+        "crossref_online": "2026-10-03",
+        "openalex": "2026-10-03"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Understanding the AI and subjective well-being relationship: the influence of macroeconomic factors in Asian economies",
+      "url": "https://doi.org/10.1007/s00146-026-03347-5"
+    },
+    {
+      "abstract": "In interpersonal morality, the so-called “right to do wrong” does not provide one moral cover to violate the rights of others. Many believe, however, that one’s institutional role can change this. In particular, leading political philosophers such as David Estlund, Anna Stilz, and Jonathan Quong argue that public officials acting on behalf of a legitimate state can have a more robust right to do wrong than if they were merely acting in their capacity as private individuals. After reviewing the boundaries of the right to self-determination, I critically assess their arguments and conclude that state officials have no more of a right to do wrong than the rest of us.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Christopher Heath Wellman"
+      ],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.16995/pp.29183",
+      "journal": "Political Philosophy",
+      "journal_id": "J027",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Self-Determination and the Right to Do Wrong",
+      "url": "https://doi.org/10.16995/pp.29183"
+    },
+    {
+      "abstract": "When citizens deliberate, they aim at truth, weighing reasons and evidence to figure out which decisions are correct. Many theorists infer that the justification of deliberative democracy must therefore be, at least partly, epistemic. I call this the “epistemic inference” and argue that it fails. It conflates the aim of an activity (i.e., what participants intend to achieve within a practice) with its purpose (i.e., what makes the practice worth having). Deliberators must aim at truth, yet the point of deliberation need not be epistemic. Instead, it can lie in purely procedural values such as respect, equality, and freedom. Proceduralists can thus accept that deliberation aims at truth without conceding that its justification must be epistemic.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Michael Hannon"
+      ],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.16995/pp.27807",
+      "journal": "Political Philosophy",
+      "journal_id": "J027",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Debate: Why Exchange Reasons? Rejecting the Epistemic Inference",
+      "url": "https://doi.org/10.16995/pp.27807"
+    },
+    {
+      "abstract": "ABSTRACT The syntactic interpretation of mathematics (SIM) refers to the view that interprets mathematical propositions as true expressions solely by virtue of the syntactical conventions governing the use of those expressions and not by corresponding to objective mathematical facts. This view, exemplified by the Vienna Circle and particularly Rudolf Carnap, is the target of Gödel's sustained critique and his defence of mathematical realism and intuition. I analyse Gödel's central arguments against SIM: the arbitrariness and asymmetry arguments, which challenge the notion that mathematics is contentless, and the circularity argument, which concerns the role of consistency proofs. I also examine two contemporary defences of Carnap: one appealing to dependable rather than provable consistency, and another recasting Carnap's project as transforming justificatory questions into pragmatic choices of linguistic frameworks. I contend that both defences fail to fulfil the original philosophical ambitions of the syntactic view, and that this failure indirectly bolsters the case for mathematical realism.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Long Chen"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1111/theo.70124",
+      "journal": "Theoria",
+      "journal_id": "J094",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Syntax and Intuition: On Gödel's Critique of Carnap",
+      "url": "https://doi.org/10.1111/theo.70124"
+    },
+    {
+      "abstract": "Abstract In prominent legal historical works, Michael Clanchy and Stephen D. White constructed an important paradigm for medieval dispute settlement by adapting the phrase “law and love” from the Anglo-Norman Leges Henrici Primi . Yet, rarely has this aphorism’s background been explored. This article argues that “love or law” has roots in Viking-Age Scandinavia, where this Old Norse terminology represented a unique dynamic of dispute resolution revolving around harsh “law” pressuring parties to make “love” settlements outside of court. Contrasting sharply with Anglo-Saxon disputing norms centered on formal compensation tariffs, “love or law” found its way to England’s tenth-century Danelaw, first recorded in the Wantage Code. This alliterative pair continues in English writings, while “love-days” become a major cultural feature, and more broadly, the dynamic of threateningly punitive “law” inducing “love” agreements appears in action within early common law case records. In ways that recollect Icelandic and Danelaw practices, negotiated compensation occurring “under the shadow of law” may have been a major feature of medieval English dispute as hinted by our surviving sources. Scandinavian dispute concepts, occasionally coined by unique “love or law” vocabulary, may have had a subtle yet profound influence on some of the grounding assumptions of English common law.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jake A. Stattel"
+      ],
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0738248026101850",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Love or Law: Viking Foundations of Medieval English Dispute Settlement",
+      "url": "https://doi.org/10.1017/s0738248026101850"
+    },
+    {
+      "abstract": "Abstract Rachael Wiseman (2019) has challenged the standard understanding of Wittgenstein’s Blue Book discussion of ‘two different cases in the use of the word “I”’. Wittgenstein is standardly read as identifying an important distinction between the use of ‘I’ as object, which involves the recognition of a person and is vulnerable to errors of misidentification, and the use of ‘I’ as subject, which involves no recognition of a person and is immune to error through misidentification. Wiseman argues that Wittgenstein does not in fact endorse such a distinction but warns against it. She contends that the standard interpretation ignores the context of the passage in the Blue Book discussion of solipsism and that it misunderstands the nature of self-consciousness. This paper defends the standard reading of Wittgenstein against Wiseman’s revisionary interpretation. It shows how it fits with his discussion of solipsism. And it defends the conception of self-consciousness it involves.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "William Child"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0031819126101557",
+      "journal": "Philosophy",
+      "journal_id": "J145",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Wittgenstein and Immunity to Error Through Misidentification",
+      "url": "https://doi.org/10.1017/s0031819126101557"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.1017/psa.2025.10170",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "PSA volume 93 issue 4 Cover and Back matter",
+      "url": "https://doi.org/10.1017/psa.2025.10170"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.1017/psa.2025.10169",
+      "journal": "Philosophy of Science",
+      "journal_id": "J173",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "PSA volume 93 issue 4 Cover and Front matter",
+      "url": "https://doi.org/10.1017/psa.2025.10169"
+    },
+    {
+      "abstract": "Abstract Patents listed in the US Food and Drug Administration’s (FDA) Orange Book can delay generic competition, yet little is known about how often patents are removed before expiration or why these delistings occur. We reviewed Orange Book records from 1998 through 2024 to identify patents removed before their expiration dates, classified patents according to the subject matter of their claims and assessed potential reasons for delisting using patent litigation and prosecution databases, FDA records, and Federal Trade Commission (FTC) actions. Among 9,980 patents listed during the study period, 535 (5%) were delisted before expiration. Only 71 (13%) claimed active ingredients; most delisted patents instead covered methods of use (177, 38%), formulations (167, 36%), or delivery devices (75, 16%). Potential reasons for delisting included potential invalidation in litigation (226, 42%), product discontinuation (207, 39%), and patent reexamination or reissue (60,11%). Orange Book patent delistings predominantly involved secondary patents rather than active-ingredient patents. Greater clarity and oversight regarding Orange Book listing requirements could reduce questionable listings and unnecessary barriers to generic competition.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Lily Kirby-Rivera",
+        "William Feldman",
+        "Myongjin Kim",
+        "Georgia Kosmopoulou",
+        "Aaron Seth Kesselheim",
+        "S. Sean Tu"
+      ],
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1017/jme.2026.10292",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Delisted Patents on Pharmaceuticals, 1998–2024",
+      "url": "https://doi.org/10.1017/jme.2026.10292"
+    },
+    {
+      "abstract": "Abstract The US Food and Drug Administration (FDA) has historically exercised substantial regulatory flexibility to adjust the type, amount, and quality of evidence necessary to support drug approval for areas of unmet need. Our objective was to characterize how FDA officials described and justified regulatory flexibility in recent public statements. We conducted a thematic analysis of quotations related to regulatory flexibility from 31 FDA officials published in Pink Sheet and STAT, two leading news sources covering FDA, from January 2021 to June 2024. In these statements, FDA officials typically justified prioritizing patient access to promising treatments over certainty regarding efficacy at the time of approval, even outside the accelerated approval pathway. Regulators also highlighted confirmatory studies conducted after accelerated approval as important for establishing drug efficacy. However, they recognized challenges to their completion, including insufficient industry incentives and FDA enforcement, and were reticent to interpret failed studies as evidence of failed drugs. Overall, in public statements from 2021–2024, FDA officials acknowledged challenges posed by regulatory flexibility but publicly justified its broad use to improve patient access for serious diseases despite even extended uncertainty. Under the Trump Administration, many officials have changed but efforts to advance regulatory flexibility continue.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Tiffany E. Jiang",
+        "Julia S. Etkin",
+        "Kennedy Caldwell",
+        "Emily Zhang",
+        "Sejin Lee",
+        "Joseph S. Ross",
+        "Reshma Ramachandran",
+        "Holly Fernandez Lynch"
+      ],
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1017/jme.2026.10290",
+      "journal": "Journal of Law, Medicine &amp; Ethics",
+      "journal_id": "J068",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "US Food and Drug Administration Officials’ Public Statements on Regulatory Flexibility in New Drug Approval, 2021–2024",
+      "url": "https://doi.org/10.1017/jme.2026.10290"
+    },
+    {
+      "abstract": "Attempts have been made to naturalize Kant’s account of the rational will and good willing by way of Freud’s account of the superego. This paper argues that such efforts ignore the infantile legacy of the superego, although its origin story is nonetheless congenial to Kant’s larger moral project. Some more speculative points of contact between Freud and Kant are then explored.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Barbara Herman"
+      ],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.1017/can.2026.10119",
+      "journal": "Canadian Journal of Philosophy",
+      "journal_id": "J159",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Is “Good Enough” Good Enough?—Bringing Freud to Kant Without Anachronism",
+      "url": "https://doi.org/10.1017/can.2026.10119"
+    },
+    {
+      "abstract": "A Kantian reconstruction of racialized moral psychology can illuminate the late Charles Mills’s account of white complicity. Unfortunately, philosophers have comparatively less to say about the incentive structure of the oppressed to participate in the systems that oppress them. Drawing on W. E. B. Du Bois’s notion of double consciousness, this article argues that the oppressed might participate in injustice out of a misguided sense of self-respect that rationalizes their disregard of the unmet claims of fellow oppressed people. Self-respect gone too far is, in effect, the normative basis of Du Bois’s critique of the black middle class’s failure to forge intragroup black political solidarity.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Elvira Basevich"
+      ],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.1017/can.2026.10117",
+      "journal": "Canadian Journal of Philosophy",
+      "journal_id": "J159",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Resistance and Racism: On Moral Psychology and Moral Incentive in Nonideal Circumstances",
+      "url": "https://doi.org/10.1017/can.2026.10117"
+    },
+    {
+      "abstract": "The exponential rise of Artificial Intelligence (AI) has seamlessly woven intelligent systems into nearly every sphere of human life from smart homes and healthcare to transportation and entertainment. Yet, beneath this technological revolution lies a deeper psychological question: are humans truly benefiting from AI, or gradually examining the implications of increasing reliance on intelligent systems. Preliminary data suggests that over 78% of individuals in developed societies engage with AI-driven devices at least 12 times a day, while 62% admit to relying on automated systems for decisions once made intuitively. This study employs quantitative performance metrics and psychological dependency assessments across a diverse sample of 80 + participants to analyze the cognitive, emotional, and social implications of daily AI exposure. Comparative experiments between AI-assisted and manual task environments will measure productivity, satisfaction, and creative independence to determine whether constant AI support enhances or inhibits human potential. While the findings are expected to reveal fascinating insights into how humans psychologically adapt to machine intelligence, one crucial question remains unresolved does AI genuinely enrich human life, or subtly condition it for convenience at the cost of individuality. The answer, as the forthcoming analysis will uncover, may challenge the very foundation of our belief in progress.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Swarnajit Bhattacharya"
+      ],
+      "date": "2026-10-02",
+      "date_source": "openalex",
+      "doi": "10.1007/s43681-026-01421-8",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "The psychology of machine intelligence: evaluating the necessity of artificial intelligence in everyday smart devices and automated systems",
+      "url": "https://doi.org/10.1007/s43681-026-01421-8"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Jun-Hyeok Kwak"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-02",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10677-026-10584-6",
+      "journal": "Ethical Theory and Moral Practice",
+      "journal_id": "J054",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
+        "openalex": "2026-10-02"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "From Remonstrance to the Ethics of Public Office: Democratic Persuasion Under Reversed Verticality",
+      "url": "https://doi.org/10.1007/s10677-026-10584-6"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Lidal Dror",
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil202652020",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "The Epistemic Defects of Ideology and False Consciousness in advance",
+      "url": "https://doi.org/10.5840/jphil202652020"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil20261231040",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Call for Submissions: The Isaac Levi Prize",
+      "url": "https://doi.org/10.5840/jphil20261231040"
+    },
+    {
+      "abstract": "Constitutionalists assume that a statue is distinct from the lump of clay that constitutes it. Despite this, the two objects do not seem to differ in the way paradigmatically distinct objects do, since they share a striking number of properties, such as weight and shape. One way to account for this similarity appeals to property inheritance: some properties are inherited by one object from another with which it stands in the constitution relation. This raises three questions, which constitute what we call the Property-Inheritance Problem: (i) which properties can be shared by objects in the constitution relation? (ii) which of these properties can be inherited by one object from another? and (iii) under what conditions one object inherits a given property from another? After critically examining the main existing proposals addressing these questions, we develop and defend our own solution.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Marta Campdelacreu",
+        "Sergi Oms",
+        "Vanessa Triviño",
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil20261231039",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "The Property-Inheritance Problem",
+      "url": "https://doi.org/10.5840/jphil20261231039"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Jc Beall",
+        "Bas C. van Fraassen",
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil2026121525",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "A Neglected Approach to Exemplification in advance",
+      "url": "https://doi.org/10.5840/jphil2026121525"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Matthew Souba",
+        "Neil Tennant",
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil202611624",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Cuts of Consequence in advance",
+      "url": "https://doi.org/10.5840/jphil202611624"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Matthew Chrisman",
+        "Berislav Marušić",
+        ""
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5840/jphil202611423",
+      "journal": "The Journal of Philosophy",
+      "journal_id": "J105",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Transparency, Self-Knowledge, and the Sociality of Belief in advance",
+      "url": "https://doi.org/10.5840/jphil202611423"
+    },
+    {
+      "abstract": "According to Rainer Forst, law must be based on reciprocal and general reasons. Despite its ethical neutrality, however, law can take religious and other ethical differences into account by referring to the right holder’s identity. Yet, one’s identity as a reason for action only preserves the ethical neutrality of law if it merely repeats the religious act tautologically instead of justifying it. Thus, identity operates as an hollow, ideological reason.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Nils Weinberg"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-455",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Identität in Rainer Forsts Rechtsphilosophie",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-455"
+    },
+    {
+      "abstract": "In response to the persistent criticism of jurisprudence’s rationality deficits, we descend from the heights of the philosophy of science and present the rationality of jurisprudence as a part of reason in the mode of practical rationality. There is only one rationality. Structural rationality, system rationality, or rationalities in the plural are metaphors that obscure the path from individual action to society. We expect rationality from individuals who, despite drawing most of their thoughts from society, are consciously capable of deliberating, reflecting, and making decisions. Individual rationality must, however, rely on social structures, institutions and procedures. To demonstrate how logic, empirical knowledge, and value judgements interact in all practical decisions, we take as our starting point Max Weber’s familiar types of rationality. Practical rationality includes an awareness of the ubiquitous disruptions of rationality and of the fundamentally perspectival nature of thinking. Finally, practical rationality is distinguished by its responsiveness to moral reasons.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Klaus F. Röhl",
+        "Hans Christian Röhl"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-433",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Praktische Rationalität als starke Tochter der Vernunft",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-433"
+    },
+    {
+      "abstract": "At the heart of these considerations lie Hegel’s philosophically grounded concepts of right and wrong, and his understanding of Vernunftrecht. The focus here is on Hegel’s Philosophy of Right, and on the various stages of wrong discussed therein, understood as violations of different forms of right.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Klaus Vieweg"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-424",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Hegel über das Un-Recht als Verletzung des Begriffs der Freiheit",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-424"
+    },
+    {
+      "abstract": "Kant, Fichte, and Hegel are not, in the true sense of the word, theorists of the Rechtsstaat as this term has been understood in Germany since the mid-19th century; in some respects, they are even lucid critics of the underlying problems. However, due to their understanding of the political, economic and legal changes within post-revolutionary societies, they recognized in advance the role that this issue would play in the often distorted self-perception of these societies.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jean-François Kervégan"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-407",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Der Rechtsstaat im deutschen Idealismus",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-407"
+    },
+    {
+      "abstract": "Both Kant and Hegel frame the task of a philosophy of right in terms of self-knowledge of reason. In contrast to Kant, Hegel consistently carries out this task throughout his philosophy of right. Krijnen demonstrates this thesis by analyzing the development of the initial concepts of the respective philosophies of right. He shows that Hegel’s development of the philosophy of right can be understood as a radicalization of Kant’s philosophy of right that serves the purpose of self-knowledge.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Christian Krijnen"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-388",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Selbsterkenntnis der Vernunft in der Rechtsphilosophie",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-388"
+    },
+    {
+      "abstract": "This article examines, on the one hand, the parallels and differences between the two freedom-based versions of a philosophy of law developed by Kant and Hegel. Among other aspects, it becomes clear that Kant’s transcendental philosophical approach, by virtue of the (hypothetical) form of thought that is constitutive for him, still contains structural elements of an authoritarian state, which are no longer present in Hegel’s work. The second part then outlines the self-unfolding of law in the sense of a concrete order of recognition (Anerkennung) that completes itself, as developed in Hegel’s Philosophy of Law at the levels of the family, civil society and the state, in each case within the tension between the concept of law and legal reality. The key point here is that, in the final analysis, it is the idea of law itself – and within it, the self-willing will to concrete freedom – that organises itself in its respective manifestations.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Thomas Sören Hoffmann"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-371",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Recht als Selbstorganisation der Freiheit",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-371"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Carsten Bäcker"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-362",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Mit analytischer Kraft",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-362"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-359",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "likely_nonresearch",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Editorial",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-359"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.5771/2364-1355-2026-4-357",
+      "journal": "Rechtsphilosophie",
+      "journal_id": "J165",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Titelei/Inhaltsverzeichnis",
+      "url": "https://doi.org/10.5771/2364-1355-2026-4-357"
+    },
+    {
+      "abstract": "Ante la resistencia a la automatización de las decisiones judiciales mediante la aplicación de sistemas de inteligencia artificial (IA), se ha sostenido que la supervisión humana suficiente (SHS) es una condición necesaria para su legitimidad, por razones de índole diversa: sesgos algorítmicos, falta de explicabilidad, incapacidad para el razonamiento analógico y ausencia de responsabilidad normativa. A través de herramientas de la filosofía del derecho, encabezadas por la distinción entre casos fáciles y difíciles, se muestra aquí que los argumentos habitualmente esgrimidos para fundar la necesidad de SHS no bastan, por sí solos, como argumentos técnicos. Las carencias que atribuyen a los sistemas de IA son contingentes: la investigación actual ofrece técnicas para afrontarlas. Además, la mayoría de esas carencias también se da en juezas y jueces, a quienes no se exige una supervisión equivalente. Por eso, invocarlas solo contra los sistemas de IA puede presuponer una toma de posición sobre la función y la legitimidad jurisdiccional y sobre los ideales del Estado de Derecho.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Tobías J. Schleider",
+        "Matías I. González"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/17ad2",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Las decisiones automatizadas frente a los límites del derecho",
+      "url": "https://doi.org/10.4000/17ad2"
+    },
+    {
+      "abstract": "This article reconstructs and compares three models of norm specification: Henry S. Richardson’s account in applied ethics, José Juan Moreso’s work in constitutional law (legal specificationism), and the descriptive-inferential model of judicial reasoning developed by Agüero et al. Although genealogically connected, and sharing the idea of moving from a norm with a lower degree of normative determinacy to one with a higher degree of determinacy by adding relevant properties, the three models address different objects. Richardson models a relation between two ethical norms. Moreso models the systematization of a normative universe that makes it possible to recover subsumption. Agüero et al. reconstruct, from the text of a judgment, the decisions through which a judge arrives at the rule that resolves the case. Accordingly, the term “specification” does not have the same meaning across the three models. This article argues that the models’ comparative advantages are complementary. Richardson’s model is best suited to assessing whether a reformulated norm preserves the original norm’s initial commitment. Moreso’s model is best suited to ensuring consistency among competing principles, at the cost of truncating the domain of relevant properties. Agüero et al.’s model is best suited to reconstructing how judges actually reduce legal indeterminacy, including the transition from legal provision to norm, but it does not assess whether those decisions were correct. The three models also share a limitation: none explains why certain properties, rather than others, are relevant. This limitation is common to all three, but takes a different form in each, since each model operates with a distinct notion of relevance: substantive, systemic, and judicially attributed, respectively.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Eduardo Alonso Sepúlveda Arellano"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/17a5j",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Three models of norm specification",
+      "url": "https://doi.org/10.4000/17a5j"
+    },
+    {
+      "abstract": "La teoría del derecho ofrece explicaciones sólidas de por qué los actos jurídicos defectuosos fracasan. Ofrece, en cambio, una explicación más débil de por qué los sistemas jurídicos responden a ese fracaso de maneras categorialmente distintas. La teoría de los actos de habla aborda la primera cuestión y los teóricos del derecho han recurrido a ella porque converge con una tesis central de Hart según la cual la nulidad no es una sanción. Pero estos enfoques comparten una limitación estructural: producen resultados binarios. El derecho civil distingue diferentes categorías de invalidez —inexistencia, nulidad absoluta y nulidad relativa—, cada una de ellas asociada a consecuencias procesales propias. Este artículo sostiene que la teoría de los actos de habla no puede dar cuenta de estas categorías. En primer lugar, muestra que tanto las concepciones clásicas como la cooperativa producen resultados booleanos. En segundo lugar, demuestra que el derecho civil asigna los defectos a categorías discretas. En tercer lugar, establece que esta asignación responde a juicios normativos acerca de los valores protegidos y no a características estructurales. En cuarto lugar, responde a diversas objeciones, incluida la posibilidad de concebir actos de habla graduados. Incluso los enfoques no binarios son incapaces de proporcionar los juicios evaluativos que exige la taxonomía jurídica de la invalidez.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Seren Ataoğlu"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/177qq",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Cómo (no) hacer cosas con un contrato",
+      "url": "https://doi.org/10.4000/177qq"
+    },
+    {
+      "abstract": "El objetivo del presente artículo es discutir la tesis de la inviolabilidad de las reglas constitutivas a partir del marco propuesto por Alchourrón y Bulygin, lo que exige remitirse a la tesis de la dependencia necesaria de las reglas constitutivas (o TDN). El argumento que propone el artículo es simple: dada la ambigüedad que afecta a los términos institucionales, la TDN admite al menos dos lecturas, una analíticamente verdadera y otra sintéticamente falsa. La demostración de la falsedad de la lectura sintética de la TDN hará explícito un sentido plausible en el que cabe hablar de “instancias institucionales incorrectas” y, por tanto, también de “infracción de reglas constitutivas”.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Mirko Bustos Fuentes"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/177co",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "Un dogma de las reglas constitutivas",
+      "url": "https://doi.org/10.4000/177co"
+    },
+    {
+      "abstract": "Legal scholars frequently discuss legal specificity and discretion, but rarely focus on action verbs. In this paper I will examine action specificity and referentiality as scalar concepts. I argue that action specificity, relations of sense, and the inclusion of referential scope are to be understood within the framework of the linguistic rules in force. Subsequently, I explore the relation between hypernymic actions, legal indifference, and discretion and distinguish between type-discretion and token-discretion. I conclude that my main propositions can be fruitfully applied to central discussions in legal theory and legisprudence, notably as stepping stones for the distinction between rules and principles and consideration of the variables for better regulation.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Pedro Moniz Lopes"
+      ],
+      "crossref_subtype": "",
+      "date": "",
+      "date_source": "",
+      "doi": "10.4000/177cn",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {},
+      "sources": [
+        "crossref_created"
+      ],
+      "title": "How action specificity shapes legal discretion",
+      "url": "https://doi.org/10.4000/177cn"
+    }
+  ],
+  "run_id": "52944635856"
+}

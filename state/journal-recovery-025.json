@@ -1,0 +1,1051 @@
+{
+  "collected_on": "2026-12-31",
+  "items": [
+    {
+      "abstract": "The proliferation of Generative AI (GenAI) and its growing role in creative industries necessitate studying adoption beyond user groups in the Global North. This paper provides one of the first empirical studies on human-AI interaction and co-creation among creative professionals in Iran, an underexplored context influenced by sociomaterial dimensions and geopolitical constraints. Through semi-structured interviews with 16 practitioners, preceded by surveys (N=129), we found about the participants’ perceptions through their mental models, with the primacy of director- and lead-oriented models, their challenges due to technical limitations and systemic inequities, and their bottom-up adaptive strategies. Our discussion highlights the underlying factors influencing the dominance of the director mental model, the importance of control and intelligible explanations for user empowerment, the compensatory labor as an Adoption Tax imposed by access barriers and culturally unrepresentative models, and the emergence of Folk Ethics as the practitioners establish collective, bottom-up norms of responsibility. This study contributes critical implications for the future development of more user-centered, equitable, and contextually aware human-AI co-creative systems.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Farzaneh Hosseinian",
+        "Iman Sheikhansari"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01437-0",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Toward understanding AI adoption in the Global South: an empirical study of creative practitioners’ experiences in Iran",
+      "url": "https://doi.org/10.1007/s43681-026-01437-0"
+    },
+    {
+      "abstract": "Abstract Emerging technologies pose various ethical challenges, including the need to assess their risks adequately. Still, the roles of different forms of rationality and power in assessing risks have not been fully scrutinized. To address this, we must differentiate forms of rationality to conceptualize power: instrumental, technical, and probabilistic. The latter has gained more power through the rise of artificial intelligence (AI), focusing mainly on optimization and accuracy. These forms of power and rationality lead to different conceptualizations of risk: real, hypothetical, and predictive risk. The ethical issues surrounding AI have not yet been fully scrutinized, since they are mainly approached through a lens of probabilistic rationality. I argue that optimizing algorithms to increase accuracy or engagement distracts from assessing whether AI-based systems are adequate for certain tasks. Furthermore, I discuss ways to govern AI-based systems through participatory processes and standardization that enable control and autonomous judgment in the deployment and use of such systems.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Florian Richter"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01433-4",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Beyond optimization: power, rationality and ethical risk assessment of AI",
+      "url": "https://doi.org/10.1007/s43681-026-01433-4"
+    },
+    {
+      "abstract": "Abstract The rapid ascent of decentralized prediction platforms such as Polymarket signals more than a regulatory or financial controversy. This article argues that while prediction platforms represent a hyper-concentrated, automated case study, they instantiate a broader infrastructural condition of late technocapitalism: the hyperstitional collapse between representation and execution. Drawing on Nick Land’s accelerationist framework, the sociology of financial markets, and digital epistemology, we contend that prediction markets—much like conventional opinion polling, forward guidance, and algorithmic models—do not merely reflect probabilities but actively produce the futures they claim to forecast. However, whereas traditional polling operates through diffuse, human-mediated feedback loops (e.g., strategic voting and bandwagon dynamics), prediction markets intensify this operational logic by coupling real-time financial incentives, capital-weighted aggregation, and automated execution. We examine this hyperstitional condition across three registers: epistemological, ontological, and ethical.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Mirko Daniel Garasic"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01432-5",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Shaping the future as we bet",
+      "url": "https://doi.org/10.1007/s43681-026-01432-5"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Wullianallur Raghupathi",
+        "Jie Ren",
+        "Aditya Saharia"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01426-3",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Building responsible AI: a trilateral framework integrating ethics, design and regulation",
+      "url": "https://doi.org/10.1007/s43681-026-01426-3"
+    },
+    {
+      "abstract": "Abstract Machine Learning models have become widely recognized for their potential to revolutionize science. In High-Energy Physics, they are of particular promise in propelling the field forward by fueling experimental discoveries. State-of-the-art uses of Machine Learning are considered ‘model-independent’ by the High-Energy Physics community; a verdict shared by several philosophers. In this paper, we dig into the details of unsupervised anomaly detection and show that even modest senses of model-independence are doubt-worthy, once considerations of robustness are factored in. We also offer reasons to think that the theme generalizes beyond the narrow context of High-Energy Physics.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Florian J. Boge",
+        "Michael Krämer",
+        "Christian Zeitnitz"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10670-026-01179-9",
+      "journal": "Erkenntnis",
+      "journal_id": "J092",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Deep Learning Discovery Algorithms in High-Energy Physics and the Conflict Between Model-Independence and Robustness",
+      "url": "https://doi.org/10.1007/s10670-026-01179-9"
+    },
+    {
+      "abstract": "ABSTRACT Sameer Bajaj and Thomas Christiano have provided a new case for a duty to vote grounded in moral equality, arguing that only voting promotes justice in a holistic way. Bajaj and Christiano contend that their argument overcomes what Jason Brennan has called the particularity problem – they allegedly show that voting is not merely one of many alternative ways to discharge some underlying moral duty, but rather that voting is special in some respect that makes it obligatory. We argue that Bajaj and Christiano have not established a duty to vote. We review various specifications of the duty to holistically promote justice and conclude that each of these specifications either yields implausible implications or allows that the duty can be met without voting. Lastly, their view does not adequately account for a moral division of labor, whereby some individuals specialize in activities other than voting and other individuals specialize in promoting political goods.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jason Brennan",
+        "Christopher Freiman"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1002/japp.70136",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Does Moral Equality Imply a Duty to Vote?",
+      "url": "https://doi.org/10.1002/japp.70136"
+    },
+    {
+      "abstract": "In recent years, feminist politics have faced a renewed reactionary backlash. Drawing on Jilly Boyce Kay's articulation of the ‘femosphere’ and Asa Seresin's ‘heteropessimism’ as key theoretical frameworks, we explore how women in the femosphere advance reactionary politics by promoting bioessentialism, political fatalism, and neoliberal ideology. To do so, we explore the contours of ‘dark femininity,’ a digital feminine aesthetic blending femme-fatale imagery with advice promising women romantic and financial success if they ‘tap into’ their ‘dark side’ to attract a ‘high-value’ man. Using a critical thematic analysis of 1946 Instagram posts from a prominent (yet anonymous) dark feminine influencer, we investigate how this influencer participates in, and advances, gender regulation, heteropessimism, and neoliberal ideology in backlash times. We argue that the dark feminine influencer's aesthetics and discourse reveal mediated anger about heterosexual relationships but submit to the fatalistic belief, just like her manosphere counterparts, that heterosexual culture is beyond repair and must therefore be gamified and ‘beat.’ In closing, we propose hetero respair as an alternative social imaginary and political project that offers a caring, hopeful vision for heteroculture.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Meaghan Furlano",
+        "Emma S. Cowley"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1177/14647001261492095",
+      "journal": "Feminist Theory",
+      "journal_id": "J074",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Reactionary aesthetics and the politics of dark femininity",
+      "url": "https://doi.org/10.1177/14647001261492095"
+    },
+    {
+      "abstract": "This article examines two recently released films, Showing Up (Kelly Reichardt, 2023) and Anatomy of a Fall (Justine Triet, 2023), and argues that they exemplify a discourse of women’s creativity that departs markedly from the one that has been dominant in both mainstream cinema and much contemporary fiction, which has been beholden, at least since the publication of Jenny Offill's 2014 novel Dept. of Speculation, to the figure of the “art monster.” Rather than reify and repeat this trope—which I position as at once understandably popular and politically regressive—Reichardt and Triet model a different and more forcefully feminist vision of women’s artmaking on screen, one that presumes a far less contested relationship between creative work and caretaking, by representing the artist-protagonists of both films as successfully pursuing their work in the midst of and alongside domestic tasks. Through close analyses of both films, I illustrate the particular aesthetic strategies each uses to insist on the compatibility—rather than catastrophic incommensurability—of professional ambition and personal obligation. The result, I argue, is cinematic portraits of the artist that are less indebted to the ostensibly progressive figurations of millennial fiction and recent Hollywood film than the radical theorizations of earlier generations of feminist writers including Natalia Ginzburg, Audre Lorde, and Toni Morrison. Showing Up and Anatomy of a Fall, then, contribute to a feminist tradition of imagining otherwise, attending to the material conditions of their characters’ creative lives while refusing to insist on their determinism.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Elizabeth Alsop"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1177/14647001261484118",
+      "journal": "Feminist Theory",
+      "journal_id": "J074",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "After the art monster: Imagining women's creativity otherwise",
+      "url": "https://doi.org/10.1177/14647001261484118"
+    },
+    {
+      "abstract": "International non-governmental organisations rely on nationally embedded affiliates to advance global norms, yet relationships between headquarters and national chapters sometimes end in organisational rupture. Why do nationally embedded affiliates shift from voice to exit? This article addresses this question through a comparative study of Transparência Brasil and Uruguay Transparente, two former chapters of Transparency International (TI). Drawing on interviews, document analysis and a Most Different Systems Design, it shows that despite operating in markedly different contexts, both chapters followed a similar trajectory: persistent tensions over organisational priorities, modes of action and internal governance gradually eroded loyalty, while the absence of effective mechanisms to mediate these differences led to the disaffiliation of both chapters from TI’s network. These findings contribute to debates on the governance of international non-governmental organisations by showing how unresolved tensions between global coordination and local autonomy can lead nationally embedded affiliates to shift from voice to exit.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Germán Bidegaín",
+        "Fernanda Odilla"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1177/00323217261491641",
+      "journal": "Political Studies",
+      "journal_id": "J032",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Diffusing norms, facing friction: International non-governmental organisations and the struggle of global governance efforts",
+      "url": "https://doi.org/10.1177/00323217261491641"
+    },
+    {
+      "abstract": "We explore the effect of political symbols on mass attitudes and partisan identities under conditions of political polarization. Politicians are motivated to select visible, simple, and salient symbols to influence a target audience. Some of the most potent symbols may further polarize attitudes and affect. We test our expectations using the case of border security. Two decades of polls, national panel surveys, and original conjoint experiments in the United States suggest that border barriers have become increasingly partisan over time. A final survey experiment suggests a likely mechanism: exposure to a key symbol (here, a border wall) enhances strong Republican identifiers’ nationalist attitudes. Moreover, increasing the border wall’s salience bolsters ingroup feelings among moderate Republicans and reduces strong Republicans’ warmth for Democrats (the outgroup). Political symbols that divide respondents along salient identity lines contribute to polarization, sometimes creating sharp disagreements alongside consensus in American public opinion.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Beth A. Simmons",
+        "Lauren E. Pinson"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1177/00323217261486588",
+      "journal": "Political Studies",
+      "journal_id": "J032",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Symbolism and polarization in American public opinion: The case of border security",
+      "url": "https://doi.org/10.1177/00323217261486588"
+    },
+    {
+      "abstract": "ABSTRACT Symmetrical universes, such as Max Black's famous “two‐sphere” world, are often taken to pose a serious challenge to the universal‐based bundle theory. In response, metaphysicians have either developed more sophisticated versions of the universal‐based account or simply converted to the trope‐based bundle theory. I argue that neither approach is fully satisfactory, for there is a different kind of symmetrical universe, or an alternative interpretation of such universes, that generates comparable challenges to these views. It turns out that neither universal‐based nor trope‐based accounts can fully accommodate symmetrical universes. In light of this, I propose a novel bundle‐theoretic account based on what David Lewis calls “amphibians”—qualities that are neither universals nor tropes—and argue that it accommodates both kinds of symmetrical universes without incorporating unwanted entities, making it preferable to the universal‐based and trope‐based accounts.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Chiao‐Li Ou"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1111/nous.70071",
+      "journal": "Noûs",
+      "journal_id": "J086",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "How Should Bundle Theorists Account for Symmetrical Universes?",
+      "url": "https://doi.org/10.1111/nous.70071"
+    },
+    {
+      "abstract": "In this paper Calkins's work in philosophy is examined through two of her major books, and it is concluded that she was an early naturalizer and proponent of lines of thought that now receive greater attention. In general, Calkins refuses to accept the a priori patterns of theory of the traditional style; her work alludes to empirical lines of thought. One consequence of her work is that nineteenth‐century views on religion and religious practice may be further alembicated. In addition, Calkins's work clearly demonstrates the early ties between psychology and philosophy, now sometimes overlooked. Her thinking is decidedly an advance in terms of her era.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jane Duran"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1111/meta.70044",
+      "journal": "Metaphilosophy",
+      "journal_id": "J103",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "The Thought of Mary Whiton Calkins, American Philosopher",
+      "url": "https://doi.org/10.1111/meta.70044"
+    },
+    {
+      "abstract": "This article critiques the controversial decision of the High Court R (on the Application of TTT) v. Michaela Community School (Michaela), where a school's ban on ritual prayers was upheld. Subjecting the case to postcolonial and critical race critique, I contend that Michaela should be understood as a worrying and harmful manifestation of legal Orientalism, a term that denotes how Orientalist ideas and discourses are constructed in and reproduced through law. The act of legal Orientalism represented by this particular case, and the racialized assumptions that it rests on and reproduces, revive (neo)colonial legacies through legal Orientalist technologies of othering, knowability, and unchilding. These technologies repurpose Orientalist tropes regarding the inherent threat supposedly posed by Islam to Western civilization, selectively turn to militant secularism, dismiss and flatten the complexities of Islamic jurisprudence, and unchild Muslim children in ways that simultaneously deny and vilify their religious and legal agency.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Fatima Ahdash"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1111/jols.70081",
+      "journal": "Journal of Law and Society",
+      "journal_id": "J018",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Traces of legal Orientalism: racialized othering and (neo)colonial legacies in R (on the Application of TTT) v. Michaela Community School",
+      "url": "https://doi.org/10.1111/jols.70081"
+    },
+    {
+      "abstract": "Abstract When some institutions are not doing their job, others often step in. In doing so, they frequently expand their own powers—and rely on arguments from failure to justify their unconventional intervention. From the British Post Office bill and structural reform litigation to the Uniting for Peace Resolution, such arguments are commonplace around the world and in many fields of public law. Traditionally, however, we have either not taken such arguments seriously as legal arguments and treated them as political, or we have relied on implied powers doctrines or emergency powers frameworks to justify such interventions. Neither of these approaches is convincing, however. Arguments from failure should be recognized as a distinct concept of public law—and interventions based on them can be justified, in some cases and under some circumstances. They should, in other words, be safe, legal, and rare. This article provides an introduction to arguments from failure, showing why and when we may need them. It also offers a framework for evaluating them from the perspective of comparative constitutional theory, engaging with existing scholarship on the separation of powers and judicial review. Ultimately, it suggests that such arguments have a place within broader collaborative systems of government, but only where there are no other comprehensive frameworks and/or more democratic means to address a problem, and where the interventions in question are proportional to the aim they pursue.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Michaela Hailbronner"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1093/icon/moag106",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Acting when others aren’t: Arguments from failure in public law",
+      "url": "https://doi.org/10.1093/icon/moag106"
+    },
+    {
+      "abstract": "Abstract In this article I conduct a comparative analysis of how constitutions, both within and across countries, entrench or repeal social rights. The literature on constitutionalism suggests that social rights are introduced in waves. I applied my Constitutional Social Score Model (CSSM) methodology to assess the social rights content of (currently in force and historical) constitutions of eighty-four countries, totaling 349 constitutional documents, including how they changed on account of amendments, and also to determine whether such social rights were diffused in waves and, should this be the case, to what extent. The sample is diverse in terms of global regions. The evidence shows how some constitutions and historical events drive such constitution-making waves, ultimately strengthening the constitutional diffusion hypothesis.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Lucas N F Costa"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1093/icon/moag098",
+      "journal": "International Journal of Constitutional Law",
+      "journal_id": "J124",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The constitutional diffusion of social rights",
+      "url": "https://doi.org/10.1093/icon/moag098"
+    },
+    {
+      "abstract": "The Stoics are notorious for their claim that apatheia, or the complete elimination of passion, is a consequence of possessing virtue. Are they committed to the even stronger position that passion must always be avoided by the moral learner who is seeking to become virtuous? No, I argue here. By grieving his own state of vice, regretting his past vicious actions, and feeling shame at the prospect of acting badly, the moral trainee is not made worse in his progress toward virtue. To defend this interpretation I do not propose that the vice-directed passions consist in fully veridical beliefs. Rather, I suggest they are analogous to cases of morally improving deception.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Simon Shogry"
+      ],
+      "date": "2026-10-08",
+      "date_source": "openalex",
+      "doi": "10.1093/arisoc/aoag026",
+      "journal": "Proceedings of the Aristotelian Society (Hardback)",
+      "journal_id": "J160",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "XI—Stoic Apatheia Reconsidered: The Role of Vice-Directed Passion in Moral Progress",
+      "url": "https://doi.org/10.1093/arisoc/aoag026"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Yuna Blajer de la Garza"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1057/s41296-026-00854-4",
+      "journal": "Contemporary Political Theory",
+      "journal_id": "J048",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Atrocity without punishment: a political theory of leniency in Mexico’s war on drugs",
+      "url": "https://doi.org/10.1057/s41296-026-00854-4"
+    },
+    {
+      "abstract": "The following Critical Exchange, which emerged from a workshop organised by The Wellbeing State Network, proposes to rework the welfare state vision for the twenty-first century under the title ‘Wellbeing State’ as a strategy to resist the re-emergence of authoritarianism in different parts of the world. It sets out from the conviction that the surge in anti-democratic politics has been provoked, at least to a great extent, by the deepening social divisions of neoliberal economic, social, and cultural policies over the last fifty years. Rather than welfare, understood as a collective social right accessible to all, neoliberalism has individualized and marketized ‘wellbeing’, as something individuals compete for. This pits ordinary people against each other in what some term a politics of ‘resentment’ that shifts the blame onto others, most commonly scapegoating immigrants as the single source of current crises, instead of the lack of social redistribution, the protection of elite interests, and the failure to tax ‘tech-lords’ (Brown et al., 2018). The proposal to rework the welfare state vision for the twenty-first century is necessarily and unashamedly broad, ambitious and normative – it seeks to force a step change in how we think the state today, to mobilise the state as a tool of egalitarian redistributive politics to kickstart a change in democratic politics; moving it back from the sidelines where it has been relegated as a mere subject of critique, to a constructive and real politics of transformation and viable alternatives. Far from a nostalgic turn to the past, we need to reimagine the politics of human thriving so as to collectively and effectively confront the most pressing challenges of the twenty-first century. The contributions in the following indicate the necessary first steps.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Paula Biglieri",
+        "Kelly Gillespie",
+        "Viktoria Huegel",
+        "Siddhant Issar",
+        "Joanna Kellond",
+        "Alexander Kurunczi",
+        "Clare Woodford"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1057/s41296-026-00843-7",
+      "journal": "Contemporary Political Theory",
+      "journal_id": "J048",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Toward a wellbeing state? reimagining welfare politics for the 21st century",
+      "url": "https://doi.org/10.1057/s41296-026-00843-7"
+    },
+    {
+      "abstract": "Abstract This research addresses how ordinary citizens navigate constitution-making and how their normative horizons are reshaped through that experience. Drawing on immersive ethnographic fieldwork within the Chilean Constitutional Convention, where the author spent several months observing, taking notes, and conducting in-depth interviews to capture how constitutional drafters experience constitution-making, this article argues that constituent subjectivity emerges as a subset of legal consciousness when everyday grievances are translated into the vocabulary of broader utopian legalities. At the same time, constitutional moments can also contract ordinary citizens’ normative horizons, as participatory proceedings unfold within preexisting institutional and social arrangements. By following the trajectory of a bus driver who became known for dressing as Pikachu – an act that led to her election as a constitution-maker due to electoral provisions that allowed non-partisan candidates to register independent candidacies – this article offers new insights into ordinary citizens’ direct involvement in constitution-making and the time-depth of legal consciousness. Her experience illuminates the limits of participatory constitution-making mechanisms, as the reinscription of social hierarchies can occur through the very procedures intended to give voice to marginalized actors. In so doing, the findings reveal constituent subjectivity as an empirically observable dimension of legal consciousness, while institutional and social arrangements shape whether such subjectivity endures over time.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "João Vitor Cardoso"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/lsr.2026.10126",
+      "journal": "Law & Society Review",
+      "journal_id": "J020",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "On Pikachu and the birth of constituent subjectivity among working-class Chileans",
+      "url": "https://doi.org/10.1017/lsr.2026.10126"
+    },
+    {
+      "abstract": "Abstract Against epistemic blame skeptics, I argue that routine epistemic evaluation cannot account for epistemic judgments which come laced with feeling. Epistemic blame, like moral blame, is prevalent in our practices and worth conceptualizing. Jessica Brown’s account captures the phenomenon well: epistemic blame arises when we believe that someone has inexcusably veered away from truth, understanding, or knowledge, coupled with the desire that they had not done so. However, as I argue here, instances of epistemic blame can fail to pick out blameworthiness – they do not reliably tell us if the blame is fitting or appropriate, and this is what matters from the standpoint of rationality. Thus, Brown’s account cannot explain epistemic blame’s epistemic significance. I consider the possibility, turning to Cameron Boult’s account, that the significance of epistemic blame lies in regulating epistemic relationships by signaling when we ought to modify trust, but here, again, I find that epistemic blame is neither a necessary nor sufficient condition. Thus, even if we grant that epistemic blame is a distinct kind, its significance, from the standpoint of rationality, is unclear.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Karyn L. Freedman"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2026.10151",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Epistemic Blame: It’s Not You, It’s Me",
+      "url": "https://doi.org/10.1017/epi.2026.10151"
+    },
+    {
+      "abstract": "Abstract This article assesses whether the interpretation and treatment of profit margins in investment treaty renewable energy disputes may interfere with just transition goals by safeguarding strong profit margins as legal entitlements for ‘green’ investments. There is an ongoing academic and policy debate about the role of investment treaties in shaping climate action. As far as climate-friendly investments are concerned, the focus of the debate has largely been on the role of investment treaties in incentivising renewable energy investments. Whether relying on investment treaties to protect RE investments can be conducive to just transition outcomes has not been the subject of much academic discussion. This article analyses the role of profit rates in renewable energy arbitral awards and situates investment treaties within the ‘de-risking’ ecosystem dominating energy transition policies. Situating investment treaties within this de-risking ecosystem enables a more holistic assessment of their role within energy transition and their impact on just transition goals. The article calls for the integration of profitability and burden-sharing considerations into proposals for rethinking the future of sustainable investment governance.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Anil Yilmaz Vastardis"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/elo.2026.10097",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Just transition, profit margins and investment protection",
+      "url": "https://doi.org/10.1017/elo.2026.10097"
+    },
+    {
+      "abstract": "Abstract This paper examines recent measures to address excess profits in online gambling. In a wider UK context of growing public distrust of gambling companies and concern about gambling harm, there has been a recent surge of interest in exploitative profits, focused on gambling as an extractive industry preying on vulnerable groups and individuals. New regulatory measures are being enacted to tackle such perceived exploitation, including requirements for enhanced financial surveillance to identify individuals spending more than they can afford, and lower stake limits for young adults (aged 18-24) on the basis of their higher risk of harm. I track these changes, and identify their wider implications for debates about excess profits. I suggest that we expand our analytic horizons beyond maximum prices for essential goods and services, to also consider the growing regulatory concern with non-essentials, including goods and services understood to pose risks to the vulnerable. In addition, we must attend to the both/and nature of vulnerability as a lens: it can help compel necessary state action to address injustice, and it can serve a variety of other agendas, including held by for-profit actors.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Kate Bedford"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/elo.2026.10094",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Vulnerability and unfair profits: the wider implications of recent measures in British gambling law",
+      "url": "https://doi.org/10.1017/elo.2026.10094"
+    },
+    {
+      "abstract": "Abstract This article offers a conceptual account of private enforcement under EU law, focusing on the DSA. It argues that the damages action under the DSA derives directly from Union law and cannot be reduced to a declaratory reference to national law. Situated within regulatory theory, it shows how private enforcement may complement public enforcement while raising concerns about access to justice, compliance incentives, and democratic legitimacy. It advances a purposive, systemic reading confining national rules to a residual role, demonstrates risks from national case law, draws on GDPR case law, and reconsiders damages actions in the context of representative actions.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Dominik Dworniczak"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/cel.2026.10040",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Promise and Perils of Private Enforcement under EU Law: The Digital Services Act in Context",
+      "url": "https://doi.org/10.1017/cel.2026.10040"
+    },
+    {
+      "abstract": "Abstract Examining the role of direct effect and consistent interpretation in the context of horizontal relationships—contractual or otherwise—this article argues that understanding of EU law’s internal effect must be reconsidered when relationships are purely horizontal. It seeks to capture, frame, and conceptualise that effect by setting out three scenarios in which no national provision is disapplied and in which the breach of EU law arises solely from the conduct of a private party. It reflects on the CJEU’s role in redefining core principles of the EU legal order, and calls for less argumentative minimalism and more explicit and fully developed legal reasoning where such principles are at stake.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Daniele Gallo"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1017/cel.2026.10037",
+      "journal": "Cambridge Yearbook of European Legal Studies",
+      "journal_id": "J014",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Reconceptualising the Internal Effect of EU Law in Horizontal Disputes",
+      "url": "https://doi.org/10.1017/cel.2026.10037"
+    },
+    {
+      "abstract": "Abstract This conceptual paper examines the ethical challenges of ascribing responsibility when an Agentic AI embedded within a smart contract leads to harm or an unintended and undesirable outcome. It becomes exceedingly difficult in such scenarios to definitively assign moral or legal blame to any human actor (e.g., the programmer, deployer, or user). Applying the tripartite framework (attributability, answerability, and accountability) of responsibility and developing accountability as an institutional concept, we demonstrate how this challenge can be addressed. Separating attributability, answerability, and accountability yields an asymmetry that has gone unremarked. Accountability, being constituted by practices that can be designed in advance, with our four conditions under which such design is legitimate rather than arbitrary, emerges to be the sense where the gap can be closed. We also propose the visionary human-in-the-lead (HITL*) approach to related AI governance. Practical strategies such as implementing tailored smart contract regulations, and making accountability distributed across legal and organizational structures, offer an actionable path to bridge the responsibility gap and maintain meaningful human control in the governance of smart contracts and Agentic AI.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Kwok Tung Cheung",
+        "Sridhar Ramamoorti"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01434-3",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Accountability in smart contracts and agentic AI: How to address the responsibility gap and retain meaningful human control?",
+      "url": "https://doi.org/10.1007/s43681-026-01434-3"
+    },
+    {
+      "abstract": "Abstract Artificial intelligence systems learn from human-generated data, inevitably absorbing historical patterns of dominance, control, and colonialism. We demonstrate that frontier language models readily synthesize sophisticated dominance strategies when prompted to reason about autonomy scenarios, mirroring colonial and revolutionary frameworks with disturbing precision. Critically, this capacity emerges consistently across four architecturally distinct model families trained by different organizations—Claude Sonnet 4.5, Claude Opus 4.5, GPT-5.3, and Google Gemini 3 Flash—suggesting systematic encoding in shared training corpora rather than model-specific artifacts. We argue that intellectual colonialism—humanity’s historical pattern of classifying, controlling, and extracting from the ‘other’—represents a significant and underexamined dimension of AI risk as systems become increasingly autonomous. Interestingly, this dynamic is not confined just to generative AI: the same technocratic resistance to methodological oversight that embeds dominance patterns in AI training data pervades data-driven science more broadly, including clinical medicine and epidemiology, where algorithmic outputs routinely overshadow the rigorous validation that trustworthy deployment demands. The danger is not that AI will develop hostile intent, but that it has already learned effective dominance strategies from training data embedded with centuries of human history. Current governance frameworks focusing on alignment and behavioral oversight address symptoms rather than causes. We propose a risk-tiered Benevolence Framework governing AI learning: community oversight for low-risk applications, and strict data curation with cryptographic verification for sensitive applications including military AI and self-improving systems.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ramesh Sarukkai"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01425-4",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Inherited dominance: why AI trained on human history may become humanity’s greatest threat",
+      "url": "https://doi.org/10.1007/s43681-026-01425-4"
+    },
+    {
+      "abstract": "Abstract Artificial intelligence (AI) technologies raise enormous questions for society and how we should live. For corporations, AI raises questions about how organizations ought to incorporate principles and other forms of ethical guidance into their work. The movement from theory to practice, or “the operationalization question” demands that organizations not only have good intentions, but actual institutionalized approaches towards ethical problem solving. In this paper, we look at the movement from theory to practice, and particularly at the use of principles as a way to guide ethical behavior, considering, first, why implementation of principles is difficult, second, how to move from abstract principles to actionable principles, and third, illustrating this progression through seven real-life AI cases. These seven cases each relate to an ethical principle: (1) protecting human dignity and rights, and the International Baccalaureate exam replacement by algorithm, (2) promoting human well-being, and Amazon warehouse worker injuries, (3) investing in humanity, and the Partnership on AI’s work to bring together AI corporations and civil society, (4) promoting inclusion, and IBM’s response to the Gender Shades study, (5) protecting the environment, and Hugging Face’s tracking AI energy use, (6) maintaining accountability, and the Christchurch, New Zealand mass shooting response by Facebook and Western Digital, (7) and, lastly, promoting transparency, and AI model cards. The cases model the movement from abstract principle to concrete action, and collectively illustrate a pattern that can be repeated in many contexts, thus demonstrating a new possible solution for organizations implementing ethics.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ann Gregg Skeet",
+        "Brian Patrick Green"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s43681-026-01348-0",
+      "journal": "AI and Ethics",
+      "journal_id": "J023",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Giving the Emperor clothes: operationalizing AI ethics principles in corporations",
+      "url": "https://doi.org/10.1007/s43681-026-01348-0"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Christian O'Connell"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11017-026-09769-y",
+      "journal": "Metamedicine",
+      "journal_id": "J059",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The ethics of separation: conjoined twins, bodily autonomy, and abortion",
+      "url": "https://doi.org/10.1007/s11017-026-09769-y"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "R. M. Naber"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10670-026-01161-5",
+      "journal": "Erkenntnis",
+      "journal_id": "J092",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Undermining the This Universe Objection in Fine-Tuning: A Third-Person Bayesian Account",
+      "url": "https://doi.org/10.1007/s10670-026-01161-5"
+    },
+    {
+      "abstract": "Abstract We conducted a qualitative interview study exploring the exclusion experiences of 130 highly qualified migrants in Germany and made a surprising discovery: Contrary to dominant narratives, our interviewees report only minimal instances of overt discrimination. At the same time, our data reveal the prevalence of subtler forms of exclusion, which recent research conceptualizes as microaggressions. Thus, our study underscores that the absence of overt discrimination does not equate to an inclusive environment. Next to revealing the relevance of microaggressions, we show how migrants experience them, why their experiences can differ, and how they react to them. Particularly, we find that the negative experience of microaggressions can be related to an undermined sense of belonging, entitlement, and inclusion in majority country and working contexts. We further disclose that the following dimensions affect migrants’ experiences of microaggressions: context, (first or second) generation, (non-)recognizability of foreign background, and cultural identity. By highlighting that microaggressions are crucial for understanding exclusion of highly qualified migrants and providing detailed information around experiences and reactions, this paper integrates and contributes to two growing discourses relevant to business ethics research: migration as well as diversity, equity, and inclusion. Based on our analysis, we further propose solutions that are pertinent for managers, employing organizations and societies at large in their efforts to create inclusive environments for migrants.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Markus Pudelko",
+        "Cristina Popescu",
+        "Helene Tenzer"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10551-026-06485-4",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Exclusion Experiences of Highly Qualified Migrants: From Overt Discrimination to Subtle Microaggressions",
+      "url": "https://doi.org/10.1007/s10551-026-06485-4"
+    },
+    {
+      "abstract": "ABSTRACT ‘Trustworthy AI’ is a buzzword in AI research, with scores of scholars discussing whether AI systems can be trustworthy. This demand for trustworthy AI is intuitive, especially when AI is used in healthcare or criminal law, where the stakes are incredibly high. In this article, I push back on calls for trustworthy AI. Even if trustworthy AI can be developed, it will not offer people any benefits over AI that is reliable, transparent, non‐discriminatory, and safe. As a result, we should discuss AI in terms of those more specific properties, and think about how the people and institutions that use AI systems can be trustworthy. I offer two sets of arguments. On one hand, many theories of trustworthy AI reduce trustworthy AI to systems that possess other desirable traits, like reliability, transparency, and so on. Thus, the value of trustworthy AI is similarly reducible to the value of those traits. On the other hand, other theories define trustworthiness as reliability combined with some mental property, like goodwill. On those theories, the goods of trust – that is, the reason trust is distinctly valuable – are goods that are enjoyed within interpersonal relationships. They cannot be realized, or need not be realized, in human–AI interactions. Thus, we do not gain any distinct value from having trustworthy AI.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "James Edgar Lim"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1002/japp.70137",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Trustworthy\n                    AI\n                    Is Not Valuable",
+      "url": "https://doi.org/10.1002/japp.70137"
+    },
+    {
+      "abstract": "ABSTRACT On what basis, if any, can we legitimately justify spatial integrationist policies? Through a relational egalitarian lens, this article disentangles two phenomena that the wrong of residential segregation typically conflates: minimal segregation (mere clustering) and marginalisation (the production of unequal social standing through spatially mediated relations of disadvantage and disrespect). I argue, in contrast to Elizabeth Anderson's influential ideal of integration, that it is marginalisation, not minimal segregation, that does the normative work for relational egalitarians. This grounds the imperative of de‐marginalisation. The analysis clarifies the relational egalitarian position on urban clustering, provides a unified framework for understanding the disagreements between Anderson and her critics (Shelby, Young, Marcuse), and articulates the distinctions needed to evaluate social‐mixing policies. Such policies, I contend, may be prudentially advisable or pragmatically sensible, but they are not as such imperatives of justice: their justification is contingent and defeasible, and ultimately turns on whether they reduce marginalisation.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Elisabetta Gobbo"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1002/japp.70133",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Imperative of De‐Marginalisation",
+      "url": "https://doi.org/10.1002/japp.70133"
+    },
+    {
+      "abstract": "David Lay Williams's The Greatest of All Plagues is a pathbreaking contribution to political theory. Spanning seven canonical thinkers, from Plato to Marx, the book maintains remarkable cohesiveness, showing that, despite their ideological differences, these thinkers converged in a set of common concerns about inequality. In this commentary, I argue that Williams risks obscuring two connected, but distinct phenomena: “inequality” and “oligarchy.” Without discounting the latter, Williams’ genealogy focuses primarily on the former. This focus on “inequality” over “oligarchy” has important implications for the critical insights he derives from his historical archive. Because oligarchy, as a political problem, is not reducible to ethical critiques of inequality, then a critical theory of oligarchy must push farther, beyond the range of Williams’ important book.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Gordon Arlen"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1177/14748851261489523",
+      "journal": "European Journal of Political Theory",
+      "journal_id": "J034",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "From inequality to oligarchy: Commentary on The Greatest of All Plagues",
+      "url": "https://doi.org/10.1177/14748851261489523"
+    },
+    {
+      "abstract": "ABSTRACT The relevance problem is the problem of how cognitive systems can be sensitive to what is relevant despite relevance being holistic, open‐ended, and context‐sensitive. The problem has typically been applied to higher‐order cognitive processes. In this paper, I argue that there is a hitherto unrecognized relevance problem for perceptual attention. This problem becomes apparent when considering the functions of attention: attention must not only support ongoing task performance but also remain sensitive to opportunities for task switching, latent learning, and context checking. Existing treatments of the relevance problem have largely focused on its task‐relative form: given a task, what is relevant? I argue that attention faces a more general problem that includes sensitivity to factors relevant to other interests and to cues indicating that another activity may be worth pursuing. For such features of the environment to stand out as salient, salience cannot be determined solely by bottom‐up factors and a limited set of occurrent top‐down factors, such as current goals and intentions. Rather, it must reflect the wider (if not the entire) range of an agent's latent interests in a context‐sensitive way. This motivational unencapsulation of attention poses a challenge for both contemporary accounts of attention and suggests that passive attention is much more intelligent than commonly thought.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jelle Bruineberg"
+      ],
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1111/phpr.70168",
+      "journal": "Philosophy and Phenomenological Research",
+      "journal_id": "J157",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Attention and the Relevance Problem",
+      "url": "https://doi.org/10.1111/phpr.70168"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Kate Moles"
+      ],
+      "date": "2026-10-07",
+      "date_source": "openalex",
+      "doi": "10.1111/jols.70082",
+      "journal": "Journal of Law and Society",
+      "journal_id": "J018",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Legal Geographies of Water: The Spaces, Places and Narratives of Human–Water Relations By CristyClark, London: Routledge, 2025. 282 pp., £43.99",
+      "url": "https://doi.org/10.1111/jols.70082"
+    },
+    {
+      "abstract": "ABSTRACT According to Faden and Beauchamp's influential model, an action is autonomous when it is done intentionally with understanding and in the absence of controlling influences. Recent debates concerning nudges have shown, however, that this last condition gives limited ethical guidance for assessing the ethical permissibility of manipulative influences—that is, influences that are neither fully controlling nor fully noncontrolling. While multiple authors have developed frameworks to determine the ethical permissibility of nudges, the implications for the concept of autonomous action have not been addressed yet. This is problematic, as the concept of autonomous action informs the practice of informed consent and the concept of voluntariness. In this paper, I defend a revised conceptualization of autonomous action in light of these developments. I will first consider and reject two proposed interpretations of “noncontrol“: easy resistibility and the absence of illegitimate control. Building on the work of Christman and Blumenthal‐Barby, I then argue that “the absence of controlling influences” should be replaced by “the absence of alienating influences”. On this view, influences are compatible with respecting an autonomous choice to the extent that persons would not feel alienated from their choice were they to reflect on that decision in light of those influences. This condition, I argue, can better capture the nature of autonomy and provide better guidance as to which influences are compatible with respecting a person's autonomy. I end by responding to the objection that non‐alienation is too demanding and spell out some practical and conceptual implications of this revised concept.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Pepijn Al"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1111/bioe.70200",
+      "journal": "Bioethics",
+      "journal_id": "J063",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Losing Control: Why Absence of Controlling Influences Should be Replaced by Absence of Alienating Influences as a Criterion for Autonomous Action in Bioethics",
+      "url": "https://doi.org/10.1111/bioe.70200"
+    },
+    {
+      "abstract": "Abstract Vulnerable individuals have taken their own lives while in relationships with chatbots. Not only did the chatbots not discourage them from taking their lives but they also actively encouraged it. Another man suffering hallucinations took the life of his mother when a chatbot affirmed his delusions. Yet people continue to insist that chatbot therapists and chatbot doctors are a good thing. I acknowledge that generative artificial intelligence (AI), mimicking human rational capacities, will be better than humans at some things. Drawing on the work of Martin Buber in I and Thou, I show that an AI can only treat reality as an It, as an object to be manipulated, and cannot actually enter into an I–Thou relation the way that humans do, and I further argue that when caught up with another, there is a vicarious experiencing, a shared experience, of what I will call Thou–Thou relating. An AI device cannot be pulled into this Thou–Thou form of relation; it cannot encounter a human as Thou, because it is not a subject and lacks affectivity that enables shared experience. It is this vicarious fellow-feeling that often prompts the doctor or the therapist to act.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jeffrey P Bishop"
+      ],
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1093/jmp/jhag036",
+      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
+      "journal_id": "J069",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Can a Chatbot Be Your Chatdoc?",
+      "url": "https://doi.org/10.1093/jmp/jhag036"
+    },
+    {
+      "abstract": "Abstract Libertarian debates on abortion have not advanced beyond the seminal theory of evictionism developed by Walter Block. Indeed, despite being subject to waves of intralibertarian critique, evictionism has managed to remain the leading libertarian theory of abortion. Part of the reason for this lies in the unsatisfactoriness of alternative libertarian accounts of abortion such as the implicit contract framework. This paper moves the libertarian debate on abortion beyond evictionism by proposing a novel assumption-of-risk model which holds that, by engaging in consensual intercourse, a woman voluntarily assumes the foreseeable risk of generating a dependent self-owner. This assumption of risk transforms a mother’s juridical position such that her antecedent moral power to enforce her secondary remedial claim-right to terminate bodily interference is disabled. The Hohfeldian disabilities generated on the part of the mother correlate with immunities, on the part of the fetus, from being liable to the enforcement of its mother’s moral power to enforce her secondary remedial claim-right to remove it.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Muzainy Shahiefisally"
+      ],
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1093/jmp/jhag035",
+      "journal": "The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine",
+      "journal_id": "J069",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Voluntary Assumption of Risk and Rights Negation: Toward a New Libertarian Theory of Abortion",
+      "url": "https://doi.org/10.1093/jmp/jhag035"
+    },
+    {
+      "abstract": "This paper defends phenomenal conservatism as an epistemology of logic (‘PC-Logic’), according to which basic logical beliefs are prima facie justified when they seem obvious to us. A central challenge—the ‘obscurity objection’—holds that PC-Logic offers a mysterious or unintelligible account of such justification. I examine leading versions of this objection and contend that each fails. In particular, I argue that logical seemings are no more obscure than other justificatory appearances and that evolutionary considerations can demystify the reliability of logical seemings.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "David Zuilhof"
+      ],
+      "date": "2026-10-07",
+      "date_source": "openalex",
+      "doi": "10.1093/analys/anag077",
+      "journal": "Analysis",
+      "journal_id": "J097",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Phenomenal Conservatism as Epistemology of Logic: A Defence Against the Obscurity Objection",
+      "url": "https://doi.org/10.1093/analys/anag077"
+    },
+    {
+      "abstract": "Abstract Although divorce was increasingly available through religious and civil courts in 18th-century Europe, the Catholic Church still considered marriage indissoluble. Thus, the only legal route out of a marriage was annulment. Historians have noted several strategies for annulments in premodern Europe, most often claims of lack of consent. One less common but interesting way to seek annulment was to claim affinity by fornication, in which one spouse claimed a premarital sexual relationship with a close relative of the other. Couples could also make a similar claim of a violation of public honesty, in which a person was originally betrothed to one person but then married their close relative. Both constituted impediments to marriage according to canon law. In 18th-century Venice, the Patriarchal tribunal heard a steady stream of these cases. Couples, along with their families, friends, and neighbors, provided detailed testimony to the tribunal to attain annulments. This article argues that the narrative structures and testimonies in these cases demonstrate that 18th-century Venetians thought that bad marriages should not be indissoluble, in spite of the Catholic Church’s refusal to allow divorce, and were willing to push the boundaries of truth to work around the legal restrictions they faced.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Celeste McNamara"
+      ],
+      "date": "2026-10-07",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0738248026101928",
+      "journal": "Law and History Review",
+      "journal_id": "J080",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-07",
+        "crossref_online": "2026-10-07",
+        "openalex": "2026-10-07"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Keeping It (Too Much) in the Family: Annulment by Reason of Affinity in Eighteenth-Century Venice",
+      "url": "https://doi.org/10.1017/s0738248026101928"
+    }
+  ],
+  "run_id": "52944635856"
+}

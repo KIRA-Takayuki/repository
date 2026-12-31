@@ -304,7 +304,9 @@ def daily_candidates(source, targeted, now, known):
     fe_start = (now - dt.timedelta(days=90)).isoformat()
     end = now.isoformat()
     merged = {}
-    for a in list(source.get("items", [])) + list(targeted.get("items", [])):
+    targeted_items = [x for x in targeted.get("items", []) if x.get("journal_id") == "J028"
+                      and (x.get("doi") or "").lower().startswith("10.16995/fe.")]
+    for a in list(source.get("items", [])) + targeted_items:
         doi = (a.get("doi") or "").lower().removeprefix("https://doi.org/").strip()
         is_fe = a.get("journal_id") == "J028" and doi.startswith("10.16995/fe.")
         cutoff = fe_start if is_fe else normal_start
@@ -313,9 +315,13 @@ def daily_candidates(source, targeted, now, known):
         if doi not in merged:
             merged[doi] = dict(a)
         elif is_fe:
-            for key in ("abstract", "authors", "title", "sources", "first_seen_jst"):
+            for key in ("abstract", "authors", "title", "sources", "first_seen_jst", "source_dates"):
                 if not merged[doi].get(key) and a.get(key):
                     merged[doi][key] = a[key]
+            if a.get("publisher_doi_matched") and a.get("publisher_online_date"):
+                merged[doi]["date"] = a["publisher_online_date"]
+            elif a.get("date_source") == "publisher_oai":
+                merged[doi]["date"] = a["date"]
     return sorted(merged.values(), key=lambda a: (a.get("date", ""), a.get("doi", "")))
 
 

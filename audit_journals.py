@@ -16,7 +16,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 import requests
 from bs4 import BeautifulSoup
 from monitor import crossref_candidates, crossref_to_item, openalex_candidates, openalex_to_item, get, date_parts, first_publication_crossref
-from build_daily import kind_guess, abstract_review, text_clean
+from build_daily import kind_guess, abstract_review, text_clean, publisher_urls, extract_publisher
 
 ROOT=Path(__file__).resolve().parent
 STATE=ROOT/"state"
@@ -90,7 +90,7 @@ def record_to_item(r,jid):
     title=clean(" ".join(r.get("title") or []));doi=norm_doi(r.get("DOI"))
     if not title or not DOI_RE.fullmatch(doi):return None
     return {"doi":doi,"title":title,"authors":[" ".join(filter(None,[a.get("given"),a.get("family")])) for a in r.get("author",[])],
-      "date":"","abstract":clean(r.get("abstract","")),"journal_id":jid,"journal":(r.get("container-title") or [""])[0],
+      "date":(first_publication_crossref(r).isoformat() if first_publication_crossref(r) else ""),"abstract":clean(r.get("abstract","")),"journal_id":jid,"journal":(r.get("container-title") or [""])[0],
       "url":"https://doi.org/"+doi,"origin":"crossref","crossref_subtype":r.get("subtype") or ""}
 def merge(target,work,src):
     d=norm_doi(work.get("doi"))
@@ -102,7 +102,7 @@ def merge(target,work,src):
         if not x.get(k) and work.get(k):x[k]=work[k]
     x["url"]="https://doi.org/"+d
 def choose_date(x):
-    for key in ("publisher_oai","publisher_article","crossref_online","crossref","crossref_created","openalex","publisher_feed","previous"):
+    for key in ("publisher_oai","publisher_article","crossref_online","crossref","crossref_created","openalex","publisher_feed","publisher_doi_lead","previous"):
         if x.get("source_dates",{}).get(key):
             x["date"]=x["source_dates"][key];x["date_source"]=key;return
     x["date"]="";x["date_source"]=""
@@ -209,13 +209,52 @@ def audit_one(j,reg,previous):
             except Exception as e:oa.update(status="failed",error=error(e))
         else:oa["status"]="unresolved"
     publisher=official_probe(s,j)
+    # Publisher DOI leads must be matched to this journal by an exact ISSN
+    # before entering the recovery queue. Never infer dates from list position.
+    publisher["matched_doi_leads"]=0
+    publisher["doi_lead_errors"]=0
+    leads=list(dict.fromkeys([f.get("doi") for f in publisher["feed_items"] if f.get("doi")]+publisher["dois"]))
+    unmatched=[d for d in leads if d not in target and d not in {norm_doi(x.get("doi")) for x in old}]
+    publisher["unmatched_doi_leads_to_review"]=len(unmatched)
+    for doi in unmatched[:8]:
+        try:
+            record=get(s,"https://api.crossref.org/works/"+doi,{}).get("message",{})
+            if not set(record.get("ISSN",[])) & set(issns):continue
+            x=record_to_item(record,jid)
+            if x and START.isoformat()<=x.get("date","")<=NOW.isoformat():
+                merge(target,x,"publisher_doi_lead")
+                if date_parts(record.get("published-online")):merge(target,x,"crossref_online")
+                publisher["matched_doi_leads"]+=1
+        except Exception:publisher["doi_lead_errors"]+=1
+    # A differing metadata date can hide an article at the seven-day boundary.
+    # Probe the most consequential mismatches first, preserving all unresolved.
+    conflict_items=[x for x in target.values() if len(set(x["source_dates"].values()))>1]
+    cutoff=(NOW-dt.timedelta(days=7)).isoformat()
+    conflict_items.sort(key=lambda x: (not (min(x["source_dates"].values())<=cutoff<=max(x["source_dates"].values())), not any(RECENT.isoformat()<=v<=NOW.isoformat() for v in x["source_dates"].values()),x["doi"]))
+    for x in conflict_items[:3]:
+        x["publisher_date_check"]="unresolved"
+        for url in publisher_urls(x["url"],x["doi"],x.get("date"))[:2]:
+            try:
+                resp=s.get(url,timeout=8)
+                if resp.status_code!=200:continue
+                evidence=extract_publisher(resp.text[:1300000],x["doi"])
+                if evidence["doi_matched"] and evidence["online_date"]:
+                    x["source_dates"]["publisher_article"]=evidence["online_date"]
+                    x["sources"].append("publisher_article")
+                    x["publisher_date_check"]="verified"
+                    x["publisher_date_evidence_url"]=resp.url
+                    if evidence["abstract"] and not x.get("abstract"):x["abstract"]=evidence["abstract"]
+                    break
+            except Exception:continue
+    publisher["date_conflicts_verified"]=sum(x.get("publisher_date_check")=="verified" for x in conflict_items)
+    publisher["date_conflicts_total"]=len(conflict_items)
     # J028 independently proved its publisher OAI route; do not downgrade on HTML challenge.
     if jid=="J028":
         fe=load(STATE/"latest-free-equal.json",{})
         if fe.get("sources",{}).get("publisher_oai",{}).get("status")=="complete":
             publisher["independent_oai_verified"]=True
     for x in target.values():choose_date(x)
-    pubs={d for d,x in target.items() if any(k.startswith("crossref") for k in x["sources"])}
+    pubs={d for d,x in target.items() if any(k.startswith("crossref") for k in x["sources"]) or "publisher_doi_lead" in x["sources"]}
     oas={d for d,x in target.items() if "openalex" in x["sources"]}
     conflicts=[{"doi":d,"source_dates":x["source_dates"],"selected_date":x["date"],"selected_source":x["date_source"]} for d,x in target.items() if len(set(x["source_dates"].values()))>1]
     oldset={norm_doi(x["doi"]) for x in old}
@@ -227,7 +266,53 @@ def audit_one(j,reg,previous):
     if direct:status="publisher_only_"+publisher["status"]
     result={"id":jid,"journal":j["journal"],"status":status,"crossref":cr,"openalex":oa,"crossref_unique":len(pubs),"openalex_unique":len(oas),"union":len(target),"openalex_only":len(oas-pubs),"crossref_only":len(pubs-oas),"date_conflicts":len(conflicts),"date_conflict_samples":conflicts[:10],"new_same_45day_window":len(recent_new),"publisher":publisher,"publisher_unmatched_doi_count":len(pub_novel),"publisher_unmatched_dois":pub_novel[:100],"previous_count":len(old)}
     s.close();return result,list(target.values())
+def previous_pending():
+    index=load(STATE/"latest-journal-recovery.json",{})
+    result={}
+    for name in index.get("shards",[]):
+        if not re.fullmatch(r"journal-recovery-\d{3}\.json",name):raise ValueError("invalid recovery shard")
+        shard=load(STATE/name,{})
+        if shard.get("run_id")!=index.get("run_id"):raise ValueError("recovery shard/run mismatch")
+        for item in shard.get("items",[]):
+            d=norm_doi(item.get("doi"))
+            if not d or d in result:raise ValueError("invalid or duplicate recovery DOI")
+            result[d]=item
+    if len(result)!=index.get("count",0):raise ValueError("prior recovery inventory incomplete")
+    return result
+def valid_dispositions():
+    ledger=load(STATE/"journal-review-dispositions.json",{}).get("dispositions",{})
+    return {norm_doi(d) for d,v in ledger.items() if isinstance(v,dict) and v.get("decision")=="excluded" and all(v.get(k) for k in ("reason","evidence","reviewed_on"))}
+def retain_pending(fresh,prior,previous,introduced,excluded):
+    pending={}
+    for item in list(prior.values())+list(previous)+list(fresh.values()):
+        doi=norm_doi(item.get("doi"))
+        if not doi or doi in introduced or doi in excluded:continue
+        if doi not in pending:pending[doi]=dict(item,doi=doi)
+        else:
+            x=pending[doi]
+            # New evidence may update dates; never overwrite good metadata with blanks.
+            for k,v in item.items():
+                if v and k not in ("sources","source_dates","abstract"):
+                    x[k]=v
+            if len(item.get("abstract") or "")>len(x.get("abstract") or ""):x["abstract"]=item["abstract"]
+            x["sources"]=sorted({v for v in x.get("sources",[])+item.get("sources",[]) if v})
+            x["source_dates"]={**x.get("source_dates",{}),**item.get("source_dates",{})}
+            if x["source_dates"]:choose_date(x)
+        pending[doi]["kind_guess"]=kind_guess(pending[doi].get("title",""),pending[doi].get("crossref_subtype",""))
+        pending[doi]["abstract_review"]=abstract_review(pending[doi].get("abstract",""))
+    return pending
+def test_recovery():
+    doi="10.1234/example"
+    old={doi:{"doi":doi,"date":"2025-01-01","title":"Old pending","abstract":"Retained"}}
+    new={doi:{"doi":doi,"date":"2025-01-01","title":"Old pending","abstract":""}}
+    assert retain_pending(new,old,[],set(),set())[doi]["abstract"]=="Retained"
+    assert doi in retain_pending({},old,[],set(),set())
+    assert not retain_pending(new,old,[],{doi},set())
+    assert not retain_pending(new,old,[],set(),{doi})
 def main():
+    test_recovery()
+    prior=previous_pending()
+    excluded=valid_dispositions()
     manifest=load(ROOT/"data"/"journals.json",{});registry=load(STATE/"registry.json",{})
     journals=manifest["journals"]+manifest.get("publisher_only_journals",[])
     assert len(journals)==178 and len({j["id"] for j in journals})==178
@@ -255,22 +340,23 @@ def main():
         # keep concise audit records; detailed listings are in separate queue.
         p.pop("article_links",None);p.pop("feed_items",None)
     old_dois={norm_doi(x["doi"]) for x in old.get("items",[])}
-    recovery=[x for d,x in unintroduced.items() if d not in old_dois or x.get("date","")<(NOW-dt.timedelta(days=7)).isoformat()]
+    recovery=list(retain_pending(unintroduced,prior,old.get("items",[]),ledger,excluded).values())
     recovery.sort(key=lambda x:(x.get("date",""),x["doi"]),reverse=True)
     # Store full original candidate metadata; do not mark it introduced.
     queue={"collected_on":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"window_start":START.isoformat(),"meaning":"Candidate recovery inventory, not formal introductions. Apply current DOI and publisher-only ledger, substantive selection, and content verification.","items":recovery}
     # Separate partitions of bounded size to avoid connector transport truncation.
-    shard_size=100
+    shard_size=40
     shards=[]
     for i in range(0,len(recovery),shard_size):
         name=f"journal-recovery-{i//shard_size+1:03d}.json";save(STATE/name,{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"items":recovery[i:i+shard_size]});shards.append(name)
     queue.pop("items");queue.update(count=len(recovery),shards=shards)
     save(STATE/"latest-journal-recovery.json",queue)
     save(STATE/"latest-publisher-direct.json",{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"journals":direct})
-    summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True}
+    summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True,"prior_pending_count":len(prior),"disposition_excluded_count":len(excluded),"retained_prior_pending_count":sum(x["doi"] in prior for x in recovery),"persistent_recovery_test":"passed"}
     save(STATE/"latest-journal-audit.json",{"summary":summary,"journals":rows})
     # Structural gate only; source failures are explicit and must be resolved or carried as coverage gaps.
     assert len(rows)==len(journals) and len({x["id"] for x in rows})==len(journals)
-    assert len({x["doi"] for x in recovery})==len(recovery) and not any(x["doi"] in ledger for x in recovery)
+    assert len({x["doi"] for x in recovery})==len(recovery) and not any(x["doi"] in ledger or x["doi"] in excluded for x in recovery)
+    assert set(prior)-ledger-excluded <= {x["doi"] for x in recovery}
     print(json.dumps(summary,ensure_ascii=False),flush=True)
 if __name__=="__main__":main()

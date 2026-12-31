@@ -208,7 +208,7 @@ def crossref_to_item(record: dict, jid: str) -> dict | None:
         authors.append(' '.join(filter(None, [a.get('given'), a.get('family')])) or a.get('name') or '')
     abstract = BeautifulSoup(record.get('abstract', ''), 'html.parser').get_text(' ', strip=True)
     return {'doi':doi,'title':title,'authors':list(filter(None,authors)), 'date':when.isoformat(), 'journal_id':jid,
-            'url':'https://doi.org/'+doi,'abstract':abstract,'origin':'crossref','journal':(record.get('container-title') or [''])[0], 'crossref_subtype':record.get('subtype') or ''}
+            'url':'https://doi.org/'+doi,'abstract':abstract,'origin':'crossref','journal':(record.get('container-title') or [''])[0], 'crossref_subtype':record.get('subtype') or '', 'date_source':'crossref_online' if date_parts(record.get('published-online')) else 'crossref'}
 
 
 def recover_openalex_abstract(inverted):
@@ -231,7 +231,27 @@ def openalex_to_item(record: dict, jid: str) -> dict | None:
     return {'doi':doi,'title':title,'authors':[a for a in authors if a],'date':when,
             'journal_id':jid,'url':'https://doi.org/'+doi,
             'abstract':recover_openalex_abstract(record.get('abstract_inverted_index')),
-            'origin':'openalex','journal':(record.get('primary_location') or {}).get('source',{}).get('display_name','')}
+            'origin':'openalex','journal':((record.get('primary_location') or {}).get('source') or {}).get('display_name',''), 'date_source':'openalex'}
+
+
+def merge_candidate(target, item):
+    """Combine records without losing a better abstract or letting OA overwrite
+    Crossref's explicit online date. Every source date remains inspectable."""
+    doi=item["doi"]
+    src=item.get("date_source") or item.get("origin") or "unknown"
+    if doi not in target:
+        target[doi]=dict(item, source_dates={src:item.get("date")}, sources=[item.get("origin")])
+        return
+    existing=target[doi]
+    existing.setdefault("source_dates", {})[src]=item.get("date")
+    if item.get("origin") not in existing.setdefault("sources",[]):
+        existing["sources"].append(item.get("origin"))
+    for key in ("title","authors","abstract","journal","crossref_subtype"):
+        if not existing.get(key) and item.get(key):existing[key]=item[key]
+    priority={"crossref_online":3,"crossref":2,"openalex":1}
+    if priority.get(src,0)>priority.get(existing.get("date_source") or existing.get("origin"),0):
+        for key in ("date","date_source","origin","journal_id"):
+            if item.get(key):existing[key]=item[key]
 
 
 def is_in_range(item: dict, start: dt.date, end: dt.date):
@@ -284,6 +304,9 @@ def run(argv=None):
     assert len(set(seen_ids))==len(seen_ids), 'duplicate journal IDs'
     jmap={j['id']:j for j in source['journals']}
     reg=json_read(REGISTRY,{})
+    # Independent all-journal audit resolves missing OpenAlex identifiers by exact ISSN.
+    audited=json_read(ROOT/'state'/'latest-journal-audit.json',{})
+    audit_ids={x['id']:x.get('openalex',{}) for x in audited.get('journals',[])}
     state=json_read(STATE,{'sent_dois':{},'first_run':True})
     seen=json_read(SEEN,{})
     # Bootstrap the DOI ledger from the previous full scan.  This is NOT a
@@ -307,13 +330,16 @@ def run(argv=None):
     for index,j in enumerate(journals,1):
         jid=j['id']
         ent=journal_identifiers(session,j,reg.get(jid))
+        audited_oa=audit_ids.get(jid,{})
+        if not ent.get('openalex_id') and audited_oa.get('resolved_by')=='exact_issn' and audited_oa.get('source_id'):
+            ent['openalex_id']=audited_oa['source_id']
         reg[jid]=ent
         if opt.initialize_ids:
             status[jid]={'status':ent['status'],'count':0}
             continue
         if ent['status']!='identified':
             status[jid]={'status':'unresolved','detail':'; '.join(ent['notes'][:3])};continue
-        found=[]; success=False; truncated=False; failures=[]
+        found=[]; success=False; crossref_success=False; openalex_success=False; truncated=False; failures=[]
         if ent.get('issn'):
             # An online ISSN and a print ISSN may be separately registered.
             # Try alternative identifiers if the primary one returns zero records.
@@ -322,27 +348,32 @@ def run(argv=None):
                 try:
                     rs,overflow=crossref_candidates(session,issn,start,now)
                     found += [x for r in rs if (x:=crossref_to_item(r,jid)) and is_in_range(x,start,now)]
-                    success=True;truncated |= overflow
-                    if rs:
-                        break
+                    success=True;crossref_success=True;truncated |= overflow
                 except Exception as exc:failures.append('Crossref '+str(exc)[:110])
         # Use OpenAlex without a key ONLY when Crossref failed.  A limited
         # fallback avoids hitting anonymous rate limits for all 145 titles.
         # An optional OpenAlex key continues to enable full dual-source checks.
-        need_fallback = not success or (bool(failures) and not found)
+        need_fallback = not success or not found
         if ent.get('openalex_id') and (os.getenv('OPENALEX_API_KEY') or need_fallback):
             try:
                 rs,overflow=openalex_candidates(session,ent['openalex_id'],start,now)
                 found += [x for r in rs if (x:=openalex_to_item(r,jid)) and is_in_range(x,start,now)]
-                success=True;truncated |= overflow
-            except Exception as exc:failures.append('OpenAlex '+str(exc)[:110])
-        status[jid]={'status':'truncated' if truncated else ('checked' if success else 'failed'),
-                     'candidate_count':len(found),'errors':failures}
+                success=True;openalex_success=True;truncated |= overflow
+            except Exception as exc:failures.append('OpenAlex '+re.sub(r"(api_key|mailto)=[^& ]+",r"\1=[redacted]",str(exc))[:110])
+        unique_found=len({it['doi'] for it in found if it.get('doi')})
+        # A successful empty fallback does NOT establish journal coverage after Crossref failed.
+        coverage=('nonempty_multiple_sources' if unique_found and crossref_success and openalex_success
+                  else 'nonempty_one_source' if unique_found
+                  else 'empty_both_sources_need_official_check' if crossref_success and openalex_success
+                  else 'empty_one_source_need_official_check' if crossref_success or openalex_success
+                  else 'no_source_completed')
+        state_status=('truncated' if truncated else 'unresolved' if not unique_found and not crossref_success and openalex_success
+                      else 'checked' if success else 'failed')
+        status[jid]={'status':state_status,'coverage_status':coverage,'crossref_completed':crossref_success,
+                      'openalex_completed':openalex_success,'candidate_count':unique_found,'errors':failures}
         for it in found:
             if not it['doi']:continue
-            existing=candidates.get(it['doi'])
-            if not existing or (not existing.get('abstract') and it.get('abstract')) or (it['origin']=='crossref' and existing['origin']!='crossref'):
-                candidates[it['doi']]=it
+            merge_candidate(candidates,it)
         if index % 20==0:
             print(f'checked {index}/{len(journals)} journals',flush=True)
     json_write(REGISTRY,reg)
@@ -377,6 +408,7 @@ def run(argv=None):
     report['major_unchecked']=[{'journal':jmap[jid]['journal'], 'status':v['status'],
                                'detail':v.get('detail') or '; '.join(v.get('errors',[]))}
                               for jid,v in major_status.items() if v['status'] != 'checked']
+    report['source_coverage_counts']=dict(Counter(x.get('coverage_status','not_applicable') for x in status.values()))
     report['candidate_count']=len(new)
     report['candidate_count_scope']='Lookback cache, NOT verified new research papers'
     report['first_observed_doi_count']=len(first_observed_this_run)

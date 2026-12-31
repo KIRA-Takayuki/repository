@@ -1,0 +1,604 @@
+{
+  "checked_on": "2026-12-31",
+  "checks": {
+    "cjpp_publisher_leads": true,
+    "durable_doi_queue": true,
+    "durable_publisher_queue": true,
+    "ergo_actual_candidates": true,
+    "full_audit_178": true,
+    "lqr_not_falsely_complete": true,
+    "navigation_not_articles": true,
+    "nyu_publisher_leads": true,
+    "ucl_new_publisher_page": true,
+    "yale_article_leads": true
+  },
+  "commit_sha": "ef979bea12f7e3169061710078a3f373097ca571",
+  "journals": {
+    "J017": {
+      "article_links": 30,
+      "crossref_unique": 14,
+      "failures": [],
+      "feed_items": 0,
+      "journal": "Current Legal Problems",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S2735488580",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 30,
+          "title": "Current Legal Problems",
+          "url": "https://currentlegalproblems.org/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 10,
+          "title": "Current Legal Problems, Volume 79 (2026)",
+          "url": "https://currentlegalproblems.org/volume/79/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Current Legal Problems 2026 | UCL Press",
+          "url": "https://uclpress.co.uk/book/current-legal-problems-2026/",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "article_listing_found",
+      "status": "metadata_candidates",
+      "union": 14
+    },
+    "J040": {
+      "article_links": 150,
+      "crossref_unique": 0,
+      "failures": [
+        {
+          "status": 404,
+          "url": "https://www.pdcnet.org/soctheorpract"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Social Theory and Practice",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S68409214",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Social Theory and Practice - Online access",
+          "url": "https://www.pdcnet.org/soctheory",
+          "year_markers": []
+        },
+        {
+          "article_links": 170,
+          "title": "Online First Article - Social Theory and Practice - Online access",
+          "url": "https://www.pdcnet.org/soctheory/onlinefirst",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "",
+          "url": "https://www.pdcnet.org/pdc/bvdb.nsf/browsecontent?open&fp=soctheorpract&fq=soctheorpract/Volume/8948%7C52/8996%7CIssue:%204/&sort=",
+          "year_markers": []
+        }
+      ],
+      "publisher_status": "article_listing_found",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J042": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [
+        {
+          "error": "SSLError: HTTPSConnectionPool(host='www.press.uillinois.edu', port=443): Max retries exceeded with url: /journals/?id=paq (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAIL",
+          "url": "https://www.press.uillinois.edu/journals/?id=paq"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Public Affairs Quarterly",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S130412529",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [],
+      "publisher_status": "unavailable",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J044": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [
+        {
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f2de",
+          "url": "https://igjr.org/ojs/index.php/igjr"
+        },
+        {
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='ethik-und-gesellschaft.de', port=443): Max retries exceeded with url: /ojs/index.php/igjr/index (Caused by ConnectTimeoutError(<HTTPSConnection(host='ethik-un",
+          "url": "https://ethik-und-gesellschaft.de/ojs/index.php/igjr/index"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Intergenerational Justice Review",
+      "ojs_oai": {
+        "count": 0,
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02 (Caused by ConnectTimeoutE",
+        "status": "failed",
+        "url": "https://igjr.org/ojs/index.php/igjr/oai"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S4306513629",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [],
+      "publisher_status": "unavailable",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J096": {
+      "article_links": 0,
+      "crossref_unique": 30,
+      "failures": [],
+      "feed_items": 10,
+      "journal": "Ergo",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 19,
+        "resolved_by": "exact_issn",
+        "source_id": "S2738534934",
+        "status": "complete"
+      },
+      "openalex_unique": 19,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Ergo an Open Access Journal of Philosophy",
+          "url": "https://journals.publishing.umich.edu/ergo/",
+          "year_markers": [
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Ergo",
+          "url": "https://services.publishing.umich.edu/Journals/Ergo",
+          "year_markers": [
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Issues",
+          "url": "https://journals.publishing.umich.edu/ergo/issues/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Conference Volumes: Showing 1 to 6 of 6 results",
+          "url": "https://services.publishing.umich.edu/Collections/Conference-Volumes",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "feed_items_found",
+      "status": "metadata_candidates",
+      "union": 30
+    },
+    "J109": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [
+        {
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi (Caused by ConnectTimeoutError(<HTTPSConnection(host='journals.ub.uni-koe",
+          "url": "https://journals.ub.uni-koeln.de/index.php/xphi"
+        },
+        {
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/issue/view/665 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jour",
+          "url": "https://journals.ub.uni-koeln.de/index.php/xphi/issue/view/665"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Experimental Philosophy",
+      "ojs_oai": {
+        "count": 0,
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02 (Caused by Con",
+        "status": "failed",
+        "url": "https://journals.ub.uni-koeln.de/index.php/xphi/oai"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S7407089969",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [],
+      "publisher_status": "unavailable",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J111": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [
+        {
+          "status": 403,
+          "url": "https://harvardlawreview.org/"
+        },
+        {
+          "status": 403,
+          "url": "https://harvardlawreview.org/explore-by-volume-issue/"
+        },
+        {
+          "status": 403,
+          "url": "https://harvardlawreview.org/print/"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Harvard Law Review",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S117766065",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [],
+      "publisher_status": "unavailable",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J112": {
+      "article_links": 150,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 0,
+      "journal": "Yale Law Journal",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S161895660",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 12,
+          "title": "Yale Law Journal",
+          "url": "https://yalelawjournal.org/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 13,
+          "title": "Yale Law Journal",
+          "url": "https://yalelawjournal.org/forum",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 19,
+          "title": "Yale Law Journal",
+          "url": "https://yalelawjournal.org/issue/article",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 848,
+          "title": "Yale Law Journal",
+          "url": "https://yalelawjournal.org/issue",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "article_listing_found",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J117": {
+      "article_links": 8,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 0,
+      "journal": "Texas Law Review",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S105204244",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 7,
+          "title": "Home | Texas Law Review",
+          "url": "https://texaslawreview.org/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 5,
+          "title": "Archive | Texas Law Review",
+          "url": "https://texaslawreview.org/archive/",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "article_listing_found",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J122": {
+      "article_links": 8,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 10,
+      "journal": "New York University Law Review",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S40812874",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Issues - NYU Law Review",
+          "url": "https://nyulawreview.org/issues/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Home - NYU Law Review",
+          "url": "https://nyulawreview.org/",
+          "year_markers": [
+            "2026"
+          ]
+        },
+        {
+          "article_links": 8,
+          "title": "Volume 101, Number 5 Archives - NYU Law Review",
+          "url": "https://nyulawreview.org/issues/volume-101-number-5/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "feed_items_found",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J163": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 0,
+      "journal": "The Law Quarterly Review",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {},
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Law Quarterly Review | Thomson Reuters",
+          "url": "https://www.sweetandmaxwell.co.uk/en-gb/products/the-law-quarterly-review-journal-and-ejournal-subscription-30928223",
+          "year_markers": []
+        },
+        {
+          "article_links": 0,
+          "title": "MyHein",
+          "url": "https://access.heinonline.com/HOL/homeHolTitles?c=Law-Journal-Library&t=Law+Quarterly+Review",
+          "year_markers": [
+            "2025"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Search results | Sweet & Maxwell, part of Thomson Reuters | Thomson Reuters",
+          "url": "https://www.sweetandmaxwell.co.uk/en-gb/products?sortCriteria=tr_estore_pubdate+desc",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "no_confirmed_current_public_toc",
+      "status": "publisher_only_no_confirmed_current_public_toc",
+      "union": 0
+    },
+    "J164": {
+      "article_links": 0,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 0,
+      "journal": "Archives de philosophie du droit",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S4210226380",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Intelligence artificielle et Droit - Tome 66. Éthique et exigence de justice",
+          "url": "https://boutique.lefebvre-dalloz.fr/droit-et-intelligence-artificielle-tome-66.html",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "site_accessible_no_article_listing",
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
+    },
+    "J165": {
+      "article_links": 0,
+      "crossref_unique": 9,
+      "failures": [
+        {
+          "status": 403,
+          "url": "https://www.inlibra.com/de/journal/view/issn/2364-1355/volumes"
+        }
+      ],
+      "feed_items": 0,
+      "journal": "Rechtsphilosophie – Zeitschrift für Grundlagen des Rechts (RphZ)",
+      "ojs_oai": {
+        "count": 0,
+        "status": "not_applicable"
+      },
+      "openalex": {
+        "doi_count": 0,
+        "resolved_by": "registry",
+        "source_id": "S4210197948",
+        "status": "complete"
+      },
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "RphZ - Rechtsphilosophie - Zeitschrift | Nomos Verlag",
+          "url": "https://www.nomos.de/zeitschriften/rphz/",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "site_accessible_no_article_listing",
+      "status": "metadata_candidates",
+      "union": 9
+    },
+    "J177": {
+      "article_links": 16,
+      "crossref_unique": 0,
+      "failures": [],
+      "feed_items": 16,
+      "journal": "The Canadian Journal of Political Philosophy",
+      "ojs_oai": {
+        "count": 8,
+        "status": "complete",
+        "url": "https://journals.library.brocku.ca/index.php/CJPP/oai"
+      },
+      "openalex": {},
+      "openalex_unique": 0,
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Archives | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/archive",
+          "year_markers": [
+            "2026"
+          ]
+        },
+        {
+          "article_links": 8,
+          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 8,
+          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+          "year_markers": [
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "feed_items_found",
+      "status": "publisher_only_oai_complete",
+      "union": 0
+    }
+  },
+  "prior_pending": 1072,
+  "retained_pending": 1072,
+  "run_id": "52944760528",
+  "source_full_audit": "52942514700"
+}

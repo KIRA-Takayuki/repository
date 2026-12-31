@@ -1,0 +1,276 @@
+"""All-journal independent coverage audit and recovery queue; no paid APIs."""
+from __future__ import annotations
+import concurrent.futures as cf
+import datetime as dt
+import html
+import json
+import os
+import re
+import threading
+import time
+import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, unquote
+
+import requests
+from bs4 import BeautifulSoup
+from monitor import crossref_candidates, crossref_to_item, openalex_candidates, openalex_to_item, get, date_parts, first_publication_crossref
+from build_daily import kind_guess, abstract_review, text_clean
+
+ROOT=Path(__file__).resolve().parent
+STATE=ROOT/"state"
+JST=dt.timezone(dt.timedelta(hours=9))
+NOW=dt.datetime.now(JST).date()
+START=NOW-dt.timedelta(days=90)
+RECENT=NOW-dt.timedelta(days=45)
+UA="JournalCoverageAudit/1.0 scholarly metadata ("+os.getenv("CROSSREF_MAILTO","journal-monitor@example.org")+")"
+DOI_RE=re.compile(r"10\.\d{4,9}/[^\s<>\"?#]+",re.I)
+LOCK=threading.Lock()
+LAST={}
+EXTRA={
+ "J085":["https://univ-droit.fr/recherche/actualites-de-la-recherche/parutions/65008-revue-dhistoire-des-facultes-de-droit-et-de-la-culture-juridique-2"],
+ "J129":["https://www.droitphilosophie.com/volumes/","https://www.droitphilosophie.com/publications/"],
+ "J133":["https://juspoliticum.com/volumes"],
+ "J122":["https://nyulawreview.org/issues/"],
+}
+def load(path,default):
+    try: return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError: return default
+def save(path,x):
+    path.write_text(json.dumps(x,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+def norm_doi(s):
+    s=unquote(str(s or "")).strip().lower()
+    s=re.sub(r"^https?://(?:dx\.)?doi\.org/|^doi:\s*","",s)
+    return s.rstrip(".,;)")
+def dval(s):
+    try: return dt.date.fromisoformat(str(s or "")[:10]).isoformat()
+    except ValueError: return ""
+def clean(s): return text_clean(BeautifulSoup(str(s or ""),"html.parser").get_text(" ",strip=True))
+def error(e): return re.sub(r"(api_key|mailto)=[^&\s]+",r"\1=[redacted]",type(e).__name__+": "+str(e))[:200]
+class Session(requests.Session):
+    def get(self,url,**kwargs):
+        host=urlsplit(url).hostname or ""
+        # Bound public API traffic; never circumvent rate or access controls.
+        interval=.28 if host=="api.crossref.org" else .32 if host=="api.openalex.org" else .10
+        with LOCK:
+            wait=max(0,LAST.get(host,0)+interval-time.monotonic())
+            if wait: time.sleep(wait)
+            LAST[host]=time.monotonic()
+        kwargs.setdefault("timeout",12)
+        return super().get(url,**kwargs)
+def api_params(params):
+    key=os.getenv("OPENALEX_API_KEY")
+    if key: params["api_key"]=key
+    return params
+def lookup_oa(s,issns,old):
+    if old: return old,"registry"
+    for issn in issns:
+        try:
+            data=get(s,"https://api.openalex.org/sources",api_params({"filter":"issn:"+issn,"per_page":25}))
+            matches=[x for x in data.get("results",[]) if issn in (x.get("issn") or []) or x.get("issn_l")==issn]
+            if len(matches)==1:
+                return matches[0]["id"].split("/")[-1],"exact_issn"
+        except Exception:
+            pass
+    return None,"not_resolved"
+def cr_recent_created(s,issn):
+    out=[]; cursor="*"
+    for _ in range(8):
+        m=get(s,"https://api.crossref.org/journals/"+issn+"/works",{"filter":f"from-created-date:{RECENT.isoformat()},until-created-date:{NOW.isoformat()},type:journal-article","rows":100,"cursor":cursor}).get("message",{})
+        entries=m.get("items",[]);out+=entries
+        if len(entries)<100:return out,False
+        n=m.get("next-cursor")
+        if not n or n==cursor:return out,True
+        cursor=n
+    return out,True
+def record_to_item(r,jid):
+    x=crossref_to_item(r,jid)
+    if x:return x
+    title=clean(" ".join(r.get("title") or []));doi=norm_doi(r.get("DOI"))
+    if not title or not DOI_RE.fullmatch(doi):return None
+    return {"doi":doi,"title":title,"authors":[" ".join(filter(None,[a.get("given"),a.get("family")])) for a in r.get("author",[])],
+      "date":"","abstract":clean(r.get("abstract","")),"journal_id":jid,"journal":(r.get("container-title") or [""])[0],
+      "url":"https://doi.org/"+doi,"origin":"crossref","crossref_subtype":r.get("subtype") or ""}
+def merge(target,work,src):
+    d=norm_doi(work.get("doi"))
+    if not DOI_RE.fullmatch(d):return
+    x=target.setdefault(d,dict(work,doi=d,source_dates={},sources=[]))
+    if src not in x["sources"]:x["sources"].append(src)
+    if dval(work.get("date")):x["source_dates"][src]=dval(work["date"])
+    for k in ("title","authors","abstract","journal","journal_id","crossref_subtype","url"):
+        if not x.get(k) and work.get(k):x[k]=work[k]
+    x["url"]="https://doi.org/"+d
+def choose_date(x):
+    for key in ("publisher_oai","publisher_article","crossref_online","crossref","crossref_created","openalex","publisher_feed","previous"):
+        if x.get("source_dates",{}).get(key):
+            x["date"]=x["source_dates"][key];x["date_source"]=key;return
+    x["date"]="";x["date_source"]=""
+def doi_from_href(href):
+    m=DOI_RE.search(unquote(href or ""))
+    return norm_doi(m.group(0)) if m else ""
+def host_eq(a,b):
+    return (urlsplit(a).hostname or "").removeprefix("www.")==(urlsplit(b).hostname or "").removeprefix("www.")
+def official_probe(s,j):
+    roots=list(dict.fromkeys(EXTRA.get(j["id"],[])+[j["site"]]))
+    pages=[];links={};dois=set();feeds=[];toc=[];failures=[]
+    def visit(url,follow=True):
+        try:
+            r=s.get(url,timeout=12,headers={"Accept":"text/html,application/xhtml+xml,application/xml"})
+            if r.status_code>=400:
+                failures.append({"url":url,"status":r.status_code});return
+            body=r.text[:1800000]
+            if re.search(r"Access Denied: error code|Anubis version|Just a moment\.\.\.|verify you are human|captcha challenge",body[:30000],re.I):
+                failures.append({"url":url,"status":"access_challenge"});return
+            soup=BeautifulSoup(body,"html.parser");txt=soup.get_text(" ",strip=True);page={"url":r.url,"title":clean(soup.title.get_text()) if soup.title else "","year_markers":sorted(set(re.findall(r"\b202[56]\b",txt)))}
+            articles=0
+            for a in soup.find_all("a",href=True):
+                h=urljoin(r.url,a["href"]);t=clean(a.get_text(" ",strip=True));path=urlsplit(h).path.lower()
+                doi=doi_from_href(h)
+                if doi:dois.add(doi)
+                if not t or not host_eq(h,r.url):continue
+                if len(t)>=14 and re.search(r"/(?:article|articles|essay|essays|forum|note|notes|comment|comments|content|publication)/[^/]+",path) and not re.search(r"/(?:download|pdf|galley|login|submit|search|about|archive|authors?)/",path):
+                    if len(links)<150:links.setdefault(h,{"url":h,"title":t,"listing_url":r.url})
+                    articles+=1
+                if follow and re.search(r"latest (?:articles|issue)|current issue|firstview|advance articles|online first|recent articles|sommaire|dernier numéro|aktuelle(?:s|r)? (?:heft|ausgabe)|newest|publications|issues|volumes",t,re.I):
+                    if len(t)<130 and h!=r.url:toc.append(h)
+            for a in soup.find_all("link",href=True):
+                if "rss" in (a.get("type") or "").lower() or "atom" in (a.get("type") or "").lower():
+                    h=urljoin(r.url,a["href"])
+                    if host_eq(h,r.url):feeds.append(h)
+            for a in soup.find_all("meta"):
+                if (a.get("name") or "").lower()=="citation_doi":
+                    d=norm_doi(a.get("content"))
+                    if DOI_RE.fullmatch(d):dois.add(d)
+            page["article_links"]=articles;pages.append(page)
+        except Exception as e:failures.append({"url":url,"error":error(e)})
+    for url in roots[:3]:visit(url)
+    visited={p["url"] for p in pages}
+    for u in list(dict.fromkeys(toc))[:2]:
+        if u not in visited:visit(u,False)
+    feed_items=[];feed_errors=[]
+    for u in list(dict.fromkeys(feeds))[:1]:
+        try:
+            r=s.get(u,timeout=12);r.raise_for_status();root=ET.fromstring(r.content)
+            nodes=root.findall(".//item")+root.findall(".//{http://www.w3.org/2005/Atom}entry")
+            for n in nodes[:100]:
+                def txt(*keys):
+                    for key in keys:
+                        x=n.find(key)
+                        if x is not None and (x.text or x.get("href")):return x.text or x.get("href")
+                    return ""
+                l=txt("link","{http://www.w3.org/2005/Atom}link");g=txt("guid","{http://www.w3.org/2005/Atom}id")
+                d=doi_from_href(l) or doi_from_href(g)
+                if d:dois.add(d)
+                t=clean(txt("title","{http://www.w3.org/2005/Atom}title"))
+                if t and l:feed_items.append({"title":t,"url":l,"doi":d,"feed_url":u,"raw_date":txt("pubDate","{http://www.w3.org/2005/Atom}published","{http://www.w3.org/2005/Atom}updated")})
+        except Exception as e:feed_errors.append(error(e))
+    status="feed_items_found" if feed_items else "article_listing_found" if links or dois else "site_accessible_no_article_listing" if pages else "unavailable"
+    return {"status":status,"pages":pages,"doi_count":len(dois),"dois":sorted(dois),"article_link_count":len(links),"article_links":list(links.values()),"feed_items":feed_items,"failures":failures[:5],"feed_errors":feed_errors}
+def audit_one(j,reg,previous):
+    s=Session();s.headers.update({"User-Agent":UA})
+    jid=j["id"];r=reg.get(jid,{})
+    issns=list(dict.fromkeys(x for x in [j.get("issn"),r.get("issn")]+(r.get("issns") or []) if x))
+    target={};cr={};oa={};old=previous.get(jid,[])
+    direct=j.get("source_method")=="publisher" or bool(j.get("automatic_exclusion"))
+    if not direct:
+        for issn in issns:
+            cr[issn]={}
+            try:
+                records,overflow=crossref_candidates(s,issn,START,NOW)
+                ids=set()
+                for w in records:
+                    x=record_to_item(w,jid)
+                    if not x:continue
+                    ids.add(x["doi"]);merge(target,x,"crossref")
+                    if date_parts(w.get("published-online")):merge(target,x,"crossref_online")
+                cr[issn]["publication"]={"status":"truncated" if overflow else "complete","doi_count":len(ids)}
+            except Exception as e:cr[issn]["publication"]={"status":"failed","error":error(e)}
+            # Independently query recently created records, not using registration date as publication.
+            try:
+                records,overflow=cr_recent_created(s,issn)
+                ids=set()
+                for w in records:
+                    x=record_to_item(w,jid)
+                    if not x:continue
+                    ids.add(x["doi"]);merge(target,x,"crossref_created")
+                    if date_parts(w.get("published-online")):merge(target,x,"crossref_online")
+                cr[issn]["created"]={"status":"truncated" if overflow else "complete","doi_count":len(ids)}
+            except Exception as e:cr[issn]["created"]={"status":"failed","error":error(e)}
+        source,how=lookup_oa(s,issns,r.get("openalex_id") or j.get("openalex_id"))
+        oa={"source_id":source,"resolved_by":how}
+        if source:
+            try:
+                rs,overflow=openalex_candidates(s,source,START,NOW);ids=set()
+                for w in rs:
+                    x=openalex_to_item(w,jid)
+                    if x:ids.add(x["doi"]);merge(target,x,"openalex")
+                oa.update(status="truncated" if overflow else "complete",doi_count=len(ids))
+            except Exception as e:oa.update(status="failed",error=error(e))
+        else:oa["status"]="unresolved"
+    publisher=official_probe(s,j)
+    # J028 independently proved its publisher OAI route; do not downgrade on HTML challenge.
+    if jid=="J028":
+        fe=load(STATE/"latest-free-equal.json",{})
+        if fe.get("sources",{}).get("publisher_oai",{}).get("status")=="complete":
+            publisher["independent_oai_verified"]=True
+    for x in target.values():choose_date(x)
+    pubs={d for d,x in target.items() if any(k.startswith("crossref") for k in x["sources"])}
+    oas={d for d,x in target.items() if "openalex" in x["sources"]}
+    conflicts=[{"doi":d,"source_dates":x["source_dates"],"selected_date":x["date"],"selected_source":x["date_source"]} for d,x in target.items() if len(set(x["source_dates"].values()))>1]
+    oldset={norm_doi(x["doi"]) for x in old}
+    recent_new=[d for d,x in target.items() if d not in oldset and RECENT.isoformat()<=x["date"]<=NOW.isoformat()]
+    pub_novel=[d for d in publisher["dois"] if d not in target and d not in oldset]
+    observed=bool(pubs or oas)
+    source_success=any(a.get("publication",{}).get("status")=="complete" for a in cr.values()) or oa.get("status")=="complete"
+    status=("metadata_candidates" if observed else "metadata_zero_needs_independent_confirmation" if source_success else "metadata_unavailable")
+    if direct:status="publisher_only_"+publisher["status"]
+    result={"id":jid,"journal":j["journal"],"status":status,"crossref":cr,"openalex":oa,"crossref_unique":len(pubs),"openalex_unique":len(oas),"union":len(target),"openalex_only":len(oas-pubs),"crossref_only":len(pubs-oas),"date_conflicts":len(conflicts),"date_conflict_samples":conflicts[:10],"new_same_45day_window":len(recent_new),"publisher":publisher,"publisher_unmatched_doi_count":len(pub_novel),"publisher_unmatched_dois":pub_novel[:100],"previous_count":len(old)}
+    s.close();return result,list(target.values())
+def main():
+    manifest=load(ROOT/"data"/"journals.json",{});registry=load(STATE/"registry.json",{})
+    journals=manifest["journals"]+manifest.get("publisher_only_journals",[])
+    assert len(journals)==178 and len({j["id"] for j in journals})==178
+    old=load(STATE/"latest-candidates.json",{});by={}
+    for x in old.get("items",[]):by.setdefault(x["journal_id"],[]).append(x)
+    ledger={norm_doi(d) for d in load(STATE/"introduced-dois.json",{}).get("introduced_dois",{})}
+    rows=[];unintroduced={};direct=[];all_items={}
+    with cf.ThreadPoolExecutor(max_workers=12) as pool:
+        futures={pool.submit(audit_one,j,registry,by):j for j in journals}
+        for f in cf.as_completed(futures):
+            j=futures[f]
+            try:row,items=f.result()
+            except Exception as e:row={"id":j["id"],"journal":j["journal"],"status":"audit_error","error":error(e),"publisher":{"status":"unavailable"}};items=[]
+            rows.append(row)
+            for x in items:
+                d=x["doi"];all_items[d]=x
+                if d not in ledger and (x.get("date","")=="" or START.isoformat()<=x["date"]<=NOW.isoformat()):
+                    x["kind_guess"]=kind_guess(x["title"],x.get("crossref_subtype",""));x["abstract_review"]=abstract_review(x.get("abstract",""));unintroduced[d]=x
+            if len(rows)%20==0:print(f"audited {len(rows)}/{len(journals)}",flush=True)
+    rows.sort(key=lambda x:x["id"])
+    for row in rows:
+        p=row.get("publisher",{})
+        if row["status"].startswith("publisher_only") or row.get("union",0)==0:
+            direct.append({"journal_id":row["id"],"journal":row["journal"],"publisher_status":p.get("status"),"pages":p.get("pages",[]),"article_links":p.get("article_links",[]),"feed_items":p.get("feed_items",[])})
+        # keep concise audit records; detailed listings are in separate queue.
+        p.pop("article_links",None);p.pop("feed_items",None)
+    old_dois={norm_doi(x["doi"]) for x in old.get("items",[])}
+    recovery=[x for d,x in unintroduced.items() if d not in old_dois or x.get("date","")<(NOW-dt.timedelta(days=7)).isoformat()]
+    recovery.sort(key=lambda x:(x.get("date",""),x["doi"]),reverse=True)
+    # Store full original candidate metadata; do not mark it introduced.
+    queue={"collected_on":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"window_start":START.isoformat(),"meaning":"Candidate recovery inventory, not formal introductions. Apply current DOI and publisher-only ledger, substantive selection, and content verification.","items":recovery}
+    # Separate partitions of bounded size to avoid connector transport truncation.
+    shard_size=100
+    shards=[]
+    for i in range(0,len(recovery),shard_size):
+        name=f"journal-recovery-{i//shard_size+1:03d}.json";save(STATE/name,{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"items":recovery[i:i+shard_size]});shards.append(name)
+    queue.pop("items");queue.update(count=len(recovery),shards=shards)
+    save(STATE/"latest-journal-recovery.json",queue)
+    save(STATE/"latest-publisher-direct.json",{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"journals":direct})
+    summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True}
+    save(STATE/"latest-journal-audit.json",{"summary":summary,"journals":rows})
+    # Structural gate only; source failures are explicit and must be resolved or carried as coverage gaps.
+    assert len(rows)==len(journals) and len({x["id"] for x in rows})==len(journals)
+    assert len({x["doi"] for x in recovery})==len(recovery) and not any(x["doi"] in ledger for x in recovery)
+    print(json.dumps(summary,ensure_ascii=False),flush=True)
+if __name__=="__main__":main()

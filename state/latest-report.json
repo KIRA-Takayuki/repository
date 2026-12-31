@@ -1,923 +1,1448 @@
 {
-  "candidate_count": 907,
+  "candidate_count": 968,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-30T23:51:09.460796+00:00",
+  "checked_at_utc": "2026-12-31T21:28:42.336873+00:00",
   "counts": {
-    "checked": 173,
+    "checked": 167,
     "failed": 0,
     "truncated": 0,
-    "unresolved": 0
+    "unresolved": 6
   },
-  "daily_abstracts_missing": 4,
-  "daily_candidate_count": 16,
-  "daily_unverified_research_candidate_count": 16,
+  "daily_abstracts_missing": 13,
+  "daily_candidate_count": 31,
+  "daily_unverified_research_candidate_count": 30,
   "dry_run": false,
-  "first_observed_doi_count": 9,
+  "first_observed_doi_count": 69,
   "journal_status": {
     "J001": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J002": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J003": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J004": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J005": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J006": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J007": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J008": {
       "candidate_count": 6,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J009": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-pub-date%3A"
       ],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J010": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J011": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J012": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J013": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J014": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J015": {
       "candidate_count": 7,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J016": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J017": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J018": {
-      "candidate_count": 17,
+      "candidate_count": 14,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J019": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J020": {
       "candidate_count": 8,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J021": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J022": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J023": {
       "candidate_count": 79,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J024": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J025": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J026": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J027": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J028": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J029": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J030": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J031": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J032": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J033": {
-      "candidate_count": 0,
+      "candidate_count": 11,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J034": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J035": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J036": {
-      "candidate_count": 0,
+      "candidate_count": 13,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J037": {
-      "candidate_count": 19,
+      "candidate_count": 20,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J038": {
-      "candidate_count": 15,
+      "candidate_count": 12,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J039": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J040": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J041": {
-      "candidate_count": 5,
+      "candidate_count": 6,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J042": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J043": {
       "candidate_count": 6,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J044": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J045": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J046": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-pub-date%3A",
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J047": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J048": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J049": {
       "candidate_count": 6,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J050": {
       "candidate_count": 14,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J051": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J052": {
       "candidate_count": 12,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J053": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J054": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J055": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J056": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J057": {
       "candidate_count": 41,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J058": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J059": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J060": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J061": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J062": {
       "candidate_count": 69,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J063": {
       "candidate_count": 20,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J064": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J065": {
       "candidate_count": 8,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J066": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J067": {
-      "candidate_count": 20,
+      "candidate_count": 19,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J068": {
       "candidate_count": 15,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J069": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J070": {
-      "candidate_count": 5,
+      "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J071": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J072": {
-      "candidate_count": 6,
+      "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J073": {
-      "candidate_count": 0,
+      "candidate_count": 1,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J074": {
-      "candidate_count": 4,
+      "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J075": {
       "candidate_count": 13,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J076": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J077": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J078": {
       "candidate_count": 7,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J079": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J080": {
       "candidate_count": 8,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J081": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J082": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J083": {
       "candidate_count": 17,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J084": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J086": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J087": {
       "candidate_count": 41,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J088": {
       "candidate_count": 17,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J089": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J090": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J091": {
       "candidate_count": 14,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J092": {
-      "candidate_count": 10,
+      "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J093": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J094": {
       "candidate_count": 17,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J095": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J096": {
-      "candidate_count": 0,
+      "candidate_count": 30,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J097": {
-      "candidate_count": 12,
+      "candidate_count": 11,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J098": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J099": {
       "candidate_count": 10,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J100": {
       "candidate_count": 23,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J101": {
-      "candidate_count": 13,
+      "candidate_count": 14,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J102": {
-      "candidate_count": 4,
+      "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J103": {
       "candidate_count": 8,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J104": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J105": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J106": {
-      "candidate_count": 0,
+      "candidate_count": 1,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J107": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J108": {
-      "candidate_count": 5,
+      "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J109": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J110": {
       "candidate_count": 8,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J111": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J112": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-pub-date%3A"
       ],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J113": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J114": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J115": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J116": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J117": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-pub-date%3A",
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J118": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J119": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J120": {
       "candidate_count": 11,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J121": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J122": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J123": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J124": {
       "candidate_count": 15,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J125": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J126": {
       "candidate_count": 7,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J127": {
       "candidate_count": 0,
+      "coverage_status": "empty_one_source_need_official_check",
+      "crossref_completed": false,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A",
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A"
       ],
-      "status": "checked"
+      "openalex_completed": true,
+      "status": "unresolved"
     },
     "J128": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J130": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J131": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J132": {
       "candidate_count": 15,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J134": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J135": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J136": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J137": {
-      "candidate_count": 0,
+      "candidate_count": 1,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J138": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J139": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J140": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J141": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J142": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J143": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J144": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J145": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J146": {
-      "candidate_count": 0,
+      "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J147": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J148": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J149": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J150": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J151": {
       "candidate_count": 16,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J152": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J153": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J154": {
       "candidate_count": 4,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J155": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J156": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J157": {
-      "candidate_count": 11,
+      "candidate_count": 10,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J158": {
       "candidate_count": 11,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J159": {
-      "candidate_count": 0,
+      "candidate_count": 8,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J160": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J161": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J162": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J164": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A"
       ],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J165": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-pub-date%3A"
       ],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J166": {
-      "candidate_count": 0,
+      "candidate_count": 1,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [
         "Crossref 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A"
       ],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J167": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J168": {
       "candidate_count": 9,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J169": {
       "candidate_count": 2,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J170": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J171": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J172": {
       "candidate_count": 5,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J173": {
       "candidate_count": 18,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J174": {
       "candidate_count": 1,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J175": {
       "candidate_count": 3,
+      "coverage_status": "nonempty_one_source",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": false,
       "status": "checked"
     },
     "J176": {
       "candidate_count": 0,
+      "coverage_status": "empty_both_sources_need_official_check",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     },
     "J178": {
-      "candidate_count": 0,
+      "candidate_count": 5,
+      "coverage_status": "nonempty_multiple_sources",
+      "crossref_completed": true,
       "errors": [],
+      "openalex_completed": true,
       "status": "checked"
     }
   },
   "journal_total": 173,
   "mail_sent": false,
   "major_publishers": {
-    "checked": 109,
+    "checked": 108,
     "failed": 0,
-    "total": 109,
+    "total": 108,
     "truncated": 0,
     "unresolved": 0
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 907,
+  "possible_new_count": 968,
   "publisher_pages_verified": false,
-  "window_end": "2026-12-31",
-  "window_start": "2026-11-16"
+  "source_coverage_counts": {
+    "empty_both_sources_need_official_check": 57,
+    "empty_one_source_need_official_check": 6,
+    "nonempty_multiple_sources": 7,
+    "nonempty_one_source": 103
+  },
+  "window_end": "2027-01-01",
+  "window_start": "2026-11-17"
 }

@@ -1,133 +1,68 @@
 {
+  "all_journal_recovery": {
+    "collected_on": "2026-12-31",
+    "count": 1329,
+    "run_id": "52951084305",
+    "shards": [
+      "journal-recovery-001.json",
+      "journal-recovery-002.json",
+      "journal-recovery-003.json",
+      "journal-recovery-004.json",
+      "journal-recovery-005.json",
+      "journal-recovery-006.json",
+      "journal-recovery-007.json",
+      "journal-recovery-008.json",
+      "journal-recovery-009.json",
+      "journal-recovery-010.json",
+      "journal-recovery-011.json",
+      "journal-recovery-012.json",
+      "journal-recovery-013.json",
+      "journal-recovery-014.json",
+      "journal-recovery-015.json",
+      "journal-recovery-016.json",
+      "journal-recovery-017.json",
+      "journal-recovery-018.json",
+      "journal-recovery-019.json",
+      "journal-recovery-020.json",
+      "journal-recovery-021.json",
+      "journal-recovery-022.json",
+      "journal-recovery-023.json",
+      "journal-recovery-024.json",
+      "journal-recovery-025.json",
+      "journal-recovery-026.json",
+      "journal-recovery-027.json",
+      "journal-recovery-028.json",
+      "journal-recovery-029.json",
+      "journal-recovery-030.json",
+      "journal-recovery-031.json",
+      "journal-recovery-032.json",
+      "journal-recovery-033.json",
+      "journal-recovery-034.json"
+    ],
+    "window_start": "2026-10-02"
+  },
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-30T23:51:09.460796+00:00",
-  "collected_on": "2026-12-31",
+  "checked_at_utc": "2026-12-31T21:28:42.336873+00:00",
+  "collected_on": "2027-01-01",
   "counts": {
-    "checked": 173,
+    "checked": 167,
     "failed": 0,
     "truncated": 0,
-    "unresolved": 0
+    "unresolved": 6
   },
-  "eligible_candidate_count": 16,
+  "eligible_candidate_count": 31,
   "excluded_older_publications_count": 0,
+  "free_equal_targeted": {
+    "checked_at_utc": "2026-12-31T10:06:07.018428+00:00",
+    "collected_on": "2026-12-31",
+    "coverage_status": "multiple_sources",
+    "pending_count": 0,
+    "run_id": "52944929611"
+  },
   "fresh_today_jst": true,
   "items": [
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/bioe.70228",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70228",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70228",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Udo Schuklenk"
-      ],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/bioe.70228",
-      "first_seen_jst": "2026-12-25",
-      "journal": "Bioethics",
-      "journal_id": "J063",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/bioe.70228",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/bioe.70228",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70228"
-      ],
-      "requires_manual_verification": true,
-      "title": "Authenticity Isn't an Ethically Defensible Access Threshold for Medical Assistance in Dying",
-      "url": "https://doi.org/10.1111/bioe.70228"
-    },
-    {
-      "abstract": "",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1111/rati.70054",
-        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70054",
-        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70054",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "missing",
-      "abstract_source": "missing",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [],
-      "crossref_online_date": "2026-12-24",
-      "crossref_subtype": "",
-      "date": "2026-12-24",
-      "doi": "10.1111/rati.70054",
-      "first_seen_jst": "2026-12-26",
-      "journal": "Ratio",
-      "journal_id": "J093",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1111/rati.70054",
-        "https://onlinelibrary.wiley.com/doi/full/10.1111/rati.70054",
-        "https://onlinelibrary.wiley.com/doi/abs/10.1111/rati.70054"
-      ],
-      "requires_manual_verification": true,
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/rati.70054"
-    },
-    {
-      "abstract": "Abstract Trans prison policies promise to grant legal rights and recognition to incarcerated trans people based on gender identity, not sex. However, policies include exemptions to override trans rights requests if “health” and “safety” issues emerge that cannot be managed. In this paper, I argue that the policy exemptions offer an avenue for trans rights to be violated. Reviewing legal cases that engage trans women’s requests to be transferred to women’s institutions, I demonstrate how preconceived ideas about sexual risk condition decision-making practices and the subsequent treatment that trans women endure within the prison’s walls. I conclude that trans prison policies must be reformed to remove the exemptions, lest discrimination continue to occur. I also reorient the conversation on the topic of sexual violence away from scapegoating a minority of incarcerated people to instead take a critical look at the prison system itself, as a system incapable of keeping people safe.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/cls.2026.10061"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Leon Laidlaw"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-28",
-      "doi": "10.1017/cls.2026.10061",
-      "first_seen_jst": "2026-12-29",
-      "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
-      "journal_id": "J015",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/cls.2026.10061",
-      "publisher_online_date": "2026-12-28",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/cls.2026.10061"
-      ],
-      "requires_manual_verification": false,
-      "title": "The Trans Sexual Contradiction: Debunking Tropes about Trans Sex Offenders in Prisons",
-      "url": "https://doi.org/10.1017/cls.2026.10061"
-    },
     {
       "abstract": "Abstract For years, legal scholars and courts have understood the erstwhile relationship between India and Jammu and Kashmir as a form of centrally granted and managed asymmetrical federalism, necessitated by special circumstances. This construction of Kashmir’s “exceptional” position in the Indian federal scheme relies on a legal history that centers the role of the Indian Constitution in cementing the relationship between the state and the Union, thereby understanding the state’s constitution as authorized by and subject to the Indian Constitution. This article challenges the orthodox narrative by highlighting the constitutional discourse originating in Kashmir during the period of decolonization and accession. Drawing on hitherto unexplored archival material, it examines the role of the state and its representatives in crafting its relationship with India. I argue that the constitutional relationship between the state and the Union, as envisioned by the representatives of the state, is best understood as a version of constitutional pluralism. Structured around the values of voice and rights, the Jammu and Kashmir Constituent Assembly envisioned two autonomous constitutional orders interacting with each other based on the principle of heterarchy.",
       "abstract_attempts": [
@@ -143,6 +78,7 @@
       "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-12-28",
+      "date_source": "crossref_online",
       "doi": "10.1017/s0738248026102077",
       "first_seen_jst": "2026-12-29",
       "journal": "Law and History Review",
@@ -161,6 +97,12 @@
         "https://doi.org/10.1017/s0738248026102077"
       ],
       "requires_manual_verification": false,
+      "source_dates": {
+        "crossref_online": "2026-12-28"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "The Country with a Post Office: Jammu and Kashmir and Imaginations of Freedom within a Federation",
       "url": "https://doi.org/10.1017/s0738248026102077"
     },
@@ -180,6 +122,7 @@
       "crossref_online_date": "2026-12-28",
       "crossref_subtype": "",
       "date": "2026-12-28",
+      "date_source": "crossref_online",
       "doi": "10.1111/theo.70153",
       "first_seen_jst": "2026-12-30",
       "journal": "Theoria",
@@ -199,44 +142,192 @@
         "https://onlinelibrary.wiley.com/doi/abs/10.1111/theo.70153"
       ],
       "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-28"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "Issue Information",
       "url": "https://doi.org/10.1111/theo.70153"
     },
     {
-      "abstract": "Recent scholarship has explored the implications of generative AI for historical research, collective memory, social epistemology, and digital misinformation. Much less attention, however, has been paid to the long-term historical processes through which historical knowledge reaches the public, acquires legitimacy, and gradually becomes part of public historical understanding. This paper examines the relationship between historical sources, historical interpretation, and the transmission of historical knowledge in the age of generative AI. It argues that, unlike earlier technological developments, which changed how historical knowledge was preserved, accessed, and transmitted, generative AI is beginning to transform the conditions through which historically validated knowledge is organised, presented, and transmitted. By placing these developments within the longer history of the transmission of historical knowledge, the paper examines how changing forms of historical mediation may reshape the relationship between historical sources, historical interpretation, and public historical understanding.",
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1052150X25100900/resource/name/firstPage-pdf-S1052150X25100900a.jpg",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1080/02691728.2026.2762454",
-        "openalex_doi"
+        "publisher:https://doi.org/10.1017/beq.2025.10090"
       ],
+      "abstract_review": "missing",
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-29",
+      "date_source": "crossref_online",
+      "doi": "10.1017/beq.2025.10090",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2025.10090",
+      "publisher_online_date": "2026-12-29",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2025.10090"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_created": "2026-12-29",
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "BEQ volume 36 issue 3 Cover and Front matter",
+      "url": "https://doi.org/10.1017/beq.2025.10090"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1052150X25100912/resource/name/firstPage-pdf-S1052150X25100912a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2025.10091"
+      ],
+      "abstract_review": "missing",
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-29",
+      "date_source": "crossref_online",
+      "doi": "10.1017/beq.2025.10091",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2025.10091",
+      "publisher_online_date": "2026-12-29",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2025.10091"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_created": "2026-12-29",
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "BEQ volume 36 issue 3 Cover and Back matter",
+      "url": "https://doi.org/10.1017/beq.2025.10091"
+    },
+    {
+      "abstract": "This Presidential Address argues that management science is already doing business ethics, because its operators, the modeling choices that turn a description of the world into a decision rule, carry normative premises while looking like neutral technique. They allocate burdens, set exchange rates between duties and profits, and shape agency. The article is a survey: it develops an “operator literacy” through five case-led questions about translation, exchange, slack, tails, and formation, each marking a way a model can cease to be answerable to those it binds, owing them a reason they could accept rather than an outcome they must absorb. It offers a shared vocabulary and an agenda, and works one adjudication, a broadly contractualist one, far enough to provoke rivals rather than settle the matter. Written for both the business ethics and management science communities, it aims to make collaboration between them more expected.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10118"
+      ],
+      "abstract_review": "present_needs_content_review",
       "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
+      "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Cristina Bettin"
+        "Tae Wan Kim"
       ],
-      "crossref_online_date": "2026-12-29",
+      "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-12-29",
-      "doi": "10.1080/02691728.2026.2762454",
-      "first_seen_jst": "2026-12-30",
-      "journal": "Social Epistemology",
-      "journal_id": "J172",
+      "date_source": "crossref_online",
+      "doi": "10.1017/beq.2026.10118",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_evidence_level": "publisher_doi_matched",
       "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_check_status": "doi_matched",
       "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10118",
+      "publisher_online_date": "2026-12-29",
       "publisher_pages_attempted": [
-        "https://doi.org/10.1080/02691728.2026.2762454"
+        "https://doi.org/10.1017/beq.2026.10118"
+      ],
+      "requires_manual_verification": false,
+      "source_dates": {
+        "crossref_created": "2026-12-29",
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "What Counts as Business Ethics and Why Management Science Counts",
+      "url": "https://doi.org/10.1017/beq.2026.10118"
+    },
+    {
+      "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1052150X26101225/resource/name/firstPage-pdf-S1052150X26101225a.jpg",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1017/beq.2026.10122"
+      ],
+      "abstract_review": "missing",
+      "abstract_review_status": "suspect_media_link",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2026-12-29",
+      "date_source": "crossref_online",
+      "doi": "10.1017/beq.2026.10122",
+      "journal": "Business Ethics Quarterly",
+      "journal_id": "J058",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "publisher_doi_matched",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": true,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10122",
+      "publisher_online_date": "2026-12-29",
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1017/beq.2026.10122"
       ],
       "requires_manual_verification": true,
-      "title": "A New Historical Interpretation of the Transmission of Historical Knowledge in the Age of Generative Artificial Intelligence",
-      "url": "https://doi.org/10.1080/02691728.2026.2762454"
+      "source_dates": {
+        "crossref_created": "2026-12-29",
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Business Ethics Quarterly\n                    Special Issue on: Business Ethics, Illiberalism, and the New Democratic Order in the Digital Age",
+      "url": "https://doi.org/10.1017/beq.2026.10122"
     },
     {
       "abstract": "Abstract Sri Lanka’s Constitutional Council is a unique constitutional institution. Sometimes described as a “meta” guarantor institution, it nominates personnel to other guarantor institutions and vets appointments to high public office, including to the higher judiciary. Its history is turbulent: it has been introduced and repealed by five consecutive constitutional amendments over the last two decades. It is also highly misunderstood: since its inception, constitutional actors (including the Supreme Court) have struggled to locate it within the traditional three-branch structure of government. Scholarship on guarantor institutions now provides the theory and vocabulary to understand its purpose. In Pathirathne v. Abeywardena (2024), the Supreme Court upheld the Council majority’s decision to refuse approval of the president’s nomination of a judge to the Supreme Court. This article argues that the decision implicitly overrules both the Court’s most recent characterization of the Council as designed to “assist” the president and a line of authorities in which the Court downplayed the Council’s role in securing the independence of the judiciary. The article also locates this decision within a recent line of cases involving guarantor institutions. It argues that the precedent paves the way for “guarantor thinking” by the Court and creates space for innovation by the Council in discharging its role going forward.",
@@ -253,6 +344,7 @@
       "crossref_online_date": "2026-12-29",
       "crossref_subtype": "",
       "date": "2026-12-29",
+      "date_source": "crossref_online",
       "doi": "10.1093/icon/moag137",
       "first_seen_jst": "2026-12-31",
       "journal": "International Journal of Constitutional Law",
@@ -270,78 +362,14 @@
         "https://doi.org/10.1093/icon/moag137"
       ],
       "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "Sri Lanka’s Supreme Court and the Constitutional Council: A guarantor institution finally acknowledged?",
       "url": "https://doi.org/10.1093/icon/moag137"
-    },
-    {
-      "abstract": "As a challenge to conventional accounts of negative freedom, neorepublicanism offers relevant conceptual tools to synthesize decades of critiques targeting the view that free speech is merely a right against interference. Focusing on Philip Pettit’s ideal of “protected speech,” this paper evaluates whether neorepublicanism is truly up to this task. On the one hand, conceptualizing freedom as a modal, institutionally constructed value constitutes a promising avenue for an alternative theory of free speech. On the other hand, I argue that neorepublican protected speech remains blind to structural domination—situations in which expressive unfreedom occurs without a clear identifiable culprit. I highlight three manifestations of this limitation: the structural inaccessibility, structural misrepresentation, and structural inefficacy of speech choices. I contend that overcoming the liberal-libertarian common sense on freedom of expression requires that neorepublicans develop a different account of how social structures undermine one’s status as a free speaker.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261519003"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "David Guerrero"
-      ],
-      "crossref_online_date": "2026-12-29",
-      "crossref_subtype": "",
-      "date": "2026-12-29",
-      "doi": "10.1177/01914537261519003",
-      "first_seen_jst": "2026-12-31",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261519003"
-      ],
-      "requires_manual_verification": true,
-      "title": "Freedom of Expression and Structural Domination: Promises and Pitfalls of Neorepublicanism",
-      "url": "https://doi.org/10.1177/01914537261519003"
-    },
-    {
-      "abstract": "Social media is today a ubiquitous medium through which to participate in contemporary political life. Yet the potency of social media to effect lasting democratic, egalitarian political change has proven to be severely limited, especially when such activism is not anchored to substantial organizational forms or grassroots movements. This paper argues that key concepts derived from Jean-Paul Sartre’s social ontology and political thought can help to reframe this problem about the limits of social media politics and the specific ways in which digital media produces users as detached and serialized individuals. I develop a theoretical account and redescription of the concept “serial media” for this end. I conclude that political engagement on serial media, analogous to other forms of serialized political activism, has severe limitations that impede the prospects for meaningful long-term political organization today. The historical context and use of serial media for egalitarian modalities of political organization should be rethought in this light.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/01914537261519162"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas J. Mann"
-      ],
-      "crossref_online_date": "2026-12-29",
-      "crossref_subtype": "",
-      "date": "2026-12-29",
-      "doi": "10.1177/01914537261519162",
-      "first_seen_jst": "2026-12-31",
-      "journal": "Philosophy &amp; Social Criticism",
-      "journal_id": "J037",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1177/01914537261519162"
-      ],
-      "requires_manual_verification": true,
-      "title": "What’s So Social About Social Media?",
-      "url": "https://doi.org/10.1177/01914537261519162"
     },
     {
       "abstract": "This study examines whether and how proof-of-concept (PoC) centres promote firms’ critical core technological innovation, using their staggered rollout across Chinese cities as a quasi-natural experiment. Based on a staggered difference-in-differences design, we find that PoC centres significantly enhance such innovation. Mediation analyses reveal that increased R&D input intensity and improved innovation efficiency are two important channels through which PoC centres promote firms’ critical core technological innovation. Moderation analyses further indicate that this innovation-enhancing effect is stronger among firms with higher levels of industry–university–research collaboration and more abundant patient capital. Heterogeneity tests show that the positive effect is more pronounced among firms whose executives have stronger innovation cognition and among firms with lower levels of risk-taking. This study highlights how PoC centres, as specialised innovation service platforms, support firms’ breakthroughs in critical core technologies. It contributes to research on the economic consequences of PoC centres and the drivers of corporate technological innovation, and offers policy implications for the standardised development of PoC centres in China.",
@@ -359,6 +387,7 @@
       "crossref_online_date": "2026-12-29",
       "crossref_subtype": "",
       "date": "2026-12-29",
+      "date_source": "crossref_online",
       "doi": "10.1177/09717218261506875",
       "first_seen_jst": "2026-12-30",
       "journal": "Science, Technology and Society",
@@ -376,8 +405,62 @@
         "https://doi.org/10.1177/09717218261506875"
       ],
       "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-29"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "Do Proof-of-concept Centres Promote Firms’ Critical Core Technological Innovation? Evidence from China",
       "url": "https://doi.org/10.1177/09717218261506875"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1080/17449626.2026.2779464",
+        "openalex_doi"
+      ],
+      "abstract_review": "missing",
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Benedict S. B. Chan",
+        "Des Gasper",
+        "Thomas R. Wells"
+      ],
+      "crossref_online_date": "2026-12-30",
+      "crossref_subtype": "",
+      "date": "2026-12-30",
+      "date_source": "crossref_online",
+      "doi": "10.1080/17449626.2026.2779464",
+      "journal": "Journal of Global Ethics",
+      "journal_id": "J066",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1080/17449626.2026.2779464"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_created": "2026-12-30",
+        "crossref_online": "2026-12-30"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "Global ethics between critical reflection, lived experience, and institutional practice",
+      "url": "https://doi.org/10.1080/17449626.2026.2779464"
     },
     {
       "abstract": "",
@@ -397,6 +480,7 @@
       "crossref_online_date": "2026-12-30",
       "crossref_subtype": "",
       "date": "2026-12-30",
+      "date_source": "crossref_online",
       "doi": "10.1111/bioe.70234",
       "first_seen_jst": "2026-12-31",
       "journal": "Bioethics",
@@ -416,6 +500,12 @@
         "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70234"
       ],
       "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-30"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "VSED Bridge to MAID: Permissible Plan B Pathway",
       "url": "https://doi.org/10.1111/bioe.70234"
     },
@@ -437,6 +527,7 @@
       "crossref_online_date": "2026-12-30",
       "crossref_subtype": "",
       "date": "2026-12-30",
+      "date_source": "crossref_online",
       "doi": "10.1111/bioe.70236",
       "first_seen_jst": "2026-12-31",
       "journal": "Bioethics",
@@ -456,28 +547,35 @@
         "https://onlinelibrary.wiley.com/doi/abs/10.1111/bioe.70236"
       ],
       "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-30"
+      },
+      "sources": [
+        "crossref"
+      ],
       "title": "‘Doctor Knows Best’: Turkish Muslim Moral Reasoning and the Limits of Islamic Bioethics",
       "url": "https://doi.org/10.1111/bioe.70236"
     },
     {
-      "abstract": "Compliance theatre describes the use of visible procedures to claim that an organisation has met its responsibilities while leaving material questions about workers’ protection unanswered. This article examines that process in US workplace sexual and sex-based harassment law through qualitative socio-legal analysis of judgments, oversight reports, guidance and published research. Drawing on Edelman's analysis of symbolic compliance and Braithwaite's regulatory ritualism, it distinguishes display, containment and defensive documentation. Close readings identify employers’ procedural justifications and the questions that courts and auditors require them to answer about access, independence and verification. Published complaint-handling research explains managerial reframing, while advocacy materials show how the wider grievance can be preserved. The contribution is a focused application of established critiques to the authority organisations claim for their own procedures. It shows how that authority is contested and draws implications for non-mobilisation from research on workers’ responses.",
+      "abstract": "No abstract is available for this article.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.1177/09646639261519389"
+        "publisher:https://doi.org/10.1111/phc3.70151",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70151",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70151"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thi Hong An Phan"
-      ],
+      "authors": [],
       "crossref_online_date": "2026-12-30",
       "crossref_subtype": "",
       "date": "2026-12-30",
-      "doi": "10.1177/09646639261519389",
-      "first_seen_jst": "2026-12-31",
-      "journal": "Social &amp; Legal Studies",
-      "journal_id": "J168",
+      "date_source": "crossref_online",
+      "doi": "10.1111/phc3.70151",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Philosophy Compass",
+      "journal_id": "J146",
       "origin": "crossref",
       "previously_published_by_publisher": false,
       "publication_date_evidence_level": "crossref_published_online_only",
@@ -488,102 +586,166 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1177/09646639261519389"
+        "https://doi.org/10.1111/phc3.70151",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70151",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70151"
       ],
       "requires_manual_verification": true,
-      "title": "Compliance theatre and workplace harassment law: Legal performance, organisational power and non-mobilisation",
-      "url": "https://doi.org/10.1177/09646639261519389"
+      "source_dates": {
+        "crossref_online": "2026-12-30"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Issue Information",
+      "url": "https://doi.org/10.1111/phc3.70151"
     },
     {
-      "abstract": "This paper defends the Acceptance Account of apology. Central to it is the idea that apology is a speech act that can be characterised in terms of its constitutive norms. A constitutive norm sets out the standards of correct play. At the heart of the Acceptance Account lies the Acceptance Rule, which says that an apology for an action is correct only if the apologiser accepts the normative footprint of that action—the normative changes that result from it. The Acceptance Account sheds light on many otherwise puzzling features of apology, including why some apologies are terrible, how to apologise well, and what the great many apologies we encounter in the wild have in common.",
+      "abstract": "ABSTRACT Who is a good person? To address this question, this article takes the Hausa mutumin kirki (“the good person”) as its primary unit of analysis and places it in critical conversation with the Yoruba ọmọlúàbí , the Igbo ezigbo mmadụ , and the Akan onipa pa . It situates the inquiry within the long‐standing debate on personhood in African philosophy, in which Menkiti, Wiredu, Gyekye, and Gbadegesin, and later Ikuenobe, Matolino, Molefe, and Oyowe, have theorized moral personhood as an achievement and have distinguished it, in various ways, from the standing owed to every human being. Drawing on Hausa lexicography, proverbs, ethnography, Islamic didactic literature, and Kirk‐Greene's classic lecture, the article argues three things. First, the Hausa vocabulary of kirki (attained goodness of character) and mutunci (the regard owed to a human being as such) appears to lexicalize the distinction between achievement personhood and status dignity; but mutunci is also an idiom of honor that can be lost, so the distinction holds only on a reconstruction that the article defends. Second, several constituents of kirki , notably karamci (generosity), hakuri (patience), and kunya (modesty), are compelling as virtues yet vulnerable to capture by patronage, hierarchy, and gendered expectation; the tradition's own commitments to gaskiya (truth), amana (trust), and adalci (justice) supply partial correctives. Third, the explicitly theistic grounding of Hausa ethics complicates the humanistic generalizations often made about African morality. Offered as an invitation rather than a donation, the analysis identifies where the Hausa conception is philosophically compelling, where it is not, and what remains to be done.",
       "abstract_attempts": [
-        "publisher:https://doi.org/10.16995/fe.25312"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Paulina Sliwa"
-      ],
-      "crossref_online_date": "2026-12-30",
-      "crossref_subtype": "",
-      "date": "2026-12-30",
-      "doi": "10.16995/fe.25312",
-      "first_seen_jst": "2026-12-31",
-      "journal": "Free &amp; Equal: A Journal of Ethics and Public Affairs",
-      "journal_id": "J028",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.16995/fe.25312",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.16995/fe.25312"
-      ],
-      "requires_manual_verification": true,
-      "title": "The Rules of Apology",
-      "url": "https://doi.org/10.16995/fe.25312"
-    },
-    {
-      "abstract": "Limited Aggregation rests on two compelling ideas. First, we should save one person from an early death rather than any number of well-off people from very minor harms. Second, we should save many people from a considerable harm that is less bad than death rather than one person from death. However, it has proved difficult to formulate a satisfactory Limited Aggregative view. We propose a novel account, Population-Relative Egalitarianism with Thresholds (PRET), that avoids key problems faced by its rivals. PRET gives priority to improving the condition of those who are worse off than others and special priority to those facing deprivation. Crucially, it also holds that, as the number of well-off people increases, the importance of reducing deprivation grows. As a result, no matter how large the well-off population, eliminating one person’s severe deprivation always takes priority over providing marginal benefits to the well-off.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.16995/fe.27183"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "publisher_doi_matched_page",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Norihito Sakamoto",
-        "Alex Voorhoeve"
-      ],
-      "crossref_online_date": "2026-12-30",
-      "crossref_subtype": "",
-      "date": "2026-12-30",
-      "doi": "10.16995/fe.27183",
-      "first_seen_jst": "2026-12-31",
-      "journal": "Free &amp; Equal: A Journal of Ethics and Public Affairs",
-      "journal_id": "J028",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.16995/fe.27183",
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.16995/fe.27183"
-      ],
-      "requires_manual_verification": true,
-      "title": "Limited Aggregation: A Pluralist, Sufficientarian-Egalitarian Approach",
-      "url": "https://doi.org/10.16995/fe.27183"
-    },
-    {
-      "abstract": "Abstract Democratic systems are currently facing unprecedented levels of backlash, confronted with populist movements that spearhead backsliding processes threatening the very essence of democracy. In this context, the literature on how to ensure democratic resilience has considerably expanded. Democratic theorists have often emphasised the fact that there are duties we owe to our fellow citizens that entail the preservation of a democratic regime, usually taking the form of a more general duty to vote or of various instantiations of a duty to vote well. In the present paper, I intend to show why safeguarding democracy should be conceived as a duty that we bear not only to our contemporaries but also to members of future generations. The main argument I advance is that the case for safeguarding democracy becomes stronger once we take into account the negative impact that illiberal democracy and autocracies have for future generations.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1515/mopp-2026-0055"
+        "publisher:https://doi.org/10.1111/phc3.70153",
+        "publisher:https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70153",
+        "publisher:https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70153"
       ],
       "abstract_review_status": "present_needs_content_review",
       "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
-        "Adelin-Costin Dumitru"
+        "Enoch Joseph Aboi"
+      ],
+      "crossref_online_date": "2026-12-30",
+      "crossref_subtype": "",
+      "date": "2026-12-30",
+      "date_source": "crossref_online",
+      "doi": "10.1111/phc3.70153",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Philosophy Compass",
+      "journal_id": "J146",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1111/phc3.70153",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/phc3.70153",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/phc3.70153"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-30"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "A “Good Person” in African Philosophy: The Hausa\n                    Mutumin Kirki\n                    in Comparative Perspective",
+      "url": "https://doi.org/10.1111/phc3.70153"
+    },
+    {
+      "abstract": "This is an accepted article with a DOI pre-assigned that is not yet published.According to Strawsonian approaches to moral responsibility, there is a constitutive connection between our responsibility-practices, their attendant emotions, and responsible agency. An agent is responsible, on this Standard Picture, if, and only if, they are apt targets of blame. There are at least two dimensions of aptness within the Standard Picture, however: fittingness, which is tied to the backward-looking aspects of blame and functional aptness of address, which is tied to the forward-looking aspects of blame. In this paper, I add to recent suspicions that these two dimensions are in tension, and that the Standard Picture is therefore unstable. I argue that there are agents who are incapacitated with respect to our uptake-practices, the practice of taking responsibility, only. These agents, I suggest, suffer from certain vices of responsibility. It is fitting, but not functionally apt to blame such agents, so for them, the two dimensions of aptness diverge. I argue that extant attempts to re-establish convergence or to split off one of the two dimensions from the concept of responsibility fail. I conclude that the uncovered tension puts pressure on Strawsonians to either drop or more comprehensively adopt the idea that our responsibility-practices are social and therefore depend on our fellow humans more substantively that previously admitted.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/phimp.10959"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "publisher_doi_matched_page",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2036-12-29",
+      "date": "2026-12-30",
+      "date_source": "openalex",
+      "doi": "10.3998/phimp.10959",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Philosophers Imprint",
+      "journal_id": "J106",
+      "origin": "openalex",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/phimp.10959",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/phimp.10959"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "openalex": "2026-12-30"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Title Pending 10959",
+      "url": "https://doi.org/10.3998/phimp.10959"
+    },
+    {
+      "abstract": "This article argues that counterintelligence theory is dominated by mechanistic explanations centred on activities and tools to the neglect of purpose. Through an analysis of the extant literature, the paper demonstrates how counterintelligence continues to expand through increasingly elaborate taxonomies without clarifying the phenomenon’s underlying telos. Drawing upon Aristotle’s four causes and Martin Heidegger’s reinterpretation of aitia as responsibility or indebtedness, the article argues that counterintelligence theory has reduced causality to efficient and material explanations while marginalising final cause. This mechanistic drive has produced conceptual creep, sanitising the political and social nature of counterintelligence while obscuring its historical relationship to loyalty, cultural deviance and domestic populations. In response, the article argues for a teleological reorientation of counterintelligence that begins from the sociopolitical ends the practice serves, opening the concept to wider debates on the meaning of security.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1177/01914537261519312"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Jules J. S. Gaspard"
       ],
       "crossref_online_date": "2026-12-31",
       "crossref_subtype": "",
       "date": "2026-12-31",
-      "doi": "10.1515/mopp-2026-0055",
-      "first_seen_jst": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.1177/01914537261519312",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1177/01914537261519312"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "The Problem of Purpose: Counterintelligence Beyond Decision Advantage",
+      "url": "https://doi.org/10.1177/01914537261519312"
+    },
+    {
+      "abstract": "Abstract Wilhelm von Humboldt is mainly known, in the English-speaking world, as the author of The Limits of State Action (drafted in 1792 and originally published posthumously in 1851), which itself is widely regarded as a kind of political libertarian manifesto. In this paper, I scrutinise Humboldt’s complex account of individuality ( Eigentümlichkeit ), which builds the foundation of his political theory. I will argue that specifically his assumption that everyone has a preconceived and unattainable individual purpose, which they are supposed to actively materialise in their lives, leads to his minimal account of justified state action. I contrast Humbold’s theory of individuality with John Stuart Mill’s account, which leads to different political conclusions despite the superficial similarity due to their shared praise for free self-development. The contrast between the two models leads to more general conclusions about the need for political philosophy to discuss the good life of human beings.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1515/mopp-2026-0037"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Thomas Schramme"
+      ],
+      "crossref_online_date": "2026-12-31",
+      "crossref_subtype": "",
+      "date": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.1515/mopp-2026-0037",
+      "first_seen_jst": "2027-01-01",
       "journal": "Moral Philosophy and Politics",
       "journal_id": "J041",
       "origin": "crossref",
@@ -596,31 +758,708 @@
       "publisher_doi_matched": false,
       "publisher_online_date": null,
       "publisher_pages_attempted": [
-        "https://doi.org/10.1515/mopp-2026-0055"
+        "https://doi.org/10.1515/mopp-2026-0037"
       ],
       "requires_manual_verification": true,
-      "title": "Democratic Resilience and Duties to Future Generations",
-      "url": "https://doi.org/10.1515/mopp-2026-0055"
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Wilhelm von Humboldt’s Theory of Individuality (\n                    Eigentümlichkeit\n                    ) and Its Limitations",
+      "url": "https://doi.org/10.1515/mopp-2026-0037"
+    },
+    {
+      "abstract": "The extraordinary success of recent Large Language Models (LLMs) on a diverse array of tasks has led to an explosion of scientific and philosophical theorizing aimed at explaining how they do what they do. Unfortunately, disagreement over fundamental theoretical issues has led to stalemate, with entrenched camps of LLM optimists and pessimists often committed to very different views of how these systems work. Overcoming stalemate requires agreement on fundamental questions, and the goal of this paper is to address one such question, namely: is LLM behavior driven partly by representation-based information processing of the sort implicated in biological cognition, or is it driven entirely by processes of memorization and stochastic table look-up? This is a question about what kind of algorithm LLMs implement, and the answer carries serious implications for higher level questions about whether these systems have beliefs, intentions, concepts, knowledge, and understanding. I argue that LLM behavior is partially driven by representation-based information processing, and then I describe and defend a series of practical techniques for investigating these representations and developing explanations on their basis. The resulting account provides a groundwork for future theorizing about language models and their successors.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/ergo.10324"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "crossref_or_openalex_metadata",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Cameron C. Yetman"
+      ],
+      "crossref_online_date": "2026-12-31",
+      "crossref_subtype": "",
+      "date": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.3998/ergo.10324",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Ergo an Open Access Journal of Philosophy",
+      "journal_id": "J096",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/ergo.10324",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/ergo.10324"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Title Pending 10324",
+      "url": "https://doi.org/10.3998/ergo.10324"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/ergo.11118",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-31",
+      "crossref_subtype": "",
+      "date": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.3998/ergo.11118",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Ergo an Open Access Journal of Philosophy",
+      "journal_id": "J096",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/ergo.11118",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/ergo.11118"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Title Pending 11118",
+      "url": "https://doi.org/10.3998/ergo.11118"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/ergo.9547",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Matilda Carter"
+      ],
+      "crossref_online_date": "2026-12-31",
+      "crossref_subtype": "",
+      "date": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.3998/ergo.9547",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Ergo an Open Access Journal of Philosophy",
+      "journal_id": "J096",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/ergo.9547",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/ergo.9547"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Title Pending 9547",
+      "url": "https://doi.org/10.3998/ergo.9547"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.3998/ergo.9683",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": "2026-12-31",
+      "crossref_subtype": "",
+      "date": "2026-12-31",
+      "date_source": "crossref_online",
+      "doi": "10.3998/ergo.9683",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Ergo an Open Access Journal of Philosophy",
+      "journal_id": "J096",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "crossref_published_online_only",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "doi_matched",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": true,
+      "publisher_evidence_url": "https://doi.org/10.3998/ergo.9683",
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.3998/ergo.9683"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref_online": "2026-12-31"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Title Pending 9683",
+      "url": "https://doi.org/10.3998/ergo.9683"
+    },
+    {
+      "abstract": "This essay proposes a conception of dignity inspired by the social and political thought of John Stuart Mill. Millian dignity describes a process of psychological transformation shaped by pride, stoicism, egalitarian power, and excitement. These sensations cultivate self-reflective individuals whose sense of dignity emerges through dynamic interactions—not only with equals but also with diverse others—generating deeper political commitments to relational equality. By situating dignity as an ongoing process of emotional and moral self-cultivation, this Millian approach addresses limitations of contemporary Kantian and aristocratic accounts. Yet it also critically engages Mill’s problematic assumptions about civilization, perfectionism, and global applicability, demonstrating both the strengths and weaknesses of a Millian understanding of dignity.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/743917",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743917",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743917",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Manu Samnotra"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/743917",
+      "first_seen_jst": "2026-10-30",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/743917",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/743917",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/743917"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Millian Dignity: Flourishing and Equality",
+      "url": "https://doi.org/10.1086/743917"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/743919",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743919",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743919",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Benjamin B. Taylor"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/743919",
+      "first_seen_jst": "2026-11-06",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/743919",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/743919",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/743919"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "MAGA Constitutionalism: Originalist Intuitions and the Invention of Legal Doctrine",
+      "url": "https://doi.org/10.1086/743919"
+    },
+    {
+      "abstract": "In this paper, I explore how Yan Fu translated and articulated the classical liberal concept of liberty into Chinese and initiated the conceptual life of liberty that followed. Existing scholarship on Yan Fu has centered on the inaccuracy in his translations, often recasting it as evidence of Chinese traditions’ inherent incapability of accommodating liberalism or reaffirming the universality of key concepts in the classical liberal tradition. These views are closely tied to ongoing debates in Chinese intellectual history over whether concepts equivalent to those comprising the liberal tradition existed within Chinese traditions, whether the absence of such concepts indicates their fundamental incompatibility with liberalism, and whether Chinese traditions can be reconstructed to accommodate contemporary liberal and democratic values. Drawing on Ludwig Wittgenstein and W. V. O. Quine’s philosophy of language, I suggest that the historical absence of certain concepts within Chinese traditions should not be measured against the assumed universality of liberalism or taken as evidence of their incompatibility with it, distinguishing the historical inequivalence between traditions from the changes possible within traditions. By examining Yan Fu’s “free” translation as an intentional maneuver of words and grammar, both old and new, I suggest that Yan Fu initiated the emergence of the concept of liberty in the Chinese language. By doing so, I call attention to another possibility: it is always possible for a community to adopt and develop new values, even if those values are not historically rooted in its traditions.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/743920",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743920",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743920",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Hyemin Park"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/743920",
+      "first_seen_jst": "2026-10-30",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/743920",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/743920",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/743920"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Inventing the Grammar of Liberty: Yan Fu and the Translation of\n                    Ziyou",
+      "url": "https://doi.org/10.1086/743920"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/744067",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744067",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744067",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Sarah E. Brown"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744067",
+      "first_seen_jst": "2026-11-04",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/744067",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/744067",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/744067"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Spatial Injustice and Political Placemaking in Slavery’s Wake",
+      "url": "https://doi.org/10.1086/744067"
+    },
+    {
+      "abstract": "This paper examines Marx’s argument concerning national debt and the state. Marx thought national debt a central lever of primitive accumulation, and he saw it as a force that had not only served to create the conditions for the rise of capitalism, but also as something that would ultimately cause the dissolution of the state itself. The article places Marx’s account of state finance in the tradition of anti-financial writings, and particularly of eighteenth-century republican denunciations of finance. Republican critics of finance feared the power it would accord to central authorities, just as they feared the fictitious and imaginary nature of such speculative wealth. Marx understood better than many eighteenth-century critics of finance the dual role that national debt played, both strengthening the state (by affording it the capacity to pay for outsized military power) and weakening it (by subjecting it to the rule of financiers). His was thus an extremely insightful account of the paradoxical power of national finance. However, when he began to consider the ways in which a post-capitalist collectivity would be organized, his thought tended to fall back into the types of anti-financial rhetoric that was so central to eighteenth-century republican writers. The paper concludes by suggesting the need for a radical rethinking of the relationship between collective agency and collective debt.",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/744068",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744068",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744068",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "present_needs_content_review",
+      "abstract_source": "openalex",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Robert Sparling"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744068",
+      "first_seen_jst": "2026-10-30",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/744068",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/744068",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/744068"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "“As With the Stroke of an Enchanter’s Wand”: Marx on National Debt and the State",
+      "url": "https://doi.org/10.1086/744068"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [],
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "likely_nonresearch",
+      "authors": [
+        "Alyson Cole",
+        "Charles Tien"
+      ],
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744069",
+      "first_seen_jst": "2026-10-30",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "skipped_likely_nonresearch",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Ask a Political Scientist: A Conversation with Fredrick C. Harris on Race,          Politics, and University Leadership",
+      "url": "https://doi.org/10.1086/744069"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/744070",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744070",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744070",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744070",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/744070",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/744070",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/744070"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Thank You to Our Reviewers",
+      "url": "https://doi.org/10.1086/744070"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/744131",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744131",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744131",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Alyson Cole",
+        "Robyn Marasco",
+        "Charles Tien"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744131",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/744131",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/744131",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/744131"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "We the People",
+      "url": "https://doi.org/10.1086/744131"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/744327",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744327",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744327",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [
+        "Asad Haider"
+      ],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/744327",
+      "first_seen_jst": "2026-11-10",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/744327",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/744327",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/744327"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "The Absence of Work: Foucault, Marxism, and History, and Politics",
+      "url": "https://doi.org/10.1086/744327"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/745394",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/745394",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/745394",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/745394",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/745394",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/745394",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/745394"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Front Cover",
+      "url": "https://doi.org/10.1086/745394"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
+        "publisher:https://doi.org/10.1086/745395",
+        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/745395",
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/745395",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "crossref_subtype": "",
+      "date": "2027-01-01",
+      "date_source": "crossref",
+      "doi": "10.1086/745395",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Polity",
+      "journal_id": "J033",
+      "origin": "crossref",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_request_failed_HTTPError",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.1086/745395",
+        "https://www.journals.uchicago.edu/doi/full/10.1086/745395",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/745395"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "crossref": "2027-01-01"
+      },
+      "sources": [
+        "crossref"
+      ],
+      "title": "Front Matter",
+      "url": "https://doi.org/10.1086/745395"
     }
   ],
   "journal_total": 173,
-  "likely_nonresearch_count": 0,
+  "likely_nonresearch_count": 1,
   "major_publishers": {
-    "checked": 109,
+    "checked": 108,
     "failed": 0,
-    "total": 109,
+    "total": 108,
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 18,
+  "political_backlog_unverified_count": 14,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 2,
-  "raw_candidate_count": 16,
-  "research_candidate_abstracts_available": 12,
-  "research_candidate_abstracts_missing": 4,
-  "research_candidate_suspect_abstracts": 0,
-  "research_candidate_unverified_count": 16,
+  "publisher_first_online_in_window_verified_count": 5,
+  "raw_candidate_count": 31,
+  "research_candidate_abstracts_available": 17,
+  "research_candidate_abstracts_missing": 13,
+  "research_candidate_suspect_abstracts": 3,
+  "research_candidate_unverified_count": 30,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2026-12-31",
-  "window_start_jst": "2026-12-24"
+  "window_end_jst": "2027-01-01",
+  "window_start_jst": "2026-12-25"
 }

@@ -1,0 +1,65 @@
+{
+  "task": "Free & Equal J028 recall and date reconciliation",
+  "status": "repaired_and_real_data_verified",
+  "verified_on_jst": "2026-12-31",
+  "root_causes": [
+    "Crossref-only default when no OpenAlex fallback needed",
+    "Seven-day shortlist silently dropped unintroduced older candidates",
+    "OpenAlex supplied 2026-01-01 for two actual 2026-12-30 articles",
+    "Full journal workflow completed after 08:00 JST digest"
+  ],
+  "implementation": {
+    "collector": "monitor_free_equal.py",
+    "workflow": ".github/workflows/free-equal-monitor.yml",
+    "daily_consumer": "build_daily.py",
+    "targeted_snapshot": "state/latest-free-equal.json",
+    "targeted_window_days": 90,
+    "schedule_jst": [
+      "00:23",
+      "05:43"
+    ],
+    "automation_id": "6ad9568fd7a4819194dde295acaf35be",
+    "automation_schedule_retained": "08:00 JST"
+  },
+  "verification": {
+    "first_live_run": "52898432015",
+    "date_repair_run": "52898934881",
+    "real_integration_run": "52899148408",
+    "final_run": "52899334045",
+    "final_run_commit": "0ab2c1d5bd0e132fadabebbadbcb377e37732b04",
+    "final_snapshot_sha": "52ab20800e6b6e7548fe4f5d70e5f00944499563",
+    "main_validation_run": "52899118960",
+    "source_counts": {
+      "crossref": 43,
+      "doaj": 38,
+      "openalex": 42,
+      "publisher_oai": 39
+    },
+    "unique_dois": 43,
+    "publisher_date_control": "Both DOI-matched publication dates 2026-12-30; all four source inventories include both; both abstracts available",
+    "recovered_and_introduced": [
+      "10.16995/fe.24857",
+      "10.16995/fe.25873"
+    ],
+    "ledger_commit": "8212f1e0e8b55f6598c0be9bb5333d54deb0315e",
+    "final_pending_count": 0,
+    "final_unresolved_metadata_count": 0,
+    "actual_daily_integration": {
+      "introduced_dois_excluded": [
+        "10.16995/fe.25312",
+        "10.16995/fe.27183"
+      ],
+      "main_collected_on": "2026-12-31",
+      "passed": true,
+      "pending_included": [],
+      "selected_fe_dois": []
+    }
+  },
+  "acceptance": [
+    "Four sources queried; publisher OAI and DOI-matched article dates verified on actual records",
+    "Real-data integration includes pending J028 items and excludes introduced DOI ledger entries",
+    "After introducing recovered two items, fresh run returns zero J028 pending and zero selected duplicates",
+    "Existing daily task prompt and 08:00 JST schedule verified after update"
+  ],
+  "next_action": "Normal scheduled workflow and daily digest consume independent state. Continue monitoring source failures and date mismatches; do not infer zero new articles from stale or failed source. No extra user-facing task. Re-run targeted regression on changes to monitor.py or build_daily.py."
+}

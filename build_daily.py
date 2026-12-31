@@ -55,7 +55,7 @@ def text_clean(value):
 
 def date_parse(value):
     s = text_clean(value)
-    for form in ("%Y-%m-%d", "%Y/%m/%d", "%Y.%m.%d", "%d %B %Y", "%B %d, %Y"):
+    for form in ("%Y-%m-%d", "%Y/%m/%d", "%Y.%m.%d", "%d %B %Y", "%d %b %Y", "%B %d, %Y", "%b %d, %Y"):
         try:
             return dt.datetime.strptime(s[:40], form).date().isoformat()
         except ValueError:
@@ -126,6 +126,15 @@ def extract_publisher(html_text, doi):
         if len(description) >= 350 and not re.search(r"(browse|subscribe|sign up|read more)", description[:120], re.I):
             abstract = description
     direct_date = date_parse(meta_content(soup, ["citation_online_date", "citation_date_online"]))
+    # Free & Equal uses Janeway's article publication metadata; do not generalize
+    # issue-level citation_publication_date to other publishers.
+    if not direct_date and doi.lower().startswith("10.16995/fe."):
+        direct_date = date_parse(meta_content(soup, ["citation_publication_date", "dc.date.issued"]))
+        if not direct_date:
+            article_text = soup.get_text(" ", strip=True)[:20000]
+            match = re.search(r"\bPublished(?:\s+on)?\s*:?\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4}|[A-Za-z]+\s+\d{1,2},\s*\d{4}|\d{4}-\d{2}-\d{2})", article_text, re.I)
+            if match:
+                direct_date = date_parse(match.group(1))
     if not direct_date:
         # Wiley and other publishers sometimes print the first date as visible text.
         # Only consider it after citation_doi on this very page matches the candidate.
@@ -289,6 +298,27 @@ def enrich(item, session, start, end):
     return work
 
 
+def daily_candidates(source, targeted, now, known):
+    """Keep the normal seven-day horizon; recover J028 late deposits for 90 days."""
+    normal_start = (now - dt.timedelta(days=7)).isoformat()
+    fe_start = (now - dt.timedelta(days=90)).isoformat()
+    end = now.isoformat()
+    merged = {}
+    for a in list(source.get("items", [])) + list(targeted.get("items", [])):
+        doi = (a.get("doi") or "").lower().removeprefix("https://doi.org/").strip()
+        is_fe = a.get("journal_id") == "J028" and doi.startswith("10.16995/fe.")
+        cutoff = fe_start if is_fe else normal_start
+        if not doi or doi in known or not cutoff <= (a.get("date") or "") <= end:
+            continue
+        if doi not in merged:
+            merged[doi] = dict(a)
+        elif is_fe:
+            for key in ("abstract", "authors", "title", "sources", "first_seen_jst"):
+                if not merged[doi].get(key) and a.get(key):
+                    merged[doi][key] = a[key]
+    return sorted(merged.values(), key=lambda a: (a.get("date", ""), a.get("doi", "")))
+
+
 def build():
     report = load("latest-report.json")
     source = load("latest-candidates.json")
@@ -299,11 +329,13 @@ def build():
     ledger_path = STATE / "introduced-dois.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
     known = {d.lower().removeprefix("https://doi.org/") for d in ledger.get("introduced_dois", {})}
-    data = [a for a in source.get("items", []) if start <= (a.get("date") or "") <= end and (a.get("doi") or "").lower().removeprefix("https://doi.org/") not in known]
-    data.sort(key=lambda a: (a.get("date", ""), a.get("doi", "")))
+    targeted_path = STATE / "latest-free-equal.json"
+    targeted = json.loads(targeted_path.read_text(encoding="utf-8")) if targeted_path.exists() else {}
+    data = daily_candidates(source, targeted, now, known)
     session = requests.Session()
     session.headers.update({"User-Agent": "JournalDigest-Metadata/1.1 (academic monitoring; contact: " + os.getenv("CROSSREF_MAILTO", "journal-monitor@example.org") + ")"})
-    enriched = [enrich(x, session, start, end) for x in data]
+    fe_start = (now - dt.timedelta(days=90)).isoformat()
+    enriched = [enrich(x, session, fe_start if x.get("journal_id") == "J028" else start, end) for x in data]
     # The introduced ledger records completed ChatGPT introductions, not mere discovery.
     # Annotate rather than delete records so candidate counts remain auditable.
     ledger_path = STATE / "introduced-dois.json"
@@ -324,6 +356,7 @@ def build():
         "journal_total": report.get("journal_total", 0),
         "counts": report.get("counts", {}),
         "major_publishers": report.get("major_publishers", {}),
+        "free_equal_targeted": {k: targeted.get(k) for k in ("collected_on", "checked_at_utc", "coverage_status", "pending_count", "run_id")},
         "raw_candidate_count": len(data),
         "already_introduced_count": sum(x["already_introduced"] for x in enriched),
         "eligible_candidate_count": sum(not x["already_introduced"] for x in enriched),

@@ -1,0 +1,86 @@
+{
+  "checked_on_jst": "2026-12-31",
+  "manifest_count": 178,
+  "initial_audit": {
+    "run_id": 52942514700,
+    "commit": "382d36142b14f1d40eb7bc1010bffbb163699732",
+    "workflow": "success",
+    "summary": {
+      "audited_count": 178,
+      "checked_on_jst": "2026-12-31",
+      "commit_sha": "382d36142b14f1d40eb7bc1010bffbb163699732",
+      "date_conflict_count": 40,
+      "manifest_count": 178,
+      "new_openalex_identifiers": 94,
+      "new_same_45day_window": 96,
+      "openalex_only_count": 818,
+      "openalex_status_counts": {
+        "complete": 173,
+        "publisher_only": 5
+      },
+      "publisher_only_count": 5,
+      "publisher_status_counts": {
+        "article_listing_found": 66,
+        "feed_items_found": 19,
+        "site_accessible_no_article_listing": 12,
+        "unavailable": 81
+      },
+      "recovery_count": 1072,
+      "run_id": "52942514700",
+      "source_coverage_not_semantically_verified": true,
+      "status_counts": {
+        "metadata_candidates": 131,
+        "metadata_zero_needs_independent_confirmation": 42,
+        "publisher_only_article_listing_found": 3,
+        "publisher_only_feed_items_found": 2
+      },
+      "unintroduced_90day_count": 1080
+    },
+    "recovery_shards_checked": 11,
+    "unique_recovery_dois": 1072
+  },
+  "targeted_test": {
+    "run_id": 52944760528,
+    "workflow": "success",
+    "checks": {
+      "cjpp_publisher_leads": true,
+      "durable_doi_queue": true,
+      "durable_publisher_queue": true,
+      "ergo_actual_candidates": true,
+      "full_audit_178": true,
+      "lqr_not_falsely_complete": true,
+      "navigation_not_articles": true,
+      "nyu_publisher_leads": true,
+      "ucl_new_publisher_page": true,
+      "yale_article_leads": true
+    },
+    "actual_candidates": {
+      "J096": 30,
+      "J017": 14,
+      "J165": 9
+    }
+  },
+  "repairs": {
+    "monitor": "b9da928bd277af16c74a0cde91aa93e9b8ea9bfd",
+    "manifest": "6525962d789ec1a6cbd44e437e4b4611710be343",
+    "registry": "44b4723e21557bfa56c0246d4007af77c7594c7c",
+    "audit": "e5e0a0570c625f4c8fb3a5060408826af9aadd1d",
+    "audit_workflow": "7cd137d40b5f12a3468347b5059ae886ef9fc5ec",
+    "daily_integration": "665be283a70ec1118a7c1df1e82546e60bc85285",
+    "fallback_routes": "590781e34dbbb37096c14cf962b45fc78174c62d",
+    "formal_introductions": "bd388c52a1fef6dd7df1caaaf48b0980b1a44e6c",
+    "verify_workflow": "ef979bea12f7e3169061710078a3f373097ca571"
+  },
+  "active_tasks": {
+    "daily": "6ad9568fd7a4819194dde295acaf35be",
+    "weekly": "6af9aa1b7f848191921347f74e2938b0",
+    "schedules_unchanged": true
+  },
+  "current_live_runs": {
+    "full_followup": 52943710528,
+    "full_latest": 52944635856,
+    "normal_integration_validation": 52944970669
+  },
+  "coverage_caveat": "Initial cross-source audit 178/178 executed; 42 metadata-zero journals require independent current TOC checks (routes for all 42 plus 5 publisher-only). Targeted tests confirmed 14 affected journals and durable candidate carry-forward. Current comprehensive public TOC for Law Quarterly Review not confirmed; provider access failures are not zero publication. All unreviewed candidates retained, no claim of semantic complete coverage.",
+  "next_action": "Check the three live runs and actual state files, repair any failed gate; continue weekly and daily directly verifying official listing and unresolved candidates; do not declare semantic coverage for blocked journals merely because workflow passed."
+}

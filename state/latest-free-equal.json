@@ -1,8 +1,50 @@
 {
-  "checked_at_utc": "2026-12-31T04:06:46.472446+00:00",
+  "checked_at_utc": "2026-12-31T04:08:31.579510+00:00",
   "collected_on": "2026-12-31",
-  "commit_sha": "79dcdd4c925e92f5a7a6906ba1db58f28849ee5f",
+  "commit_sha": "857bc880a1c2d6c7a1f38cf94e35e09b68864794",
   "coverage_status": "multiple_sources",
+  "date_conflicts": [
+    {
+      "doi": "10.16995/fe.17733",
+      "selected_date": "2025-06-24",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18626",
+      "selected_date": "2025-06-24",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
+      }
+    },
+    {
+      "doi": "10.16995/fe.25312",
+      "selected_date": "2026-12-30",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-12-30",
+        "openalex": "2026-01-01",
+        "publisher_oai": "2026-12-30"
+      }
+    },
+    {
+      "doi": "10.16995/fe.27183",
+      "selected_date": "2026-12-30",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2026-12-30",
+        "openalex": "2026-01-01",
+        "publisher_oai": "2026-12-30"
+      }
+    }
+  ],
   "discovered_doi_count": 43,
   "first_seen_jst": {
     "10.16995/fe.17721": "2026-12-31",
@@ -65,6 +107,7 @@
       "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-10-27",
+      "date_source": "publisher_oai",
       "doi": "10.16995/fe.25873",
       "first_seen_jst": "2026-10-28",
       "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
@@ -114,6 +157,7 @@
       "crossref_online_date": null,
       "crossref_subtype": "",
       "date": "2026-10-07",
+      "date_source": "publisher_oai",
       "doi": "10.16995/fe.24857",
       "first_seen_jst": "2026-10-21",
       "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
@@ -158,6 +202,8 @@
       "abstract_available": true,
       "publisher_doi_matched": true,
       "publisher_online_date": "2026-12-30",
+      "selected_date": "2026-12-30",
+      "selected_date_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
         "openalex": "2026-01-01",
@@ -174,6 +220,8 @@
       "abstract_available": true,
       "publisher_doi_matched": true,
       "publisher_online_date": "2026-12-30",
+      "selected_date": "2026-12-30",
+      "selected_date_source": "publisher_oai",
       "source_dates": {
         "crossref": "2026-12-30",
         "openalex": "2026-01-01",
@@ -187,7 +235,7 @@
       ]
     }
   },
-  "run_id": "52898717113",
+  "run_id": "52898934881",
   "sources": {
     "crossref": {
       "doi_count": 43,

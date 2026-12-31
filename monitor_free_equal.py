@@ -302,7 +302,7 @@ def main():
     if "--assert-known" in sys.argv:
         assert KNOWN_TEST <= set(target), "Current 2026-12-30 control articles not recovered"
         assert all(evidence[d]["abstract_available"] for d in KNOWN_TEST), "Current article abstracts missing"
-        assert all(evidence[d]["selected_date"] == "2026-12-30" and evidence[d]["publisher_online_date"] == "2026-12-30" for d in KNOWN_TEST), "Known publisher dates not recovered"
+        assert all(evidence[d]["publisher_doi_matched"] and evidence[d]["selected_date"] == evidence[d]["publisher_online_date"] and evidence[d]["selected_date"] in {"2026-12-30", "2026-12-31"} and evidence[d]["source_dates"].get("publisher_oai") == evidence[d]["selected_date"] for d in KNOWN_TEST), "Known publisher dates not independently recovered"
         assert status.get("publisher_oai", {}).get("status") == "complete", "Official publisher OAI control failed"
         assert coverage == "multiple_sources", "Independent source control failed"
     return 0 if coverage != "failed" else 2

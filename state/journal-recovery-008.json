@@ -108,11 +108,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-18",
         "crossref_created": "2026-11-18",
         "crossref_online": "2026-11-18",
         "openalex": "2026-11-18"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -131,10 +133,10 @@
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70086",
       "first_seen_jst": "2026-11-20",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-18",
         "crossref_created": "2026-11-18",
@@ -164,7 +166,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-18",
         "crossref_created": "2026-11-18",
@@ -193,7 +195,7 @@
       "journal": "Ethical Theory and Moral Practice",
       "journal_id": "J054",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-18",
         "crossref_created": "2026-11-18",
@@ -641,10 +643,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01247-6",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-17",
         "crossref_created": "2026-11-17",
@@ -671,10 +673,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01237-8",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-17",
         "crossref_created": "2026-11-17",
@@ -985,7 +987,7 @@
       "journal": "International Journal of Constitutional Law",
       "journal_id": "J124",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-14",
         "crossref_online": "2026-11-14",
@@ -1109,7 +1111,7 @@
       "abstract": "ABSTRACT The assessment of “irremediability” in mental health constitutes the most complex bioethical challenge within medical assistance in dying laws, given the structural uncertainty inherent in psychiatry. This article proposes a four‐level analytical framework designed to transform diagnostic ambiguity into a prudent and auditable decision. In the first level (technical), “incurability” is delimited as a nosographic judgment based on treatment futility and traceability, as opposed to “irremediability” as a clinical‐pragmatic judgment. The second level (phenomenological) defines irremediability as a ‘frozen temporality’ and a closure of the biographical horizon, where suffering becomes structural. The third level (ethical) advocates for “relational autonomy” and the two‐track approach as safeguards against both therapeutic obstinacy and abandonment, ensuring that intensive rehabilitation coexists with the request. Finally, the fourth level (legal) analyzes how certain euthanasia legislations integrate biographical functionality, moving beyond a purely biological paradigm. It is concluded that the transition from a nosographic model to a biographical one allows for the respect of individual autonomy and life history without abdicating clinical responsibility, offering a decision‐making standard that harmonizes technical rigor with compassion.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Sergio Ramos Pozón",
+        "Sergio Ramos‐Pozón",
         "Silvia Poveda‐Moral"
       ],
       "crossref_subtype": "",
@@ -1119,7 +1121,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-13",
         "crossref_online": "2026-11-13",
@@ -1137,7 +1139,7 @@
       "abstract": "Abstract The involuntary confinement of persons with disabilities during psychiatric crises is one of the most intractable debates in international human rights law. The interpretation of article 14 of the Convention on the Rights of Persons with Disabilities has produced an impasse: whereas the CRPD Committee holds that commitment grounded in disability is prohibited, other bodies and courts continue to admit exceptions premised on risk. The Inter-American system has drawn remarkably little attention in this debate. This article maps the competing interpretations in international law and examines the Inter-American response through Guachalá Chimbó v. Ecuador. We argue that the Inter-American Commission and Court have generated an institutional ambiguity: they combined incompatible models —absolute prohibition, a risk-based exception, and a functional reading of consent— without acknowledging the underlying normative disagreement, thereby generating legal uncertainty.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Renata Bregaglio Lazarte",
+        "Renata Anahí Bregaglio Lazarte",
         "Renato Antonio Constantino Caycho"
       ],
       "date": "2026-11-13",
@@ -1146,7 +1148,7 @@
       "journal": "International Journal of Constitutional Law",
       "journal_id": "J124",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-13",
         "crossref_online": "2026-11-13",
@@ -1161,5 +1163,5 @@
       "url": "https://doi.org/10.1093/icon/moag110"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

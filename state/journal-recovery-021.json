@@ -235,7 +235,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -254,8 +254,8 @@
       "abstract_review": "missing",
       "authors": [
         "Máximo Trench",
-        "Leandro Rivas",
-        "Ricardo A. Minervino"
+        "Leandro E. Rivas",
+        "Ricardo Adrián Minervino"
       ],
       "date": "2026-10-15",
       "date_source": "crossref_online",
@@ -263,7 +263,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -289,7 +289,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -307,7 +307,7 @@
       "abstract": "Abstract Large language models (LLMs) are increasingly embedded in everyday epistemic practices, yet their epistemological status remains unclear. Existing debates typically oscillate between treating LLMs as epistemic agents or reducing them to mere tools. This paper argues that both views mischaracterize the core issue. Drawing on a teleological interpretation of 4E cognition and the paradigm of human–AI coevolution, it develops an alternative account that understands LLMs as components of extended epistemic capacities, most centrally the human capacity for judgment. On this view, epistemic capacities are not intrinsic properties of isolated subjects or systems, but purposive and relational achievements enacted within sociotechnical practices. LLMs do not possess epistemic agency or original normativity; rather, they reshape the conditions under which human judgment, inquiry, understanding, and justification unfold. By analyzing language, coevolutionary feedback loops, derived normativity, and epistemic autonomy, the paper shows how epistemic responsibility remains human while epistemic performance becomes technologically extended.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Jörg Noller"
+        "Jörg U. Noller"
       ],
       "date": "2026-10-15",
       "date_source": "crossref_online",
@@ -315,7 +315,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -341,7 +341,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -479,7 +479,7 @@
       "journal": "Artificial Intelligence and Law",
       "journal_id": "J022",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -504,7 +504,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -533,7 +533,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -560,7 +560,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -583,10 +583,10 @@
       "date": "2026-10-14",
       "date_source": "crossref_online",
       "doi": "10.1080/1535685x.2026.2709983",
-      "journal": "Law & Literature",
+      "journal": "Law &amp; Literature",
       "journal_id": "J021",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -614,7 +614,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -776,7 +776,7 @@
       "journal": "Minds and Machines",
       "journal_id": "J152",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -1012,5 +1012,5 @@
       "url": "https://doi.org/10.3917/rtdh.148.1150"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

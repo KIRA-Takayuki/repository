@@ -95,7 +95,7 @@
       "journal": "Oxford Journal of Legal Studies",
       "journal_id": "J003",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -122,7 +122,7 @@
       "journal": "Oxford Journal of Legal Studies",
       "journal_id": "J003",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -140,7 +140,7 @@
       "abstract": "Abstract Objective ‘reasonableness’ tests are a common element of both offences and defences in criminal law. When applying these tests to defendants with mental disorders, however, courts and commentators encounter a conceptual block; since the ‘reasonable person’ is not (for example) delusional, depressed or hypervigilant, any defendant who is becomes unreasonable by definition. The consequence of this is that defendants with mental disorder may find themselves excluded from the application of objective culpability tests, forcing them instead to rely on the limited protection offered by special mental condition defences such as insanity. In this article, I therefore propose a guiding heuristic for the reformulation of objective tests in terms of ‘reasonable expectations’, through which objective standards can be made sensitive to the relevance of a defendant’s mental condition to their culpability. This would significantly expand the options available to us in assessing the culpability of defendants with mental disorder.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Claire Hogg"
+        "C Hogg"
       ],
       "crossref_subtype": "",
       "date": "2026-10-12",
@@ -149,7 +149,7 @@
       "journal": "Oxford Journal of Legal Studies",
       "journal_id": "J003",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -170,16 +170,20 @@
         "Sabine Salloch"
       ],
       "date": "2026-10-12",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741314",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
         "openalex": "2026-10-12"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Non-Anthropocentric Research Ethics? A Reply to the Commentaries",
@@ -191,20 +195,24 @@
       "authors": [
         "Laura Specker Sullivan",
         "Ava Randel",
-        "Hannah T. Scotch",
-        "Lauren A. Taylor"
+        "Hannah Scotch",
+        "Lauren Taylor"
       ],
       "date": "2026-10-12",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741310",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
         "openalex": "2026-10-12"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Organizational Trustworthiness: A Commitment Account",
@@ -217,19 +225,23 @@
         "Anessa M. Foxwell",
         "Christine Grady",
         "Connie M. Ulrich",
-        "David S. Wendler"
+        "David Wendler"
       ],
       "date": "2026-10-12",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741294",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
         "openalex": "2026-10-12"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Provision of Appropriate Care as a Source of Clinician Distress",
@@ -243,16 +255,20 @@
         "Ashley Serin Park"
       ],
       "date": "2026-10-12",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741285",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
         "openalex": "2026-10-12"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Ambient Digital Scribes as Educational Mirrors: Closing the Feedback Gap in Physician Communication",
@@ -262,22 +278,26 @@
       "abstract": "Authors' response to commentaries on their article: Hatherley, J., Søgaard, A., Ballantyne, A., & Pauwels, R. (2026). Federation Opacity and the Promise of Federated Learning in Healthcare. American Journal of Bioethics, 26(8), 119–132. https://doi.org/10.1080/15265161.2026.2637093",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Joshua James Hatherley",
+        "Joshua Hatherley",
         "Anders Søgaard",
         "Angela Ballantyne",
         "Ruben Pauwels"
       ],
       "date": "2026-10-12",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741283",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-12",
+        "crossref_online": "2026-10-12",
         "openalex": "2026-10-12"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Federation Opacity Makes Medical Machine Learning’s Failures Harder to Detect and Correct",
@@ -295,7 +315,7 @@
       "journal": "Australasian Journal of Philosophy",
       "journal_id": "J158",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -313,7 +333,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Cristobal Bellolio"
+        "Cristóbal Bellolio"
       ],
       "crossref_subtype": "",
       "date": "2026-10-12",
@@ -322,7 +342,7 @@
       "journal": "Contemporary Political Theory",
       "journal_id": "J048",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -463,10 +483,10 @@
       "date": "2026-10-12",
       "date_source": "crossref_online",
       "doi": "10.1017/cjlj.2026.10074",
-      "journal": "Canadian Journal of Law & Jurisprudence",
+      "journal": "Canadian Journal of Law &amp; Jurisprudence",
       "journal_id": "J004",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -493,7 +513,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -504,14 +524,14 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "A light framework for AI ethics: Human value, tool overreach, and revisitable judgment in AI-mediated societies",
+      "title": "A light framework for AI ethics",
       "url": "https://doi.org/10.1007/s43681-026-01452-1"
     },
     {
       "abstract": "Abstract Academic scholarship and community activism initiatives are beginning to challenge and resist the incursion of commercial generative AI applications into everyday life and alleviate their impacts on people and the planet. This essay discusses using collage as a critical research practice to visualise the language of generative AI and to challenge the generic automated images produced by AI models. With these collages, I am attempting to provoke thought about how linguistic and visual rhetorical devices are used to describe generative AI. By pairing images with words in the collages, I am aiming to surface these meanings and feelings and examine what they reveal about the current moment in which a huge amount of hype but also critical responses to generative AI are circulating in popular culture and social and philosophical inquiry. My intention is not to provide a more ‘realistic’ visual portrayal of generative AI. Rather, it is to use a different, surprising, sometimes mordant or absurd, and more compelling visual language to trouble assumptions, disrupt the reductive stock imagery on which industry and popular culture rely and bring to visual life the rhetoric used in critical analyses of AI.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Deborah A. Lupton"
+        "Deborah Lupton"
       ],
       "crossref_subtype": "",
       "date": "2026-10-12",
@@ -520,7 +540,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -547,7 +567,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -574,7 +594,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -838,7 +858,7 @@
       "abstract": "Abstract This essay is about a variety of action errors I call “Mistaken Actions” and a puzzle they pose for Causal Theories of Action. I begin with Davidson’s version of the Causal Theory and pose the puzzle as a dilemma: if his theory explains what makes a mistaken action mistaken, then it can’t explain what makes it intentional; and if his theory explains what makes a mistaken action intentional, then it can’t explain what makes it mistaken. I then propose three ways in which more recent Causal Guidance Theories may be able to resolve the dilemma but argue that none yield a definitive solution.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Alison A. Springle"
+        "Alison Ann Springle"
       ],
       "crossref_subtype": "",
       "date": "2026-10-12",
@@ -847,7 +867,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -875,7 +895,7 @@
       "journal": "Minds and Machines",
       "journal_id": "J152",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -906,7 +926,7 @@
       "journal": "Artificial Intelligence and Law",
       "journal_id": "J022",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-12",
         "crossref_online": "2026-10-12",
@@ -924,16 +944,16 @@
       "abstract": "ABSTRACT The aim of this paper is to investigate the justification of what I call policial obligation , a standing pro tanto moral obligation to obey police directives. I examine the philosophical importance of different theories of political obligation for the case of policing and argue that, in the United States, there are strong reasons to doubt that there is such an obligation.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Itzel Aurora Garcia"
+        "Itzel Garcia"
       ],
       "crossref_subtype": "",
       "date": "2026-10-11",
       "date_source": "crossref_online",
       "doi": "10.1111/papq.70029",
-      "journal": "Pacific philosophical quarterly",
+      "journal": "Pacific Philosophical Quarterly",
       "journal_id": "J161",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-11",
         "crossref_online": "2026-10-11",
@@ -987,7 +1007,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-11",
         "crossref_online": "2026-10-11",
@@ -1005,7 +1025,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Seyma Yazici"
+        "Şeyma Yazıcı"
       ],
       "date": "2026-10-11",
       "date_source": "crossref_online",
@@ -1013,7 +1033,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-11",
         "crossref_online": "2026-10-11",
@@ -1037,10 +1057,10 @@
       "date": "2026-10-10",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70074",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -1059,16 +1079,16 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Hui Jing",
-        "Kelvin Fatt Kin Low"
+        "Kelvin F. K. Low"
       ],
       "crossref_subtype": "",
       "date": "2026-10-10",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70068",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-10",
         "crossref_online": "2026-10-10",
@@ -1079,9 +1099,9 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Yuen v Li: So What if Digital Assets are Third Things?",
+      "title": "Yuen\n                    v\n                    Li\n                    : So What if Digital Assets are Third Things?",
       "url": "https://doi.org/10.1111/1468-2230.70068"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

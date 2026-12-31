@@ -40,7 +40,7 @@
       "journal": "Australasian Journal of Philosophy",
       "journal_id": "J158",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -67,7 +67,7 @@
       "journal": "Australasian Journal of Philosophy",
       "journal_id": "J158",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -94,7 +94,7 @@
       "journal": "International Journal of Law in Context",
       "journal_id": "J125",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -286,7 +286,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -358,7 +358,7 @@
       "abstract": "Abstract Large language models (LLMs) are becoming routine as tools for drafting, editing, and revising scholarly manuscripts, raising difficult questions about how much transparency is needed to assess research integrity, authorship claims, and accountability. In response, some authors have proposed that researchers who use LLMs in manuscript preparation should be required to submit the prompts they used, together with the generated outputs, as supplemental material. We support detailed disclosure when it is needed to assess the scientific validity or reproducibility of a study, for example where LLMs are used in data analysis, coding, literature synthesis, or the production of figures. We argue, however, against Mandatory Full Inclusion (MFI) of prompts and outputs for ordinary writing assistance. Such a policy would, we suggest, be difficult to enforce, easy for dishonest users to evade, burdensome for careful users to follow, and poorly suited to the capacities of editors and peer reviewers. It would also risk discouraging beneficial uses of LLMs, penalizing careful multi-model consultation, distorting how researchers interact with AI systems, and disadvantaging scholars who already face undue or unnecessary barriers in academic publishing, including scholars at under-resourced institutions. More generally, an MFI policy would impose a level of surveillance on AI-assisted writing that has no clear analog in ordinary human collaboration. We propose instead a proportionate prompt-and-output disclosure framework: targeted disclosure where reproducibility or validity requires it; voluntary documentation where authors wish to demonstrate their contribution; and continued reliance on authorship attestation, contributor statements, and misconduct procedures where warranted. This approach better aligns transparency with the risks posed by LLM use in scholarly writing, while also minimizing surveillance-related harms and inefficiencies.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Brian David Earp",
+        "Brian D. Earp",
         "Udo Schüklenk",
         "Julian Savulescu",
         "Sebastian Porsdam Mann"
@@ -367,10 +367,10 @@
       "date": "2026-10-05",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03326-w",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -450,7 +450,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-04",
         "crossref_online": "2026-10-04",
@@ -587,10 +587,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03383-1",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -614,10 +614,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03379-x",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -642,10 +642,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03369-z",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -672,10 +672,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03368-0",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -693,17 +693,17 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Uğur KOCAGER",
-        "Ebru Yetişkin"
+        "Uğur Kocager",
+        "Ebru Yetiskin"
       ],
       "crossref_subtype": "",
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03361-7",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -727,10 +727,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03352-8",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -755,10 +755,10 @@
       "date": "2026-10-03",
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03347-5",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-03",
         "crossref_online": "2026-10-03",
@@ -769,7 +769,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Understanding the AI and subjective well-being relationship: the influence of macroeconomic factors in Asian economies",
+      "title": "Understanding the AI and subjective well-being relationship: the influence of macroeconomic factors in Asian economies",
       "url": "https://doi.org/10.1007/s00146-026-03347-5"
     },
     {
@@ -779,16 +779,20 @@
         "Christopher Heath Wellman"
       ],
       "date": "2026-10-02",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.16995/pp.29183",
       "journal": "Political Philosophy",
       "journal_id": "J027",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
         "openalex": "2026-10-02"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Self-Determination and the Right to Do Wrong",
@@ -801,19 +805,23 @@
         "Michael Hannon"
       ],
       "date": "2026-10-02",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.16995/pp.27807",
       "journal": "Political Philosophy",
       "journal_id": "J027",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-02",
+        "crossref_online": "2026-10-02",
         "openalex": "2026-10-02"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
-      "title": "Debate: Why Exchange Reasons? Rejecting the Epistemic Inference",
+      "title": "Debate:  Why Exchange Reasons? Rejecting the Epistemic Inference",
       "url": "https://doi.org/10.16995/pp.27807"
     },
     {
@@ -855,7 +863,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-02",
         "crossref_online": "2026-10-02",
@@ -1045,5 +1053,5 @@
       "url": "https://doi.org/10.1017/can.2026.10117"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

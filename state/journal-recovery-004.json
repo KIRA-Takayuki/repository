@@ -18,11 +18,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-04",
         "crossref_created": "2026-12-04",
         "crossref_online": "2026-12-04",
         "openalex": "2026-12-04"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -48,11 +50,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-04",
         "crossref_created": "2026-12-04",
         "crossref_online": "2026-12-04",
         "openalex": "2026-12-04"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -400,7 +404,7 @@
       "abstract": "ABSTRACT The debate over the moral limits of markets concerns when we have moral reasons to question the permissibility of markets in certain kinds of goods. We first clarify the scope of the debate by discussing what counts as a market and surveying three types of objections made to markets: Ontological, inherent and contingent. We then divide existing objections into whether they are best understood as making consequentialist, deontological or virtue‐ethical claims. We show how some objections become salient only when market transactions are widespread enough to have broader social repercussions. We finally offer some methodological considerations for moving the debate forward.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Andreas Albertsen",
+        "Andreas Brøgger Albertsen",
         "Jens Damgaard Thaysen",
         "Simon Rippon"
       ],
@@ -411,7 +415,7 @@
       "journal": "Philosophy Compass",
       "journal_id": "J146",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-12-03",
@@ -441,11 +445,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-03",
         "crossref_created": "2026-12-03",
         "crossref_online": "2026-12-03",
         "openalex": "2026-12-03"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -466,7 +472,7 @@
       "journal": "Constellations",
       "journal_id": "J049",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-03",
         "crossref_online": "2026-12-03",
@@ -797,7 +803,7 @@
       "journal": "Philosophy Compass",
       "journal_id": "J146",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-12-02",
@@ -1033,7 +1039,7 @@
       "journal": "International Journal of Constitutional Law",
       "journal_id": "J124",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-01",
         "crossref_online": "2026-12-01",
@@ -1077,5 +1083,5 @@
       "url": "https://doi.org/10.1017/s0953820826100508"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

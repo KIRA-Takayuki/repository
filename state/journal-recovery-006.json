@@ -14,7 +14,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-29",
         "crossref_created": "2026-11-29",
@@ -71,7 +71,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -126,10 +126,10 @@
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70091",
       "first_seen_jst": "2026-11-28",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -431,7 +431,7 @@
       "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
       "journal_id": "J015",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -547,7 +547,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -577,7 +577,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -607,7 +607,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-27",
         "crossref_created": "2026-11-27",
@@ -903,7 +903,7 @@
       "journal": "Philosophy Compass",
       "journal_id": "J146",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-26",
         "crossref_created": "2026-11-26",
@@ -933,7 +933,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-26",
         "crossref_created": "2026-11-26",
@@ -963,7 +963,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-26",
         "crossref_created": "2026-11-26",
@@ -983,7 +983,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Ruth F. Chadwick"
+        "Ruth Chadwick"
       ],
       "crossref_subtype": "",
       "date": "2026-11-26",
@@ -993,7 +993,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-26",
         "crossref_created": "2026-11-26",
@@ -1023,7 +1023,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-26",
         "crossref_created": "2026-11-26",
@@ -1117,7 +1117,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-25",
         "crossref_created": "2026-11-25",
@@ -1175,7 +1175,7 @@
       "journal": "Australasian Journal of Philosophy",
       "journal_id": "J158",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-25",
         "crossref_created": "2026-11-25",
@@ -1192,5 +1192,5 @@
       "url": "https://doi.org/10.1080/00048402.2026.2706655"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

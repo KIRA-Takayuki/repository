@@ -102,16 +102,20 @@
         "Scott Y. H. Kim"
       ],
       "date": "2026-10-23",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741287",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-23",
+        "crossref_online": "2026-10-23",
         "openalex": "2026-10-23"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "What Is a Terminal Disease? Hidden Expansion of Medically Assisted Death in the United States",
@@ -237,7 +241,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-23",
         "crossref_online": "2026-10-23",
@@ -334,7 +338,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Timothy Williamson"
+        "Timothy Luke Williamson"
       ],
       "crossref_subtype": "",
       "date": "2026-10-23",
@@ -343,7 +347,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-23",
         "crossref_online": "2026-10-23",
@@ -370,7 +374,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-23",
         "crossref_online": "2026-10-23",
@@ -397,7 +401,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-23",
         "crossref_online": "2026-10-23",
@@ -424,7 +428,7 @@
       "journal": "Ethical Theory and Moral Practice",
       "journal_id": "J054",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-23",
         "crossref_online": "2026-10-23",
@@ -478,7 +482,7 @@
       "journal": "Feminist Philosophy Quarterly",
       "journal_id": "J110",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -626,17 +630,17 @@
       "abstract": "Abstract This paper examines the role of public interest litigation in promoting accountability for AI and automated decision-making (ADM) in Australia. Since ADM regulation faces political and geopolitical headwinds, effective governance will have to rely on the enforcement of existing laws. Drawing on interviews with Australian public interest litigators, technology policy activists, and technology law scholars, the paper positions public interest litigation as part of a larger ecosystem for transparency, accountability, and justice with respect to ADM. The paper explores the tactics and strategies of what one participant described as “retrofitting” old laws to ADM. These go beyond creative legal argumentation to encompass practices of community-building, collaboration on theories of change, canny selection of clients and causes of action, and careful alignment of the interests of stakeholders in litigation. Naturally, the paper also contends with the limits of these strategies, and of the Australian legal system. Where limits are, however, capable of being overcome, the paper presents findings on urgent needs: the enabling institutional arrangements without which effective litigation and accountability will falter. The paper is relevant to law and technology scholars; individuals and groups harmed by ADM; public interest litigators and technology lawyers; civil society and advocacy organizations; and policymakers.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Henry Leopold Fraser",
-        "Zahra Stardust"
+        "Henry Fraser",
+        "Zahra Zsuzsanna Stardust"
       ],
       "crossref_subtype": "",
       "date": "2026-10-22",
       "date_source": "crossref_online",
       "doi": "10.1017/lsr.2026.10124",
-      "journal": "Law &amp; Society Review",
+      "journal": "Law & Society Review",
       "journal_id": "J020",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -647,7 +651,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Retrofitters, pragmatists, and activists: public interest litigation for accountable automated decision-making",
+      "title": "Retrofitters, pragmatists, and activists: public interest litigation for accountable automated decision-making",
       "url": "https://doi.org/10.1017/lsr.2026.10124"
     },
     {
@@ -692,7 +696,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -773,7 +777,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -799,7 +803,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -825,7 +829,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -843,7 +847,7 @@
       "abstract": "Abstract Debates about the extended mind and extended cognition typically focus on the boundaries of cognitive processes and the mechanisms responsible for their realization. This paper develops a different perspective, one that foregrounds the role of dispositional properties such as beliefs, capacities, and abilities. According to the dispositional hypothesis, cases of cognitive extension share a common structure: an entity is credited with a dispositional property whose manifestation is realized by a mechanism that extends beyond the boundaries of that entity. This provides a unified way of understanding otherwise disparate cases of cognitive extension. The dispositional perspective also sheds new light on several familiar issues in the active externalist literature, including cognitive bloat and the criteria used to evaluate putative cases of cognitive extension. More generally, it draws attention to the importance of disposition ascription and the identification of disposition bearers: whether a mechanism qualifies as extended depends not simply on whether it crosses an organismic boundary, but on whether it extends beyond the boundaries of the entity credited with the relevant dispositional property. The resulting framework provides a common basis for understanding both natural and artificial forms of cognitive extension.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Paul Smart"
+        "Paul Richard Smart"
       ],
       "date": "2026-10-22",
       "date_source": "crossref_online",
@@ -851,7 +855,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -877,7 +881,7 @@
       "journal": "Topoi",
       "journal_id": "J088",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-22",
         "crossref_online": "2026-10-22",
@@ -1056,5 +1060,5 @@
       "url": "https://doi.org/10.1007/s10676-026-09925-x"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

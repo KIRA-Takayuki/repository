@@ -13,7 +13,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "openalex": "2026-10-16"
@@ -37,7 +37,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "openalex": "2026-10-16"
@@ -61,7 +61,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "openalex": "2026-10-16"
@@ -85,7 +85,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "openalex": "2026-10-16"
@@ -109,7 +109,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "openalex": "2026-10-16"
@@ -128,16 +128,20 @@
         "Hafez Ismaili M’hamdi"
       ],
       "date": "2026-10-16",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741288",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-16",
+        "crossref_online": "2026-10-16",
         "openalex": "2026-10-16"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Severity at the Gates: Or Why Prevention is the Aim of Reproductive Genetic Carrier Screening",
@@ -156,7 +160,7 @@
       "journal": "International Journal of Law in Context",
       "journal_id": "J125",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -167,7 +171,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "The Other End of the Needle: Continuity and Change Among Tattoo Workers\n                    By David C. Lane, New Brunswick, Camden and Newark, New Jersey, and London: Rutgers University Press, 2021. 224 pp – ERRATUM",
+      "title": "The Other End of the Needle: Continuity and Change Among Tattoo Workers By David C. Lane, New Brunswick, Camden and Newark, New Jersey, and London: Rutgers University Press, 2021. 224 pp – ERRATUM",
       "url": "https://doi.org/10.1017/s174455232610072x"
     },
     {
@@ -354,7 +358,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -380,7 +384,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -434,7 +438,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -462,7 +466,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -491,7 +495,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-16",
         "crossref_online": "2026-10-16",
@@ -728,7 +732,7 @@
       "journal": "Jurisprudence",
       "journal_id": "J006",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -754,7 +758,7 @@
       "journal": "Australasian Journal of Philosophy",
       "journal_id": "J158",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -780,7 +784,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -806,7 +810,7 @@
       "journal": "Philosophy of Science",
       "journal_id": "J173",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-15",
         "crossref_online": "2026-10-15",
@@ -817,7 +821,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Review of Elizabeth Barnes’s Health Problems - Elizabeth Barnes , Health Problems. Philosophical Puzzles about the Nature of Health. Oxford, UK: Oxford University Press, 2024, 302 pages, hard cover.",
+      "title": "Review of Elizabeth Barnes’s\n                    Health Problems\n                    - \nElizabeth Barnes , Health Problems. Philosophical Puzzles about the Nature of Health. Oxford, UK: Oxford University Press, 2024, 302 pages, hard cover.",
       "url": "https://doi.org/10.1017/psa.2026.10284"
     },
     {
@@ -976,5 +980,5 @@
       "url": "https://doi.org/10.1017/jme.2026.10277"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

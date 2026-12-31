@@ -429,7 +429,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-20",
         "openalex": "2026-10-20"
@@ -538,10 +538,10 @@
       "date": "2026-10-20",
       "date_source": "crossref_online",
       "doi": "10.1111/papq.70031",
-      "journal": "Pacific philosophical quarterly",
+      "journal": "Pacific Philosophical Quarterly",
       "journal_id": "J161",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -559,7 +559,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Ying-Hsueh Chen"
+        "Ying-hsueh Chen"
       ],
       "date": "2026-10-20",
       "date_source": "crossref_online",
@@ -567,7 +567,7 @@
       "journal": "International Journal of Constitutional Law",
       "journal_id": "J124",
       "kind_guess": "likely_nonresearch",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -578,7 +578,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Florian Couveinhes Matsumoto & Nathalie Clarenc Bicudo eds. Le Rojava démocratique et le droit",
+      "title": "Florian Couveinhes Matsumoto & Nathalie Clarenc Bicudo eds.\n                    Le Rojava démocratique et le droit",
       "url": "https://doi.org/10.1093/icon/moag100"
     },
     {
@@ -646,10 +646,10 @@
       "date": "2026-10-20",
       "date_source": "crossref_online",
       "doi": "10.1017/lsr.2026.10112",
-      "journal": "Law &amp; Society Review",
+      "journal": "Law & Society Review",
       "journal_id": "J020",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -660,7 +660,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "The House That Family Money Built: How Inequality Governs Debt and Wealth Management\n                    . By Allison Anna Tait. Oakland: University of California Press, 2026.",
+      "title": "The House That Family Money Built: How Inequality Governs Debt and Wealth Management. By Allison Anna Tait. Oakland: University of California Press, 2026.",
       "url": "https://doi.org/10.1017/lsr.2026.10112"
     },
     {
@@ -922,7 +922,7 @@
       "journal": "The Journal of Value Inquiry",
       "journal_id": "J056",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -949,7 +949,7 @@
       "journal": "Ethical Theory and Moral Practice",
       "journal_id": "J054",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -996,7 +996,7 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Matteo De Benedetto",
-        "Matìas Osta-Vèlez"
+        "Matías Osta‐Vélez"
       ],
       "crossref_subtype": "",
       "date": "2026-10-20",
@@ -1005,7 +1005,7 @@
       "journal": "Erkenntnis",
       "journal_id": "J092",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-20",
         "crossref_online": "2026-10-20",
@@ -1078,5 +1078,5 @@
       "url": "https://doi.org/10.1177/09646639261496310"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

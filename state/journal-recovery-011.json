@@ -80,7 +80,7 @@
       "journal": "Behavioural Public Policy",
       "journal_id": "J154",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-03",
         "crossref_online": "2026-11-03",
@@ -267,10 +267,10 @@
       "date": "2026-11-02",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70078",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -323,7 +323,7 @@
       "journal": "International Journal of Constitutional Law",
       "journal_id": "J124",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -368,10 +368,10 @@
       "date": "2026-11-02",
       "date_source": "crossref_online",
       "doi": "10.1080/21550085.2026.2757016",
-      "journal": "Ethics, Policy &amp; Environment",
+      "journal": "Ethics, Policy & Environment",
       "journal_id": "J148",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -394,10 +394,10 @@
       "date": "2026-11-02",
       "date_source": "crossref_online",
       "doi": "10.1080/21550085.2026.2754734",
-      "journal": "Ethics, Policy &amp; Environment",
+      "journal": "Ethics, Policy & Environment",
       "journal_id": "J148",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -420,10 +420,10 @@
       "date": "2026-11-02",
       "date_source": "crossref_online",
       "doi": "10.1080/1535685x.2026.2740970",
-      "journal": "Law & Literature",
+      "journal": "Law &amp; Literature",
       "journal_id": "J021",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -434,7 +434,7 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Ways of Remembering: Law, Cinema and Collective Memory in the New India",
+      "title": "Ways of Remembering: Law, Cinema and Collective Memory in the New India",
       "url": "https://doi.org/10.1080/1535685x.2026.2740970"
     },
     {
@@ -442,7 +442,7 @@
       "abstract_review": "missing",
       "authors": [
         "Federico Cabitza",
-        "Michela Felice",
+        "Michela De Felice",
         "Eugenia Lancellotta",
         "Enrico Maria Piras"
       ],
@@ -453,7 +453,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -475,7 +475,7 @@
         "Huyen T. T. Tran",
         "Phuong M. Ngo",
         "Nga T. T. Nguyen",
-        "Phuoc Van Nguyen"
+        "P. V. Nguyen"
       ],
       "crossref_subtype": "",
       "date": "2026-11-02",
@@ -484,7 +484,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -512,7 +512,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -523,14 +523,14 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "When principles become policy: the institutional translation of responsible AI in national AI strategies",
+      "title": "When principles become policy: the institutional translation of responsible AI in national AI ​strategies",
       "url": "https://doi.org/10.1007/s43681-026-01477-6"
     },
     {
       "abstract": "Proposals for governing artificial intelligence (AI) are often judged by completeness: how much risk they cover before deployment. This paper argues that the alignment problem is also a rate problem. Frontier AI capability, institutional governance capacity, and the supply of high-quality training data change at different rates. Waiting for complete governance before acting therefore carries its own risk, because the gap between capability and governance capacity can widen during the delay. The paper proposes the Nash-Pareto Hybrid Equilibrium (NPHE) as a deliberately incomplete and revisable governance counterweight. NPHE addresses one bounded governance function: real-time regulation of an AI system’s behavioral latitude against a human-ratified setpoint. A threat-weighting function blends defensive and cooperative posture vectors. A critical-integrity override prevents a severe single-axis failure from being averaged away. A bounded discrete proportional-integral-derivative (PID) controller adjusts the blend. The principal contribution is a computable specification of the alignment-error term that the controller requires, with an explicit account of which components are specified, unbuilt, or uncalibrated. NPHE is a conceptual architecture and research agenda, not a validated controller. The estimator, setpoint, and intervention-response dynamics remain unbuilt or unidentified. The controller gains are provisional, and the paper claims no stability proof.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Ryan Alexander Winterburg"
+        "Ryan Winterburg"
       ],
       "crossref_subtype": "",
       "date": "2026-11-02",
@@ -539,7 +539,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -561,9 +561,9 @@
         "Robert Hutto",
         "Zephrah Soto",
         "Hamilton Morrin",
-        "Thomas Arthur Pollak",
+        "Thomas A. Pollak",
         "Raj Korpan",
-        "Cheryl L. Carmichael"
+        "Cheryl Carmichael"
       ],
       "crossref_subtype": "",
       "date": "2026-11-02",
@@ -572,7 +572,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -598,7 +598,7 @@
       "journal": "Minds and Machines",
       "journal_id": "J152",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-02",
         "crossref_online": "2026-11-02",
@@ -625,7 +625,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -643,7 +643,7 @@
       "abstract": "By the mid-nineteenth century, the concept 'fictitious capital' was commonplace, and fit perfectly with classical political economy's 'thingly' theory of capital. Marx rejected that theory, and, in published works, never mentioned 'fictitious capital'. Yet a century after his death\n 'fictitious capital' became not just a Marxist concept, but Marx's concept. This paper traces the history of bills of exchange toward the following ends: undermining the notion of 'fictitious capital' as Marx's concept, recentring critical political economy on the central significance\n of bank capital and banking practices, and mapping a critical lacuna — the failure to address Marx's own first, flawed attempts to analyse bank capital.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Samuel Allen Chambers"
+        "Samuel A. Chambers"
       ],
       "crossref_subtype": "",
       "date": "2026-11-01",
@@ -652,7 +652,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -679,7 +679,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -690,7 +690,7 @@
         "crossref_created",
         "openalex"
       ],
-      "title": "Polis to Parliament: John Stuart Mill's Educative Model of Representation",
+      "title": "Polis\n                    to Parliament: John Stuart Mill's Educative Model of Representation",
       "url": "https://doi.org/10.53765/20512988.47.3.502"
     },
     {
@@ -706,7 +706,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -733,7 +733,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -760,7 +760,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -787,7 +787,7 @@
       "journal": "History of Political Thought",
       "journal_id": "J047",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -1035,5 +1035,5 @@
       "url": "https://doi.org/10.25365/jso-2026-9409"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

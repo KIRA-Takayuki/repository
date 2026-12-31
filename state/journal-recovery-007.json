@@ -559,7 +559,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-11-23",
@@ -588,7 +588,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "unresolved",
       "source_dates": {
         "crossref": "2026-11-23",
@@ -617,7 +617,7 @@
       "journal": "Constellations",
       "journal_id": "J049",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-23",
         "crossref_online": "2026-11-23",
@@ -649,11 +649,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-23",
         "crossref_created": "2026-11-23",
         "crossref_online": "2026-11-23",
         "openalex": "2026-11-23"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -755,17 +757,17 @@
       "abstract": "Abstract In this paper I present two presumptive considerations in favor of extensive content moderation rights for digital platforms. I first develop a defense of this system as implementing a close realization of Robert Nozick’s conception of a utopian society. I argue that granting digital platforms such rights approximates Nozick’s picture of utopia on normatively relevant metrics. Second, I present a presumptive, partly Nozickian, humility-based case against the regulation of content moderation. Surprisingly, the Nozickian framework will turn out to be in principle compatible with some powerful regulatory tools, and thus does not entail a thoroughgoing cyberlibertarianism without additional assumptions, which I briefly discuss in closing.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Bartek Chomanski"
+        "Bartlomiej Chomanski"
       ],
       "crossref_subtype": "",
       "date": "2026-11-23",
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01246-7",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-23",
         "crossref_created": "2026-11-23",
@@ -793,10 +795,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01243-w",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-23",
         "crossref_created": "2026-11-23",
@@ -891,11 +893,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-20",
         "crossref_created": "2026-11-20",
         "crossref_online": "2026-11-20",
         "openalex": "2026-11-20"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -914,10 +918,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01244-9",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-20",
         "crossref_created": "2026-11-20",
@@ -946,10 +950,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s13347-026-01240-z",
       "first_seen_jst": "2026-12-06",
-      "journal": "Philosophy & Technology",
+      "journal": "Philosophy &amp; Technology",
       "journal_id": "J151",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-20",
         "crossref_created": "2026-11-20",
@@ -1009,11 +1013,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-19",
         "crossref_created": "2026-11-19",
         "crossref_online": "2026-11-19",
         "openalex": "2026-11-19"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1037,7 +1043,7 @@
       "journal": "Analysis",
       "journal_id": "J097",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref_created": "2026-11-19",
         "crossref_online": "2026-11-19",
@@ -1071,11 +1077,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-19",
         "crossref_created": "2026-11-19",
         "crossref_online": "2026-11-19",
         "openalex": "2026-11-19"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1110,11 +1118,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-19",
         "crossref_created": "2026-11-19",
         "crossref_online": "2026-11-19",
         "openalex": "2026-11-19"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1133,10 +1143,10 @@
       "date_source": "crossref_online",
       "doi": "10.1007/s00146-026-03353-7",
       "first_seen_jst": "2026-12-06",
-      "journal": "AI & Society",
+      "journal": "AI &amp; SOCIETY",
       "journal_id": "J153",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-19",
         "crossref_created": "2026-11-19",
@@ -1153,5 +1163,5 @@
       "url": "https://doi.org/10.1007/s00146-026-03353-7"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

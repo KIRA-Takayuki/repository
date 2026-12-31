@@ -159,7 +159,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_created": "2026-11-01",
@@ -208,7 +208,7 @@
       "journal": "Noûs",
       "journal_id": "J086",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_online": "2026-11-01",
@@ -226,8 +226,8 @@
       "abstract": "ABSTRACT The purpose of a first‐in‐human (FIH) clinical trial is to gather safety, side effects, and (potential) dosage information, which is to say, information about how an intervention affects and interacts with the human body. Although participants in FIH trials may personally benefit, the primary goal is to obtain participant baseline human safety knowledge or knowledge of intervention efficacy. Some FIH clinical trials carry significant foreseeable risk to participants with little to no foreseeable participant benefit. As the potential risk is high and personal benefit unlikely, there is consensus that participants in risky FIH trials should consent to participate, which entails that children should not be included in a risky FIH trial that could enroll only adults. We take aim at this view and argue that risky FIH trials planned for adults should be open also to including children in some circumstances. Specifically, and focusing primarily on solid organ xenotransplant research, we argue that considerations of generalizability, fair inclusion, differential risk‐benefit, parental authority, and children's interest are ethically salient, and that concerns of exploitation, instrumentalization, and upper‐limits of harm can be effectively addressed.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Christopher Alan Bobier",
-        "Anthony C. Merlocco",
+        "Christopher Bobier",
+        "Anthony Merlocco",
         "Daniel J. Hurst"
       ],
       "crossref_subtype": "",
@@ -237,7 +237,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-11-01",
         "crossref_online": "2026-11-01",
@@ -255,19 +255,23 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Peter G. N. West‐Oram"
+        "Peter G. N. West-Oram"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741328",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Is Solidarity Good or Bad? The Importance of Accurate Taxonomy For Ethical Public Health Policy and Practice",
@@ -283,16 +287,20 @@
         "Melinda Laine Hsu"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741327",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Rethinking Disagreement and Disclosure: Patients, Clinicians, and AI Considerations for Medical Decision-Making",
@@ -305,16 +313,20 @@
         "Julia Kolak"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741325",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "The Professional Norms of Opposition: Medical Authority and AI-Physician Disagreement",
@@ -326,19 +338,23 @@
       "authors": [
         "Remziye Zaim",
         "Anita Ho",
-        "Ross E. G. Upshur"
+        "Ross E. Upshur"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741324",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Whose Values Does the AI Convey? Normative Provenance in Clinician-AI Disagreement",
@@ -351,16 +367,20 @@
         "Kadija S. Ferryman"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741323",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Beyond Disagreement: Performativity and the Production of Clinical Judgment",
@@ -370,19 +390,23 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Mark G. Kuczewski"
+        "Mark Kuczewski"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741322",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Radical Acts of Professionalism: Medicine’s Call to Respect the Dignity of Immigrants",
@@ -395,16 +419,20 @@
         "Daniel W. Tigard"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741321",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Answerable to Whom? Bringing the Patient into Clinician-AI Disagreement",
@@ -414,19 +442,23 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Rachel Gur‐Arie"
+        "Rachel Gur-Arie"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741320",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Demoralizing Solidarity and Coercion in Public Health: The Way Forward?",
@@ -439,16 +471,20 @@
         "Gerard Vong"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741319",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Coercion, Moral Neutrality, and Public Health Ethics",
@@ -458,19 +494,23 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Jennifer I. Flynn"
+        "Jennifer Flynn"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741318",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "The Descriptive Account of Coercion",
@@ -484,16 +524,20 @@
         "Veljko Dubljević"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741317",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Toward Nurturing Productive Clinician-AI Disagreement in Medicine",
@@ -503,20 +547,24 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Danton S. Char",
-        "Michael David Abràmoff"
+        "Danton Char",
+        "Michael Abramoff"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741315",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Practical Matters Informing the Ethical Debate on Clinician-AI Disagreement: Patient Outcomes, Performance Metrics, and Determining Responsibility for Adverse Events",
@@ -529,16 +577,20 @@
         "Rosamond Rhodes"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741313",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Understanding Moral Analysis and Moving Beyond Terms’ Moral Valence",
@@ -551,16 +603,20 @@
         "Daniel Nabil Maroun"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741309",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "What Justice-Talk Misses About Solidarity",
@@ -574,16 +630,20 @@
         "Charles E. Binkley"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741307",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "From Disagreement to Teamwork: The Surgical Team as a Model for Clinician-AI Collaboration",
@@ -597,16 +657,20 @@
         "Ulrich Koch"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741306",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Solidarity and Coercion as Critical Moral Concepts",
@@ -620,16 +684,20 @@
         "Bharat Ranganathan"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741305",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "A Thick Ethical Concept: Defending Solidarity’s Normativity for Public Health",
@@ -643,16 +711,20 @@
         "Michael Montess"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741303",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Solidarity, Relationality and Affect in Public Health: A Modest Proposal",
@@ -665,16 +737,20 @@
         "Sabine Salloch"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741302",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Human-AI “Disagreement”: Keeping the Epistemic Authority",
@@ -687,16 +763,20 @@
         "Y. Tony Yang"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741301",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Manufactured Dissent: Clinician–AI Discordance as an Artifact of Design",
@@ -709,16 +789,20 @@
         "Maxwell J. Smith"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741300",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Against Neutralizing Coercion",
@@ -731,16 +815,20 @@
         "Benjamin Gregg"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741299",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "When Agreement Is the Wrong Goal: Governing Clinician–AI Disagreement in Medicine",
@@ -753,16 +841,20 @@
         "Mirko Farina"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741297",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Disagreement Without Believers: Rethinking the Ethics and Epistemology of Clinician–AI Conflict",
@@ -775,16 +867,20 @@
         "Søren Holm"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741296",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Solidarity Forever—or How Not to Deconstruct a Bioethical Concept",
@@ -797,23 +893,27 @@
         "Zhicong Liu",
         "Yukai Weng",
         "Bowen Han",
-        "余玉彪",
-        "Hu Tianhao",
+        "Yubiao Yu",
+        "Tianhao Hu",
         "Bo Pang",
         "Hao Jiang",
-        "Li Xuesong"
+        "Xuesong Li"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741295",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Disagreement Is Manufactured: How Medical AI Output Formats Reshape Clinicians’ Decision-Making Authority",
@@ -823,20 +923,24 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Jürgen De Wispelaere",
+        "Jurgen De Wispelaere",
         "Dominik Gerber"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741292",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "The Thin Normativity of Solidarity in Public Health",
@@ -846,7 +950,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Ahiafor Maxwell",
+        "Maxwell Ahiafor",
         "Mon Yee Htet Paing",
         "Jinyun Wang",
         "Yash Jain",
@@ -854,16 +958,20 @@
         "Boda Zhou"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741291",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "The Patient in the Room: Why Clinician–AI Disagreement Needs a Third Voice",
@@ -876,16 +984,20 @@
         "Hafez Ismaili M’hamdi"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741290",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Coercion, Solidarity, and the Burden of Justification",
@@ -898,16 +1010,20 @@
         "Jelena Roganović"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741289",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Epistemic Acceptance with Normative Non-Adoption: Beyond Clinician–AI Disagreement",
@@ -920,21 +1036,25 @@
         "Yoshiyasu Takefuji"
       ],
       "date": "2026-11-01",
-      "date_source": "openalex",
+      "date_source": "crossref_online",
       "doi": "10.1080/15265161.2026.2741286",
       "journal": "The American Journal of Bioethics",
       "journal_id": "J062",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-11-01",
+        "crossref_online": "2026-11-01",
         "openalex": "2026-11-01"
       },
       "sources": [
+        "crossref",
+        "crossref_online",
         "openalex"
       ],
       "title": "Separating AI Prediction Accuracy from Feature-Importance Reliability in Clinical Decision-Making",
       "url": "https://doi.org/10.1080/15265161.2026.2741286"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

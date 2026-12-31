@@ -386,7 +386,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "C.J. Leak"
+        "Connor Leak"
       ],
       "date": "2026-10-13",
       "date_source": "crossref",
@@ -394,7 +394,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "openalex": "2026-10-13"
@@ -418,7 +418,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "openalex": "2026-10-13"
@@ -442,7 +442,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "openalex": "2026-10-13"
@@ -466,7 +466,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "openalex": "2026-10-13"
@@ -488,10 +488,10 @@
       "date": "2026-10-13",
       "date_source": "crossref_online",
       "doi": "10.1111/papq.70030",
-      "journal": "Pacific philosophical quarterly",
+      "journal": "Pacific Philosophical Quarterly",
       "journal_id": "J161",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-13",
         "crossref_online": "2026-10-13",
@@ -509,16 +509,16 @@
       "abstract": "Private law traditionally presents itself as concerned primarily with the rights and obligations arising between particular parties, leaving little room for consideration of broader social implications. Although the historical reality is more nuanced than this account suggests (Stephen Waddams, Dimensions of Private Law (Cambridge: CUP, 2009)), the dominant modes of doctrinal reasoning in contemporary private law found in Commonwealth countries remain structured around bilateral relations (Ernest J. Weinrib, The Idea of Private Law (Oxford: OUP, 2nd ed, 2012)). Given private law's role in structuring society, the societal consequences of private law are as much a question of political and moral theory as legal doctrine. Indeed, as Constitutional Rights in Private Law expertly demonstrates, its naturally myopic focus creates tensions with other areas of law which are more geared towards the realisation of collective goals. Take for example the defamation litigation in Aaron Banks v Carole Cadwalladr [2022] EWHC 1417 (QB) (Banks). Banks is a wealthy businessman and political donor, particularly well known for his financial support of the 'Leave.EU' campaign ahead of the 2016 UK referendum on EU membership. Cadwalladr, an investigative journalist, said in a TED Talk published in April 2019 that Banks had a covert relationship with the Russian Government. She retweeted a link to the talk that month, saying '[Banks] lied about his contact with the Russian govt' (ibid, at [4]). The thrust of her reporting was that Banks took Russian money, which he used to influence the outcome of the Brexit referendum. Banks sued Cadwalladr for defamation. The Court of Appeal stressed that despite public opinion on Banks already being divided due to his political opinions, this was irrelevant to the defamation claim. Whether he was 'liked or disliked' or had a 'bad reputation' in one sector, such as politics, did not mean people could defame him in other sectors of his life, such as business (Aaron Banks v Carole Cadwalladr [2023] EWCA Civ 219 at [55] per Lord Justice Warby). From the perspective of private law, the specific focus is on whether Cadwalladr had defamed Banks, ie an interpersonal dispute. At this level of analysis, the wider implications of the case for democratic debate were irrelevant. Of course, constitutional values, such as freedom of speech, have made inroads into areas of private law, such as defamation, albeit in a somewhat restricted manner. On that basis, Cadwalladr relied on the public interest defence found in the Defamation Act 2013, which encapsulates constitutional concerns about freedom of speech. Via this defence, private law has",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Stephen James Bogle"
+        "Stephen Bogle"
       ],
       "crossref_subtype": "",
       "date": "2026-10-13",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70073",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-13",
         "crossref_online": "2026-10-13",
@@ -536,41 +536,15 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Arletta M. Gorecka"
+        "Arletta Gorecka"
       ],
       "crossref_subtype": "",
       "date": "2026-10-13",
       "date_source": "crossref_online",
       "doi": "10.1111/1468-2230.70071",
-      "journal": "Modern Law Review",
+      "journal": "The Modern Law Review",
       "journal_id": "J120",
       "kind_guess": "book_review_candidate",
-      "origin": "openalex",
-      "source_dates": {
-        "crossref": "2026-10-13",
-        "crossref_online": "2026-10-13",
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "European Commission Legal Service, Exploring the New Frontiers of EU Law, Luxembourg: Publications Office of the European Union, 2026, 472 pp.",
-      "url": "https://doi.org/10.1111/1468-2230.70071"
-    },
-    {
-      "abstract": "Traditionally understood as methodological substitutes, doctrinal analysis and economic analysis have operated as separate perspectives on law and legal systems. Most conceptions and iterations of their debates, however, have manifested at law’s substantive periphery, like its purpose or its normative goals. This has been at the expense of situating and examining these methodologies in the context of their analytical processes. This Article critically reassesses these age-old debates not on parameters of content and substance but through the paradigm of core reasoning modes. Once this shift away from substance is undertaken, one begins to see that the doctrinal method and economic analysis have more in common than ostensibly might be the case. At the doctrinal method’s mechanical core are analytically acute choices that to date have been legally unaccounted for by legal purists and constitute new and different kinds of discretion in judicial reasoning. This Article coheres these fragmentarily examined legal lacunae into a unifying concept called methodological discretion. The Article claims that methodological discretion is fundamentally economic in the form of information revelation and choice modelling and provides an objective and measurable basis for constraining judges at this level of judicial decision-making.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Peter O’Loughlin"
-      ],
-      "date": "2026-10-13",
-      "date_source": "crossref_online",
-      "doi": "10.1080/20403313.2026.2736359",
-      "journal": "Jurisprudence",
-      "journal_id": "J006",
-      "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-13",
@@ -582,7 +556,33 @@
         "crossref_online",
         "openalex"
       ],
-      "title": "Economic analysis\n                    within\n                    law",
+      "title": "European Commission Legal Service\n                    , Exploring the New Frontiers of EU Law, Luxembourg: Publications Office of the European Union, 2026, 472 pp.",
+      "url": "https://doi.org/10.1111/1468-2230.70071"
+    },
+    {
+      "abstract": "Traditionally understood as methodological substitutes, doctrinal analysis and economic analysis have operated as separate perspectives on law and legal systems. Most conceptions and iterations of their debates, however, have manifested at law’s substantive periphery, like its purpose or its normative goals. This has been at the expense of situating and examining these methodologies in the context of their analytical processes. This Article critically reassesses these age-old debates not on parameters of content and substance but through the paradigm of core reasoning modes. Once this shift away from substance is undertaken, one begins to see that the doctrinal method and economic analysis have more in common than ostensibly might be the case. At the doctrinal method’s mechanical core are analytically acute choices that to date have been legally unaccounted for by legal purists and constitute new and different kinds of discretion in judicial reasoning. This Article coheres these fragmentarily examined legal lacunae into a unifying concept called methodological discretion. The Article claims that methodological discretion is fundamentally economic in the form of information revelation and choice modelling and provides an objective and measurable basis for constraining judges at this level of judicial decision-making.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Peter O'Loughlin"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1080/20403313.2026.2736359",
+      "journal": "Jurisprudence",
+      "journal_id": "J006",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Economic analysis within law",
       "url": "https://doi.org/10.1080/20403313.2026.2736359"
     },
     {
@@ -616,7 +616,7 @@
       "abstract": "Atlantic Circulations. Literature, Reception and Imperial Identities, 1650–1750 By Edward Holberton, Abingdon and New York: Routledge, 2025. 260 pp. ISBN 9781032704647 €49.99 (paperback), 9781032704203 €210.00 (hardback), 9781032704661 €49.29 (eBook)",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Matteo Nicolini"
+        "Mattéo Nicolini"
       ],
       "crossref_subtype": "",
       "date": "2026-10-13",
@@ -625,7 +625,7 @@
       "journal": "International Journal of Law in Context",
       "journal_id": "J125",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "crossref_online": "2026-10-13",
@@ -651,7 +651,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-13",
         "crossref_online": "2026-10-13",
@@ -871,7 +871,7 @@
       "journal": "AI and Ethics",
       "journal_id": "J023",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-10-13",
         "crossref_online": "2026-10-13",
@@ -952,7 +952,7 @@
       "journal": "Journal of Moral Philosophy",
       "journal_id": "J070",
       "kind_guess": "book_review_candidate",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-12",
         "openalex": "2026-10-10"
@@ -989,5 +989,5 @@
       "url": "https://doi.org/10.1163/15718190-20260115"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

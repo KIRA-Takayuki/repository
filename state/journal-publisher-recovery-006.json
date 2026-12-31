@@ -2,6 +2,24 @@
   "collected_on": "2026-12-31",
   "journals": [
     {
+      "article_links": [],
+      "feed_items": [],
+      "journal": "Droits",
+      "journal_id": "J128",
+      "pages": [
+        {
+          "article_links": 0,
+          "title": "Achetez les livres Droits - Revue française de théorie, de philosophie et de culture juridiques de Presses Universitaires de France - P.U.F. sur Lgdj.fr",
+          "url": "https://www.lgdj.fr/editeurs/presses-universitaires-de-france-p-u-f-51/droits-revue-francaise-de-theorie-de-philosophie-et-de-culture-juridiques-5114.html",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        }
+      ],
+      "publisher_status": "site_accessible_no_article_listing"
+    },
+    {
       "article_links": [
         {
           "listing_url": "https://www.droitphilosophie.com/volumes/",
@@ -531,12 +549,12 @@
         },
         {
           "listing_url": "https://budrich-journals.de/index.php/zpth",
-          "title": "Zugang für Abonnent/innen oder durch Zahlung einer Gebühr PDF (English) (EUR 10)",
+          "title": "Zugang für Abonnent/innen oder durch Zahlung einer Gebühr PDF (Englisch) (EUR 10)",
           "url": "https://budrich-journals.de/index.php/zpth/article/view/46885/40476"
         },
         {
           "listing_url": "https://budrich-journals.de/index.php/zpth",
-          "title": "Leseprobe (English)",
+          "title": "Leseprobe (Englisch)",
           "url": "https://budrich-journals.de/index.php/zpth/article/view/46885/40477"
         },
         {
@@ -777,25 +795,7 @@
         }
       ],
       "publisher_status": "article_listing_found"
-    },
-    {
-      "article_links": [],
-      "feed_items": [],
-      "journal": "Der Staat",
-      "journal_id": "J144",
-      "pages": [
-        {
-          "article_links": 0,
-          "title": "Der Staat (STAAT) | Zeitschrift | Duncker & Humblot",
-          "url": "https://www.duncker-humblot.de/zeitschrift/der-staat-staat-4",
-          "year_markers": [
-            "2025",
-            "2026"
-          ]
-        }
-      ],
-      "publisher_status": "article_listing_found"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

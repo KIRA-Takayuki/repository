@@ -127,10 +127,12 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-31",
         "crossref_created": "2026-12-31",
         "crossref_online": "2026-12-31"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online"
       ],
@@ -214,7 +216,7 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Ahmet Karakaya",
-        "Geoffrey Fitzgibbon Hughes"
+        "Geoffrey Hughes"
       ],
       "crossref_subtype": "",
       "date": "2026-12-30",
@@ -224,7 +226,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-30",
         "crossref_online": "2026-12-30",
@@ -252,7 +254,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-30",
         "crossref_online": "2026-12-30",
@@ -488,7 +490,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-28",
         "crossref_created": "2026-12-28",
@@ -536,7 +538,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Udo Schüklenk"
+        "Udo Schuklenk"
       ],
       "crossref_subtype": "",
       "date": "2026-12-24",
@@ -546,7 +548,7 @@
       "journal": "Bioethics",
       "journal_id": "J063",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
         "crossref": "2026-12-24",
         "crossref_online": "2026-12-24",
@@ -571,7 +573,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "verified",
       "publisher_date_evidence_url": "https://www.cambridge.org/core/journals/law-and-history-review/article/lhr-volume-44-issue-4-cover-and-back-matter/24A0DD7A59CEB410C903E61B9456F075",
       "source_dates": {
@@ -602,7 +604,7 @@
       "journal": "Law and History Review",
       "journal_id": "J080",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "publisher_date_check": "verified",
       "publisher_date_evidence_url": "https://www.cambridge.org/core/journals/law-and-history-review/article/lhr-volume-44-issue-4-cover-and-front-matter/7D6C7FEB6066217A498A004733107E88",
       "source_dates": {
@@ -706,7 +708,7 @@
       "journal": "Philosophy Compass",
       "journal_id": "J146",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-12-22",
         "crossref_created": "2026-12-22",
@@ -794,11 +796,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -822,11 +826,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -850,11 +856,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -878,11 +886,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -906,11 +916,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -934,11 +946,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -963,11 +977,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -991,11 +1007,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1019,11 +1037,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1048,11 +1068,13 @@
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-12-21",
         "crossref_created": "2026-12-21",
         "crossref_online": "2026-12-21",
         "openalex": "2026-12-21"
       },
       "sources": [
+        "crossref",
         "crossref_created",
         "crossref_online",
         "openalex"
@@ -1061,5 +1083,5 @@
       "url": "https://doi.org/10.1080/15265161.2026.2763100"
     }
   ],
-  "run_id": "52946227971"
+  "run_id": "52951084305"
 }

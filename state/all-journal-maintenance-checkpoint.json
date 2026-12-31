@@ -64,14 +64,15 @@
     "monitor": "b9da928bd277af16c74a0cde91aa93e9b8ea9bfd",
     "manifest": "6525962d789ec1a6cbd44e437e4b4611710be343",
     "registry": "44b4723e21557bfa56c0246d4007af77c7594c7c",
-    "audit": "b177a15cc5ab0a6c8fe4457286fd8d2e45ebf4c4",
+    "audit": "876b3b3a32383bb89cba672bbe9149e7800f9a66",
     "audit_workflow": "4403bc8ed8fdbcef7a0c43c0a9446d8ba08f9de5",
     "daily_integration": "665be283a70ec1118a7c1df1e82546e60bc85285",
     "fallback_routes": "49ad1419ea67569fcee41cedb70f294e919abc4c",
     "formal_introductions": "bd388c52a1fef6dd7df1caaaf48b0980b1a44e6c",
     "verify_workflow": "ef979bea12f7e3169061710078a3f373097ca571",
     "quality_gate": "0794eae03deb3d114b8e4c649a39e0f09cdc7f98",
-    "formal_introductions_doi": "a74be62101bb9899e4c5f39633cfbaf55d5c17b2"
+    "formal_introductions_doi": "a74be62101bb9899e4c5f39633cfbaf55d5c17b2",
+    "dispositions": "9dac39be2f12fe76dbf0547f8eabea4ca3d08382"
   },
   "active_tasks": {
     "daily": "6ad9568fd7a4819194dde295acaf35be",
@@ -80,8 +81,8 @@
   },
   "current_live_runs": {
     "full_followup": 52944635856,
-    "full_latest": 52945593171,
-    "additional_sources_validation": 52945631734
+    "full_latest": 52946227971,
+    "additional_sources_validation": 52946271170
   },
   "coverage_caveat": "Initial cross-source audit 178/178 executed; 42 metadata-zero journals require independent current TOC checks (routes for all 42 plus 5 publisher-only). Targeted tests confirmed 14 affected journals and durable candidate carry-forward. Current comprehensive public TOC for Law Quarterly Review not confirmed; provider access failures are not zero publication. All unreviewed candidates retained, no claim of semantic complete coverage.",
   "next_action": "Read actual new run outcomes and generated reports; repair any persistence or source gates that fail. Daily and weekly task updates verified, official fallback map for 47 journals, DOI and no-DOI recovery persistent. Current published LQR TOC not supplied by public publisher; institutional article discovery is not a complete issue inventory.",
@@ -110,5 +111,29 @@
       "yale_article_leads": true
     },
     "retained_prior": 1072
-  }
+  },
+  "targeted_test3": {
+    "run_id": 52945631734,
+    "workflow": "success",
+    "checks": {
+      "cjpp_publisher_leads": true,
+      "durable_doi_queue": true,
+      "durable_publisher_queue": true,
+      "ergo_actual_candidates": true,
+      "full_audit_178": true,
+      "lqr_not_falsely_complete": true,
+      "navigation_not_articles": true,
+      "normal_daily_integration": true,
+      "nyu_publisher_leads": true,
+      "recovery_recent_candidates_in_daily": 10,
+      "ucl_new_publisher_page": true,
+      "yale_article_leads": true
+    },
+    "j044_via_doaj": {
+      "candidates": 3,
+      "status": "pagination was truncated at 150/381; expanded to 20 pages and rerunning"
+    }
+  },
+  "exclusion_dispositions": 18,
+  "formal_new_introductions": 3
 }

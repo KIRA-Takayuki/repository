@@ -180,6 +180,19 @@ def merge(target, work, source):
     out["journal_id"] = "J028"
     out["url"] = "https://doi.org/" + doi
 
+def resolve_date(work):
+    """Publisher OAI article date outranks a generic indexing-year date.
+    A matching publisher article page is independently checked by enrich().
+    """
+    dates = work.get("source_dates", {})
+    for source in ("publisher_oai", "crossref", "openalex", "doaj", "previous_snapshot"):
+        date = day(dates.get(source))
+        if date:
+            work["date"] = date
+            work["date_source"] = source
+            return
+    work["date_source"] = ""
+
 def self_test():
     assert valid_doi("https://doi.org/10.16995/FE.25312") and not valid_doi("10.16995/pp.25312")
     a = {}
@@ -187,6 +200,13 @@ def self_test():
     merge(a, item("10.16995/fe.1", "A", ["A Author"], "", "abstract", "doaj"), "doaj")
     assert a["10.16995/fe.1"]["date"] == "2026-01-01" and len(a["10.16995/fe.1"]["sources"]) == 2
     assert not day("2026-12") and not day("2026")
+    # Real failure pattern: OpenAlex gives January 1, publisher gives December 30.
+    misdated = {}
+    merge(misdated, item("10.16995/fe.2", "B", ["Author"], "2026-01-01", "", "openalex"), "openalex")
+    merge(misdated, item("10.16995/fe.2", "B", ["Author"], "2026-12-30", "", "publisher_oai"), "publisher_oai")
+    resolve_date(misdated["10.16995/fe.2"])
+    assert misdated["10.16995/fe.2"]["date"] == "2026-12-30"
+    assert misdated["10.16995/fe.2"]["date_source"] == "publisher_oai"
     now = dt.date(2026, 12, 31)
     fe = item("10.16995/fe.123", "Late-detected article", ["Author"], "2026-11-01", "abstract", "crossref")
     other = dict(fe, doi="10.1234/test", journal_id="J001")
@@ -223,6 +243,11 @@ def main():
         if old.get("doi") not in known and start.isoformat() <= old.get("date", "") <= today.isoformat():
             if old["doi"] not in target:
                 merge(target, old, "previous_snapshot")
+    for work in target.values():
+        resolve_date(work)
+    date_conflicts = [{"doi": d, "source_dates": work["source_dates"], "selected_date": work["date"],
+                       "selected_source": work["date_source"]}
+                      for d, work in sorted(target.items()) if len(set(work.get("source_dates", {}).values())) > 1]
     first_seen = read(ROOT / "state" / "first-seen.json", {})
     old_seen = previous.get("first_seen_jst", {})
     first_seen = {d: when for d, when in first_seen.items() if valid_doi(d)} | old_seen
@@ -245,7 +270,8 @@ def main():
             evidence[d] = {"publisher_doi_matched": result.get("publisher_doi_matched"),
                            "publisher_online_date": result.get("publisher_online_date"),
                            "abstract_available": bool(result.get("abstract")), "sources": result["sources"],
-                           "source_dates": result.get("source_dates", {})}
+                           "source_dates": result.get("source_dates", {}), "selected_date": result.get("date"),
+                           "selected_date_source": result.get("date_source")}
         if is_pending:
             pending.append(result)
     complete = [name for name, s in status.items() if s.get("status") == "complete"]
@@ -256,13 +282,14 @@ def main():
                 "window_start": start.isoformat(), "window_end": today.isoformat(),
                 "coverage_status": coverage, "sources": status, "discovered_doi_count": len(target),
                 "pending_count": len(pending), "items": pending, "unresolved_metadata": unresolved,
-                "first_seen_jst": first_seen, "regression_evidence": evidence,
+                "first_seen_jst": first_seen, "regression_evidence": evidence, "date_conflicts": date_conflicts,
                 "meaning": "Independent candidate queue, not a formal introduction. Re-read introduced DOI ledger before delivery."}
     OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps({k: snapshot[k] for k in ("coverage_status", "sources", "discovered_doi_count", "pending_count", "regression_evidence")}, ensure_ascii=False))
     if "--assert-known" in sys.argv:
         assert KNOWN_TEST <= set(target), "Current 2026-12-30 control articles not recovered"
         assert all(evidence[d]["abstract_available"] for d in KNOWN_TEST), "Current article abstracts missing"
+        assert all(evidence[d]["selected_date"] == "2026-12-30" and evidence[d]["publisher_online_date"] == "2026-12-30" for d in KNOWN_TEST), "Known publisher dates not recovered"
         assert status.get("publisher_oai", {}).get("status") == "complete", "Official publisher OAI control failed"
         assert coverage == "multiple_sources", "Independent source control failed"
     return 0 if coverage != "failed" else 2

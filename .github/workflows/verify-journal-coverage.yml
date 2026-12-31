@@ -1,0 +1,47 @@
+name: Verify Journal Coverage Repairs
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'validate_coverage_fixes.py'
+      - '.github/workflows/verify-journal-coverage.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: journal-coverage-regression
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Live regression tests
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+        run: |
+          python -m py_compile monitor.py audit_journals.py validate_coverage_fixes.py
+          python validate_coverage_fixes.py
+      - name: Persist actual regression evidence
+        if: always()
+        run: |
+          test -f state/targeted-journal-fixes.json
+          python -c 'import json,os; assert str(json.load(open("state/targeted-journal-fixes.json"))["run_id"])==os.environ["GITHUB_RUN_ID"]'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/targeted-journal-fixes.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update live journal coverage regression results'
+            for attempt in 1 2 3; do
+              git pull --rebase origin master || exit 1
+              git push origin HEAD:master && exit 0
+              sleep "$((attempt * 2))"
+            done
+            exit 1
+          fi

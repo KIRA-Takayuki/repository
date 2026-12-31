@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31T04:10:32.551420+00:00",
+  "checked_at_utc": "2026-12-31T04:12:00.955375+00:00",
   "collected_on": "2026-12-31",
-  "commit_sha": "d991460a05d98e2735688e5e76da872100d9c649",
+  "commit_sha": "0ab2c1d5bd0e132fadabebbadbcb377e37732b04",
   "coverage_status": "multiple_sources",
   "daily_integration": {
     "introduced_dois_excluded": [
@@ -10,14 +10,8 @@
     ],
     "main_collected_on": "2026-12-31",
     "passed": true,
-    "pending_included": [
-      "10.16995/fe.24857",
-      "10.16995/fe.25873"
-    ],
-    "selected_fe_dois": [
-      "10.16995/fe.24857",
-      "10.16995/fe.25873"
-    ]
+    "pending_included": [],
+    "selected_fe_dois": []
   },
   "date_conflicts": [
     {
@@ -107,112 +101,11 @@
     "10.16995/fe.25873": "2026-10-28",
     "10.16995/fe.27183": "2026-12-31"
   },
-  "items": [
-    {
-      "abstract": "Traditions, from cultural holidays to personal rituals, have a certain place in many of our lives. On regular occasions, we interrupt our normal priorities to follow the dictates of some tradition, often without being able to explain why—and we’re glad to do so. Can such a role be justified? I argue that traditions are well-positioned to help solve a problem in human life. On some level, a good life involves balancing different values. But values must compete for our attention, and miscellaneous attentional pulls can lead to a life misspent. As regularized and sticky occurrences that prescribe specific actions, traditions can guide us into new normative perspectives even at moments when we’re unable to see the perspective’s appeal. Thus traditions can preserve space for normative perspectives at risk of being neglected—helping ensure that all the values we care about get their due. Where prior accounts explain traditions in terms of interpersonal coordination, this account is intrapersonal, capturing a new range of cases and accounting for the particularities of traditions.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.16995/fe.25873"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Jacob L. Blitz"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-10-27",
-      "date_source": "publisher_oai",
-      "doi": "10.16995/fe.25873",
-      "first_seen_jst": "2026-10-28",
-      "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
-      "journal_id": "J028",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publication_year": "2026",
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.16995/fe.25873",
-      "publisher_metadata_url": "https://freeandequaljournal.org/api/oai/",
-      "publisher_online_date": "2026-10-28",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.16995/fe.25873"
-      ],
-      "requires_manual_verification": false,
-      "source_dates": {
-        "crossref": "2026-10-27",
-        "openalex": "2026-10-27",
-        "publisher_oai": "2026-10-27"
-      },
-      "sources": [
-        "crossref",
-        "openalex",
-        "publisher_oai",
-        "doaj"
-      ],
-      "title": "Traditions and Perspectives",
-      "url": "https://doi.org/10.16995/fe.25873"
-    },
-    {
-      "abstract": "Though many theorists have argued that interpersonal shaming is typically morally impermissible, there remains much disagreement regarding the underlying explanation for its impermissibility. In this paper, I argue that the existing approaches overlook a key problem that accounts for many moral failures in our actual shaming practices. This is a problem of misalignment: though shaming is inherently character-focused, we tend to perform and respond to the practice as if it is governed by the same standards as act-focused criticisms. However, this is not a principled problem with shaming itself, but with how it is actually practiced by us. I conclude that one significant moral problem with shaming can be resolved or mitigated by improving the moral ecology that supports it, rather than abandoning the practice.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.16995/fe.24857"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Shawn Tinghao Wang"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-10-07",
-      "date_source": "publisher_oai",
-      "doi": "10.16995/fe.24857",
-      "first_seen_jst": "2026-10-21",
-      "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
-      "journal_id": "J028",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publication_year": "2026",
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.16995/fe.24857",
-      "publisher_metadata_url": "https://freeandequaljournal.org/api/oai/",
-      "publisher_online_date": "2026-10-07",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.16995/fe.24857"
-      ],
-      "requires_manual_verification": false,
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "openalex": "2026-10-07",
-        "publisher_oai": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "openalex",
-        "publisher_oai",
-        "doaj"
-      ],
-      "title": "What’s Wrong With Shaming? The Misalignment Problem",
-      "url": "https://doi.org/10.16995/fe.24857"
-    }
-  ],
+  "items": [],
   "journal": "Free & Equal: A Journal of Ethics and Public Affairs",
   "journal_id": "J028",
   "meaning": "Independent candidate queue, not a formal introduction. Re-read introduced DOI ledger before delivery.",
-  "pending_count": 2,
+  "pending_count": 0,
   "regression_evidence": {
     "10.16995/fe.25312": {
       "abstract_available": true,
@@ -251,7 +144,7 @@
       ]
     }
   },
-  "run_id": "52899148408",
+  "run_id": "52899334045",
   "sources": {
     "crossref": {
       "doi_count": 43,

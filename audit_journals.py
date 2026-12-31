@@ -35,9 +35,11 @@ EXTRA={
  "J009":["https://www.steiner-verlag.de/brand/Archiv-fuer-Rechts-und-Sozialphilosophie"],
  "J044":["https://igjr.org/ojs/index.php/igjr","https://ethik-und-gesellschaft.de/ojs/index.php/igjr/index"],
  "J046":["https://publicreason.ro/arhiva","https://publicreason.ro/home"],
+ "J109":["https://journals.ub.uni-koeln.de/index.php/xphi"],
  "J112":["https://yalelawjournal.org/","https://yalelawjournal.org/forum"],
  "J117":["https://texaslawreview.org/","https://texaslawreview.org/archive/"],
  "J122":["https://nyulawreview.org/issues/","https://nyulawreview.org/"],
+ "J165":["https://www.inlibra.com/de/journal/view/issn/2364-1355/volumes","https://www.nomos.de/zeitschriften/rphz/"],
  "J166":["https://www.mohrsiebeck.com/zeitschrift/juristenzeitung-jz/aktuelles-heft/","https://www.mohrsiebeck.com/zeitschrift/juristenzeitung-jz/volumes/"],
 }
 def load(path,default):
@@ -175,6 +177,36 @@ def official_probe(s,j):
         except Exception as e:feed_errors.append(error(e))
     status="feed_items_found" if feed_items else "article_listing_found" if links or dois else "site_accessible_no_article_listing" if pages else "unavailable"
     return {"status":status,"pages":pages,"doi_count":len(dois),"dois":sorted(dois),"article_link_count":len(links),"article_links":list(links.values()),"feed_items":feed_items,"failures":failures[:5],"feed_errors":feed_errors}
+def publisher_ojs(s,j):
+    root=next((u for u in EXTRA.get(j["id"],[])+[j["site"]] if "/index.php/" in u and j["id"] in {"J044","J109","J127","J177"}),None)
+    if not root:return {"status":"not_applicable","items":[]}
+    root=root.split("/index.php/",1)[0]+"/index.php/"+root.split("/index.php/",1)[1].split("/",1)[0]+"/oai"
+    ns={"oai":"http://www.openarchives.org/OAI/2.0/","dc":"http://purl.org/dc/elements/1.1/"}
+    out=[];token=None
+    try:
+        for page in range(8):
+            params={"verb":"ListRecords","resumptionToken":token} if token else {"verb":"ListRecords","metadataPrefix":"oai_dc","from":START.isoformat()}
+            response=s.get(root,params=params,timeout=15);response.raise_for_status()
+            doc=ET.fromstring(response.content)
+            errors=doc.findall("oai:error",ns)
+            if errors:
+                if errors[0].get("code")=="noRecordsMatch":return {"status":"complete_empty","url":root,"items":out}
+                return {"status":"failed","url":root,"error":errors[0].get("code"),"items":out}
+            for metadata in doc.findall(".//oai:metadata",ns):
+                values=lambda k:[x.text.strip() for x in metadata.findall(".//dc:"+k,ns) if x.text and x.text.strip()]
+                ids=values("identifier");urls=[u for u in ids if u.startswith("https://") and "/article/" in u]
+                d=next((doi_from_href(u) for u in ids if doi_from_href(u)),"")
+                titles=values("title");dates=[dval(v) for v in values("date") if dval(v)]
+                if not titles or not (d or urls):continue
+                # OAI response datestamp is modification time, not publication date.
+                date=dates[0] if dates else ""
+                if date and not START.isoformat()<=date<=NOW.isoformat():continue
+                out.append({"doi":d,"title":titles[0],"authors":values("creator"),"date":date,"url":urls[0] if urls else "https://doi.org/"+d,"abstract":clean((values("description") or [""])[0]),"journal_id":j["id"],"journal":j["journal"],"origin":"publisher_oai","oai_url":root})
+            next_token=doc.find(".//oai:resumptionToken",ns)
+            token=(next_token.text or "").strip() if next_token is not None else ""
+            if not token:return {"status":"complete","url":root,"items":out}
+        return {"status":"truncated","url":root,"items":out}
+    except Exception as e:return {"status":"failed","url":root,"error":error(e),"items":out}
 def audit_one(j,reg,previous):
     s=Session();s.headers.update({"User-Agent":UA})
     jid=j["id"];r=reg.get(jid,{})
@@ -217,6 +249,12 @@ def audit_one(j,reg,previous):
             except Exception as e:oa.update(status="failed",error=error(e))
         else:oa["status"]="unresolved"
     publisher=official_probe(s,j)
+    oai=publisher_ojs(s,j)
+    publisher["ojs_oai"]={k:v for k,v in oai.items() if k!="items"}
+    publisher["ojs_oai"]["count"]=len(oai["items"])
+    for item in oai["items"]:
+        if item["doi"]:merge(target,item,"publisher_oai")
+        else:publisher["feed_items"].append({**item,"feed_url":item["oai_url"],"raw_date":item["date"]})
     # Publisher DOI leads must be matched to this journal by an exact ISSN
     # before entering the recovery queue. Never infer dates from list position.
     publisher["matched_doi_leads"]=0
@@ -268,10 +306,10 @@ def audit_one(j,reg,previous):
     oldset={norm_doi(x["doi"]) for x in old}
     recent_new=[d for d,x in target.items() if d not in oldset and RECENT.isoformat()<=x["date"]<=NOW.isoformat()]
     pub_novel=[d for d in publisher["dois"] if d not in target and d not in oldset]
-    observed=bool(pubs or oas)
-    source_success=any(a.get("publication",{}).get("status")=="complete" for a in cr.values()) or oa.get("status")=="complete"
+    observed=bool(target)
+    source_success=any(a.get("publication",{}).get("status")=="complete" for a in cr.values()) or oa.get("status")=="complete" or oai["status"] in {"complete","complete_empty"}
     status=("metadata_candidates" if observed else "metadata_zero_needs_independent_confirmation" if source_success else "metadata_unavailable")
-    if direct:status="publisher_only_"+publisher["status"]
+    if direct:status="publisher_only_"+("oai_complete" if oai["status"] in {"complete","complete_empty"} else publisher["status"])
     result={"id":jid,"journal":j["journal"],"status":status,"crossref":cr,"openalex":oa,"crossref_unique":len(pubs),"openalex_unique":len(oas),"union":len(target),"openalex_only":len(oas-pubs),"crossref_only":len(pubs-oas),"date_conflicts":len(conflicts),"date_conflict_samples":conflicts[:10],"new_same_45day_window":len(recent_new),"publisher":publisher,"publisher_unmatched_doi_count":len(pub_novel),"publisher_unmatched_dois":pub_novel[:100],"previous_count":len(old)}
     s.close();return result,list(target.values())
 def previous_pending():

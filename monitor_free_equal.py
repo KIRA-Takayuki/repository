@@ -17,7 +17,7 @@ from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
 from monitor import crossref_candidates, crossref_to_item, openalex_candidates, openalex_to_item
-from build_daily import enrich, kind_guess, text_clean
+from build_daily import enrich, daily_candidates, extract_publisher, text_clean
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "state" / "latest-free-equal.json"
@@ -166,9 +166,12 @@ def merge(target, work, source):
     if doi not in target:
         target[doi] = dict(work)
         target[doi]["sources"] = []
+        target[doi]["source_dates"] = {}
     out = target[doi]
     if source not in out["sources"]:
         out["sources"].append(source)
+    if day(work.get("date")):
+        out["source_dates"][source] = day(work["date"])
     # Crossref and publisher evidence lead; independent indexes fill omissions.
     for k in ("title", "authors", "date", "abstract", "publication_year", "publisher_metadata_url", "crossref_subtype"):
         if not out.get(k) and work.get(k):
@@ -184,6 +187,14 @@ def self_test():
     merge(a, item("10.16995/fe.1", "A", ["A Author"], "", "abstract", "doaj"), "doaj")
     assert a["10.16995/fe.1"]["date"] == "2026-01-01" and len(a["10.16995/fe.1"]["sources"]) == 2
     assert not day("2026-12") and not day("2026")
+    now = dt.date(2026, 12, 31)
+    fe = item("10.16995/fe.123", "Late-detected article", ["Author"], "2026-11-01", "abstract", "crossref")
+    other = dict(fe, doi="10.1234/test", journal_id="J001")
+    assert [x["doi"] for x in daily_candidates({"items": [other]}, {"items": [fe, fe]}, now, set())] == [fe["doi"]]
+    assert not daily_candidates({"items": [fe]}, {"items": [fe]}, now, {fe["doi"]})
+    fake = '<meta name="citation_doi" content="10.16995/fe.123"><meta name="citation_publication_date" content="2026/12/30">'
+    assert extract_publisher(fake, "10.16995/fe.123")["online_date"] == "2026-12-30"
+    assert not extract_publisher(fake, "10.16995/fe.124")["doi_matched"]
 
 def main():
     self_test()
@@ -202,7 +213,7 @@ def main():
             results = fetcher(session, harvest_start, today)
             unique = {doi_norm(x["doi"]) for x in results if valid_doi(x.get("doi"))}
             status[name] = {"status": "complete" if unique else "empty", "doi_count": len(unique),
-                            "test_dois_found": sorted(unique & KNOWN_TEST)}
+                            "dois": sorted(unique), "test_dois_found": sorted(unique & KNOWN_TEST)}
             for work in results:
                 merge(target, work, name)
         except Exception as exc:
@@ -233,7 +244,8 @@ def main():
         if d in KNOWN_TEST:
             evidence[d] = {"publisher_doi_matched": result.get("publisher_doi_matched"),
                            "publisher_online_date": result.get("publisher_online_date"),
-                           "abstract_available": bool(result.get("abstract")), "sources": result["sources"]}
+                           "abstract_available": bool(result.get("abstract")), "sources": result["sources"],
+                           "source_dates": result.get("source_dates", {})}
         if is_pending:
             pending.append(result)
     complete = [name for name, s in status.items() if s.get("status") == "complete"]
@@ -251,6 +263,8 @@ def main():
     if "--assert-known" in sys.argv:
         assert KNOWN_TEST <= set(target), "Current 2026-12-30 control articles not recovered"
         assert all(evidence[d]["abstract_available"] for d in KNOWN_TEST), "Current article abstracts missing"
+        assert status.get("publisher_oai", {}).get("status") == "complete", "Official publisher OAI control failed"
+        assert coverage == "multiple_sources", "Independent source control failed"
     return 0 if coverage != "failed" else 2
 
 if __name__ == "__main__":

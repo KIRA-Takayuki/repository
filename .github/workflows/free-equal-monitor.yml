@@ -4,6 +4,8 @@ on:
     branches: [master]
     paths:
       - 'monitor_free_equal.py'
+      - 'build_daily.py'
+      - 'monitor.py'
       - '.github/workflows/free-equal-monitor.yml'
   workflow_dispatch:
   schedule:

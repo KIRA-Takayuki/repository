@@ -6,15 +6,16 @@
     "durable_publisher_queue": true,
     "ergo_actual_candidates": true,
     "full_audit_178": true,
+    "igjr_alternative_candidate_discovery": true,
     "lqr_not_falsely_complete": true,
     "navigation_not_articles": true,
     "normal_daily_integration": true,
     "nyu_publisher_leads": true,
-    "recovery_recent_candidates_in_daily": 10,
+    "recovery_recent_candidates_in_daily": 9,
     "ucl_new_publisher_page": true,
     "yale_article_leads": true
   },
-  "commit_sha": "4a067dfda37c254c9840d92ecd2811624c04dbcb",
+  "commit_sha": "598f7ba00c15d4f33fc19f8344a3e31679f1d46e",
   "journals": {
     "J017": {
       "article_links": 30,
@@ -159,6 +160,10 @@
         {
           "error": "SSLError: HTTPSConnectionPool(host='www.press.uillinois.edu', port=443): Max retries exceeded with url: /journals/?id=paq (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAIL",
           "url": "https://www.press.uillinois.edu/journals/?id=paq"
+        },
+        {
+          "status": 403,
+          "url": "https://scholarlypublishingcollective.org/uip/paq"
         }
       ],
       "feed_items": 0,
@@ -184,23 +189,23 @@
       "crossref_unique": 0,
       "datacite": {
         "candidate_count": 0,
-        "error": "HTTPError: HTTP 500: https://api.datacite.org/dois",
+        "error": "ValueError: DataCite total changed during pagination",
         "status": "failed"
       },
       "doaj": {
-        "candidate_count": 3,
+        "candidate_count": 12,
         "issns": {
           "2190-6335": {
-            "records_seen": 150,
-            "status": "truncated",
+            "records_seen": 381,
+            "status": "complete",
             "total": 381
           }
         },
-        "status": "partial_or_failed"
+        "status": "complete"
       },
       "failures": [
         {
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f1b4",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f6f4",
           "url": "https://igjr.org/ojs/index.php/igjr"
         },
         {
@@ -226,11 +231,11 @@
       "pages": [],
       "publisher_status": "unavailable",
       "status": "metadata_candidates",
-      "union": 3
+      "union": 12
     },
     "J096": {
       "article_links": 0,
-      "crossref_unique": 30,
+      "crossref_unique": 20,
       "datacite": {
         "candidate_count": 0,
         "status": "not_applicable"
@@ -297,8 +302,9 @@
       "crossref_unique": 0,
       "datacite": {
         "candidate_count": 0,
-        "error": "ReadTimeout: HTTPSConnectionPool(host='api.datacite.org', port=443): Read timed out. (read timeout=25)",
-        "status": "failed"
+        "latest_issued_day": "",
+        "status": "complete",
+        "total": 0
       },
       "doaj": {
         "candidate_count": 0,
@@ -319,6 +325,10 @@
         {
           "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/issue/view/665 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jour",
           "url": "https://journals.ub.uni-koeln.de/index.php/xphi/issue/view/665"
+        },
+        {
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/issue/current (Caused by ConnectTimeoutError(<HTTPSConnection(host='journ",
+          "url": "https://journals.ub.uni-koeln.de/index.php/xphi/issue/current"
         }
       ],
       "feed_items": 0,
@@ -697,10 +707,27 @@
         },
         {
           "article_links": 0,
+          "title": "Repository - NUS Law",
+          "url": "https://law.nus.edu.sg/repository/",
+          "year_markers": [
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "article_links": 0,
           "title": "Search results | Sweet & Maxwell, part of Thomson Reuters | Thomson Reuters",
           "url": "https://www.sweetandmaxwell.co.uk/en-gb/products?sortCriteria=tr_estore_pubdate+desc",
           "year_markers": [
             "2026"
+          ]
+        },
+        {
+          "article_links": 0,
+          "title": "Publications - NUS Law Alumni",
+          "url": "https://law.nus.edu.sg/alumni/publications/",
+          "year_markers": [
+            "2025"
           ]
         }
       ],
@@ -836,18 +863,18 @@
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
           "year_markers": [
-            "2025",
             "2026"
           ]
         },
         {
           "article_links": 8,
-          "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
-          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+          "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+          "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
           "year_markers": [
+            "2025",
             "2026"
           ]
         }
@@ -858,7 +885,7 @@
     }
   },
   "prior_pending": 1072,
-  "retained_pending": 1072,
-  "run_id": "52945631734",
+  "retained_pending": 1071,
+  "run_id": "52946271170",
   "source_full_audit": "52942514700"
 }

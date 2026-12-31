@@ -1,0 +1,48 @@
+name: All Journal Coverage Audit
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'audit_journals.py'
+      - '.github/workflows/all-journal-audit.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '07 15 * * *'  # 00:07 JST
+permissions:
+  contents: write
+concurrency:
+  group: all-journal-coverage-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Audit all registered journals and direct publisher journals
+        env:
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python -m py_compile audit_journals.py
+          python audit_journals.py
+      - name: Persist real coverage and recovery inventory
+        if: always()
+        run: |
+          test -f state/latest-journal-audit.json || exit 1
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state/latest-journal-audit.json state/latest-journal-recovery.json state/latest-publisher-direct.json state/journal-recovery-*.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update all-journal coverage diagnostics and candidate recovery'
+            for attempt in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" || exit 1
+              git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+              sleep "$((attempt * 2))"
+            done
+            exit 1
+          fi

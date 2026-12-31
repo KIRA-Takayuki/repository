@@ -1,4 +1,113 @@
 {
   "description": "Only confirmed editorial/selection exclusions with concrete evidence; never mark as introduced; unconfirmed candidates stay pending.",
-  "dispositions": {}
+  "dispositions": {
+    "10.1007/s12152-026-09690-0": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s12152-026-09690-0 — actual audit metadata title: Correction to: Ethical Complexities and Best Practices in Informed Consent Processes for Psilocybin Services: A Qualitative Study",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s13347-026-01249-4": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s13347-026-01249-4 — actual audit metadata title: Correction to: The Artificial View from Somewhere: Or How AI Could Undermine Scientific Objectivity",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.35297/001c.177263": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.35297/001c.177263 — actual audit metadata title: Corrigendum: Unfriendly to Friendly Societies",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s10670-026-01188-8": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s10670-026-01188-8 — actual audit metadata title: Correction: Variance Normalization and Disagreement",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1093/icon/moag121": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1093/icon/moag121 — actual audit metadata title: Correction to: David Schneiderman. Constitutional Review and International Investment Law: Deference or Defiance?",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1093/icon/moag132": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1093/icon/moag132 — actual audit metadata title: Correction to: Ramsis Ghazzaoui. Autoritarismo y Justicia Constitucional",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s10677-026-10590-8": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s10677-026-10590-8 — actual audit metadata title: Correction to: Preach! (Practice not Included): A Qualified Defense of Hypocrisy",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s00146-026-03390-2": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s00146-026-03390-2 — actual audit metadata title: Correction: Bridging risk and retention: risk coping with privacy and hallucination in AI",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1136/jme-2025-111313corr1": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1136/jme-2025-111313corr1 — actual audit metadata title: Correction: Truth-indifferent communication in healthcare: a functional analysis of bullshit",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1093/mind/fzag070": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1093/mind/fzag070 — actual audit metadata title: Correction to: Anscombe and the ‘Reach’ of the Mind",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s43681-026-01513-5": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s43681-026-01513-5 — actual audit metadata title: Correction: Ethical perspectives on deployment of large language model agents in biomedicine: a survey",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1177/09717218261505696": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1177/09717218261505696 — actual audit metadata title: Retraction: Can Government Digital Incentives Enhance Enterprise Artificial Intelligence Capability? Empirical Evidence from Chinese A-share Listed Enterprises",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1080/21550085.2026.2755154": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1080/21550085.2026.2755154 — actual audit metadata title: Correction",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s43681-026-01468-7": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s43681-026-01468-7 — actual audit metadata title: Correction: Building responsible AI: a trilateral framework integrating ethics, design and regulation",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s43681-026-01454-z": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s43681-026-01454-z — actual audit metadata title: Correction: Accountability in smart contracts and agentic AI: How to address the responsibility gap and retain meaningful human control?",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s10551-026-06486-3": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s10551-026-06486-3 — actual audit metadata title: Correction: Rethinking the Rules: A Two-Sample Study of Ethical Climate and Employee Outcomes",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1007/s10670-026-01160-6": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1007/s10670-026-01160-6 — actual audit metadata title: Correction: Constructivism and Relevance",
+      "reviewed_on": "2026-12-31"
+    },
+    "10.1080/2049677x.2026.2767383": {
+      "decision": "excluded",
+      "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
+      "evidence": "https://doi.org/10.1080/2049677x.2026.2767383 — actual audit metadata title: Correction",
+      "reviewed_on": "2026-12-31"
+    }
+  }
 }

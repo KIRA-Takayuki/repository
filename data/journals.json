@@ -572,7 +572,7 @@
       "id": "J040",
       "category": "政治哲学",
       "journal": "Social Theory and Practice",
-      "site": "https://www.pdcnet.org/soctheorpract",
+      "site": "https://www.pdcnet.org/soctheory",
       "domain": "www.pdcnet.org",
       "platform": "Other",
       "issn": "0037-802X",
@@ -580,7 +580,8 @@
       "source_method": "crossref+openalex+publisher",
       "last_check": null,
       "check_status": "not_checked",
-      "last_new_doi": null
+      "last_new_doi": null,
+      "coverage_note": "Correct current PDC site according to the FSU editorial journal page (former path returned 404)."
     },
     {
       "id": "J041",

@@ -12,7 +12,7 @@ import time
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit, unquote
+from urllib.parse import urljoin, urlsplit, unquote, quote
 
 import requests
 from bs4 import BeautifulSoup
@@ -111,7 +111,7 @@ def merge(target,work,src):
         if not x.get(k) and work.get(k):x[k]=work[k]
     x["url"]="https://doi.org/"+d
 def choose_date(x):
-    for key in ("publisher_oai","publisher_article","crossref_online","crossref","crossref_created","openalex","publisher_feed","publisher_doi_lead","previous"):
+    for key in ("publisher_oai","publisher_article","crossref_online","crossref","crossref_created","datacite","openalex","doaj","publisher_feed","publisher_doi_lead","previous"):
         if x.get("source_dates",{}).get(key):
             x["date"]=x["source_dates"][key];x["date_source"]=key;return
     x["date"]="";x["date_source"]=""
@@ -228,6 +228,62 @@ def publisher_ojs(s,j):
             if not token:return {"status":"complete","url":root,"items":out}
         return {"status":"truncated","url":root,"items":out}
     except Exception as e:return {"status":"failed","url":root,"error":error(e),"items":out}
+# Official article pages established these exact journal-specific DOI patterns.
+DATACITE_PREFIX={"J044":"10.24357/igjr.","J109":"10.18716/ojs/xphi/","J127":"10.71163/zjapanr."}
+def additional_datacite(s,j):
+    prefix=DATACITE_PREFIX.get(j["id"])
+    if not prefix:return {"status":"not_applicable","items":[]}
+    output=[];seen=set();total=None;latest=""
+    try:
+        for page in range(1,9):
+            r=get(s,"https://api.datacite.org/dois",{"query":"doi:"+prefix+"*","page[size]":100,"page[number]":page})
+            records=r.get("data",[]);count=r.get("meta",{}).get("total")
+            if not isinstance(records,list) or not isinstance(count,int):raise ValueError("DataCite missing count")
+            if total is not None and total!=count:raise ValueError("DataCite total changed during pagination")
+            total=count
+            for row in records:
+                b=row.get("attributes",{});d=norm_doi(b.get("doi"))
+                if not d.startswith(prefix) or d in seen:raise ValueError("DataCite unexpected DOI or duplicate")
+                seen.add(d)
+                date=next((dval(z.get("date")) for z in b.get("dates",[]) if z.get("dateType") in {"Issued","Available"} and dval(z.get("date"))),"")
+                if date:latest=max(latest,date)
+                year=str(b.get("publicationYear") or "")
+                if date and not START.isoformat()<=date<=NOW.isoformat():continue
+                if not date and year not in {str(NOW.year),str(START.year)}:continue
+                title=clean((b.get("titles") or [{}])[0].get("title"))
+                if not title:continue
+                abs_=next((z.get("description") for z in b.get("descriptions",[]) if z.get("descriptionType")=="Abstract"),"")
+                output.append({"doi":d,"title":title,"authors":[x.get("name","") for x in b.get("creators",[])],"date":date,"abstract":clean(abs_),"journal_id":j["id"],"journal":j["journal"],"url":"https://doi.org/"+d,"origin":"datacite","publication_year":year})
+            if len(seen)==total:return {"status":"complete","total":total,"latest_issued_day":latest,"items":output}
+            if not records:raise ValueError("DataCite incomplete pagination")
+        return {"status":"truncated","total":total,"latest_issued_day":latest,"items":output}
+    except Exception as e:return {"status":"failed","error":error(e),"items":output}
+def additional_doaj(s,j,issns):
+    out={};checked={}
+    for issn in issns:
+        try:
+            endpoint="https://doaj.org/api/search/articles/"+quote("issn:"+issn,safe=":")
+            seen=set();total=None
+            for p in range(1,4):
+                b=get(s,endpoint,{"page":p,"pageSize":100})
+                rs=b.get("results");n=b.get("total")
+                if not isinstance(n,int) or not isinstance(rs,list) or (total is not None and n!=total):raise ValueError("DOAJ invalid or changed total")
+                total=n
+                for r in rs:
+                    rid=r.get("id")
+                    if not rid or rid in seen:raise ValueError("DOAJ repeated record")
+                    seen.add(rid);a=r.get("bibjson",{})
+                    d=norm_doi(next((x.get("id") for x in a.get("identifier",[]) if x.get("type","").lower()=="doi"),""))
+                    date=dval(a.get("publication_date"));year=str(a.get("year") or "")
+                    if date and not START.isoformat()<=date<=NOW.isoformat():continue
+                    if not date and year not in {str(NOW.year),str(START.year)}:continue
+                    if not DOI_RE.fullmatch(d) or not a.get("title"):continue
+                    out[d]={"doi":d,"title":clean(a["title"]),"authors":[x.get("name","") for x in a.get("author",[])],"date":date,"abstract":clean(a.get("abstract","")),"journal_id":j["id"],"journal":j["journal"],"url":"https://doi.org/"+d,"origin":"doaj","publication_year":year}
+                if len(seen)==total:break
+                if not rs:raise ValueError("DOAJ incomplete pagination")
+            checked[issn]={"status":"complete" if len(seen)==total else "truncated","records_seen":len(seen),"total":total}
+        except Exception as e:checked[issn]={"status":"failed","error":error(e)}
+    return {"status":"complete" if checked and all(x["status"]=="complete" for x in checked.values()) else "partial_or_failed","issns":checked,"items":list(out.values())}
 def audit_one(j,reg,previous):
     s=Session();s.headers.update({"User-Agent":UA})
     jid=j["id"];r=reg.get(jid,{})
@@ -270,6 +326,14 @@ def audit_one(j,reg,previous):
             except Exception as e:oa.update(status="failed",error=error(e))
         else:oa["status"]="unresolved"
     publisher=official_probe(s,j)
+    dc=additional_datacite(s,j)
+    for item in dc['items']:merge(target,item,'datacite')
+    doaj=additional_doaj(s,j,issns) if not target and not direct and issns else {'status':'not_needed','items':[]}
+    for item in doaj['items']:merge(target,item,'doaj')
+    publisher['datacite']={k:v for k,v in dc.items() if k!='items'}
+    publisher['datacite']['candidate_count']=len(dc['items'])
+    publisher['doaj']={k:v for k,v in doaj.items() if k!='items'}
+    publisher['doaj']['candidate_count']=len(doaj['items'])
     oai=publisher_ojs(s,j)
     publisher["ojs_oai"]={k:v for k,v in oai.items() if k!="items"}
     publisher["ojs_oai"]["count"]=len(oai["items"])
@@ -454,7 +518,7 @@ def main():
         save(STATE/name,{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"journals":direct[i:i+8]})
         direct_shards.append(name)
     save(STATE/"latest-publisher-direct.json",{"collected_on":NOW.isoformat(),"run_id":queue["run_id"],"count":len(direct),"shards":direct_shards,"meaning":"Official publisher listing leads, including DOI-less articles; verify dates, authors and previous introductions before selection."})
-    summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True,"prior_pending_count":len(prior),"disposition_excluded_count":len(excluded),"retained_prior_pending_count":sum(x["doi"] in prior for x in recovery),"persistent_recovery_test":"passed"}
+    summary={"manifest_count":len(journals),"audited_count":len(rows),"checked_on_jst":NOW.isoformat(),"run_id":os.getenv("GITHUB_RUN_ID"),"commit_sha":os.getenv("AUDIT_SOURCE_SHA") or os.getenv("GITHUB_SHA"),"status_counts":dict(Counter(x["status"] for x in rows)),"publisher_status_counts":dict(Counter(x["publisher"]["status"] for x in rows)),"openalex_status_counts":dict(Counter(x.get("openalex",{}).get("status","publisher_only") for x in rows)),"new_openalex_identifiers":sum(x.get("openalex",{}).get("resolved_by")=="exact_issn" and x.get("openalex",{}).get("source_id") is not None for x in rows),"date_conflict_count":sum(x.get("date_conflicts",0) for x in rows),"openalex_only_count":sum(x.get("openalex_only",0) for x in rows),"new_same_45day_window":sum(x.get("new_same_45day_window",0) for x in rows),"unintroduced_90day_count":len(unintroduced),"recovery_count":len(recovery),"publisher_only_count":len(manifest.get("publisher_only_journals",[])),"source_coverage_not_semantically_verified":True,"prior_pending_count":len(prior),"disposition_excluded_count":len(excluded),"retained_prior_pending_count":sum(x["doi"] in prior for x in recovery),"persistent_recovery_test":"passed"}
     save(STATE/"latest-journal-audit.json",{"summary":summary,"journals":rows})
     # Structural gate only; source failures are explicit and must be resolved or carried as coverage gaps.
     assert len(rows)==len(journals) and len({x["id"] for x in rows})==len(journals)

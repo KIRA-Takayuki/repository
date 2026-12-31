@@ -306,7 +306,7 @@ def run(argv=None):
     reg=json_read(REGISTRY,{})
     # Independent all-journal audit resolves missing OpenAlex identifiers by exact ISSN.
     audited=json_read(ROOT/'state'/'latest-journal-audit.json',{})
-    audit_ids={x['id']:x.get('openalex',{}) for x in audited.get('journals',[])}
+    audit_ids={x['id']:dict(x.get('openalex',{}),audit_issns=list(x.get('crossref',{}))) for x in audited.get('journals',[])}
     state=json_read(STATE,{'sent_dois':{},'first_run':True})
     seen=json_read(SEEN,{})
     # Bootstrap the DOI ledger from the previous full scan.  This is NOT a
@@ -331,7 +331,7 @@ def run(argv=None):
         jid=j['id']
         ent=journal_identifiers(session,j,reg.get(jid))
         audited_oa=audit_ids.get(jid,{})
-        if not ent.get('openalex_id') and audited_oa.get('resolved_by')=='exact_issn' and audited_oa.get('source_id'):
+        if not ent.get('openalex_id') and audited_oa.get('resolved_by')=='exact_issn' and audited_oa.get('source_id') and set(audited_oa.get('audit_issns',[])) & set(ent.get('issns') or [ent.get('issn')]):
             ent['openalex_id']=audited_oa['source_id']
         reg[jid]=ent
         if opt.initialize_ids:

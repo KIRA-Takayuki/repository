@@ -45,6 +45,23 @@ def validate(daily, report, introduced, today=None):
         errors.append(f"journal status count does not reconcile: {status_total} != {journal_total}")
     if counts.get("checked", 0) < journal_total:
         warnings.append(f"some journals not successfully checked: checked={counts.get('checked', 0)} of {journal_total}")
+    # Independent audit covers DOI journals AND publisher-only journals. Passing
+    # the daily structural gate never certifies that all publishers published zero.
+    total_registered=journal_total+len(manifest.get("publisher_only_journals",[]))
+    audit_path=ROOT/"state/latest-journal-audit.json"
+    independent={"manifest_count":total_registered,"status":"missing"}
+    if audit_path.exists():
+        audit=load("state/latest-journal-audit.json")
+        summary=audit.get("summary",{})
+        rows=audit.get("journals",[])
+        ids={j["id"] for j in manifest["journals"]+manifest.get("publisher_only_journals",[])}
+        if len(rows)!=total_registered or {r.get("id") for r in rows}!=ids:
+            errors.append("All-journal audit does not reconcile to registered journal IDs")
+        unresolved=[r["id"] for r in rows if r.get("status","").startswith(("metadata_zero","metadata_unavailable","audit_error")) or r.get("publisher",{}).get("status") in {"no_confirmed_current_public_toc","official_toc_requires_text_review"}]
+        independent={"manifest_count":total_registered,"audited_count":len(rows),"run_id":summary.get("run_id"),"audit_date":summary.get("checked_on_jst"),"source_gap_ids":unresolved,"status":"source_gaps_require_independent_review" if unresolved else "all_rows_observed_not_semantically_certified"}
+        if summary.get("checked_on_jst")!=today:warnings.append("All-journal audit not updated today; carry prior pending candidates and use current independent sources")
+        if unresolved:warnings.append(f"{len(unresolved)} journals have zero or unconfirmed metadata/publisher coverage; never interpret this as new-article zero")
+    else:warnings.append("Independent all-journal audit missing")
     items = daily.get("items", [])
     if daily.get("raw_candidate_count") != len(items):
         errors.append("raw candidate count differs from items length")
@@ -114,6 +131,7 @@ def validate(daily, report, introduced, today=None):
             "manual_review_required_count": len(manual_review),
             "manual_review_required": manual_review,
             "ready_for_automatic_formal_introduction": False,
+            "all_journal_coverage":independent,
             "errors": errors, "warnings": warnings,
             "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."}
 

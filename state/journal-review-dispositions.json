@@ -108,6 +108,66 @@
       "reason": "文献自体が訂正・撤回通知で、独立の研究論文ではない。元論文は別扱い。",
       "evidence": "https://doi.org/10.1080/2049677x.2026.2767383 — actual audit metadata title: Correction",
       "reviewed_on": "2026-12-31"
+    },
+    "10.1111/theo.70153": {
+      "decision": "excluded",
+      "reason": "号情報であり学術論考ではない",
+      "evidence": "https://doi.org/10.1111/theo.70153",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1017/beq.2025.10090": {
+      "decision": "excluded",
+      "reason": "表紙・巻頭情報であり学術論考ではない",
+      "evidence": "https://doi.org/10.1017/beq.2025.10090",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1017/beq.2025.10091": {
+      "decision": "excluded",
+      "reason": "表紙・巻末情報であり学術論考ではない",
+      "evidence": "https://doi.org/10.1017/beq.2025.10091",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1111/phc3.70151": {
+      "decision": "excluded",
+      "reason": "号情報であり学術論考ではない",
+      "evidence": "https://doi.org/10.1111/phc3.70151",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.4000/revus": {
+      "decision": "excluded",
+      "reason": "雑誌自体のDOIであり論文ではない",
+      "evidence": "https://doi.org/10.4000/revus",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1086/744070": {
+      "decision": "excluded",
+      "reason": "査読者への謝辞",
+      "evidence": "https://doi.org/10.1086/744070",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1086/745394": {
+      "decision": "excluded",
+      "reason": "表紙",
+      "evidence": "https://doi.org/10.1086/745394",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1086/745395": {
+      "decision": "excluded",
+      "reason": "巻頭情報",
+      "evidence": "https://doi.org/10.1086/745395",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1177/09717218261506875": {
+      "decision": "excluded",
+      "reason": "中国の都市別制度導入と企業イノベーションの効果を差の差法で測定する実証研究が主眼で、規範的・法理論的論証を主眼としない（収録Abstract確認）",
+      "evidence": "https://doi.org/10.1177/09717218261506875",
+      "reviewed_on": "2027-01-02"
+    },
+    "10.1111/bioe.70236": {
+      "decision": "excluded",
+      "reason": "トルコの専門職へのインタビューを通じて同国の宗教的道徳推論の多様性を記述する地域限定実証研究が主眼（収録Abstract確認）",
+      "evidence": "https://doi.org/10.1111/bioe.70236",
+      "reviewed_on": "2027-01-02"
     }
   }
 }

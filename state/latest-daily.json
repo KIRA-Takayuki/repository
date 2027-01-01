@@ -44,22 +44,22 @@
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2027-01-01T01:29:18.372735+00:00",
-  "collected_on": "2027-01-01",
+  "checked_at_utc": "2027-01-01T21:48:40.572685+00:00",
+  "collected_on": "2027-01-02",
   "counts": {
     "checked": 167,
     "failed": 0,
     "truncated": 0,
     "unresolved": 6
   },
-  "eligible_candidate_count": 27,
+  "eligible_candidate_count": 28,
   "excluded_older_publications_count": 0,
   "free_equal_targeted": {
-    "checked_at_utc": "2026-12-31T21:27:28.213484+00:00",
+    "checked_at_utc": "2027-01-01T01:42:06.652796+00:00",
     "collected_on": "2027-01-01",
     "coverage_status": "multiple_sources",
     "pending_count": 0,
-    "run_id": "53041029686"
+    "run_id": "53070788271"
   },
   "fresh_today_jst": true,
   "items": [
@@ -856,6 +856,46 @@
     {
       "abstract": "",
       "abstract_attempts": [
+        "publisher:https://doi.org/10.4000/revus",
+        "openalex_doi"
+      ],
+      "abstract_review_status": "missing",
+      "abstract_source": "missing",
+      "already_introduced": false,
+      "article_type_guess": "research_candidate_unverified",
+      "authors": [],
+      "crossref_online_date": null,
+      "date": "2026-12-31",
+      "date_source": "openalex",
+      "doi": "10.4000/revus",
+      "first_seen_jst": "2027-01-01",
+      "journal": "Revus",
+      "journal_id": "J178",
+      "origin": "openalex",
+      "previously_published_by_publisher": false,
+      "publication_date_evidence_level": "unconfirmed",
+      "publication_date_is_api_candidate": true,
+      "publisher_check_status": "publisher_doi_not_confirmed",
+      "publisher_date_conflict": false,
+      "publisher_date_verified_in_window": false,
+      "publisher_doi_matched": false,
+      "publisher_online_date": null,
+      "publisher_pages_attempted": [
+        "https://doi.org/10.4000/revus"
+      ],
+      "requires_manual_verification": true,
+      "source_dates": {
+        "openalex": "2026-12-31"
+      },
+      "sources": [
+        "openalex"
+      ],
+      "title": "Revus",
+      "url": "https://doi.org/10.4000/revus"
+    },
+    {
+      "abstract": "",
+      "abstract_attempts": [
         "publisher:https://doi.org/10.1086/743919",
         "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743919",
         "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743919",
@@ -1271,12 +1311,12 @@
   "political_backlog_unverified_count": 13,
   "publisher_first_online_date_conflict_count": 0,
   "publisher_first_online_in_window_verified_count": 4,
-  "raw_candidate_count": 27,
+  "raw_candidate_count": 28,
   "research_candidate_abstracts_available": 13,
-  "research_candidate_abstracts_missing": 13,
+  "research_candidate_abstracts_missing": 14,
   "research_candidate_suspect_abstracts": 3,
-  "research_candidate_unverified_count": 26,
+  "research_candidate_unverified_count": 27,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
-  "window_end_jst": "2027-01-01",
-  "window_start_jst": "2026-12-25"
+  "window_end_jst": "2027-01-02",
+  "window_start_jst": "2026-12-26"
 }

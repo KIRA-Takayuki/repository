@@ -1,16 +1,16 @@
 {
-  "candidate_count": 968,
+  "candidate_count": 937,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2027-01-01T01:29:18.372735+00:00",
+  "checked_at_utc": "2027-01-01T21:48:40.572685+00:00",
   "counts": {
     "checked": 167,
     "failed": 0,
     "truncated": 0,
     "unresolved": 6
   },
-  "daily_abstracts_missing": 13,
-  "daily_candidate_count": 27,
-  "daily_unverified_research_candidate_count": 26,
+  "daily_abstracts_missing": 14,
+  "daily_candidate_count": 28,
+  "daily_unverified_research_candidate_count": 27,
   "dry_run": false,
   "first_observed_doi_count": 0,
   "journal_status": {
@@ -63,7 +63,7 @@
       "status": "checked"
     },
     "J007": {
-      "candidate_count": 2,
+      "candidate_count": 1,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -177,7 +177,7 @@
       "status": "checked"
     },
     "J021": {
-      "candidate_count": 5,
+      "candidate_count": 1,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -217,7 +217,7 @@
       "status": "checked"
     },
     "J026": {
-      "candidate_count": 3,
+      "candidate_count": 2,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -249,7 +249,7 @@
       "status": "checked"
     },
     "J030": {
-      "candidate_count": 5,
+      "candidate_count": 2,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -313,7 +313,7 @@
       "status": "checked"
     },
     "J038": {
-      "candidate_count": 12,
+      "candidate_count": 11,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -518,7 +518,7 @@
       "status": "checked"
     },
     "J063": {
-      "candidate_count": 20,
+      "candidate_count": 18,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -550,7 +550,7 @@
       "status": "checked"
     },
     "J067": {
-      "candidate_count": 19,
+      "candidate_count": 12,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -606,7 +606,7 @@
       "status": "checked"
     },
     "J074": {
-      "candidate_count": 3,
+      "candidate_count": 2,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -734,7 +734,7 @@
       "status": "checked"
     },
     "J091": {
-      "candidate_count": 14,
+      "candidate_count": 13,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -750,7 +750,7 @@
       "status": "checked"
     },
     "J093": {
-      "candidate_count": 9,
+      "candidate_count": 8,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -814,7 +814,7 @@
       "status": "checked"
     },
     "J101": {
-      "candidate_count": 14,
+      "candidate_count": 12,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -1194,7 +1194,7 @@
       "status": "checked"
     },
     "J149": {
-      "candidate_count": 2,
+      "candidate_count": 1,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -1210,7 +1210,7 @@
       "status": "checked"
     },
     "J151": {
-      "candidate_count": 16,
+      "candidate_count": 12,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -1258,7 +1258,7 @@
       "status": "checked"
     },
     "J157": {
-      "candidate_count": 10,
+      "candidate_count": 9,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -1344,7 +1344,7 @@
       "status": "checked"
     },
     "J168": {
-      "candidate_count": 9,
+      "candidate_count": 8,
       "coverage_status": "nonempty_one_source",
       "crossref_completed": true,
       "errors": [],
@@ -1435,7 +1435,7 @@
   },
   "major_unchecked": [],
   "mode": "metadata_only_no_OpenAI_API_no_Gmail",
-  "possible_new_count": 968,
+  "possible_new_count": 937,
   "publisher_pages_verified": false,
   "source_coverage_counts": {
     "empty_both_sources_need_official_check": 57,
@@ -1443,6 +1443,6 @@
     "nonempty_multiple_sources": 7,
     "nonempty_one_source": 103
   },
-  "window_end": "2027-01-01",
-  "window_start": "2026-11-17"
+  "window_end": "2027-01-02",
+  "window_start": "2026-11-18"
 }

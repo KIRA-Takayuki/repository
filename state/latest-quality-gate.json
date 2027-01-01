@@ -1,15 +1,15 @@
 {
   "status": "structurally_valid_not_semantically_verified",
-  "checked_on_jst": "2027-01-01",
-  "raw_candidates": 27,
+  "checked_on_jst": "2027-01-02",
+  "raw_candidates": 28,
   "already_introduced": 0,
-  "eligible_candidates": 27,
+  "eligible_candidates": 28,
   "publisher_date_evidence_counts": {
     "publisher_doi_matched": 4,
     "crossref_published_online_only": 14,
-    "unconfirmed": 8
+    "unconfirmed": 9
   },
-  "manual_review_required_count": 25,
+  "manual_review_required_count": 26,
   "manual_review_required": [
     {
       "doi": "10.1111/theo.70153",
@@ -120,6 +120,13 @@
       ]
     },
     {
+      "doi": "10.4000/revus",
+      "reasons": [
+        "publisher first-online date not independently verified",
+        "abstract absent or suspect"
+      ]
+    },
+    {
       "doi": "10.1086/743919",
       "reasons": [
         "publisher first-online date not independently verified",
@@ -221,6 +228,7 @@
   "errors": [],
   "warnings": [
     "some journals not successfully checked: checked=167 of 173",
+    "All-journal audit not updated today; carry prior pending candidates and use current independent sources",
     "33 journals have zero or unconfirmed metadata/publisher coverage; never interpret this as new-article zero",
     "item 1: missing title or authors",
     "item 2: missing title or authors",
@@ -230,11 +238,12 @@
     "item 12: missing title or authors",
     "item 15: missing title or authors",
     "item 17: missing title or authors",
-    "item 22: missing title or authors",
-    "item 25: missing title or authors",
+    "item 18: missing title or authors",
+    "item 23: missing title or authors",
     "item 26: missing title or authors",
-    "13 research candidates lack abstracts",
-    "25 eligible candidates require manual semantic verification"
+    "item 27: missing title or authors",
+    "14 research candidates lack abstracts",
+    "26 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }

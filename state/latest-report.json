@@ -1,7 +1,7 @@
 {
   "candidate_count": 968,
   "candidate_count_scope": "Lookback cache, NOT verified new research papers",
-  "checked_at_utc": "2026-12-31T21:28:42.336873+00:00",
+  "checked_at_utc": "2027-01-01T01:29:18.372735+00:00",
   "counts": {
     "checked": 167,
     "failed": 0,
@@ -9,10 +9,10 @@
     "unresolved": 6
   },
   "daily_abstracts_missing": 13,
-  "daily_candidate_count": 31,
-  "daily_unverified_research_candidate_count": 30,
+  "daily_candidate_count": 27,
+  "daily_unverified_research_candidate_count": 26,
   "dry_run": false,
-  "first_observed_doi_count": 69,
+  "first_observed_doi_count": 0,
   "journal_status": {
     "J001": {
       "candidate_count": 4,

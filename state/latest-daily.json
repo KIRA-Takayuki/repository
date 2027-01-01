@@ -1,8 +1,8 @@
 {
   "all_journal_recovery": {
-    "collected_on": "2026-12-31",
-    "count": 1329,
-    "run_id": "52951084305",
+    "collected_on": "2027-01-01",
+    "count": 1349,
+    "run_id": "53040128716",
     "shards": [
       "journal-recovery-001.json",
       "journal-recovery-002.json",
@@ -39,12 +39,12 @@
       "journal-recovery-033.json",
       "journal-recovery-034.json"
     ],
-    "window_start": "2026-10-02"
+    "window_start": "2026-10-03"
   },
   "already_introduced_count": 0,
   "book_review_abstracts_missing": 0,
   "book_review_candidate_count": 0,
-  "checked_at_utc": "2026-12-31T21:28:42.336873+00:00",
+  "checked_at_utc": "2027-01-01T01:29:18.372735+00:00",
   "collected_on": "2027-01-01",
   "counts": {
     "checked": 167,
@@ -52,14 +52,14 @@
     "truncated": 0,
     "unresolved": 6
   },
-  "eligible_candidate_count": 31,
+  "eligible_candidate_count": 27,
   "excluded_older_publications_count": 0,
   "free_equal_targeted": {
-    "checked_at_utc": "2026-12-31T10:06:07.018428+00:00",
-    "collected_on": "2026-12-31",
+    "checked_at_utc": "2026-12-31T21:27:28.213484+00:00",
+    "collected_on": "2027-01-01",
     "coverage_status": "multiple_sources",
     "pending_count": 0,
-    "run_id": "52944929611"
+    "run_id": "53041029686"
   },
   "fresh_today_jst": true,
   "items": [
@@ -238,52 +238,6 @@
       ],
       "title": "BEQ volume 36 issue 3 Cover and Back matter",
       "url": "https://doi.org/10.1017/beq.2025.10091"
-    },
-    {
-      "abstract": "This Presidential Address argues that management science is already doing business ethics, because its operators, the modeling choices that turn a description of the world into a decision rule, carry normative premises while looking like neutral technique. They allocate burdens, set exchange rates between duties and profits, and shape agency. The article is a survey: it develops an “operator literacy” through five case-led questions about translation, exchange, slack, tails, and formation, each marking a way a model can cease to be answerable to those it binds, owing them a reason they could accept rather than an outcome they must absorb. It offers a shared vocabulary and an agenda, and works one adjudication, a broadly contractualist one, far enough to provoke rivals rather than settle the matter. Written for both the business ethics and management science communities, it aims to make collaboration between them more expected.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1017/beq.2026.10118"
-      ],
-      "abstract_review": "present_needs_content_review",
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Tae Wan Kim"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2026-12-29",
-      "date_source": "crossref_online",
-      "doi": "10.1017/beq.2026.10118",
-      "journal": "Business Ethics Quarterly",
-      "journal_id": "J058",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "publisher_doi_matched",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "doi_matched",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": true,
-      "publisher_doi_matched": true,
-      "publisher_evidence_url": "https://doi.org/10.1017/beq.2026.10118",
-      "publisher_online_date": "2026-12-29",
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1017/beq.2026.10118"
-      ],
-      "requires_manual_verification": false,
-      "source_dates": {
-        "crossref_created": "2026-12-29",
-        "crossref_online": "2026-12-29"
-      },
-      "sources": [
-        "crossref_created",
-        "crossref_online"
-      ],
-      "title": "What Counts as Business Ethics and Why Management Science Counts",
-      "url": "https://doi.org/10.1017/beq.2026.10118"
     },
     {
       "abstract": "//static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1052150X26101225/resource/name/firstPage-pdf-S1052150X26101225a.jpg",
@@ -729,48 +683,6 @@
       "url": "https://doi.org/10.1177/01914537261519312"
     },
     {
-      "abstract": "Abstract Wilhelm von Humboldt is mainly known, in the English-speaking world, as the author of The Limits of State Action (drafted in 1792 and originally published posthumously in 1851), which itself is widely regarded as a kind of political libertarian manifesto. In this paper, I scrutinise Humboldt’s complex account of individuality ( Eigentümlichkeit ), which builds the foundation of his political theory. I will argue that specifically his assumption that everyone has a preconceived and unattainable individual purpose, which they are supposed to actively materialise in their lives, leads to his minimal account of justified state action. I contrast Humbold’s theory of individuality with John Stuart Mill’s account, which leads to different political conclusions despite the superficial similarity due to their shared praise for free self-development. The contrast between the two models leads to more general conclusions about the need for political philosophy to discuss the good life of human beings.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1515/mopp-2026-0037"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "crossref_or_openalex_metadata",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Thomas Schramme"
-      ],
-      "crossref_online_date": "2026-12-31",
-      "crossref_subtype": "",
-      "date": "2026-12-31",
-      "date_source": "crossref_online",
-      "doi": "10.1515/mopp-2026-0037",
-      "first_seen_jst": "2027-01-01",
-      "journal": "Moral Philosophy and Politics",
-      "journal_id": "J041",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "crossref_published_online_only",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_doi_not_confirmed",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1515/mopp-2026-0037"
-      ],
-      "requires_manual_verification": true,
-      "source_dates": {
-        "crossref_online": "2026-12-31"
-      },
-      "sources": [
-        "crossref"
-      ],
-      "title": "Wilhelm von Humboldt’s Theory of Individuality (\n                    Eigentümlichkeit\n                    ) and Its Limitations",
-      "url": "https://doi.org/10.1515/mopp-2026-0037"
-    },
-    {
       "abstract": "The extraordinary success of recent Large Language Models (LLMs) on a diverse array of tasks has led to an explosion of scientific and philosophical theorizing aimed at explaining how they do what they do. Unfortunately, disagreement over fundamental theoretical issues has led to stalemate, with entrenched camps of LLM optimists and pessimists often committed to very different views of how these systems work. Overcoming stalemate requires agreement on fundamental questions, and the goal of this paper is to address one such question, namely: is LLM behavior driven partly by representation-based information processing of the sort implicated in biological cognition, or is it driven entirely by processes of memorization and stochastic table look-up? This is a question about what kind of algorithm LLMs implement, and the answer carries serious implications for higher level questions about whether these systems have beliefs, intentions, concepts, knowledge, and understanding. I argue that LLM behavior is partially driven by representation-based information processing, and then I describe and defend a series of practical techniques for investigating these representations and developing explanations on their basis. The resulting account provides a groundwork for future theorizing about language models and their successors.",
       "abstract_attempts": [
         "publisher:https://doi.org/10.3998/ergo.10324"
@@ -942,53 +854,6 @@
       "url": "https://doi.org/10.3998/ergo.9683"
     },
     {
-      "abstract": "This essay proposes a conception of dignity inspired by the social and political thought of John Stuart Mill. Millian dignity describes a process of psychological transformation shaped by pride, stoicism, egalitarian power, and excitement. These sensations cultivate self-reflective individuals whose sense of dignity emerges through dynamic interactions—not only with equals but also with diverse others—generating deeper political commitments to relational equality. By situating dignity as an ongoing process of emotional and moral self-cultivation, this Millian approach addresses limitations of contemporary Kantian and aristocratic accounts. Yet it also critically engages Mill’s problematic assumptions about civilization, perfectionism, and global applicability, demonstrating both the strengths and weaknesses of a Millian understanding of dignity.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1086/743917",
-        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743917",
-        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743917",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Manu Samnotra"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2027-01-01",
-      "date_source": "crossref",
-      "doi": "10.1086/743917",
-      "first_seen_jst": "2026-10-30",
-      "journal": "Polity",
-      "journal_id": "J033",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1086/743917",
-        "https://www.journals.uchicago.edu/doi/full/10.1086/743917",
-        "https://www.journals.uchicago.edu/doi/abs/10.1086/743917"
-      ],
-      "requires_manual_verification": true,
-      "source_dates": {
-        "crossref": "2027-01-01"
-      },
-      "sources": [
-        "crossref"
-      ],
-      "title": "Millian Dignity: Flourishing and Equality",
-      "url": "https://doi.org/10.1086/743917"
-    },
-    {
       "abstract": "",
       "abstract_attempts": [
         "publisher:https://doi.org/10.1086/743919",
@@ -1040,11 +905,10 @@
       "abstract_attempts": [
         "publisher:https://doi.org/10.1086/743920",
         "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/743920",
-        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743920",
-        "openalex_doi"
+        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/743920"
       ],
       "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
+      "abstract_source": "crossref_or_openalex_metadata",
       "already_introduced": false,
       "article_type_guess": "research_candidate_unverified",
       "authors": [
@@ -1128,53 +992,6 @@
       ],
       "title": "Spatial Injustice and Political Placemaking in Slavery’s Wake",
       "url": "https://doi.org/10.1086/744067"
-    },
-    {
-      "abstract": "This paper examines Marx’s argument concerning national debt and the state. Marx thought national debt a central lever of primitive accumulation, and he saw it as a force that had not only served to create the conditions for the rise of capitalism, but also as something that would ultimately cause the dissolution of the state itself. The article places Marx’s account of state finance in the tradition of anti-financial writings, and particularly of eighteenth-century republican denunciations of finance. Republican critics of finance feared the power it would accord to central authorities, just as they feared the fictitious and imaginary nature of such speculative wealth. Marx understood better than many eighteenth-century critics of finance the dual role that national debt played, both strengthening the state (by affording it the capacity to pay for outsized military power) and weakening it (by subjecting it to the rule of financiers). His was thus an extremely insightful account of the paradoxical power of national finance. However, when he began to consider the ways in which a post-capitalist collectivity would be organized, his thought tended to fall back into the types of anti-financial rhetoric that was so central to eighteenth-century republican writers. The paper concludes by suggesting the need for a radical rethinking of the relationship between collective agency and collective debt.",
-      "abstract_attempts": [
-        "publisher:https://doi.org/10.1086/744068",
-        "publisher:https://www.journals.uchicago.edu/doi/full/10.1086/744068",
-        "publisher:https://www.journals.uchicago.edu/doi/abs/10.1086/744068",
-        "openalex_doi"
-      ],
-      "abstract_review_status": "present_needs_content_review",
-      "abstract_source": "openalex",
-      "already_introduced": false,
-      "article_type_guess": "research_candidate_unverified",
-      "authors": [
-        "Robert Sparling"
-      ],
-      "crossref_online_date": null,
-      "crossref_subtype": "",
-      "date": "2027-01-01",
-      "date_source": "crossref",
-      "doi": "10.1086/744068",
-      "first_seen_jst": "2026-10-30",
-      "journal": "Polity",
-      "journal_id": "J033",
-      "origin": "crossref",
-      "previously_published_by_publisher": false,
-      "publication_date_evidence_level": "unconfirmed",
-      "publication_date_is_api_candidate": true,
-      "publisher_check_status": "publisher_request_failed_HTTPError",
-      "publisher_date_conflict": false,
-      "publisher_date_verified_in_window": false,
-      "publisher_doi_matched": false,
-      "publisher_online_date": null,
-      "publisher_pages_attempted": [
-        "https://doi.org/10.1086/744068",
-        "https://www.journals.uchicago.edu/doi/full/10.1086/744068",
-        "https://www.journals.uchicago.edu/doi/abs/10.1086/744068"
-      ],
-      "requires_manual_verification": true,
-      "source_dates": {
-        "crossref": "2027-01-01"
-      },
-      "sources": [
-        "crossref"
-      ],
-      "title": "“As With the Stroke of an Enchanter’s Wand”: Marx on National Debt and the State",
-      "url": "https://doi.org/10.1086/744068"
     },
     {
       "abstract": "",
@@ -1451,14 +1268,14 @@
     "truncated": 0,
     "unresolved": 0
   },
-  "political_backlog_unverified_count": 14,
+  "political_backlog_unverified_count": 13,
   "publisher_first_online_date_conflict_count": 0,
-  "publisher_first_online_in_window_verified_count": 5,
-  "raw_candidate_count": 31,
-  "research_candidate_abstracts_available": 17,
+  "publisher_first_online_in_window_verified_count": 4,
+  "raw_candidate_count": 27,
+  "research_candidate_abstracts_available": 13,
   "research_candidate_abstracts_missing": 13,
   "research_candidate_suspect_abstracts": 3,
-  "research_candidate_unverified_count": 30,
+  "research_candidate_unverified_count": 26,
   "warning": "Machine-discovered candidates, NOT verified First View research papers. Only explicit publisher online-date metadata tied to matching DOI counts as date verification.",
   "window_end_jst": "2027-01-01",
   "window_start_jst": "2026-12-25"

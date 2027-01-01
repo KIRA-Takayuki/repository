@@ -1,141 +1,28 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
     {
-      "abstract": "Abstract A persistent ambition in artificial intelligence research holds that large language models (LLMs) will eventually become embodied—through attachment to robots, augmentation with multimodal sensors, integration into vision–language–action architectures, or sheer scale until grounding emerges from training data. This ambition rests on a misunderstanding of embodiment. Embodiment is a constitutive condition of being a self-producing, self-maintaining living system whose continued existence is genuinely at stake in its couplings with the environment. Adding sensors, actuators, or physical instantiation to a computational substrate yields engineered coupling, which is something else entirely. We identify five conditions that any genuinely embodied system must satisfy—autopoietic closure, precariousness, constructive self-determination, intrinsic temporality, and mereological closure—and show that no computational artifact can satisfy any of them, let alone all five. The barrier is categorical incompatibility: the same property that makes a system computational (heteronomous design and maintenance through external specification) is the property that precludes it from being embodied. Coupling artifacts to environments through transducers achieves engineered interaction. Having a body and being a body are different conditions. We close by examining why the embodiment-equivalence claim persists despite its categorical impossibility, and by arguing that the confusion sustains two harms—overselling AI systems for tasks they cannot perform, and misdirecting public concern toward speculative futures while the actual harms of deployed systems accumulate without being addressed. Clarifying the categorical distinction is a precondition for taking the genuine stakes of AI deployment seriously rather than as a philosophical aside.",
-      "abstract_review": "present_needs_content_review",
+      "abstract": "",
+      "abstract_review": "missing",
       "authors": [
-        "Madhur Mangalam"
+        "Christophe Pettiti"
       ],
-      "date": "2026-10-14",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11023-026-09804-w",
-      "journal": "Minds and Machines",
-      "journal_id": "J152",
+      "date": "2026-10-13",
+      "date_source": "crossref",
+      "doi": "10.3917/rtdh.148.1164",
+      "journal": "Revue trimestrielle des droits de l'Homme",
+      "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
       "origin": "crossref",
       "source_dates": {
-        "crossref": "2026-10-14",
-        "crossref_online": "2026-10-14",
-        "openalex": "2026-10-14"
+        "crossref": "2026-10-13",
+        "openalex": "2026-10-13"
       },
       "sources": [
         "crossref",
-        "crossref_online",
         "openalex"
       ],
-      "title": "Why Large Language Models will Never be Embodied: A Categorical, Not Engineering, Impossibility",
-      "url": "https://doi.org/10.1007/s11023-026-09804-w"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Luc Théry",
-        "Marion Larché"
-      ],
-      "date": "2026-10-13",
-      "date_source": "openalex",
-      "doi": "10.3917/rtdh.148.1177",
-      "journal": "Revue trimestrielle des droits de l Homme",
-      "journal_id": "J139",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Revue des revues",
-      "url": "https://doi.org/10.3917/rtdh.148.1177"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Xavier Miny"
-      ],
-      "date": "2026-10-13",
-      "date_source": "openalex",
-      "doi": "10.3917/rtdh.148.1172",
-      "journal": "Revue trimestrielle des droits de l Homme",
-      "journal_id": "J139",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Bruno Colmant, Donald Trump – Le spectre d’un fascisme numérique , Anthemis, Bruxelles, 2025, 164 p.",
-      "url": "https://doi.org/10.3917/rtdh.148.1172"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Christophe Pettiti"
-      ],
-      "date": "2026-10-13",
-      "date_source": "openalex",
-      "doi": "10.3917/rtdh.148.1170",
-      "journal": "Revue trimestrielle des droits de l Homme",
-      "journal_id": "J139",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Alain Garay, Le cyberharcèlement politique contre la démocratie , Les éditions du Cerf, Paris, mars 2026, 278 p.",
-      "url": "https://doi.org/10.3917/rtdh.148.1170"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Géraldine Rosoux"
-      ],
-      "date": "2026-10-13",
-      "date_source": "openalex",
-      "doi": "10.3917/rtdh.148.1167",
-      "journal": "Revue trimestrielle des droits de l Homme",
-      "journal_id": "J139",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Pierre de Bandt, Tatiana Ghysels, Arnaud Jansen et Yves Poullet (coord.), L’État de droit en question – Fondements, enjeux et perspectives européennes , Anthemis, Bruxelles, 2025, 279 p.",
-      "url": "https://doi.org/10.3917/rtdh.148.1167"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Christophe Pettiti"
-      ],
-      "date": "2026-10-13",
-      "date_source": "openalex",
-      "doi": "10.3917/rtdh.148.1164",
-      "journal": "Revue trimestrielle des droits de l Homme",
-      "journal_id": "J139",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-13"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Stéphanie Hennette Vauchez et Antoine Vauchez, Des juges bien trop sages. Qui protège encore nos libertés ? , coll. « La couleur des idées », Éditions du Seuil, Paris, septembre 2025, 333 p.",
+      "title": "Stéphanie Hennette Vauchez et Antoine Vauchez, Des juges bien trop sages. Qui protège encore nos libertés ? , coll. « La couleur des idées », Éditions du Seuil, Paris, septembre 2025, 333 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1164"
     },
     {
@@ -145,19 +32,21 @@
         "Christophe Pettiti"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1161",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Véronique Champeil-Desplats, Nicole Questiaux, Femme d’un siècle – Entretien , coll. « Les sens du droit », Lefebvre Dalloz, Paris, mai 2025, 104 p.",
+      "title": "Véronique Champeil-Desplats, Nicole Questiaux, Femme d’un siècle – Entretien , coll. « Les sens du droit », Lefebvre Dalloz, Paris, mai 2025, 104 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1161"
     },
     {
@@ -167,19 +56,21 @@
         "Christophe Pettiti"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1160",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Emmanuel Decaux, Les grands discours de René Cassin , coll. « À savoir », Dalloz, Paris, mars 2026, 306 p.",
+      "title": "Emmanuel Decaux, Les grands discours de René Cassin , coll. « À savoir », Dalloz, Paris, mars 2026, 306 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1160"
     },
     {
@@ -189,19 +80,21 @@
         "Géraldine Rosoux"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1157",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Luc Weitzel et Fabrice Picod (dir.), Les abus de droits fondamentaux européens , Larcier-Intersentia Luxembourg, Windhof, 2025, 151 p.",
+      "title": "Luc Weitzel et Fabrice Picod (dir.), Les abus de droits fondamentaux européens , Larcier-Intersentia Luxembourg, Windhof, 2025, 151 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1157"
     },
     {
@@ -211,19 +104,21 @@
         "Géraldine Rosoux"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1153",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Mustapha Afroukh, Emmanuel Decaux, Marion Larché, Christophe Pettiti et Sébastien Touzé (dir.), La France et la Convention européenne des droits de l’homme, 75 ans après : rétrospectives et enjeux futurs , Actes de la 4 e Journée Paul Tavernier, 11 septembre 2025, coll. « Publications de l’Institut International des Droits de l’Homme », n° 61, Pedone, Paris, 2026, 238 p.",
+      "title": "Mustapha Afroukh, Emmanuel Decaux, Marion Larché, Christophe Pettiti et Sébastien Touzé (dir.), La France et la Convention européenne des droits de l’homme, 75 ans après : rétrospectives et enjeux futurs , Actes de la 4 e  Journée Paul Tavernier, 11 septembre 2025, coll. « Publications de l’Institut International des Droits de l’Homme », n° 61, Pedone, Paris, 2026, 238 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1153"
     },
     {
@@ -233,19 +128,21 @@
         "V. Martin-Schmets"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1150",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Jean-Aymeric Marot, Une analyse prospective du droit applicable aux techniques d’édition du génome humain , Legitech, Bertrange, septembre 2025, 406 p.",
+      "title": "Jean-Aymeric Marot, Une analyse prospective du droit applicable aux techniques d’édition du génome humain , Legitech, Bertrange, septembre 2025, 406 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1150"
     },
     {
@@ -255,41 +152,45 @@
         "Laurence Vancrayebeck"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1147",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Yoann Nabat, Fichiers de police et de justice et libertés fondamentales , coll. « Bibliothèque des thèses », Mare & Martin, Paris, 2025, 802 p.",
+      "title": "Yoann Nabat, Fichiers de police et de justice et libertés fondamentales , coll. « Bibliothèque des thèses », Mare & Martin, Paris, 2025, 802 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1147"
     },
     {
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Élisabeth Lambert"
+        "Elisabeth Lambert"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1146",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Touwendé Roland Ouedraogo, Le droit humain à un environnement sain en droit international. Analyse à la lumière de la pratique des États africains , coll. « Mondialisation et droit international », Bruylant, Bruxelles, décembre 2025, 550 p.",
+      "title": "Touwendé Roland Ouedraogo, Le droit humain à un environnement sain en droit international. Analyse à la lumière de la pratique des États africains , coll. « Mondialisation et droit international », Bruylant, Bruxelles, décembre 2025, 550 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1146"
     },
     {
@@ -299,19 +200,21 @@
         "Marta Torre-Schaub"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1143",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Matthias Petel, Les droits humains au cœur des procès climatiques – Judiciarisation de la contestation écologique , Larcier-Intersentia, Bruxelles, 2026, 383 p.",
+      "title": "Matthias Petel, Les droits humains au cœur des procès climatiques – Judiciarisation de la contestation écologique , Larcier-Intersentia, Bruxelles, 2026, 383 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1143"
     },
     {
@@ -321,41 +224,45 @@
         "Mustapha Afroukh"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1139",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Michel Levinet, Réfléchir sur les droits et libertés ? , 2 e éd., coll. « Droit & Justice », n° 123, Anthemis, Limal, 2025, 632 p.",
+      "title": "Michel Levinet, Réfléchir sur les droits et libertés ? , 2 e  éd., coll. « Droit & Justice », n° 123, Anthemis, Limal, 2025, 632 p.",
       "url": "https://doi.org/10.3917/rtdh.148.1139"
     },
     {
       "abstract": "Cette note analyse l’arrêt Gondert c. Allemagne à la lumière du mécanisme du renvoi préjudiciel. Elle met en évidence que, tout en réaffirmant et en précisant l’exigence de motivation du refus de renvoi, la Cour européenne des droits de l’homme adopte une approche marquée par une certaine prudence, qui tend à articuler protection conventionnelle et particularité du droit de l’Union. L’étude souligne les tensions persistantes entre cette solution et la « grammaire profonde » du mécanisme du renvoi préjudiciel telle qu’elle est élaborée par la Cour de justice, tout en montrant qu’elle s’inscrit dans un mouvement plus large de structuration d’un dialogue juridictionnel européen, parfois pensé sous les traits d’une « politique de l’amitié » encore inachevée.",
       "abstract_review": "present_needs_content_review",
       "authors": [
-        "Thomas ESCACH‐DUBOURG"
+        "Thomas Escach-Dubourg"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1115",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Le renvoi préjudiciel à l’épreuve du silence et de l’« amitié »",
+      "title": "Le renvoi préjudiciel à l’épreuve du silence et de l’« amitié »",
       "url": "https://doi.org/10.3917/rtdh.148.1115"
     },
     {
@@ -365,19 +272,21 @@
         "Alexandre Palanco"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1097",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "La liberté d’expression des magistrats sur Internet : quelle figure du juge face aux menaces sur l’État de droit ?",
+      "title": "La liberté d’expression des magistrats sur Internet : quelle figure du juge face aux menaces sur l’État de droit ?",
       "url": "https://doi.org/10.3917/rtdh.148.1097"
     },
     {
@@ -387,16 +296,18 @@
         "Xavier Bioy"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1079",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
       "title": "L’interdiction absolue de fumer en prison emporte violation de la Convention européenne des droits de l’homme",
@@ -410,19 +321,21 @@
         "Alain Berenboom"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.1063",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "L’arrêt Real Madrid : l’exception d’ordre public face aux procédures-bâillons ?",
+      "title": "L’arrêt Real Madrid  : l’exception d’ordre public face aux procédures-bâillons ?",
       "url": "https://doi.org/10.3917/rtdh.148.1063"
     },
     {
@@ -430,19 +343,21 @@
       "abstract_review": "present_needs_content_review",
       "authors": [
         "Laurence Burgorgue-Larsen",
-        "Muriel Sognigbé-Sangbana"
+        "Muriel Sognigbe-Sangbana"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.0995",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
       "title": "Chronique de jurisprudence de la Cour africaine des droits de l’homme et des peuples (2025)",
@@ -455,16 +370,18 @@
         "Lorraine Dumont"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.0967",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
       "title": "Les droits et libertés des minorités sexuelles en droit international des droits humains",
@@ -477,19 +394,21 @@
         "Marc Bossuyt"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.0943",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Le système européen de transfert des demandeurs d’asile dans le cadre du règlement de Dublin est-il soutenable ?",
+      "title": "Le système européen de transfert des demandeurs d’asile dans le cadre du règlement de Dublin est-il soutenable ?",
       "url": "https://doi.org/10.3917/rtdh.148.0943"
     },
     {
@@ -499,19 +418,21 @@
         "Maya Hertig Randall"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.0921",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
-      "title": "Le droit à la liberté de réunion pacifique : entre principes démocratiques et impératifs sécuritaires",
+      "title": "Le droit à la liberté de réunion pacifique : entre principes démocratiques et impératifs sécuritaires",
       "url": "https://doi.org/10.3917/rtdh.148.0921"
     },
     {
@@ -521,16 +442,18 @@
         "Sébastien Touzé"
       ],
       "date": "2026-10-13",
-      "date_source": "openalex",
+      "date_source": "crossref",
       "doi": "10.3917/rtdh.148.0893",
-      "journal": "Revue trimestrielle des droits de l Homme",
+      "journal": "Revue trimestrielle des droits de l'Homme",
       "journal_id": "J139",
       "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
+      "origin": "crossref",
       "source_dates": {
+        "crossref": "2026-10-13",
         "openalex": "2026-10-13"
       },
       "sources": [
+        "crossref",
         "openalex"
       ],
       "title": "Le climat comme condition d’effectivité des droits de l’homme. Du contentieux des atteintes à la garantie des conditions d’existence",
@@ -950,7 +873,142 @@
       ],
       "title": "The just price: a market-process account",
       "url": "https://doi.org/10.1017/s0266267126100844"
+    },
+    {
+      "abstract": "The traditional protagonists of the Age of Revolution cast their pursuit of freedom as struggle against slavery. 1 They spoke metaphorically. Yet this was also an age of revolt against chattel slavery: the Haitian Revolution was the forceful epicenter of a wider struggle across the Americas that achieved abolition in its time, but still continues to this day in pursuit of the dreams of those who yearned to be free of the master's yoke. John Christman's compelling point of departure in Reconceiving Freedom from the Shadows of Slavery is that political philosophers and theorists have much to learn about the nature of freedom from those who were actually enslaved and fought to be free. Taking his philosophical cue primarily from formerly enslaved Black American abolitionists including Frederick Douglass and Harriet Jacobs, Christman claims that the fundamental form of freedom that the enslaved sought was the ability to pursue a meaningful life. When Frederick Douglass declared, in My Bondage and My Freedom, that it was slavery itself, and not its \"mere incidents,\" that he hated, he did not simply mean that he hated being subject to the arbitrary will of others; he meant that hated that, in his dominated condition, he was deprived of the ability to make a life that mattered to him on his own terms. 2 In part I (chapters 1 and 2), Christman lays out his project's method. Reconceiving Liberty is a project of nonideal theory in the sense that it seeks to articulate a conception of liberty grounded in people's concrete interests, in the actual conditions in which they are situated. To grasp what freedom meant for the enslaved requires understanding what it was like to be enslaved. For example,",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Philip Yaure"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1017/s0034670526101314",
+      "journal": "The Review of Politics",
+      "journal_id": "J050",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "John Christman: Reconceiving Freedom from the Shadows of Slavery: Liberty in a Nonideal World. (Cambridge: Cambridge University Press, 2025. Pp. ix + 255.)",
+      "url": "https://doi.org/10.1017/s0034670526101314"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Anthony Alfieri",
+        "Alina Ball",
+        "Susan Carle"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1017/lsi.2026.10165",
+      "journal": "Law &amp; Social Inquiry",
+      "journal_id": "J167",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Social Movement Lawyering in Unequal Cities: Reimagining Economic Justice",
+      "url": "https://doi.org/10.1017/lsi.2026.10165"
+    },
+    {
+      "abstract": "Abstract Quassim Cassam’s obstructivism characterises epistemic vice as any blameworthy or otherwise reprehensible character trait, attitude, or way of thinking that systematically obstructs the acquisition, retention, or dissemination of knowledge. I argue, contra a defensible common-sense reading of obstructivism, that the view, as stated, is committed to treating all systematic knowledge-obstructions as vice-relevant regardless of the value of the knowledge obstructed, a commitment which yields clear counterexamples. The paper does not attribute this commitment to Cassam as his fully settled position. Rather, I take his official definition at face value and show that it is in tension with several scattered passages in which he himself, without theorising it, relies on an unanalysed value-tiering of knowledge. I propose two friendly amendments. First, I distinguish weighty from insignificant knowledge along Pritchard’s lines, grounding the distinction in the criterion of substantive cognitive contact with reality. Second, I refine the systematicity condition. A trait systematically obstructs knowledge only if it reliably does so across the normal range of epistemic environments at the level of the trait rather than at the level of outcomes in pathological conditions. With these two refinements in place, dispositions towards motivated ignorance, properly characterised as stable traits or attitudes rather than isolated choices, can be epistemically neutral or beneficial when they obstruct only insignificant knowledge while preserving the agent’s capacity for weighty knowledge. The second refinement is underpinned by a teleological-functional criterion of environmental normality, anchored in Sosa’s competence-as-disposition framing. I conclude by offering a refined statement of obstructivism that accommodates these distinctions while preserving Cassam’s core insight.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Gerry Dunne"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2026.10149",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Ameliorating Obstructivism: Low-Grade Knowledge and Motivated Ignorance",
+      "url": "https://doi.org/10.1017/epi.2026.10149"
+    },
+    {
+      "abstract": "Abstract The phrase ‘do your own research,’ popular among fringe theorists, has been criticized for encouraging audiences not to defer to the experts. However, it also encourages the listener not to defer to the speaker either. Why do fringe theorists make confident assertions and then tell their audience not to take their word for it? I argue that telling your audience to do their own research can serve several functions for speakers with low credibility. First, it can function as an epistemic virtue signal, raising the speaker’s credibility with the audience. Second, if the fringe theorist can direct their audience’s research so they appear to independently find evidence that confirms the fringe view, that evidence will have greater probative force than it would if the fringe theorist provided it directly. Fringe theorists may tell their audience to do their own research to foster the illusion of independence while, in fact, the fringe theorist has intentionally or unintentionally directed the audience’s inquiry to confirm the fringe view.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ava Geenen"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2026.10145",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Doing Your Own Research and the Illusion of Independence",
+      "url": "https://doi.org/10.1017/epi.2026.10145"
+    },
+    {
+      "abstract": "Abstract Miranda Fricker articulates the notion of incidental hermeneutical injustice (HI) and invokes the case of Joe Rose from the novel Enduring Love to illustrate it. Critics have objected that incidental hermeneutical injustice as described by Fricker sits uneasily with her choice of Joe Rose as its central illustration. We claim that this reveals a key problem at the heart of any attempt to make sense of incidental HI: it seems difficult to reconcile the point that a victim of incidental HI is hermeneutically marginalised , as required by Fricker’s definition of HI, with their privileged social standing, which is implied by the incidental nature of the HI to which they allegedly fall victim. We call this the problem of incidental marginalisation . Clanchy circumvents this problem by significantly revising Fricker’s original account, but, we argue, at the expense of the plausible idea that HI is an injustice . We explain how supplementing Fricker’s original account with overlooked resources which Fricker herself provides can resolve the problem of incidental marginalisation, yielding a coherent, useful and defensible notion of incidental hermeneutical injustice that preserves the key ideas of Fricker’s original definition.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Federico Luzzi",
+        "Aidan McGlynn"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2026.10136",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "crossref_online": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Making Sense of Incidental Hermeneutical Injustice: The Problem of Incidental Marginalisation",
+      "url": "https://doi.org/10.1017/epi.2026.10136"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

@@ -1,146 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "Abstract The hypothesis of extended cognition has reshaped our understanding of human mind as fluid and without fixed boundaries: certain suitably integrated technologies can become proper parts of the cognitive machinery that realises our thinking, memory, and problem-solving abilities. This paper zooms in on how the extension relation changes, when instead of a passive tool like a notebook the extension is actualised with AI technology. “AI-extenders” learn from each user’s habits and needs, and they adapt their responses over time. This process allows AI-extenders to integrate directly into daily thinking routines. Besides everyday use, they can be used for therapeutic purposes, such as for people suffering from Alzheimer’s. At the same time, they may undermine our mental autonomy through subtle manipulation. Even if AI-extenders meet the criteria for genuine cognitive extension, this ontological claim doesn’t settle the normative question of what we ought to do about it. The ethical risks they pose may give us reason to take practical measures to decouple the extended system.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Pii Telakivi"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-12",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05831-3",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-12",
-        "crossref_online": "2026-10-12",
-        "openalex": "2026-10-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Living with AI-extenders: ethical challenges to mental autonomy",
-      "url": "https://doi.org/10.1007/s11229-026-05831-3"
-    },
-    {
-      "abstract": "Abstract In this paper, I argue that we have epistemic obligations towards the doxastic attitudes of others. My point of departure will be an underappreciated response by Matthew Chrisman (2008, 2020) to the voluntarism puzzle about epistemic deontology. He argues that there are true epistemic oughts concerning our doxastic attitudes that don’t require voluntary control, namely evaluative epistemic oughts. However, Chrisman also points out that evaluative oughts can imply prescriptive obligations. Which ones? My unorthodox claim will be that a central candidate for such implied epistemic obligations concerns how third parties ought to interact with the beliefs of individual believers. I will then motivate and give an account of these interpersonal obligations by taking inspiration from legal theory, where structurally analogous obligations are well studied and have been systematically codified.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Roman Heil"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-12",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05830-4",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-12",
-        "crossref_online": "2026-10-12",
-        "openalex": "2026-10-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Interpersonal doxastic obligations",
-      "url": "https://doi.org/10.1007/s11229-026-05830-4"
-    },
-    {
-      "abstract": "Abstract This essay is about a variety of action errors I call “Mistaken Actions” and a puzzle they pose for Causal Theories of Action. I begin with Davidson’s version of the Causal Theory and pose the puzzle as a dilemma: if his theory explains what makes a mistaken action mistaken, then it can’t explain what makes it intentional; and if his theory explains what makes a mistaken action intentional, then it can’t explain what makes it mistaken. I then propose three ways in which more recent Causal Guidance Theories may be able to resolve the dilemma but argue that none yield a definitive solution.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Alison A. Springle"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-12",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11098-026-02609-8",
-      "journal": "Philosophical Studies",
-      "journal_id": "J100",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-12",
-        "crossref_online": "2026-10-12",
-        "openalex": "2026-10-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Mistaken actions: Davidson’s enduring dilemma",
-      "url": "https://doi.org/10.1007/s11098-026-02609-8"
-    },
-    {
-      "abstract": "Abstract Floridi’s Certainty–Scope Conjecture holds that no artificial intelligence system can be simultaneously reliable on every input and broad enough to cover the full richness of unstructured data: reliability and breadth are in structural tension, imposed by the finite information-processing capacity of any mechanism implementing intelligence. The Conjecture has until now been a philosophical thesis without a proof. This article supplies one in the finite-classification regime—the simplest non-trivial setting in which the Conjecture admits an exact statement, a sharp converse, and a matching achievability result—and is the discrete half of a coordinated diptych whose continuous companion proves a matching rate–distortion converse for non-finite semantic spaces. The technical machinery is classical: taking certainty to be Bayes-optimal accuracy and scope to be the class count n , a Fano-type argument yields a converse binding certainty and scope against mechanism capacity, with the n -ary symmetric channel attaining the exact certainty form with equality; the simplified explicit upper bound has asymptotic slack $$\\ln 2/\\ln n$$ on the certainty scale. Six structural extensions carry the philosophical weight. Multi-task composition compounds scope multiplicatively, so joint certainty decays as O (1/ T ); fixed-bandwidth side information yields vanishing gains; static post-processing of the mechanism’s output adds zero augmented capacity, placing chain-of-thought (so idealised) on the wrong side of the bound; sequential tool use requires logarithmically growing query counts; routing does not lift the local constraint; and context-wise feasibility need not compose into global feasibility. A synthetic bottleneck experiment illustrates the bound’s bite, with an analytical account of harder regimes via the Bhattacharyya bound. The diptych’s discrete-side engagement with Lissack, Immediato, and Watson and Sterkenburg is recorded.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Yiyang Jia",
-        "Alberto Messina",
-        "Luciano Floridi"
-      ],
-      "date": "2026-10-12",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11023-026-09796-7",
-      "journal": "Minds and Machines",
-      "journal_id": "J152",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-12",
-        "crossref_online": "2026-10-12",
-        "openalex": "2026-10-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "A Limit of AI, I: A Discrete Information-Theoretic Proof of the Certainty–Scope Conjecture",
-      "url": "https://doi.org/10.1007/s11023-026-09796-7"
-    },
-    {
-      "abstract": "Statute retrieval is essential for legal assistance and judicial decision support, yet real-world legal queries are often implicit, multi-issue, and expressed in colloquial or underspecified forms. These characteristics make it difficult for conventional retrieval-augmented generation pipelines to recover the statutory elements required for accurate retrieval. Dense retrievers focus primarily on the literal surface form of the query, whereas lightweight rerankers lack the legal-reasoning capacity needed to assess statutory applicability. We present LegalMALR, a retrieval framework that integrates a Multi-Agent Query Understanding System (MAS) with a zero-shot large-language-model-based reranking module (LLM Reranker). MAS generates diverse, legally grounded reformulations and conducts iterative dense retrieval to broaden candidate coverage. To stabilise the stochastic behaviour of LLM-generated rewrites, we optimise a unified MAS policy using Generalized Reinforcement Policy Optimization(GRPO). The accumulated candidate set is subsequently evaluated by the LLM Reranker, which performs natural-language legal reasoning to produce the final ranking. We further construct CSAID, a dataset of 118 difficult Chinese legal queries annotated with multiple statutory labels, and evaluate LegalMALR on both CSAID and the public STARD benchmark. Experiments show that LegalMALR substantially outperforms strong Retrieval-augmented generation(RAG) baselines in both in-distribution and out-of-distribution settings, demonstrating the effectiveness of combining multi-perspective query interpretation, reinforcement-based policy optimisation, and large-model reranking for statute retrieval.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Yunhan Li",
-        "Mingjie Xie",
-        "Gaoli Kang",
-        "Zihan Gong",
-        "Gengshen Wu",
-        "Min Yang"
-      ],
-      "date": "2026-10-12",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s10506-026-09541-6",
-      "journal": "Artificial Intelligence and Law",
-      "journal_id": "J022",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-12",
-        "crossref_online": "2026-10-12",
-        "openalex": "2026-10-12"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval",
-      "url": "https://doi.org/10.1007/s10506-026-09541-6"
-    },
     {
       "abstract": "ABSTRACT The aim of this paper is to investigate the justification of what I call policial obligation , a standing pro tanto moral obligation to obey police directives. I examine the philosophical importance of different theories of political obligation for the case of policing and argue that, in the United States, there are strong reasons to doubt that there is such an obligation.",
       "abstract_review": "present_needs_content_review",
@@ -1087,7 +947,142 @@
       ],
       "title": "Deep Learning Discovery Algorithms in High-Energy Physics and the Conflict Between Model-Independence and Robustness",
       "url": "https://doi.org/10.1007/s10670-026-01179-9"
+    },
+    {
+      "abstract": "ABSTRACT Sameer Bajaj and Thomas Christiano have provided a new case for a duty to vote grounded in moral equality, arguing that only voting promotes justice in a holistic way. Bajaj and Christiano contend that their argument overcomes what Jason Brennan has called the particularity problem – they allegedly show that voting is not merely one of many alternative ways to discharge some underlying moral duty, but rather that voting is special in some respect that makes it obligatory. We argue that Bajaj and Christiano have not established a duty to vote. We review various specifications of the duty to holistically promote justice and conclude that each of these specifications either yields implausible implications or allows that the duty can be met without voting. Lastly, their view does not adequately account for a moral division of labor, whereby some individuals specialize in activities other than voting and other individuals specialize in promoting political goods.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Jason Brennan",
+        "Christopher Freiman"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-09",
+      "date_source": "crossref_online",
+      "doi": "10.1002/japp.70136",
+      "journal": "Journal of Applied Philosophy",
+      "journal_id": "J053",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-09",
+        "crossref_online": "2026-10-09",
+        "openalex": "2026-10-09"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Does Moral Equality Imply a Duty to Vote?",
+      "url": "https://doi.org/10.1002/japp.70136"
+    },
+    {
+      "abstract": "In recent years, feminist politics have faced a renewed reactionary backlash. Drawing on Jilly Boyce Kay's articulation of the ‘femosphere’ and Asa Seresin's ‘heteropessimism’ as key theoretical frameworks, we explore how women in the femosphere advance reactionary politics by promoting bioessentialism, political fatalism, and neoliberal ideology. To do so, we explore the contours of ‘dark femininity,’ a digital feminine aesthetic blending femme-fatale imagery with advice promising women romantic and financial success if they ‘tap into’ their ‘dark side’ to attract a ‘high-value’ man. Using a critical thematic analysis of 1946 Instagram posts from a prominent (yet anonymous) dark feminine influencer, we investigate how this influencer participates in, and advances, gender regulation, heteropessimism, and neoliberal ideology in backlash times. We argue that the dark feminine influencer's aesthetics and discourse reveal mediated anger about heterosexual relationships but submit to the fatalistic belief, just like her manosphere counterparts, that heterosexual culture is beyond repair and must therefore be gamified and ‘beat.’ In closing, we propose hetero respair as an alternative social imaginary and political project that offers a caring, hopeful vision for heteroculture.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Meaghan Furlano",
+        "Emma Cowley"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1177/14647001261492095",
+      "journal": "Feminist Theory",
+      "journal_id": "J074",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Reactionary aesthetics and the politics of dark femininity",
+      "url": "https://doi.org/10.1177/14647001261492095"
+    },
+    {
+      "abstract": "This article examines two recently released films, Showing Up (Kelly Reichardt, 2023) and Anatomy of a Fall (Justine Triet, 2023), and argues that they exemplify a discourse of women’s creativity that departs markedly from the one that has been dominant in both mainstream cinema and much contemporary fiction, which has been beholden, at least since the publication of Jenny Offill's 2014 novel Dept. of Speculation , to the figure of the “art monster.” Rather than reify and repeat this trope—which I position as at once understandably popular and politically regressive—Reichardt and Triet model a different and more forcefully feminist vision of women’s artmaking on screen, one that presumes a far less contested relationship between creative work and caretaking, by representing the artist-protagonists of both films as successfully pursuing their work in the midst of and alongside domestic tasks. Through close analyses of both films, I illustrate the particular aesthetic strategies each uses to insist on the compatibility—rather than catastrophic incommensurability—of professional ambition and personal obligation. The result, I argue, is cinematic portraits of the artist that are less indebted to the ostensibly progressive figurations of millennial fiction and recent Hollywood film than the radical theorizations of earlier generations of feminist writers including Natalia Ginzburg, Audre Lorde, and Toni Morrison. Showing Up and Anatomy of a Fall , then, contribute to a feminist tradition of imagining otherwise, attending to the material conditions of their characters’ creative lives while refusing to insist on their determinism.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Elizabeth Alsop"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1177/14647001261484118",
+      "journal": "Feminist Theory",
+      "journal_id": "J074",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "After the art monster: Imagining women's creativity otherwise",
+      "url": "https://doi.org/10.1177/14647001261484118"
+    },
+    {
+      "abstract": "International non-governmental organisations rely on nationally embedded affiliates to advance global norms, yet relationships between headquarters and national chapters sometimes end in organisational rupture. Why do nationally embedded affiliates shift from voice to exit? This article addresses this question through a comparative study of Transparência Brasil and Uruguay Transparente, two former chapters of Transparency International (TI). Drawing on interviews, document analysis and a Most Different Systems Design, it shows that despite operating in markedly different contexts, both chapters followed a similar trajectory: persistent tensions over organisational priorities, modes of action and internal governance gradually eroded loyalty, while the absence of effective mechanisms to mediate these differences led to the disaffiliation of both chapters from TI’s network. These findings contribute to debates on the governance of international non-governmental organisations by showing how unresolved tensions between global coordination and local autonomy can lead nationally embedded affiliates to shift from voice to exit.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Germán Bidegain",
+        "Fernanda Odilla"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1177/00323217261491641",
+      "journal": "Political Studies",
+      "journal_id": "J032",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Diffusing norms, facing friction: International non-governmental organisations and the struggle of global governance efforts",
+      "url": "https://doi.org/10.1177/00323217261491641"
+    },
+    {
+      "abstract": "We explore the effect of political symbols on mass attitudes and partisan identities under conditions of political polarization. Politicians are motivated to select visible, simple, and salient symbols to influence a target audience. Some of the most potent symbols may further polarize attitudes and affect. We test our expectations using the case of border security. Two decades of polls, national panel surveys, and original conjoint experiments in the United States suggest that border barriers have become increasingly partisan over time. A final survey experiment suggests a likely mechanism: exposure to a key symbol (here, a border wall) enhances strong Republican identifiers’ nationalist attitudes. Moreover, increasing the border wall’s salience bolsters ingroup feelings among moderate Republicans and reduces strong Republicans’ warmth for Democrats (the outgroup). Political symbols that divide respondents along salient identity lines contribute to polarization, sometimes creating sharp disagreements alongside consensus in American public opinion.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Beth A. Simmons",
+        "Lauren E. Pinson"
+      ],
+      "date": "2026-10-08",
+      "date_source": "crossref_online",
+      "doi": "10.1177/00323217261486588",
+      "journal": "Political Studies",
+      "journal_id": "J032",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-08",
+        "crossref_online": "2026-10-08",
+        "openalex": "2026-10-08"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Symbolism and polarization in American public opinion: The case of border security",
+      "url": "https://doi.org/10.1177/00323217261486588"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

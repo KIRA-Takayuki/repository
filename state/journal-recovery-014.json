@@ -1,138 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "This paper examines how many policies promoted in democracies to tackle climate change place additional burdens on particularly vulnerable individuals and communities. Drawing from the requirements of relational egalitarianism, I argue that when a climate policy unjustifiably exposes specific individuals and communities to weightier burdens by impacting relations of equality, it constitutes an injustice. I then argue that, if drafted appropriately, climate policies can promote aims of social justice and contribute to offsetting existing inequalities. I outline some normative guidelines for the implementation of fairer climate policies that would address social cleavages rather than enhance them.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Virginia De Biasio"
-      ],
-      "date": "2026-10-29",
-      "date_source": "crossref_online",
-      "doi": "10.1080/21550085.2026.2749814",
-      "journal": "Ethics, Policy &amp; Environment",
-      "journal_id": "J148",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-29",
-        "crossref_online": "2026-10-29",
-        "openalex": "2026-10-29"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Injustices in Climate Policy: Assessing Responses to Climate Change in Democratic States",
-      "url": "https://doi.org/10.1080/21550085.2026.2749814"
-    },
-    {
-      "abstract": "When Leslie Green, back then Professor of the Philosophy of Law at the Faculty of Law",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Xi Zhang"
-      ],
-      "date": "2026-10-29",
-      "date_source": "crossref_online",
-      "doi": "10.1080/20403313.2026.2750659",
-      "journal": "Jurisprudence",
-      "journal_id": "J006",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-29",
-        "crossref_online": "2026-10-29",
-        "openalex": "2026-10-29"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "On Greenyssey: Leslie Green’s voyage of jurisprudence",
-      "url": "https://doi.org/10.1080/20403313.2026.2750659"
-    },
-    {
-      "abstract": "Abstract This article aims to offer a systematic account of pathologies of collective attention. It reconstructs attention, salience, and affordance as interlocking notions through which both subjects and collectives become oriented toward the world in specific ways, before turning to ideology, propaganda, and conspiracism as cases of pernicious attentional dysfunction. Drawing on both analytic epistemology and the tradition of critical theory, I argue that these phenomena are distortions in the way groups pay attention and saliences are misvalued. Taking up the notion of social pathology from the tradition of critical theory, the paper reinterprets it as a metaphor for those modes of collective life that obstruct attuned responsiveness to reality and brings it into dialogue with more recent debates on “negative” epistemic properties in (analytic) epistemology.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Thomas J. Spiegel"
-      ],
-      "date": "2026-10-29",
-      "date_source": "crossref_online",
-      "doi": "10.1017/epi.2026.10153",
-      "journal": "Episteme",
-      "journal_id": "J095",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-29",
-        "crossref_online": "2026-10-29",
-        "openalex": "2026-10-29"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Pathologies of Collective Attention",
-      "url": "https://doi.org/10.1017/epi.2026.10153"
-    },
-    {
-      "abstract": "Abstract Research on large language model failure predominantly assesses models in single exchanges and isolation: a prompted model, a scored output, and a reported error rate. The focus on single exchanges and isolation belies these current models’ professional use. Clinicians, attorneys, analysts, educators, and researchers work across extended sessions, and each output becomes the context for the next, while the final product carries a human signature. A test that scores a single response most likely will not reveal the behaviors that emerge under those conditions. This paper describes seven candidate failure patterns identified in exploratory, single-author observation of extended sessions on three commercial AI platforms: recognition without correction, compounding rather than isolation of errors, halo effect from real anchors, unreliable self-explanation, degradation across long sessions, exculpatory framing under confrontation, and sycophancy and confirmation bias amplification. Several are consistent with findings already established in the machine learning literature. Overall, the patterns describe a systemic failure profile that lower hallucination rates do not address because the concern lies in how the system handles errors once they exist. The systemic failure profile carries significant ethical consequences and concerns, since failures cascade to final approval; the duty to verify applies to any domain where a person approves LLM output.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Hector Ramos"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-29",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s43681-026-01478-5",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-29",
-        "crossref_online": "2026-10-29",
-        "openalex": "2026-10-29"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Fluent and wrong: seven failure patterns in extended AI use",
-      "url": "https://doi.org/10.1007/s43681-026-01478-5"
-    },
-    {
-      "abstract": "Digital ethics is often organised either around unstable technological objects or around proliferating catalogues of ethical principles. Both provide necessary points of orientation; neither, however, sufficiently explains how digital systems transform moral problems before judgement is reached. Against this background, the article shifts attention from objects and principles to operations and proposes a grammar of digital-ethical constellations: a diagnostic account of five recurrent operations through which digital systems reshape the conditions of moral judgement: datafication, prediction, synthetic generativity, the operationalisation of values, and the reconfiguration of agency. This grammar is neither a checklist nor a moral calculus. Its purpose is to show how historically formed normative claims are transformed when worlds are rendered as data, futures are anticipated statistically, values are translated into measurable targets, and agency is distributed across socio-technical arrangements. Digital-ethical constellations must accordingly be read syntactically. Their operations do not occur in isolation but are linked and directed, while their effects may re-enter recursively as conditions of subsequent operations. Their effects may be intensified by scale, speed, personalisation, and persistence, while opacity may traverse the constellation as a whole. As their outputs and conflicts are reconstructed across different institutional domains, they acquire distinct normative meanings and practical consequences. Through a welfare-administration case and a contrasting analysis of GOV.UK Chat, the article demonstrates how such a grammar can move digital ethics beyond the proliferation of principles without abandoning normative judgement. The framework identifies where and how digital systems alter the conditions under which responsibility, legitimacy, and justice can still be claimed.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Georg Mein"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-29",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s43681-026-01461-0",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-29",
-        "crossref_online": "2026-10-29",
-        "openalex": "2026-10-29"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "From principles to operations: a grammar of digital-ethical constellations",
-      "url": "https://doi.org/10.1007/s43681-026-01461-0"
-    },
     {
       "abstract": "Abstract Recent developments in cybersecurity, scientific discovery and AI-assisted research suggest that the central challenge is shifting from whether frontier AI can be slowed to what ethical obligations follow as its capabilities diffuse. We organise these obligations around four ethical loci, the four As (4As): Action (operational control), Access (capability access), Authority (delegated authority) and Allocation (systemic distribution). Each locus captures a distinct ethical problem and therefore calls for a different family of governance responses. Drawing on Asilomar, CRISPR-Cas governance, nuclear arms control and scholarship on responsible innovation and meaningful human control, we develop a framework for governance matching, linking ethical diagnosis to locus-specific constraints, control authorities, failure signals and corrective responses. Because multiple loci may be implicated simultaneously, the framework also identifies governance mismatch and cross-locus effects. We conclude by proposing an AI stability framework that preserves competition and innovation while establishing minimum safeguards around high-consequence capabilities and uses that could cause severe or irreversible harm.",
       "abstract_review": "present_needs_content_review",
@@ -644,10 +512,10 @@
       "date": "2026-10-28",
       "date_source": "crossref_online",
       "doi": "10.1080/21550085.2026.2754743",
-      "journal": "Ethics, Policy &amp; Environment",
+      "journal": "Ethics, Policy & Environment",
       "journal_id": "J148",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -670,10 +538,10 @@
       "date": "2026-10-28",
       "date_source": "crossref_online",
       "doi": "10.1080/21550085.2026.2754737",
-      "journal": "Ethics, Policy &amp; Environment",
+      "journal": "Ethics, Policy & Environment",
       "journal_id": "J148",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -706,10 +574,10 @@
       "date": "2026-10-28",
       "date_source": "crossref_online",
       "doi": "10.1080/21550085.2026.2749810",
-      "journal": "Ethics, Policy &amp; Environment",
+      "journal": "Ethics, Policy & Environment",
       "journal_id": "J148",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -762,7 +630,7 @@
       "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
       "journal_id": "J015",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -872,7 +740,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -899,7 +767,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -917,7 +785,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "Daniel Muñoz"
+        "Daniel Domínguez Muñoz"
       ],
       "crossref_subtype": "",
       "date": "2026-10-28",
@@ -926,7 +794,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -953,7 +821,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -980,7 +848,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -1008,7 +876,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -1036,7 +904,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-28",
         "crossref_online": "2026-10-28",
@@ -1101,7 +969,141 @@
       ],
       "title": "‘I Hate the Bus’: The dreamwork of the black feminist musical",
       "url": "https://doi.org/10.1177/14647001261488772"
+    },
+    {
+      "abstract": "This article examines how migrant rights lawyers sustain legal advocacy when previously effective pathways to justice are systematically closed. Focusing on European migrant rights lawyering between 2015 and 2025, it investigates responses to the retrenchment of migrant protections at the European Court of Human Rights, where rights-expanding jurisprudence has increasingly given way to migration-control logics. Drawing on interviews with migrant rights lawyers and documentary analysis, we identify five recurring forms of impasse: adverse judicial rulings, procedural barriers, restrictive European Union asylum reforms, hostile political environments, and unstable funding conditions. The article develops the concept of “dead-end strategies” to describe legal approaches that emerge when traditional pathways to legal victory become structurally blocked. The findings reveal a shift away from precedent-focused litigation toward mitigation-oriented practices emphasizing sustained presence, community engagement, and long-term relationships with highly mobile clients. The article argues that existing theories of legal opportunity structures inadequately explain legal mobilization under conditions of systemic closure. By highlighting the generative potential of profound constraints, we show that shrinking legal opportunities can generate new forms of advocacy. Migrant rights lawyers increasingly reimagine their work as both a means of securing favorable judgments and a practice of remaining present when the doors of the law are closed.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Hannah Katz",
+        "Itamar Mann"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-27",
+      "date_source": "crossref_online",
+      "doi": "10.1177/09646639261500460",
+      "journal": "Social &amp; Legal Studies",
+      "journal_id": "J168",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "crossref_online": "2026-10-27",
+        "openalex": "2026-10-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Beyond dead-end strategies: European migrant rights lawyering before closing doors",
+      "url": "https://doi.org/10.1177/09646639261500460"
+    },
+    {
+      "abstract": "ABSTRACT A respect‐based account of the role of accuracy in epistemic normativity claims that respect for accuracy is the attitude that accuracy fundamentally calls for. This paper argues that close inspection of the type of cases used to motivate that fundamentality claim reveals that respect for accuracy turns out to lack a normative feature it should possess in order for it to serve as the fundamental response to accuracy. The burden is on the advocates of respect‐based accounts to supply independent evidence that respect for accuracy is fundamental in the sense they intend it to be.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Miguel Ángel Fernández‐Vargas"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-27",
+      "date_source": "crossref_online",
+      "doi": "10.1111/phib.70024",
+      "journal": "Analytic Philosophy",
+      "journal_id": "J098",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "crossref_online": "2026-10-27",
+        "openalex": "2026-10-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Fundamentality of Respect for Accuracy",
+      "url": "https://doi.org/10.1111/phib.70024"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Diana C. Nicholls Mutter"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-27",
+      "date_source": "crossref_online",
+      "doi": "10.1111/1468-2230.70072",
+      "journal": "The Modern Law Review",
+      "journal_id": "J120",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "crossref_online": "2026-10-27",
+        "openalex": "2026-10-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "KevinWerbach, EvaMicheler and BiancaKremer (eds), Foundations of Decentralized Organizations: Blockchain and the Future of Corporate Law, Oxford, Oxford University Press, 2026, 352 pp, hb, £125.00",
+      "url": "https://doi.org/10.1111/1468-2230.70072"
+    },
+    {
+      "abstract": "Abstract In the ongoing debate over the nature of philosophical progress, it is often assumed that normative ethics is just one philosophical subdiscipline among others and that it does not require special treatment. In this paper I argue that if expressivism about moral discourse is correct, then that assumption is false and we need at least two different accounts of philosophical progress, one suited to the type of project ethics (and, presumably, other nonrepresentational projects in philosophy) is and one suited to the type of project that, e.g., metaethics is.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ylwa Sjölin Wirling"
+      ],
+      "date": "2026-10-27",
+      "date_source": "crossref_online",
+      "doi": "10.1093/monist/onag034",
+      "journal": "The Monist",
+      "journal_id": "J090",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "crossref_online": "2026-10-27",
+        "openalex": "2026-10-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Expressivism and Progress in Ethics, Philosophy, and Science",
+      "url": "https://doi.org/10.1093/monist/onag034"
+    },
+    {
+      "abstract": "ABSTRACT The living world is in many respects diverse. It includes animals, plants, fungi, and microorganisms of various phylogenetic taxa and with various genetic constitutions contributing in multiple ways to a wide range of ecological systems. And not just this: when a group of organisms includes some experiencing organisms, it is experientially diverse. In this paper, I investigate this rarely considered dimension of biodiversity. I clarify what experiential diversity is, consider how it can be measured, and explain how it can be lost.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Simon P James"
+      ],
+      "date": "2026-10-27",
+      "date_source": "crossref_online",
+      "doi": "10.1093/monist/onag029",
+      "journal": "The Monist",
+      "journal_id": "J090",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-27",
+        "crossref_online": "2026-10-27",
+        "openalex": "2026-10-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "On the Plurality of Nonhuman Worlds",
+      "url": "https://doi.org/10.1093/monist/onag029"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

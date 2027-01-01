@@ -1,156 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Jennifer Hardes Dvorak"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1136/jme-2026-112957",
-      "first_seen_jst": "2026-12-22",
-      "journal": "Journal of Medical Ethics",
-      "journal_id": "J067",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Is sport in the public interest? A reply to the commentaries",
-      "url": "https://doi.org/10.1136/jme-2026-112957"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Ana S. Iltis"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2775341",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Potentially Avoidable Early Termination of Clinical Trials: Beyond Disclosure and Consent",
-      "url": "https://doi.org/10.1080/15265161.2026.2775341"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Peter Maloy Koch"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2763108",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Practical and Conceptual Challenges to Attitude-Based Accounts of Blame",
-      "url": "https://doi.org/10.1080/15265161.2026.2763108"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Clair Kronk"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2763107",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Is The Biomedical World Ready for Life Beyond the Two-Step?",
-      "url": "https://doi.org/10.1080/15265161.2026.2763107"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Christina Pao"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-12-21",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2763106",
-      "first_seen_jst": "2026-12-22",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-12-21",
-        "crossref_created": "2026-12-21",
-        "crossref_online": "2026-12-21",
-        "openalex": "2026-12-21"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Self-Identified and Atomic Approaches to Gender Measurement: Privacy Concerns and Different Use Cases for the Health Disparities Framework",
-      "url": "https://doi.org/10.1080/15265161.2026.2763106"
-    },
     {
       "abstract": "",
       "abstract_review": "missing",
@@ -1188,6 +1038,7 @@
       "date": "2026-12-18",
       "date_source": "openalex",
       "doi": "10.4000/17cet",
+      "first_seen_jst": "2027-01-01",
       "journal": "Revus",
       "journal_id": "J178",
       "kind_guess": "research_candidate_unverified",
@@ -1200,7 +1051,142 @@
       ],
       "title": "Varia",
       "url": "https://doi.org/10.4000/17cet"
+    },
+    {
+      "abstract": "Insbesondere im Kontext häuslicher Gewalt gewinnt der polizeiliche Einsatz von Bodycams zusehends an Bedeutung. Damit rückt die durch Art. 13 GG gewährleistete Unverletzlichkeit der Wohnung in den Fokus. Der Beitrag untersucht die verfassungsrechtlichen Grenzen des Bodycam-Einsatzes in Wohnungen und zeigt auf, dass die Anfertigung von Bild- und Tonaufzeichnungen mittels körpernah getragener Aufnahmegeräte nicht den besonderen Eingriffsvorbehalten des Art. 13 Abs. 2 bis 5 GG unterfällt, sondern an Art. 13 Abs. 7 GG zu messen ist.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Markus Ogorek"
+      ],
+      "date": "2026-12-18",
+      "date_source": "openalex",
+      "doi": "10.1628/jz-2027-0003",
+      "first_seen_jst": "2027-01-01",
+      "journal": "JuristenZeitung",
+      "journal_id": "J166",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "openalex": "2026-12-18"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "openalex"
+      ],
+      "title": "Bodycams in Wohnungen",
+      "url": "https://doi.org/10.1628/jz-2027-0003"
+    },
+    {
+      "abstract": "This interdisciplinary paper, through applying philosophy to policy studies, evaluates the implications of Confucian family on public policy, with Hong Kong as a case study. The Hong Kong colonial government and HKSAR government after 1997 leverage on the Confucian legacy of the population in its public policy-making, with a ‘hue’ of Confucian characteristics in policy design. This paper will examine how Hong Kong tax policy, social security policy, domestic helper policy and policy for mobilizing community resources for childcare, housing policy are instituted in line with Confucian conception of family and its evolving nature in the modern society.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Betty Yung"
+      ],
+      "date": "2026-12-18",
+      "date_source": "crossref_online",
+      "doi": "10.1177/01914537261518774",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Philosophy &amp; Social Criticism",
+      "journal_id": "J037",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-12-18",
+        "crossref_created": "2026-12-18",
+        "crossref_online": "2026-12-18",
+        "openalex": "2026-12-18"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Confucian Conception of Family and Public Policy: Socio-Cultural Legacy in Hong Kong Policy-Making",
+      "url": "https://doi.org/10.1177/01914537261518774"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [],
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "date_source": "crossref_online",
+      "doi": "10.1017/epi.2025.10073",
+      "journal": "Episteme",
+      "journal_id": "J095",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref_created": "2026-12-18",
+        "crossref_online": "2026-12-18"
+      },
+      "sources": [
+        "crossref_created",
+        "crossref_online"
+      ],
+      "title": "EPI volume 23 issue 3 Cover and Front matter",
+      "url": "https://doi.org/10.1017/epi.2025.10073"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Rupert Dunbar"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-18",
+      "date_source": "crossref_online",
+      "doi": "10.1017/elo.2026.10127",
+      "first_seen_jst": "2026-12-19",
+      "journal": "European Law Open",
+      "journal_id": "J013",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-12-18",
+        "crossref_created": "2026-12-18",
+        "crossref_online": "2026-12-18",
+        "openalex": "2026-12-18"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Learning from failure in ‘an Integral Part’ of EU Law: interpretation of international treaties in the CJEU – CORRIGENDUM",
+      "url": "https://doi.org/10.1017/elo.2026.10127"
+    },
+    {
+      "abstract": "This article revisits Miranda Fricker’s Epistemic Injustice (2007) through one specific aspect of Axel Honneth’s recognition theory. Taking a first cue from Honneth’s critique of the limitations of the “language-theoretic framework” in Habermas’ discourse ethics, it floats the idea that the two categories of Fricker’s groundbreaking analysis—testimonial and hermeneutical injustice—likewise lean towards a speech-based metric (equating harm to the capacities to know with compromise to the capacity to speak of what one knows). If we accept, however, that there are also implicit, preverbal, affective, and embodied ways of knowing and channels of knowledge transmission, this warrants an expansion of Fricker’s original concept. By drawing on Honneth’s recognition theory (particularly his Winnicottian-inspired account of ‘first order’ recognition and basic trust), I argue it is possible to extend the account of epistemic injustice beyond Fricker’s two central categories, to glimpse yet another register of serious “wrong done to someone specifically in their capacity as a knower.” I define this harm as prediscursive epistemic injury and offer two central cases to illustrate this additional form of epistemic injustice.\n \nCorrection Notice for “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” by Andrea Lobb (FPQ 4, no. 4, 2018)\n \nAuthor Andrea Lobb contacted editors to advise that footnote 5 in her published article, “‘Prediscursive Epistemic Injury’: Recognizing Another Form of Epistemic Injustice?” (Feminist Philosophy Quarterly 4. no. 4, 2018, https://doi.org/ 10.5206/fpq/2018.4.6232) incorrectly stated that Carmita Wood was black. The author regrets the error. An author’s correction, explaining the source of the misinformation, has been added to the article.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Andrea Lobb"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-12-17",
+      "date_source": "crossref_online",
+      "doi": "10.5206/fpq/2018.4.6232",
+      "first_seen_jst": "2026-12-19",
+      "journal": "Feminist Philosophy Quarterly",
+      "journal_id": "J110",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-12-17",
+        "crossref_online": "2026-12-17",
+        "openalex": "2026-12-17"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "“Prediscursive Epistemic Injury”: Recognizing Another Form of Epistemic Injustice?",
+      "url": "https://doi.org/10.5206/fpq/2018.4.6232"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

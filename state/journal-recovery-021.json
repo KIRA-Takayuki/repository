@@ -1,132 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Alexander Houghton"
-      ],
-      "date": "2026-10-15",
-      "date_source": "crossref_online",
-      "doi": "10.1080/20403313.2026.2691465",
-      "journal": "Jurisprudence",
-      "journal_id": "J006",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-15",
-        "crossref_online": "2026-10-15",
-        "openalex": "2026-10-15"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Law’s sources",
-      "url": "https://doi.org/10.1080/20403313.2026.2691465"
-    },
-    {
-      "abstract": "We often reason about what our lives would have been like if we had belonged to different social groups—for example, ‘If I had been Black, being pulled over by police would have been more frightening’, or ‘If I had not been a woman, I would have had an easier time in that meeting’. This paper makes sense of such countersocial counterfactuals, conditionals whose antecedents run contrary to social facts, and in many cases, contrary to identity facts and essentiality facts. It is suggested that many countersocials are counterpossibles. Based on the non-trivial truth of some countersocials, it is argued that social categories are literally causal: they are causes and effects, both of other general phenomena and some particular events in our lives. These threads are then brought together in order to examine intersectional oppression. Intersectional oppression can be illuminated by appeal to proportionate causation, or causation containing the appropriate level of causal detail.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Sara Bernstein"
-      ],
-      "date": "2026-10-15",
-      "date_source": "crossref_online",
-      "doi": "10.1080/00048402.2026.2731618",
-      "journal": "Australasian Journal of Philosophy",
-      "journal_id": "J158",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-15",
-        "crossref_online": "2026-10-15",
-        "openalex": "2026-10-15"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Social Dependence",
-      "url": "https://doi.org/10.1080/00048402.2026.2731618"
-    },
-    {
-      "abstract": "Abstract Cognitive scientists have applied advances in our formal understanding of causation in philosophy and computer science, particularly within the Causal Bayes Net formalism, to understand human causal learning. In parallel, reinforcement learning (RL) researchers have developed the idea of an intrinsic reward signal called “empowerment.” An agent is rewarded for maximizing the mutual information between its actions and their outcomes, regardless of the external reward value of those outcomes. Empowerment may be an important bridge between classical Bayesian causal learning and RL and may help to characterize causal learning in humans and enable it in machines.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Alison Gopnik"
-      ],
-      "date": "2026-10-15",
-      "date_source": "crossref_online",
-      "doi": "10.1017/psa.2026.10285",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-15",
-        "crossref_online": "2026-10-15",
-        "openalex": "2026-10-15"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Empowerment Gain as Causal Learning, Causal Learning as Empowerment Gain: A Bridge between Bayesian Causal Hypothesis Testing and Reinforcement Learning",
-      "url": "https://doi.org/10.1017/psa.2026.10285"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Johanna Silva-Stüger"
-      ],
-      "date": "2026-10-15",
-      "date_source": "crossref_online",
-      "doi": "10.1017/psa.2026.10284",
-      "journal": "Philosophy of Science",
-      "journal_id": "J173",
-      "kind_guess": "book_review_candidate",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-15",
-        "crossref_online": "2026-10-15",
-        "openalex": "2026-10-15"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Review of Elizabeth Barnes’s\n                    Health Problems\n                    - \nElizabeth Barnes , Health Problems. Philosophical Puzzles about the Nature of Health. Oxford, UK: Oxford University Press, 2024, 302 pages, hard cover.",
-      "url": "https://doi.org/10.1017/psa.2026.10284"
-    },
-    {
-      "abstract": "This commentary provides context and commentary on the article by April Dworetz et al., \"Ethical and Legal Dilemmas in Prolonged Physiologic Support after Brain Death in Previable Pregnancy,\" The Journal of Law, Medicine & Ethics (2026).",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Linda Christine Fentiman"
-      ],
-      "date": "2026-10-15",
-      "date_source": "openalex",
-      "doi": "10.1017/jme.2026.10285",
-      "journal": "The Journal of Law Medicine & Ethics",
-      "journal_id": "J068",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "openalex",
-      "source_dates": {
-        "openalex": "2026-10-15"
-      },
-      "sources": [
-        "openalex"
-      ],
-      "title": "Commentary on “Ethical and Legal Dilemmas in Prolonged Physiologic Support After Brain Death in Previable Pregnancy”",
-      "url": "https://doi.org/10.1017/jme.2026.10285"
-    },
     {
       "abstract": "Kaspari, Butler, and Fugh-Berman document how opioid manufacturers created or redefined terms such as opiophobia, breakthrough pain, pain as the fifth vital sign, and pseudoaddiction to expand opioid prescribing. Their account is accurate, but industry provenance alone does not resolve whether a term should be abandoned. Opiophobia refers to a genuine underuse of opioids in cancer and palliative care and breakthrough pain names a clinical reality that predates its industry expansion. Pseudoaddiction and pain as the fifth vital sign, by contrast, lack empirical support and function only as promotional constructs. This commentary argues against guilt-by-provenance. Instead, medicine should distinguish terms that capture genuine clinical phenomena from those manufactured to obscure risk, retaining and reanchoring the former rather than surrendering vocabulary industry once exploited. More broadly, given the stakes of diagnostic definitions, the field should begin to openly discuss the tradeoffs of abandoning or reclaiming industry-influenced language.",
       "abstract_review": "present_needs_content_review",
@@ -928,7 +802,7 @@
       "journal": "Canadian Journal of Law and Society / Revue Canadienne Droit et Société",
       "journal_id": "J015",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-14",
         "crossref_online": "2026-10-14",
@@ -1022,7 +896,130 @@
       ],
       "title": "The Quality of Presence: Embodied Access in Clinical Virtual Reality",
       "url": "https://doi.org/10.1007/s13347-026-01205-2"
+    },
+    {
+      "abstract": "Abstract A persistent ambition in artificial intelligence research holds that large language models (LLMs) will eventually become embodied—through attachment to robots, augmentation with multimodal sensors, integration into vision–language–action architectures, or sheer scale until grounding emerges from training data. This ambition rests on a misunderstanding of embodiment. Embodiment is a constitutive condition of being a self-producing, self-maintaining living system whose continued existence is genuinely at stake in its couplings with the environment. Adding sensors, actuators, or physical instantiation to a computational substrate yields engineered coupling, which is something else entirely. We identify five conditions that any genuinely embodied system must satisfy—autopoietic closure, precariousness, constructive self-determination, intrinsic temporality, and mereological closure—and show that no computational artifact can satisfy any of them, let alone all five. The barrier is categorical incompatibility: the same property that makes a system computational (heteronomous design and maintenance through external specification) is the property that precludes it from being embodied. Coupling artifacts to environments through transducers achieves engineered interaction. Having a body and being a body are different conditions. We close by examining why the embodiment-equivalence claim persists despite its categorical impossibility, and by arguing that the confusion sustains two harms—overselling AI systems for tasks they cannot perform, and misdirecting public concern toward speculative futures while the actual harms of deployed systems accumulate without being addressed. Clarifying the categorical distinction is a precondition for taking the genuine stakes of AI deployment seriously rather than as a philosophical aside.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Madhur Mangalam"
+      ],
+      "date": "2026-10-14",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11023-026-09804-w",
+      "journal": "Minds and Machines",
+      "journal_id": "J152",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-14",
+        "crossref_online": "2026-10-14",
+        "openalex": "2026-10-14"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Why Large Language Models will Never be Embodied: A Categorical, Not Engineering, Impossibility",
+      "url": "https://doi.org/10.1007/s11023-026-09804-w"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Luc Théry",
+        "Marion Larché"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref",
+      "doi": "10.3917/rtdh.148.1177",
+      "journal": "Revue trimestrielle des droits de l'Homme",
+      "journal_id": "J139",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Revue des revues",
+      "url": "https://doi.org/10.3917/rtdh.148.1177"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Xavier Miny"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref",
+      "doi": "10.3917/rtdh.148.1172",
+      "journal": "Revue trimestrielle des droits de l'Homme",
+      "journal_id": "J139",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Bruno Colmant, Donald Trump – Le spectre d’un fascisme numérique , Anthemis, Bruxelles, 2025, 164 p.",
+      "url": "https://doi.org/10.3917/rtdh.148.1172"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Christophe Pettiti"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref",
+      "doi": "10.3917/rtdh.148.1170",
+      "journal": "Revue trimestrielle des droits de l'Homme",
+      "journal_id": "J139",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Alain Garay, Le cyberharcèlement politique contre la démocratie , Les éditions du Cerf, Paris, mars 2026, 278 p.",
+      "url": "https://doi.org/10.3917/rtdh.148.1170"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Géraldine Rosoux"
+      ],
+      "date": "2026-10-13",
+      "date_source": "crossref",
+      "doi": "10.3917/rtdh.148.1167",
+      "journal": "Revue trimestrielle des droits de l'Homme",
+      "journal_id": "J139",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-13",
+        "openalex": "2026-10-13"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Pierre de Bandt, Tatiana Ghysels, Arnaud Jansen et Yves Poullet (coord.), L’État de droit en question – Fondements, enjeux et perspectives européennes , Anthemis, Bruxelles, 2025, 279 p.",
+      "url": "https://doi.org/10.3917/rtdh.148.1167"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

@@ -1,144 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Rebecca Zeilstra"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-20",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s13347-026-01219-w",
-      "journal": "Philosophy &amp; Technology",
-      "journal_id": "J151",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-20",
-        "crossref_online": "2026-10-20",
-        "openalex": "2026-10-20"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Smartphone Apps, Hooked Nudges, and Autonomy: A Reply to Sheintul",
-      "url": "https://doi.org/10.1007/s13347-026-01219-w"
-    },
-    {
-      "abstract": "Abstract In the field of mental health, the role of Experts by Experience (ExE) has been gaining increasing attention. However, theoretical research on this topic remains limited, leaving it unclear how ExE can contribute to improving psychiatric research and services. In this paper, I propose two explanations for the contributions of ExE, drawing on perspectives from feminist philosophy of science. The first explanation focuses on the epistemic capabilities of ExE, grounded in standpoint theory. This approach highlights the unique individual potential of ExE as a factor that enhances psychiatric research and services. The second explanation underscores the epistemic diversity between ExE and professionals in research and/or service contexts, focusing on the value of epistemic diversity within teams and communities. The main difference is that epistemic capabilities focus on the individual, while epistemic diversity focuses on the collective. I argue that these two explanatory models should be chosen based on research design, but in the context of psychiatric PPI, considering ExE participation not only in terms of standpoint but also in terms of epistemic diversity may suggest a more inclusive approach to PPI.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Mitsue Sugimoto"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-20",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05862-w",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-20",
-        "crossref_online": "2026-10-20",
-        "openalex": "2026-10-20"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Two explanations of experts by experience in psychiatry: epistemic capabilities or epistemic diversity",
-      "url": "https://doi.org/10.1007/s11229-026-05862-w"
-    },
-    {
-      "abstract": "Abstract Metaphors in science communication do more than simplify complex ideas; they impose certain epistemic frameworks with the potential to steer public attitudes and behavior. In this paper, we investigate the effects of metaphorical framing on public understanding and evaluation of de-extinction, a field where dominant metaphors (“resurrection,” “bringing back to life”) have been criticized for mischaracterizing the technology and fostering undue optimism. We presented a nationally representative sample of the Spanish population ( N = 1,522) with popular science descriptions of de-extinction that varied only in metaphorical framing and assessed its downstream effects on misinformation, perceived scientific rigor, attitudes, funding preferences, and sharing intentions. Promotional metaphors increased misinformation relative to the neutral condition, while critical metaphors reduced it. These effects occurred without altering readers’ perception of the text’s scientific rigor—a dissociation we characterize as credibility without comprehension . Critical metaphors also reduced support for de-extinction, whereas promotional metaphors did not boost support above baseline levels in the neutral condition. Funding allocations and sharing intentions, though related to misinformation, were unaffected by metaphorical framing. We propose that metaphors function as epistemic conditioning devices : they influence downstream judgments not through direct persuasion, but by structuring the understanding upon which those judgments are formed. These findings bear on philosophical debates about the role of metaphors in science, the epistemic preconditions of democratic engagement with emerging technologies, and the limits of lexical precision as a remedy for public misinformation.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Mikel Asteinza",
-        "Hugo Viciana",
-        "Ivar R. Hannikainen"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-20",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05854-w",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-20",
-        "crossref_online": "2026-10-20",
-        "openalex": "2026-10-20"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "De-extinction, resurrection and biological Frankensteins: scientific metaphors and their impact on public perception",
-      "url": "https://doi.org/10.1007/s11229-026-05854-w"
-    },
-    {
-      "abstract": "Abstract Some people are safe from harm yet remain in positions where things could easily go badly for them. Their proximity to worlds where something bad happens to them makes their situation ethically precarious. In some worlds, they are excluded, punished, or abandoned, which deserves attention in its own right. We argue that this is not just a matter of risk or harm, but about how people are placed within the space of possible worlds. We explain this through a modal account of difference-making and use it to highlight attitudinal responses fitting to fragility and introduce duties of modal security: moral reasons to protect one another from positions where small changes could lead to significant loss.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Andrés G. Garcia",
-        "Mattias Gunnemyr"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-20",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05849-7",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-20",
-        "crossref_online": "2026-10-20",
-        "openalex": "2026-10-20"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Fragile lives and moral duties: on the ethics of modal security",
-      "url": "https://doi.org/10.1007/s11229-026-05849-7"
-    },
-    {
-      "abstract": "Abstract This paper develops an axiomatic framework for a non-referential theory of meaning by formally characterizing intra-theoretical synonymy through inferential and syntactic criteria rather than through reference or truth conditions. Building on formalist and inferentialist traditions, a series of axioms are proposed that satisfy basic semantic principles such as theory-dependence, semantic holism, and (restricted) compositionality. The resulting systems ( TS 0 and its extensions) satisfy these principles to progressively greater degrees, yielding a sufficiently fine-grained notion of synonymy. The framework thus shows that equality of meaning can be characterized in non-referential terms, while illuminating the limits of non-referential meaning.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Mirko Engler"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-20",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s11229-026-05847-9",
-      "journal": "Synthese",
-      "journal_id": "J087",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-20",
-        "crossref_online": "2026-10-20",
-        "openalex": "2026-10-20"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Towards a non-referential theory of meaning: intra-theoretical synonymy",
-      "url": "https://doi.org/10.1007/s11229-026-05847-9"
-    },
     {
       "abstract": "",
       "abstract_review": "missing",
@@ -1052,7 +914,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-17",
         "crossref_online": "2026-10-17",
@@ -1070,7 +932,7 @@
       "abstract": "",
       "abstract_review": "missing",
       "authors": [
-        "John-Stewart Gordon",
+        "John‐Stewart Gordon",
         "David J. Gunkel"
       ],
       "crossref_subtype": "",
@@ -1080,7 +942,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-17",
         "crossref_online": "2026-10-17",
@@ -1107,7 +969,7 @@
       "journal": "Philosophical Studies",
       "journal_id": "J100",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-17",
         "crossref_online": "2026-10-17",
@@ -1120,7 +982,133 @@
       ],
       "title": "Nonliteral speech as committing to the bit",
       "url": "https://doi.org/10.1007/s11098-026-02623-w"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Justin Clarke‐Doane"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-17",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s11098-026-02619-6",
+      "journal": "Philosophical Studies",
+      "journal_id": "J100",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-17",
+        "crossref_online": "2026-10-17",
+        "openalex": "2026-10-17"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Who cares if normative realism is true?",
+      "url": "https://doi.org/10.1007/s11098-026-02619-6"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Anna Lundberg"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-16",
+      "date_source": "crossref_online",
+      "doi": "10.1177/09646639261498224",
+      "journal": "Social &amp; Legal Studies",
+      "journal_id": "J168",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-16",
+        "crossref_online": "2026-10-16",
+        "openalex": "2026-10-16"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Book Review:\n                    Worldmaking and Border Politics\n                    by Anne McNevin McNevinAnne, Worldmaking and Border Politics. Stanford: Stanford University Press, 2026, 230 pp., $28 (pbk), ISBN 9781503645493.",
+      "url": "https://doi.org/10.1177/09646639261498224"
+    },
+    {
+      "abstract": "Abstract Collective harm cases are cases in which the actions of a number of people result in a morally significant outcome, but no individual’s actions seem to make a difference to the occurrence of that outcome. This paper argues against the “Instrumentality Thesis,” advanced by Nefsky, on which any successful approach to collective harm cases must be instrumental in the sense that the reasons which it gives against participating in collective harm must involve that action’s influence on the outcome. First, I argue that Nefsky’s own account of collective harm, based on the notion of a “non-superfluous cause,” does not succeed as an instrumental approach. Second, I argue that Nefsky’s objections to non-instrumental views fail, and that we have good reason to think that a successful account of collective harm problems will be non-instrumental in character.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Taylor Koles"
+      ],
+      "date": "2026-10-16",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10233",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-16",
+        "openalex": "2026-10-16"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Collective Harm and Instrumental Reasons",
+      "url": "https://doi.org/10.1163/17455243-bja10233"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Maria Silvia Vaccarezza"
+      ],
+      "date": "2026-10-16",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10224",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-16",
+        "openalex": "2026-10-16"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Phronesis: Retrieving Practical Wisdom in Psychology, Philosophy, and Education, written by K. Kristjánsson and B.J. Fowers",
+      "url": "https://doi.org/10.1163/17455243-bja10224"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Asher Y. Shang"
+      ],
+      "date": "2026-10-16",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10220",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-16",
+        "openalex": "2026-10-16"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "The Future of Equality, written by Shlomi Segall",
+      "url": "https://doi.org/10.1163/17455243-bja10220"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

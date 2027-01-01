@@ -1,5 +1,5 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "journals": [
     {
       "article_links": [
@@ -80,9 +80,7 @@
           "article_links": 4,
           "title": "Print Issues | Stanford Law Review",
           "url": "https://www.stanfordlawreview.org/print/volume-71/issue-6/",
-          "year_markers": [
-            "2026"
-          ]
+          "year_markers": []
         }
       ],
       "publisher_status": "article_listing_found"
@@ -722,17 +720,14 @@
           "title": "Home | Texas Law Review",
           "url": "https://texaslawreview.org/",
           "year_markers": [
-            "2025",
-            "2026"
+            "2025"
           ]
         },
         {
           "article_links": 5,
           "title": "Archive | Texas Law Review",
           "url": "https://texaslawreview.org/archive/",
-          "year_markers": [
-            "2026"
-          ]
+          "year_markers": []
         }
       ],
       "publisher_status": "article_listing_found"
@@ -743,21 +738,6 @@
           "listing_url": "https://scholarship.law.duke.edu/dlj/",
           "title": "Copyright's Jagged Frontier",
           "url": "https://scholarship.law.duke.edu/dlj/vol76/iss3/1"
-        },
-        {
-          "authors": [
-            "Abbe R. Gluck"
-          ],
-          "issue": 3,
-          "kind": "Article",
-          "listing_url": "https://scholarship.law.duke.edu/dlj/vol76/iss3/",
-          "meaning": "Discovery lead, not a formal introduction or proof of complete coverage",
-          "origin": "indexed_official_publisher",
-          "publication_month": "2026-12",
-          "title": "The End of Ambiguity (in Statutory Interpretation)",
-          "url": "https://scholarship.law.duke.edu/dlj/vol76/iss3/2/",
-          "verified_on": "2026-12-31",
-          "volume": 76
         },
         {
           "listing_url": "https://scholarship.law.duke.edu/dlj/",
@@ -1023,5 +1003,5 @@
       "publisher_status": "article_listing_found"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

@@ -1,162 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Erica Bigelow",
-        "Lina Benson",
-        "Carina Fourie"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2756653",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-30",
-        "crossref_created": "2026-11-30",
-        "crossref_online": "2026-11-30",
-        "openalex": "2026-11-30"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Responsibilities of Clinical Ethicists and Institutions for Addressing Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756653"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Amelia Barwise",
-        "Melissa Wilson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2756652",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-30",
-        "crossref_created": "2026-11-30",
-        "crossref_online": "2026-11-30",
-        "openalex": "2026-11-30"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Beyond Moral Distress: Recognizing Occupational Distress Across the Healthcare Team",
-      "url": "https://doi.org/10.1080/15265161.2026.2756652"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Lucia Wocial"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2756649",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-30",
-        "crossref_created": "2026-11-30",
-        "crossref_online": "2026-11-30",
-        "openalex": "2026-11-30"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "A Taxonomy for Advanced Clinical Ethics Practices: Move Beyond Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756649"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Victoria Seavilleklein",
-        "Katherine Duthie",
-        "Virginia McLaughlin",
-        "Kayla Wiebe"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2756648",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-30",
-        "crossref_created": "2026-11-30",
-        "crossref_online": "2026-11-30",
-        "openalex": "2026-11-30"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Clarifying the Role of Clinical Ethicists in Responding to Moral Distress",
-      "url": "https://doi.org/10.1080/15265161.2026.2756648"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Azgad Gold"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-11-30",
-      "date_source": "crossref_online",
-      "doi": "10.1080/15265161.2026.2756647",
-      "first_seen_jst": "2026-12-01",
-      "journal": "The American Journal of Bioethics",
-      "journal_id": "J062",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-11-30",
-        "crossref_created": "2026-11-30",
-        "crossref_online": "2026-11-30",
-        "openalex": "2026-11-30"
-      },
-      "sources": [
-        "crossref",
-        "crossref_created",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "The Distress Is Not Moral, But the Solution May Not Be Psychological: Expanding the Scope of Ethical Consultation",
-      "url": "https://doi.org/10.1080/15265161.2026.2756647"
-    },
     {
       "abstract": "",
       "abstract_review": "missing",
@@ -501,6 +345,7 @@
       "date": "2026-11-30",
       "date_source": "crossref_online",
       "doi": "10.1017/can.2026.10131",
+      "first_seen_jst": "2027-01-01",
       "journal": "Canadian Journal of Philosophy",
       "journal_id": "J159",
       "kind_guess": "research_candidate_unverified",
@@ -527,6 +372,7 @@
       "date": "2026-11-30",
       "date_source": "crossref_online",
       "doi": "10.1017/can.2026.10130",
+      "first_seen_jst": "2027-01-01",
       "journal": "Canadian Journal of Philosophy",
       "journal_id": "J159",
       "kind_guess": "research_candidate_unverified",
@@ -1195,7 +1041,154 @@
       ],
       "title": "Under Pressure: Frontline Worker Availability, Moral Distress and Practice Drift in Social Enterprise Through an Ethics of Care Perspective",
       "url": "https://doi.org/10.1007/s10551-026-06528-w"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Saheli Nath"
+      ],
+      "date": "2026-11-27",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10551-026-06526-y",
+      "first_seen_jst": "2026-11-28",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-27",
+        "crossref_created": "2026-11-27",
+        "crossref_online": "2026-11-27",
+        "openalex": "2026-11-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Between Scarcity and Virtue: How Collective Memory Shapes Organizational Capacity for Sufficiency Ethics",
+      "url": "https://doi.org/10.1007/s10551-026-06526-y"
+    },
+    {
+      "abstract": "Abstract Mindfulness has become increasingly embedded in organizational and professional settings, where it is often promoted as a way to enhance well-being and productivity. Drawing on Critical Race Theory, this study interrogates this claim by examining how diversity, equity, and inclusion are experienced within mindfulness communities of practice. Based on 31 in-depth interviews with mindfulness practitioners, instructors, and organizational leaders, we show that racialized individuals actively negotiate safety and belonging when engaging with mindfulness communities. Our findings reveal that safety and belonging are undermined by two process mechanisms: universalism , which frames mindfulness as a practice that benefits all humanity, obscuring the systemic inequities that shape its impact; and commodification , in which the commercialization of mindfulness leads to differential access to resources and pressure to conform to norms that disproportionately affect practitioners of color. Across individual, group, leader, and societal levels, these dynamics determine who can participate safely and belong fully, suggesting that it is not solely the mindfulness container that drives these experiences as outcomes but also the surrounding reified power structures. This research contributes to business ethics scholarship by highlighting how well-intentioned organizational practices can reproduce inequality and exclusion when broader social structures and power relations remain unaddressed, placing the burden onto individual practitioners.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Ellen Choi",
+        "Darby Roland",
+        "Rupa Banerjee"
+      ],
+      "date": "2026-11-27",
+      "date_source": "crossref_online",
+      "doi": "10.1007/s10551-026-06514-2",
+      "first_seen_jst": "2026-11-28",
+      "journal": "Journal of Business Ethics",
+      "journal_id": "J057",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-27",
+        "crossref_created": "2026-11-27",
+        "crossref_online": "2026-11-27",
+        "openalex": "2026-11-27"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "The Consequences of Universalism and Commodification in Contemporary Mindfulness Communities: A Critical Race Theory Perspective",
+      "url": "https://doi.org/10.1007/s10551-026-06514-2"
+    },
+    {
+      "abstract": "Abstract In a series of essays and Exploitation as Domination: What Makes Capitalism Unjust, Nicholas Vrousalis develops a Marxian interpretation of Kant and a Kantian interpretation of Marx on the topic of domination and exploitation. Exploitation is a form of domination; it is domination in which one’s power over others subordinates them and is used to advance one’s goals. On this view, exploitation is always and necessarily unjust, but the greater moral wrong is domination, whether accompanied by exploitation or not. Since much of the best recent writing in political philosophy, under such banners as republicanism and relational egalitarianism, gives pride of place to the ideal of freedom from domination, Vrousalis’s contribution should attract wide interest. Especially noteworthy is his linking of freedom from domination to an uncompromising affirmation of socialism. This essay argues that Vrousalis’s main accomplishment is to articulate a powerful version of a promising line of thought. Since that version is flawed, the line of thought should seem less promising.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Richard Arneson"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-26",
+      "date_source": "crossref_online",
+      "doi": "10.1515/auk-2026-3021",
+      "journal": "Analyse &amp; Kritik",
+      "journal_id": "J171",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-26",
+        "crossref_created": "2026-11-26",
+        "crossref_online": "2026-11-26",
+        "openalex": "2026-11-01"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Kantian Marxism Scrutinized: Vrousalis on Domination and Exploitation",
+      "url": "https://doi.org/10.1515/auk-2026-3021"
+    },
+    {
+      "abstract": "Abstract The ‘wealth ethos’ according to which we ought to pursue vast material riches for ourselves is an aspirational ideal for many. However, a host of psychological studies find that material affluence reduces moral rule-following, empathetic responses, and even neurological activity related to empathy. The exercise of empathy, though, is crucial for elements of a life that is good for the person leading it. Thus, precisely by affording independence and power, excessive affluence tends to have surprising and significant negative effects on those possessing it. In this sense, the self-directed use of excessive affluence tends to be not conducive to well-being.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Merten Reglitz"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-26",
+      "date_source": "crossref_online",
+      "doi": "10.1515/auk-2026-3019",
+      "journal": "Analyse &amp; Kritik",
+      "journal_id": "J171",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-26",
+        "crossref_created": "2026-11-26",
+        "crossref_online": "2026-11-26",
+        "openalex": "2026-11-01"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Why Being Rich Tends to be Bad for You: The Negative Effects of Wealth on Empathy",
+      "url": "https://doi.org/10.1515/auk-2026-3019"
+    },
+    {
+      "abstract": "Abstract The paper addresses a thus-far neglected dimension of greenwashing practices, the appeal to consumers’ emotions that they sometimes involve. Specifically, it focuses on ‘guilt-free greenwashing,’ thus labelled as it evokes eco-guilt and, at once, the prospect of eco-guilt reduction to influence consumers’ purchase motivation. By drawing on recent research in the philosophy of emotion, the paper highlights the epistemic and motivational functions that emotions in general, and (eco-)guilt in particular, serve within human capacities for rational agency. Guilt-free greenwashing, the main argument goes, is disrespectful of consumers as rational emoters in that it treats them as mere means for profit extraction by using their apt eco-guilt against the key motivational function that such emotion is meant to serve; namely, facilitating action on the basis of practical reasons in favour of (genuinely) environmentally beneficial conduct.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Rossella De Bernardi"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-11-26",
+      "date_source": "crossref_online",
+      "doi": "10.1515/auk-2026-3018",
+      "journal": "Analyse &amp; Kritik",
+      "journal_id": "J171",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-11-26",
+        "crossref_created": "2026-11-26",
+        "crossref_online": "2026-11-26",
+        "openalex": "2026-11-01"
+      },
+      "sources": [
+        "crossref",
+        "crossref_created",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "Guilt Appeals in Greenwashing as Wrongful Emotional Instrumentalisation",
+      "url": "https://doi.org/10.1515/auk-2026-3018"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

@@ -1,143 +1,6 @@
 {
-  "collected_on": "2027-01-01",
+  "collected_on": "2027-01-02",
   "items": [
-    {
-      "abstract": "Abstract Agentic AI systems increasingly do not merely respond within negotiations but participate in constituting them: they can add issues, instantiate participant agents, and modify procedural rules while an interaction is under way. Human action can be compositionally produced without thereby becoming authorless, and legal institutions routinely attach consequences to conduct without identifying an author of every contribution. Our claim is therefore limited: agentic generation can separate three relations that institutions often treat as aligned: causal production, intentional expression, and institutional attribution. We call the resulting condition semantic indeterminacy . An added element may result from several generative influences, including principal intention, agent-side optimization, training distributions, and interactional contingency, while information about its causal production does not, by itself, determine whose intention it expresses or how it is institutionally attributed. We show how this condition can appear across three sites of bargaining: issues, participants, and procedural rules. We then trace two implications. First, causal analysis alone does not determine who is responsible for a generated element or on what basis, although contract, agency, and product-liability doctrines can assign legal consequences under specified conditions. Second, as a limiting case, agentic interactions may occur in post-principal agentic spaces , where no human provides move-specific direction and no identifiable human or institution occupies a legally or institutionally recognized role. Existing governance frameworks remain grounded in identifiable human authority and accountability; their limits become visible where that ground is no longer reliably available. The paper provides a conceptual framework for identifying this residual problem rather than claiming to solve it.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Shun Okuhara"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-07",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s43681-026-01436-1",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "crossref_online": "2026-10-07",
-        "openalex": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Semantic indeterminacy in agentic negotiation: agreement after the recession of the principal",
-      "url": "https://doi.org/10.1007/s43681-026-01436-1"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Jennifer Chubb",
-        "Peter S. Harrison",
-        "James Tompkinson",
-        "Emily Thompson"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-07",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s43681-026-01323-9",
-      "journal": "AI and Ethics",
-      "journal_id": "J023",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "crossref_online": "2026-10-07",
-        "openalex": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "How close is too close? Digital replicas and protection of the “unfixed” voice",
-      "url": "https://doi.org/10.1007/s43681-026-01323-9"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "Francesco Orsi"
-      ],
-      "date": "2026-10-07",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s42048-026-00262-8",
-      "journal": "Zeitschrift für Ethik und Moralphilosophie",
-      "journal_id": "J143",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "crossref_online": "2026-10-07",
-        "openalex": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Ross’s special obligations",
-      "url": "https://doi.org/10.1007/s42048-026-00262-8"
-    },
-    {
-      "abstract": "",
-      "abstract_review": "missing",
-      "authors": [
-        "N. Katherine Hayles"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-07",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03387-x",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "crossref_online": "2026-10-07",
-        "openalex": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "Entangling humans and AI",
-      "url": "https://doi.org/10.1007/s00146-026-03387-x"
-    },
-    {
-      "abstract": "Abstract The literature on algorithmic fairness has concentrated on the choice amongst fairness metrics, a choice constrained by well-known impossibility results (Chouldechova 2017; Kleinberg et al. 2017). This paper argues that a prior question deserves equal attention: how the categories, variables, and objective functions that constitute an algorithmic system’s representation of its domain are chosen, and when those choices themselves discriminate? We propose a criterion for distinguishing two kinds of algorithmic discrimination. A disparity is contingent, relative to a legitimate purpose and a class of admissible designs, when an alternative design within that class serves the purpose whilst reducing the disparity; it is constitutive, relative to the same parameters, when no such alternative is available. Because contingency is an existential claim and constitutivity a negative existential over a class of designs, the two carry asymmetric obligations: contingency is shown by exhibit, constitutivity by documented exhaustion, and neither is discharged by assertion. Every constitutivity claim therefore states in advance the exhibit that would refute it, which is what makes the distinction actionable in design review, audit, and litigation rather than merely classificatory. The criterion adapts the comparative logic of the less-discriminatory alternative from disparate-impact doctrine (Laufer et al. 2025) and shifts it from the level of models and outcomes to the level of representational choices, whose distinctive rigidity we analyse through the notion of open texture (Waismann 1945; Hart 1961): computational systems fix ex ante the precisifications that human decision-makers perform case by case. Three case studies (the ImageNet person categories, tokeniser-level disparities in large language models, and automated hiring together with clinical risk scoring) are used to test, not merely to illustrate, the criterion. We conclude by proposing ontological auditing, an upstream evaluation of representational choices articulated through an Ontological Impact Statement, and by locating it within the risk management and data governance provisions of the EU AI Act.",
-      "abstract_review": "present_needs_content_review",
-      "authors": [
-        "Alfredo Di Giorgio"
-      ],
-      "crossref_subtype": "",
-      "date": "2026-10-07",
-      "date_source": "crossref_online",
-      "doi": "10.1007/s00146-026-03384-0",
-      "journal": "AI &amp; SOCIETY",
-      "journal_id": "J153",
-      "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
-      "source_dates": {
-        "crossref": "2026-10-07",
-        "crossref_online": "2026-10-07",
-        "openalex": "2026-10-07"
-      },
-      "sources": [
-        "crossref",
-        "crossref_online",
-        "openalex"
-      ],
-      "title": "When algorithms cannot be fair: constitutive and contingent discrimination and the limits of less-discriminatory alternatives",
-      "url": "https://doi.org/10.1007/s00146-026-03384-0"
-    },
     {
       "abstract": "",
       "abstract_review": "missing",
@@ -936,10 +799,10 @@
       "date": "2026-10-05",
       "date_source": "crossref_online",
       "doi": "10.3998/phimp.9316",
-      "journal": "Philosophers' Imprint",
+      "journal": "Philosophers Imprint",
       "journal_id": "J106",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -963,10 +826,10 @@
       "date": "2026-10-05",
       "date_source": "crossref_online",
       "doi": "10.3998/phimp.7876",
-      "journal": "Philosophers' Imprint",
+      "journal": "Philosophers Imprint",
       "journal_id": "J106",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -990,10 +853,10 @@
       "date": "2026-10-05",
       "date_source": "crossref_online",
       "doi": "10.3998/phimp.7153",
-      "journal": "Philosophers' Imprint",
+      "journal": "Philosophers Imprint",
       "journal_id": "J106",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -1017,10 +880,10 @@
       "date": "2026-10-05",
       "date_source": "crossref_online",
       "doi": "10.3998/phimp.5822",
-      "journal": "Philosophers' Imprint",
+      "journal": "Philosophers Imprint",
       "journal_id": "J106",
       "kind_guess": "research_candidate_unverified",
-      "origin": "crossref",
+      "origin": "openalex",
       "source_dates": {
         "crossref": "2026-10-05",
         "crossref_online": "2026-10-05",
@@ -1033,7 +896,131 @@
       ],
       "title": "The Art of Work in Kant’s Critique of Judgment",
       "url": "https://doi.org/10.3998/phimp.5822"
+    },
+    {
+      "abstract": "All Humeans hold, roughly, that laws are informative summaries of non-lawful matters of fact. Pragmatic Humeans go further: for them, what makes these summaries the laws is their usefulness to agents like us. By adding elements of our specific epistemic interests and constraints, pragmatists contend, we can arrive at satisfying explanations of otherwise surprising features of our actual laws and our actual scientific practice. But the pragmatic shift is not without problems. The more elements of our particular psychology we add to our nomic formula, the more susceptible we are to idealistic ratbaggery. Intuitively, what can or must happen does not depend on our particular cognitive architecture: we cannot change the laws by changing us. But if laws are distinguished from accidents by features of our psychology, then changes in our psychology might lead to differences in what the laws of nature allow. My aim here is to clarify the role of pragmatic constraints, and thereby respond to this challenge from creeping idealism. My strategy has two parts. First, I argue that pragmatic constraints determine the laws only indirectly, by generating a nomic formula that itself makes no reference to agents. Second, I discuss what sorts of agents are agents like us. I argue that pragmatists should appeal to a particular sort of idealized agent, one whose specific limitations and interests have been idealized away.",
+      "abstract_review": "present_needs_content_review",
+      "authors": [
+        "Michael Townsen Hicks"
+      ],
+      "crossref_subtype": "",
+      "date": "2026-10-05",
+      "date_source": "crossref_online",
+      "doi": "10.3998/phimp.2968",
+      "journal": "Philosophers Imprint",
+      "journal_id": "J106",
+      "kind_guess": "research_candidate_unverified",
+      "origin": "openalex",
+      "source_dates": {
+        "crossref": "2026-10-05",
+        "crossref_online": "2026-10-05",
+        "openalex": "2026-10-05"
+      },
+      "sources": [
+        "crossref",
+        "crossref_online",
+        "openalex"
+      ],
+      "title": "A Practitioner's Guide to Pragmatic Humeanism",
+      "url": "https://doi.org/10.3998/phimp.2968"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Erik A. Anderson"
+      ],
+      "date": "2026-10-05",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10227",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-05",
+        "openalex": "2026-10-04"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "The Examined Run: Why Good People Make Better Runners, written by Sabrina B. Little",
+      "url": "https://doi.org/10.1163/17455243-bja10227"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Kevin Hartmann-Cortés",
+        "Manuel Sá Valente"
+      ],
+      "date": "2026-10-05",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10218",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-05",
+        "openalex": "2026-10-04"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "How to Pool Risks Across Generations: The Case for Collective Pensions, written by Michael Otsuka",
+      "url": "https://doi.org/10.1163/17455243-bja10218"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Linda Eggert"
+      ],
+      "date": "2026-10-05",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10217",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-05",
+        "openalex": "2026-10-04"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "The Ethics of Humanitarian Intervention: An Introduction, written by Jonathan Parry",
+      "url": "https://doi.org/10.1163/17455243-bja10217"
+    },
+    {
+      "abstract": "",
+      "abstract_review": "missing",
+      "authors": [
+        "Ryan Kulesa"
+      ],
+      "date": "2026-10-05",
+      "date_source": "crossref",
+      "doi": "10.1163/17455243-bja10216",
+      "journal": "Journal of Moral Philosophy",
+      "journal_id": "J070",
+      "kind_guess": "book_review_candidate",
+      "origin": "crossref",
+      "source_dates": {
+        "crossref": "2026-10-05",
+        "openalex": "2026-10-04"
+      },
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "Justice for Animals: Our Collective Responsibility, written by Nussbaum, Martha",
+      "url": "https://doi.org/10.1163/17455243-bja10216"
     }
   ],
-  "run_id": "53040128716"
+  "run_id": "53203713393"
 }

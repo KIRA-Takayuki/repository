@@ -18,8 +18,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0522/works",
-            "status": "failed"
+            "doi_count": 7,
+            "status": "complete"
           }
         }
       },
@@ -116,8 +116,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-8048/works",
+            "status": "failed"
           }
         }
       },
@@ -168,8 +168,7 @@
             "title": "Legal Theory | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/legal-theory",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -286,8 +285,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 4,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2056-4260/works",
+            "status": "failed"
           }
         }
       },
@@ -338,8 +337,7 @@
             "title": "Canadian Journal of Law & Jurisprudence | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/canadian-journal-of-law-and-jurisprudence",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -376,13 +374,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 6,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9337/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 6,
+      "crossref_unique": 2,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J005",
@@ -397,7 +395,7 @@
         "source_id": "S183135890",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 4,
       "openalex_unique": 6,
       "previous_count": 2,
       "publisher": {
@@ -606,8 +604,8 @@
         },
         "1871-9805": {
           "created": {
-            "doi_count": 6,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1871-9805/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 6,
@@ -694,8 +692,8 @@
       "crossref": {
         "0001-2343": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0001-2343/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -704,11 +702,11 @@
         },
         "2363-5614": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2363-5614/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -798,8 +796,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 8,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2633-6847/works",
+            "status": "failed"
           }
         },
         "2633-6855": {
@@ -969,8 +967,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1572-8617/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -1018,7 +1016,7 @@
           "status": "complete"
         },
         "doi_count": 5,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 3,
         "dois": [
           "10.1007/s10978-026-09435-1",
           "10.1007/s10978-026-09436-0",
@@ -1126,9 +1124,7 @@
             "article_links": 70,
             "title": "European Law Open | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/european-law-open",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 80,
@@ -1161,8 +1157,8 @@
       "crossref": {
         "1528-8870": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1528-8870/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -1175,8 +1171,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-7636/works",
-            "status": "failed"
+            "doi_count": 9,
+            "status": "complete"
           }
         }
       },
@@ -1226,9 +1222,7 @@
             "article_links": 70,
             "title": "Cambridge Yearbook of European Legal Studies | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/cambridge-yearbook-of-european-legal-studies",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 71,
@@ -1264,13 +1258,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 9,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1911-0227/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 9,
+      "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J015",
@@ -1285,7 +1279,7 @@
         "source_id": "S163089634",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 2,
       "openalex_unique": 9,
       "previous_count": 7,
       "publisher": {
@@ -1316,8 +1310,7 @@
             "title": "Canadian Journal of Law and Society / La Revue Canadienne Droit et Société | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/canadian-journal-of-law-and-society-la-revue-canadienne-droit-et-societe",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -1480,8 +1473,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2044-8422/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -1517,7 +1510,7 @@
           "status": "not_needed"
         },
         "doi_count": 16,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1093/clp/cuae011",
           "10.1093/clp/cuae013",
@@ -1637,7 +1630,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 24,
-      "previous_count": 17,
+      "previous_count": 14,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -1744,8 +1737,7 @@
             "title": "Legal Studies | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/legal-studies",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -1844,8 +1836,7 @@
             "title": "Law & Society Review | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/law-and-society-review",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -1879,7 +1870,7 @@
       "crossref": {
         "1535-685X": {
           "created": {
-            "doi_count": 5,
+            "doi_count": 1,
             "status": "complete"
           },
           "publication": {
@@ -1889,12 +1880,12 @@
         },
         "1541-2601": {
           "created": {
-            "doi_count": 5,
+            "doi_count": 1,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 9,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1541-2601/works",
+            "status": "failed"
           }
         }
       },
@@ -2062,8 +2053,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 165,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2730-5953/works",
+            "status": "failed"
           }
         },
         "2730-5961": {
@@ -2197,7 +2188,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 1,
+        "doi_lead_errors": 0,
         "dois": [
           "10.1007/s42439-026-00131-3",
           "10.1007/s42439-026-00132-2",
@@ -2657,7 +2648,7 @@
       "crossref": {
         "1572-8692": {
           "created": {
-            "doi_count": 5,
+            "doi_count": 3,
             "status": "complete"
           },
           "publication": {
@@ -2755,8 +2746,8 @@
         },
         "1552-7476": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1552-7476/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -3010,7 +3001,7 @@
       "date_conflicts": 11,
       "id": "J033",
       "journal": "Polity",
-      "new_same_45day_window": 11,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 11,
         "no_doi_lead_count": 0,
@@ -3022,7 +3013,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 11,
-      "previous_count": 0,
+      "previous_count": 11,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -3233,8 +3224,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1471-6437/works",
+            "status": "failed"
           }
         }
       },
@@ -3244,7 +3235,7 @@
       "date_conflicts": 0,
       "id": "J036",
       "journal": "Social Philosophy and Policy",
-      "new_same_45day_window": 15,
+      "new_same_45day_window": 2,
       "openalex": {
         "doi_count": 13,
         "no_doi_lead_count": 0,
@@ -3256,7 +3247,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 13,
-      "previous_count": 0,
+      "previous_count": 13,
       "publisher": {
         "article_link_count": 57,
         "datacite": {
@@ -3339,34 +3330,34 @@
         },
         "1461-734X": {
           "created": {
-            "doi_count": 20,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1461-734X/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 21,
+            "status": "complete"
           }
         }
       },
-      "crossref_only": 1,
+      "crossref_only": 0,
       "crossref_unique": 21,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J037",
       "journal": "Philosophy & Social Criticism",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 20,
+        "doi_count": 21,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 20,
+        "records_seen": 21,
         "resolved_by": "registry",
         "source_id": "S57090429",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 20,
-      "previous_count": 19,
+      "openalex_unique": 21,
+      "previous_count": 20,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -3444,7 +3435,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 17,
-      "previous_count": 15,
+      "previous_count": 12,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -3563,7 +3554,7 @@
       "crossref": {
         "0037-802X": {
           "created": {
-            "doi_count": 1,
+            "doi_count": 0,
             "status": "complete"
           },
           "publication": {
@@ -3572,8 +3563,8 @@
           }
         }
       },
-      "crossref_only": 1,
-      "crossref_unique": 1,
+      "crossref_only": 0,
+      "crossref_unique": 0,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J040",
@@ -3601,7 +3592,14 @@
         "date_conflicts_verified": 0,
         "doaj": {
           "candidate_count": 0,
-          "status": "not_needed"
+          "issns": {
+            "0037-802X": {
+              "records_seen": 0,
+              "status": "complete",
+              "total": 0
+            }
+          },
+          "status": "complete"
         },
         "doi_count": 0,
         "doi_lead_errors": 0,
@@ -3641,8 +3639,8 @@
       },
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
-      "status": "metadata_candidates",
-      "union": 1
+      "status": "metadata_zero_needs_independent_confirmation",
+      "union": 0
     },
     {
       "crossref": {
@@ -3667,25 +3665,25 @@
           }
         }
       },
-      "crossref_only": 1,
+      "crossref_only": 0,
       "crossref_unique": 7,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J041",
       "journal": "Moral Philosophy and Politics",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 6,
+        "doi_count": 7,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 6,
+        "records_seen": 7,
         "resolved_by": "registry",
         "source_id": "S4210215725",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 6,
-      "previous_count": 5,
+      "openalex_unique": 7,
+      "previous_count": 6,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -3726,8 +3724,8 @@
       "crossref": {
         "0887-0373": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0887-0373/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -3740,8 +3738,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2152-0542/works",
+            "status": "failed"
           }
         }
       },
@@ -3898,11 +3896,11 @@
       "crossref": {
         "2190-6335": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2190-6335/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -3952,7 +3950,7 @@
         "dois": [],
         "failures": [
           {
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f8b3",
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr (Caused by ConnectTimeoutError(<HTTPSConnection(host='igjr.org', port=443) at 0x7f096",
             "url": "https://igjr.org/ojs/index.php/igjr"
           },
           {
@@ -3964,7 +3962,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03 (Caused by ConnectTimeoutE",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='igjr.org', port=443): Max retries exceeded with url: /ojs/index.php/igjr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-04 (Caused by ConnectTimeoutE",
           "status": "failed",
           "url": "https://igjr.org/ojs/index.php/igjr/oai"
         },
@@ -3981,8 +3979,8 @@
       "crossref": {
         "2643-4598": {
           "created": {
-            "doi_count": 3,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2643-4598/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 3,
@@ -4061,21 +4059,21 @@
       "crossref": {
         "2065-7285": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-7285/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "2065-8958": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2065-8958/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -4402,8 +4400,8 @@
         },
         "1748-6858": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1748-6858/works",
-            "status": "failed"
+            "doi_count": 14,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 23,
@@ -4502,12 +4500,12 @@
         },
         "1539-297X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1539-297X/works",
-            "status": "failed"
-          },
-          "publication": {
             "doi_count": 0,
             "status": "complete"
+          },
+          "publication": {
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1539-297X/works",
+            "status": "failed"
           }
         }
       },
@@ -4582,18 +4580,18 @@
       "crossref": {
         "0953-8208": {
           "created": {
-            "doi_count": 12,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0953-8208/works",
+            "status": "failed"
           },
           "publication": {
-            "doi_count": 16,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0953-8208/works",
+            "status": "failed"
           }
         },
         "1741-6183": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1741-6183/works",
-            "status": "failed"
+            "doi_count": 12,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 16,
@@ -4686,14 +4684,14 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0264-3758/works",
-            "status": "failed"
+            "doi_count": 20,
+            "status": "complete"
           }
         },
         "1468-5930": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-5930/works",
-            "status": "failed"
+            "doi_count": 5,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 20,
@@ -5049,43 +5047,43 @@
       "crossref": {
         "0167-4544": {
           "created": {
-            "doi_count": 42,
+            "doi_count": 41,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 71,
+            "doi_count": 69,
             "status": "complete"
           }
         },
         "1573-0697": {
           "created": {
-            "doi_count": 42,
+            "doi_count": 41,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 71,
+            "doi_count": 69,
             "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 71,
+      "crossref_unique": 69,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J057",
       "journal": "Journal of Business Ethics",
       "new_same_45day_window": 0,
       "openalex": {
-        "doi_count": 71,
+        "doi_count": 69,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 71,
+        "records_seen": 69,
         "resolved_by": "registry",
         "source_id": "S76633192",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 71,
+      "openalex_unique": 69,
       "previous_count": 41,
       "publisher": {
         "article_link_count": 5,
@@ -5141,7 +5139,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 71
+      "union": 69
     },
     {
       "crossref": {
@@ -5157,8 +5155,8 @@
         },
         "2153-3326": {
           "created": {
-            "doi_count": 13,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2153-3326/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 10,
@@ -5212,9 +5210,7 @@
             "article_links": 62,
             "title": "Business Ethics Quarterly | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/business-ethics-quarterly",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 75,
@@ -5257,12 +5253,12 @@
         },
         "1573-1200": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-1200/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-1200/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           }
         }
       },
@@ -5298,7 +5294,7 @@
           "status": "not_needed"
         },
         "doi_count": 5,
-        "doi_lead_errors": 0,
+        "doi_lead_errors": 1,
         "dois": [
           "10.1007/s11017-026-09769-y",
           "10.1007/s11017-026-09770-5",
@@ -5426,8 +5422,7 @@
             "title": "Cambridge Quarterly of Healthcare Ethics | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/cambridge-quarterly-of-healthcare-ethics",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -5444,8 +5439,7 @@
             "title": "FirstView articles | Cambridge Quarterly of Healthcare Ethics | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/cambridge-quarterly-of-healthcare-ethics/firstview",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -5470,17 +5464,17 @@
       "crossref": {
         "2767-6951": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2767-6951/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2767-6951/works",
-            "status": "failed"
+            "doi_count": 1,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 1,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J061",
@@ -5495,11 +5489,11 @@
         "source_id": "S4387280162",
         "status": "complete"
       },
-      "openalex_only": 1,
+      "openalex_only": 0,
       "openalex_unique": 1,
       "previous_count": 1,
       "publisher": {
-        "article_link_count": 19,
+        "article_link_count": 20,
         "datacite": {
           "candidate_count": 0,
           "status": "not_applicable"
@@ -5522,7 +5516,7 @@
         },
         "pages": [
           {
-            "article_links": 19,
+            "article_links": 20,
             "title": "Journal of Ethics and Emerging Technologies",
             "url": "https://jeet.ieet.org/index.php/home",
             "year_markers": [
@@ -5530,7 +5524,7 @@
             ]
           },
           {
-            "article_links": 19,
+            "article_links": 20,
             "title": "Journal of Ethics and Emerging Technologies",
             "url": "https://jeet.ieet.org/index.php/home#homepageIssue",
             "year_markers": [
@@ -5573,8 +5567,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 112,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1536-0075/works",
+            "status": "failed"
           }
         }
       },
@@ -5637,7 +5631,7 @@
       "crossref": {
         "0269-9702": {
           "created": {
-            "doi_count": 20,
+            "doi_count": 18,
             "status": "complete"
           },
           "publication": {
@@ -5647,7 +5641,7 @@
         },
         "1467-8519": {
           "created": {
-            "doi_count": 20,
+            "doi_count": 18,
             "status": "complete"
           },
           "publication": {
@@ -5814,8 +5808,8 @@
         },
         "1747-7093": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1747-7093/works",
-            "status": "failed"
+            "doi_count": 8,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 9,
@@ -5870,8 +5864,7 @@
             "title": "Ethics & International Affairs | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/ethics-and-international-affairs",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -5905,8 +5898,8 @@
       "crossref": {
         "1744-9626": {
           "created": {
-            "doi_count": 2,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-9626/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -5919,8 +5912,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-9634/works",
+            "status": "failed"
           }
         }
       },
@@ -5983,17 +5976,17 @@
       "crossref": {
         "0306-6800": {
           "created": {
-            "doi_count": 20,
-            "status": "complete"
-          },
-          "publication": {
             "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0306-6800/works",
             "status": "failed"
+          },
+          "publication": {
+            "doi_count": 34,
+            "status": "complete"
           }
         },
         "1473-4257": {
           "created": {
-            "doi_count": 20,
+            "doi_count": 13,
             "status": "complete"
           },
           "publication": {
@@ -6020,7 +6013,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 34,
-      "previous_count": 20,
+      "previous_count": 19,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -6117,8 +6110,7 @@
             "title": "Journal of Law, Medicine & Ethics | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/journal-of-law-medicine-and-ethics",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -6224,14 +6216,14 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1740-4681/works",
-            "status": "failed"
+            "doi_count": 41,
+            "status": "complete"
           }
         },
         "1745-5243": {
           "created": {
-            "doi_count": 7,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1745-5243/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 41,
@@ -6242,26 +6234,6 @@
       "crossref_only": 3,
       "crossref_unique": 43,
       "date_conflict_samples": [
-        {
-          "doi": "10.1163/17455243-bja10195",
-          "selected_date": "2026-11-23",
-          "selected_source": "crossref",
-          "source_dates": {
-            "crossref": "2026-11-23",
-            "crossref_created": "2026-11-23",
-            "openalex": "2026-11-22"
-          }
-        },
-        {
-          "doi": "10.1163/17455243-bja10236",
-          "selected_date": "2026-11-23",
-          "selected_source": "crossref",
-          "source_dates": {
-            "crossref": "2026-11-23",
-            "crossref_created": "2026-11-23",
-            "openalex": "2026-11-22"
-          }
-        },
         {
           "doi": "10.1163/17455243-bja10216",
           "selected_date": "2026-10-05",
@@ -6324,6 +6296,26 @@
             "crossref": "2026-11-09",
             "openalex": "2026-11-08"
           }
+        },
+        {
+          "doi": "10.1163/17455243-bja10195",
+          "selected_date": "2026-11-23",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-23",
+            "crossref_created": "2026-11-23",
+            "openalex": "2026-11-22"
+          }
+        },
+        {
+          "doi": "10.1163/17455243-bja10236",
+          "selected_date": "2026-11-23",
+          "selected_source": "crossref",
+          "source_dates": {
+            "crossref": "2026-11-23",
+            "crossref_created": "2026-11-23",
+            "openalex": "2026-11-22"
+          }
         }
       ],
       "date_conflicts": 9,
@@ -6341,7 +6333,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 40,
-      "previous_count": 5,
+      "previous_count": 4,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -6382,8 +6374,8 @@
       "crossref": {
         "1559-3061": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1559-3061/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 11,
@@ -6521,7 +6513,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 14,
-      "previous_count": 6,
+      "previous_count": 5,
       "publisher": {
         "article_link_count": 5,
         "datacite": {
@@ -6590,7 +6582,7 @@
       "date_conflicts": 0,
       "id": "J073",
       "journal": "Revue d’études benthamiennes",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 1,
         "no_doi_lead_count": 0,
@@ -6602,7 +6594,7 @@
       },
       "openalex_only": 1,
       "openalex_unique": 1,
-      "previous_count": 0,
+      "previous_count": 1,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -6648,7 +6640,7 @@
       "crossref": {
         "1464-7001": {
           "created": {
-            "doi_count": 3,
+            "doi_count": 2,
             "status": "complete"
           },
           "publication": {
@@ -6658,7 +6650,7 @@
         },
         "1741-2773": {
           "created": {
-            "doi_count": 3,
+            "doi_count": 2,
             "status": "complete"
           },
           "publication": {
@@ -6685,7 +6677,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 13,
-      "previous_count": 4,
+      "previous_count": 3,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -6740,8 +6732,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1527-2001/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         }
       },
@@ -7088,8 +7080,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0002-9319/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2161-797X": {
@@ -7178,8 +7170,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0738-2480/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         },
         "1939-9022": {
@@ -7300,8 +7292,8 @@
       "crossref": {
         "0144-0365": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0144-0365/works",
-            "status": "failed"
+            "doi_count": 2,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 1,
@@ -7382,8 +7374,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2049-677X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2049-6788": {
@@ -7689,8 +7681,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 14,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1468-0068/works",
+            "status": "failed"
           }
         }
       },
@@ -7943,8 +7935,8 @@
       "crossref": {
         "0020-174X": {
           "created": {
-            "doi_count": 4,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0020-174X/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 16,
@@ -8021,8 +8013,8 @@
       "crossref": {
         "0026-9662": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-9662/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 12,
@@ -8124,7 +8116,7 @@
       "date_conflicts": 0,
       "id": "J091",
       "journal": "Mind",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 19,
         "no_doi_lead_count": 0,
@@ -8181,30 +8173,30 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 26,
+            "doi_count": 25,
             "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 26,
+      "crossref_unique": 25,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J092",
       "journal": "Erkenntnis",
       "new_same_45day_window": 1,
       "openalex": {
-        "doi_count": 26,
+        "doi_count": 25,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 26,
+        "records_seen": 25,
         "resolved_by": "registry",
         "source_id": "S63151042",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 26,
-      "previous_count": 10,
+      "openalex_unique": 25,
+      "previous_count": 9,
       "publisher": {
         "article_link_count": 5,
         "datacite": {
@@ -8259,7 +8251,7 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 26
+      "union": 25
     },
     {
       "crossref": {
@@ -8415,8 +8407,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1742-3600/works",
-            "status": "failed"
+            "doi_count": 24,
+            "status": "complete"
           }
         },
         "1750-0117": {
@@ -8526,19 +8518,19 @@
       "date_conflicts": 0,
       "id": "J096",
       "journal": "Ergo",
-      "new_same_45day_window": 30,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 19,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
         "records_seen": 19,
-        "resolved_by": "exact_issn",
+        "resolved_by": "registry",
         "source_id": "S2738534934",
         "status": "complete"
       },
       "openalex_only": 0,
       "openalex_unique": 19,
-      "previous_count": 0,
+      "previous_count": 30,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -8574,9 +8566,7 @@
             "article_links": 0,
             "title": "Ergo",
             "url": "https://services.publishing.umich.edu/Journals/Ergo",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 0,
@@ -8591,9 +8581,7 @@
             "article_links": 0,
             "title": "Conference Volumes: Showing 1 to 6 of 6 results",
             "url": "https://services.publishing.umich.edu/Collections/Conference-Volumes",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           }
         ],
         "status": "feed_items_found",
@@ -8608,7 +8596,7 @@
       "crossref": {
         "1467-8284": {
           "created": {
-            "doi_count": 8,
+            "doi_count": 7,
             "status": "complete"
           },
           "publication": {
@@ -8635,7 +8623,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 22,
-      "previous_count": 12,
+      "previous_count": 11,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -8690,8 +8678,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2153-960X/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           }
         }
       },
@@ -8768,8 +8756,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 10,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1874-6349/works",
+            "status": "failed"
           }
         }
       },
@@ -8847,13 +8835,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 56,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1573-0883/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 56,
+      "crossref_unique": 23,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J100",
@@ -8868,7 +8856,7 @@
         "source_id": "S147022693",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 33,
       "openalex_unique": 56,
       "previous_count": 23,
       "publisher": {
@@ -8931,7 +8919,7 @@
       "crossref": {
         "0031-8094": {
           "created": {
-            "doi_count": 6,
+            "doi_count": 5,
             "status": "complete"
           },
           "publication": {
@@ -8941,7 +8929,7 @@
         },
         "1467-9213": {
           "created": {
-            "doi_count": 7,
+            "doi_count": 6,
             "status": "complete"
           },
           "publication": {
@@ -8956,7 +8944,7 @@
       "date_conflicts": 0,
       "id": "J101",
       "journal": "The Philosophical Quarterly",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 22,
         "no_doi_lead_count": 0,
@@ -8968,7 +8956,7 @@
       },
       "openalex_only": 1,
       "openalex_unique": 22,
-      "previous_count": 13,
+      "previous_count": 14,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -9046,7 +9034,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 8,
-      "previous_count": 4,
+      "previous_count": 3,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -9091,14 +9079,14 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 11,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0026-1068/works",
+            "status": "failed"
           }
         },
         "1467-9973": {
           "created": {
-            "doi_count": 8,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9973/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 11,
@@ -9165,8 +9153,8 @@
       "crossref": {
         "0031-8108": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0031-8108/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -9274,8 +9262,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0022-362X/works",
+            "status": "failed"
           }
         }
       },
@@ -9350,13 +9338,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 10,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1533-628X/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 2,
-      "crossref_unique": 13,
+      "crossref_unique": 3,
       "date_conflict_samples": [
         {
           "doi": "10.3998/phimp.10959",
@@ -9382,9 +9370,9 @@
         "source_id": "S988140095",
         "status": "complete"
       },
-      "openalex_only": 3,
+      "openalex_only": 13,
       "openalex_unique": 14,
-      "previous_count": 0,
+      "previous_count": 1,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -9452,8 +9440,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2053-4485/works",
+            "status": "failed"
           }
         }
       },
@@ -9516,8 +9504,7 @@
             "title": "Journal of the American Philosophical Association | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/journal-of-the-american-philosophical-association",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -9550,8 +9537,8 @@
       "crossref": {
         "0048-3931": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0048-3931/works",
-            "status": "failed"
+            "doi_count": 4,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 10,
@@ -9587,7 +9574,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 10,
-      "previous_count": 5,
+      "previous_count": 4,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -9628,11 +9615,11 @@
       "crossref": {
         "3052-914X": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/3052-914X/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -9698,7 +9685,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03 (Caused by Con",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='journals.ub.uni-koeln.de', port=443): Max retries exceeded with url: /index.php/xphi/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-04 (Caused by Con",
           "status": "failed",
           "url": "https://journals.ub.uni-koeln.de/index.php/xphi/oai"
         },
@@ -9909,8 +9896,8 @@
       "crossref": {
         "0044-0094": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0044-0094/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -9919,11 +9906,11 @@
         },
         "1939-8611": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1939-8611/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1939-8611/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -10033,8 +10020,8 @@
       "crossref": {
         "0010-1958": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0010-1958/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -10107,8 +10094,7 @@
             "title": "Columbia Law Review -",
             "url": "https://www.columbialawreview.org/",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -10223,9 +10209,7 @@
             "article_links": 4,
             "title": "Print Issues | Stanford Law Review",
             "url": "https://www.stanfordlawreview.org/print/volume-71/issue-6/",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           }
         ],
         "status": "article_listing_found",
@@ -10467,21 +10451,21 @@
       "crossref": {
         "0040-4411": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0040-4411/works",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0040-4411/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "1942-857X": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1942-857X/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -10547,17 +10531,14 @@
             "title": "Home | Texas Law Review",
             "url": "https://texaslawreview.org/",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
             "article_links": 5,
             "title": "Archive | Texas Law Review",
             "url": "https://texaslawreview.org/archive/",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           }
         ],
         "status": "article_listing_found",
@@ -10576,8 +10557,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0012-7086/works",
+            "status": "failed"
           }
         }
       },
@@ -10923,23 +10904,23 @@
             "status": "failed"
           },
           "publication": {
-            "doi_count": 10,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0008-1973/works",
+            "status": "failed"
           }
         },
         "1469-2139": {
           "created": {
-            "doi_count": 3,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-2139/works",
+            "status": "failed"
           },
           "publication": {
-            "doi_count": 10,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1469-2139/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 10,
+      "crossref_unique": 0,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J121",
@@ -10954,7 +10935,7 @@
         "source_id": "S206866588",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 10,
       "openalex_unique": 10,
       "previous_count": 3,
       "publisher": {
@@ -10985,8 +10966,7 @@
             "title": "The Cambridge Law Journal | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/cambridge-law-journal",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -11019,11 +10999,11 @@
       "crossref": {
         "0028-7881": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/0028-7881/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -11122,8 +11102,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0042-6601/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         }
       },
@@ -11271,8 +11251,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 17,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1744-5523/works",
+            "status": "failed"
           }
         },
         "1744-5531": {
@@ -11333,8 +11313,7 @@
             "title": "International Journal of Law in Context | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/international-journal-of-law-in-context",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -11368,8 +11347,8 @@
       "crossref": {
         "2071-8322": {
           "created": {
-            "doi_count": 8,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2071-8322/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 10,
@@ -11377,13 +11356,13 @@
           }
         }
       },
-      "crossref_only": 1,
-      "crossref_unique": 11,
+      "crossref_only": 0,
+      "crossref_unique": 10,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J126",
       "journal": "German Law Journal",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 10,
         "no_doi_lead_count": 0,
@@ -11452,27 +11431,27 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 11
+      "union": 10
     },
     {
       "crossref": {
         "1431-5726": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1431-5726/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         },
         "2366-7117": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2366-7117/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -11537,7 +11516,7 @@
         "matched_doi_leads": 0,
         "ojs_oai": {
           "count": 0,
-          "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.zjapanr.de/index.php/zjapanr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03",
+          "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.zjapanr.de/index.php/zjapanr/oai?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-04",
           "status": "failed",
           "url": "https://www.zjapanr.de/index.php/zjapanr/oai"
         },
@@ -11570,8 +11549,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0766-3838/works",
+            "status": "failed"
           }
         },
         "2426-5519": {
@@ -11744,12 +11723,12 @@
       "crossref": {
         "2427-0687": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2427-0687/works",
-            "status": "failed"
-          },
-          "publication": {
             "doi_count": 0,
             "status": "complete"
+          },
+          "publication": {
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2427-0687/works",
+            "status": "failed"
           }
         },
         "2494-5757": {
@@ -11934,8 +11913,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2647-6614/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "3001-963X": {
@@ -11944,8 +11923,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/3001-963X/works",
-            "status": "failed"
+            "doi_count": 15,
+            "status": "complete"
           }
         }
       },
@@ -12074,8 +12053,7 @@
             "title": "Jus Politicum.",
             "url": "https://juspoliticum.com/publications",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           }
         ],
@@ -12095,8 +12073,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1291-1941/works",
-            "status": "failed"
+            "doi_count": 11,
+            "status": "complete"
           }
         },
         "1950-6708": {
@@ -12179,8 +12157,8 @@
         },
         "2406-4742": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2406-4742/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -12356,8 +12334,8 @@
       "crossref": {
         "1488-0946": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1488-0946/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -12366,8 +12344,8 @@
         },
         "1929-7017": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1929-7017/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -12381,7 +12359,7 @@
       "date_conflicts": 0,
       "id": "J137",
       "journal": "Éthique publique",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 1,
         "no_doi_lead_count": 0,
@@ -12393,7 +12371,7 @@
       },
       "openalex_only": 1,
       "openalex_unique": 1,
-      "previous_count": 0,
+      "previous_count": 1,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -12449,8 +12427,8 @@
         },
         "2101-0390": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2101-0390/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -12533,13 +12511,13 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0777-3579/works",
-            "status": "failed"
+            "doi_count": 23,
+            "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 0,
+      "crossref_unique": 23,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J139",
@@ -12554,7 +12532,7 @@
         "source_id": "S4220651389",
         "status": "complete"
       },
-      "openalex_only": 23,
+      "openalex_only": 0,
       "openalex_unique": 23,
       "previous_count": 0,
       "publisher": {
@@ -12607,8 +12585,8 @@
         },
         "1865-519X": {
           "created": {
-            "doi_count": 10,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1865-519X/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 1,
@@ -12702,8 +12680,8 @@
       "crossref": {
         "1869-3016": {
           "created": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1869-3016/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -12807,9 +12785,7 @@
             "article_links": 0,
             "title": "Online First | ZPTh – Zeitschrift für Politische Theorie",
             "url": "https://budrich-journals.de/index.php/zpth/onlinefirst",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           }
         ],
         "status": "article_listing_found",
@@ -12830,13 +12806,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 1,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2409-9961/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 1,
+      "crossref_unique": 0,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J142",
@@ -12851,7 +12827,7 @@
         "source_id": "S4210236619",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 1,
       "openalex_unique": 1,
       "previous_count": 0,
       "publisher": {
@@ -12910,8 +12886,8 @@
             "status": "complete"
           },
           "publication": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2522-0063/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           }
         },
         "2522-0071": {
@@ -13004,8 +12980,8 @@
         },
         "1865-5203": {
           "created": {
-            "doi_count": 7,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1865-5203/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 0,
@@ -13045,7 +13021,7 @@
           "status": "not_needed"
         },
         "doi_count": 8,
-        "doi_lead_errors": 0,
+        "doi_lead_errors": 3,
         "dois": [
           "10.3790/staa.59.4",
           "10.3790/staa.60.1",
@@ -13205,7 +13181,7 @@
           }
         }
       },
-      "crossref_only": 2,
+      "crossref_only": 0,
       "crossref_unique": 14,
       "date_conflict_samples": [
         {
@@ -13289,19 +13265,19 @@
       "date_conflicts": 7,
       "id": "J146",
       "journal": "Philosophy Compass",
-      "new_same_45day_window": 10,
+      "new_same_45day_window": 8,
       "openalex": {
-        "doi_count": 12,
+        "doi_count": 14,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 12,
+        "records_seen": 14,
         "resolved_by": "registry",
         "source_id": "S34011028",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 12,
-      "previous_count": 0,
+      "openalex_unique": 14,
+      "previous_count": 2,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -13342,8 +13318,8 @@
       "crossref": {
         "1757-997X": {
           "created": {
-            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1757-997X/works",
-            "status": "failed"
+            "doi_count": 0,
+            "status": "complete"
           },
           "publication": {
             "doi_count": 0,
@@ -13425,13 +13401,13 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 13,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2155-0093/works",
+            "status": "failed"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 13,
+      "crossref_unique": 3,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J148",
@@ -13446,7 +13422,7 @@
         "source_id": "S4210176103",
         "status": "complete"
       },
-      "openalex_only": 0,
+      "openalex_only": 10,
       "openalex_unique": 13,
       "previous_count": 3,
       "publisher": {
@@ -13489,7 +13465,7 @@
       "crossref": {
         "0963-2719": {
           "created": {
-            "doi_count": 2,
+            "doi_count": 1,
             "status": "complete"
           },
           "publication": {
@@ -13499,12 +13475,12 @@
         },
         "1752-7015": {
           "created": {
-            "doi_count": 2,
+            "doi_count": 1,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 7,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1752-7015/works",
+            "status": "failed"
           }
         }
       },
@@ -13567,7 +13543,7 @@
       "crossref": {
         "0163-4275": {
           "created": {
-            "doi_count": 7,
+            "doi_count": 6,
             "status": "complete"
           },
           "publication": {
@@ -13576,8 +13552,8 @@
           }
         }
       },
-      "crossref_only": 7,
-      "crossref_unique": 7,
+      "crossref_only": 6,
+      "crossref_unique": 6,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J150",
@@ -13652,13 +13628,13 @@
       "publisher_unmatched_doi_count": 0,
       "publisher_unmatched_dois": [],
       "status": "metadata_candidates",
-      "union": 7
+      "union": 6
     },
     {
       "crossref": {
         "2210-5433": {
           "created": {
-            "doi_count": 17,
+            "doi_count": 13,
             "status": "complete"
           },
           "publication": {
@@ -13668,12 +13644,12 @@
         },
         "2210-5441": {
           "created": {
-            "doi_count": 17,
+            "doi_count": 13,
             "status": "complete"
           },
           "publication": {
-            "doi_count": 50,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2210-5441/works",
+            "status": "failed"
           }
         }
       },
@@ -13829,7 +13805,7 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 18,
+            "doi_count": 11,
             "status": "complete"
           }
         },
@@ -13839,29 +13815,29 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 18,
+            "doi_count": 11,
             "status": "complete"
           }
         }
       },
       "crossref_only": 0,
-      "crossref_unique": 18,
+      "crossref_unique": 11,
       "date_conflict_samples": [],
       "date_conflicts": 0,
       "id": "J153",
       "journal": "AI & Society",
       "new_same_45day_window": 1,
       "openalex": {
-        "doi_count": 18,
+        "doi_count": 11,
         "no_doi_lead_count": 0,
         "no_doi_record_count": 0,
-        "records_seen": 18,
+        "records_seen": 11,
         "resolved_by": "registry",
         "source_id": "S4210190517",
         "status": "complete"
       },
       "openalex_only": 0,
-      "openalex_unique": 18,
+      "openalex_unique": 11,
       "previous_count": 4,
       "publisher": {
         "article_link_count": 5,
@@ -13914,7 +13890,7 @@
         "10.1007/s00146-026-03467-y"
       ],
       "status": "metadata_candidates",
-      "union": 18
+      "union": 11
     },
     {
       "crossref": {
@@ -14238,7 +14214,7 @@
       "crossref": {
         "1933-1592": {
           "created": {
-            "doi_count": 11,
+            "doi_count": 10,
             "status": "complete"
           },
           "publication": {
@@ -14265,7 +14241,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 20,
-      "previous_count": 11,
+      "previous_count": 10,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -14399,7 +14375,7 @@
       "date_conflicts": 0,
       "id": "J159",
       "journal": "Canadian Journal of Philosophy",
-      "new_same_45day_window": 8,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 18,
         "no_doi_lead_count": 0,
@@ -14411,7 +14387,7 @@
       },
       "openalex_only": 10,
       "openalex_unique": 18,
-      "previous_count": 0,
+      "previous_count": 8,
       "publisher": {
         "article_link_count": 51,
         "datacite": {
@@ -14439,9 +14415,7 @@
             "article_links": 70,
             "title": "Canadian Journal of Philosophy | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/canadian-journal-of-philosophy",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           },
           {
             "article_links": 69,
@@ -14456,9 +14430,7 @@
             "article_links": 60,
             "title": "FirstView articles | Canadian Journal of Philosophy | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/canadian-journal-of-philosophy/firstview",
-            "year_markers": [
-              "2026"
-            ]
+            "year_markers": []
           }
         ],
         "status": "article_listing_found",
@@ -14477,8 +14449,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1467-9264/works",
+            "status": "failed"
           }
         }
       },
@@ -14648,7 +14620,7 @@
       "openalex_unique": 0,
       "previous_count": 0,
       "publisher": {
-        "article_link_count": 16,
+        "article_link_count": 19,
         "datacite": {
           "candidate_count": 0,
           "status": "not_applicable"
@@ -14689,7 +14661,7 @@
             ]
           },
           {
-            "article_links": 3,
+            "article_links": 1,
             "title": "Volume 93.8 | The University of Chicago Law Review",
             "url": "https://lawreview.uchicago.edu/print-archive/volume/volume-938",
             "year_markers": [
@@ -14707,8 +14679,8 @@
           },
           {
             "article_links": 3,
-            "title": "Volume 93.8 | The University of Chicago Law Review",
-            "url": "https://lawreview.uchicago.edu/print-archive/volume/volume-938",
+            "title": "Volume 93.7 | The University of Chicago Law Review",
+            "url": "https://lawreview.uchicago.edu/print-archive/volume/volume-937",
             "year_markers": [
               "2025",
               "2026"
@@ -14871,11 +14843,11 @@
         },
         "2428-7180": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2428-7180/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -14939,8 +14911,7 @@
             "title": "Intelligence artificielle et Droit - Tome 66. Éthique et exigence de justice",
             "url": "https://boutique.lefebvre-dalloz.fr/droit-et-intelligence-artificielle-tome-66.html",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           }
         ],
@@ -14966,11 +14937,11 @@
         },
         "2942-3341": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/2942-3341/works?filter=from-pub-date%3A2026-10-04%2Cuntil-pub-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=100&curs",
             "status": "failed"
           }
         }
@@ -15053,11 +15024,11 @@
         },
         "1868-7067": {
           "created": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-created-date%3A2026-11-17%2Cuntil-created-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-created-date%3A2026-11-18%2Cuntil-created-date%3A2027-01-02%2Ctype%3Ajournal-article&rows=",
             "status": "failed"
           },
           "publication": {
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://api.crossref.org/journals/1868-7067/works?filter=from-pub-date%3A2026-10-03%2Cuntil-pub-date%3A2027-01-01%2Ctype%3Ajournal-article&rows=100&curs",
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/1868-7067/works",
             "status": "failed"
           }
         }
@@ -15068,7 +15039,7 @@
       "date_conflicts": 0,
       "id": "J166",
       "journal": "JuristenZeitung (JZ)",
-      "new_same_45day_window": 1,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 1,
         "no_doi_lead_count": 0,
@@ -15080,7 +15051,7 @@
       },
       "openalex_only": 0,
       "openalex_unique": 1,
-      "previous_count": 0,
+      "previous_count": 1,
       "publisher": {
         "article_link_count": 5,
         "datacite": {
@@ -15214,8 +15185,7 @@
             "title": "Law & Social Inquiry | Cambridge Core",
             "url": "https://www.cambridge.org/core/journals/law-and-social-inquiry",
             "year_markers": [
-              "2025",
-              "2026"
+              "2025"
             ]
           },
           {
@@ -15247,7 +15217,7 @@
       "crossref": {
         "0964-6639": {
           "created": {
-            "doi_count": 9,
+            "doi_count": 8,
             "status": "complete"
           },
           "publication": {
@@ -15257,7 +15227,7 @@
         },
         "1461-7390": {
           "created": {
-            "doi_count": 9,
+            "doi_count": 8,
             "status": "complete"
           },
           "publication": {
@@ -15603,8 +15573,8 @@
       "crossref": {
         "0171-5860": {
           "created": {
-            "doi_count": 8,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0171-5860/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 10,
@@ -16026,8 +15996,8 @@
       "crossref": {
         "0021-8308": {
           "created": {
-            "doi_count": 3,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/0021-8308/works",
+            "status": "failed"
           },
           "publication": {
             "doi_count": 11,
@@ -16108,8 +16078,8 @@
             "status": "complete"
           },
           "publication": {
-            "doi_count": 0,
-            "status": "complete"
+            "error": "HTTPError: HTTP 429: https://api.crossref.org/journals/2196-9663/works",
+            "status": "failed"
           }
         }
       },
@@ -16238,18 +16208,18 @@
           },
           {
             "article_links": 8,
-            "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
-            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
+            "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
+            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
             "year_markers": [
-              "2025",
               "2026"
             ]
           },
           {
             "article_links": 8,
-            "title": "Vol. 1 No. 2 (2026): Open Issue | The Canadian Journal of Political Philosophy",
-            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/286",
+            "title": "Vol. 1 No. 1 (2026): Inaugural Issue | The Canadian Journal of Political Philosophy",
+            "url": "https://journals.library.brocku.ca/index.php/CJPP/issue/view/282",
             "year_markers": [
+              "2025",
               "2026"
             ]
           }
@@ -16293,7 +16263,7 @@
       "date_conflicts": 0,
       "id": "J178",
       "journal": "Revus",
-      "new_same_45day_window": 5,
+      "new_same_45day_window": 0,
       "openalex": {
         "doi_count": 5,
         "no_doi_lead_count": 0,
@@ -16305,7 +16275,7 @@
       },
       "openalex_only": 2,
       "openalex_unique": 5,
-      "previous_count": 0,
+      "previous_count": 5,
       "publisher": {
         "article_link_count": 0,
         "datacite": {
@@ -16374,20 +16344,20 @@
   ],
   "summary": {
     "audited_count": 178,
-    "checked_on_jst": "2027-01-01",
-    "commit_sha": "afe14cf0ebf6184ecb0233af256bffac32f973d2",
+    "checked_on_jst": "2027-01-02",
+    "commit_sha": "b909be359e1add2bd4b3bbd2dcde6451f2f11143",
     "date_conflict_count": 60,
     "disposition_excluded_count": 18,
     "manifest_count": 178,
-    "new_openalex_identifiers": 1,
-    "new_same_45day_window": 154,
-    "openalex_only_count": 90,
+    "new_openalex_identifiers": 0,
+    "new_same_45day_window": 77,
+    "openalex_only_count": 136,
     "openalex_status_counts": {
       "complete": 173,
       "publisher_only": 5
     },
     "persistent_recovery_test": "passed",
-    "prior_pending_count": 1329,
+    "prior_pending_count": 1349,
     "publisher_only_count": 5,
     "publisher_status_counts": {
       "article_listing_found": 79,
@@ -16397,18 +16367,18 @@
       "site_accessible_no_article_listing": 15,
       "unavailable": 71
     },
-    "recovery_count": 1349,
-    "retained_prior_pending_count": 1329,
-    "run_id": "53040128716",
+    "recovery_count": 1344,
+    "retained_prior_pending_count": 1344,
+    "run_id": "53203713393",
     "source_coverage_not_semantically_verified": true,
     "status_counts": {
-      "metadata_candidates": 142,
-      "metadata_zero_needs_independent_confirmation": 31,
+      "metadata_candidates": 141,
+      "metadata_zero_needs_independent_confirmation": 32,
       "publisher_only_article_listing_found": 2,
       "publisher_only_no_confirmed_current_public_toc": 1,
       "publisher_only_oai_complete": 1,
       "publisher_only_official_toc_requires_text_review": 1
     },
-    "unintroduced_90day_count": 1342
+    "unintroduced_90day_count": 1324
   }
 }

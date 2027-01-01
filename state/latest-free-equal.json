@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2027-01-01T01:42:06.652796+00:00",
-  "collected_on": "2027-01-01",
-  "commit_sha": "b8b85a3a906909d443fe2927d909990c48d7e767",
+  "checked_at_utc": "2027-01-01T21:44:28.746627+00:00",
+  "collected_on": "2027-01-02",
+  "commit_sha": "b909be359e1add2bd4b3bbd2dcde6451f2f11143",
   "coverage_status": "multiple_sources",
   "daily_integration": {
     "introduced_dois_excluded": [
@@ -15,13 +15,23 @@
   },
   "date_conflicts": [
     {
-      "doi": "10.16995/fe.17774",
-      "selected_date": "2026-08-12",
+      "doi": "10.16995/fe.17733",
+      "selected_date": "2025-06-24",
       "selected_source": "publisher_oai",
       "source_dates": {
-        "crossref": "2026-08-11",
-        "openalex": "2026-08-11",
-        "publisher_oai": "2026-08-12"
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
+      }
+    },
+    {
+      "doi": "10.16995/fe.18626",
+      "selected_date": "2025-06-24",
+      "selected_source": "publisher_oai",
+      "source_dates": {
+        "crossref": "2025-06-25",
+        "openalex": "2025-06-25",
+        "publisher_oai": "2025-06-24"
       }
     }
   ],
@@ -77,7 +87,7 @@
   "meaning": "Independent candidate queue, not a formal introduction. Re-read introduced DOI ledger before delivery.",
   "pending_count": 0,
   "regression_evidence": {},
-  "run_id": "53070788271",
+  "run_id": "53204188446",
   "sources": {
     "crossref": {
       "doi_count": 43,
@@ -283,6 +293,6 @@
     }
   },
   "unresolved_metadata": [],
-  "window_end": "2027-01-01",
-  "window_start": "2026-10-03"
+  "window_end": "2027-01-02",
+  "window_start": "2026-10-04"
 }

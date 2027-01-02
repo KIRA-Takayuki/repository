@@ -1,15 +1,15 @@
 {
   "status": "structurally_valid_not_semantically_verified",
   "checked_on_jst": "2027-01-02",
-  "raw_candidates": 28,
+  "raw_candidates": 22,
   "already_introduced": 0,
-  "eligible_candidates": 28,
+  "eligible_candidates": 22,
   "publisher_date_evidence_counts": {
     "publisher_doi_matched": 4,
-    "crossref_published_online_only": 14,
-    "unconfirmed": 9
+    "crossref_published_online_only": 12,
+    "unconfirmed": 5
   },
-  "manual_review_required_count": 26,
+  "manual_review_required_count": 20,
   "manual_review_required": [
     {
       "doi": "10.1111/theo.70153",
@@ -75,19 +75,7 @@
       ]
     },
     {
-      "doi": "10.1111/phc3.70153",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
       "doi": "10.3998/phimp.10959",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1177/01914537261519312",
       "reasons": [
         "publisher first-online date not independently verified"
       ]
@@ -127,26 +115,6 @@
       ]
     },
     {
-      "doi": "10.1086/743919",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect"
-      ]
-    },
-    {
-      "doi": "10.1086/743920",
-      "reasons": [
-        "publisher first-online date not independently verified"
-      ]
-    },
-    {
-      "doi": "10.1086/744067",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect"
-      ]
-    },
-    {
       "doi": "10.1086/744070",
       "reasons": [
         "publisher first-online date not independently verified",
@@ -155,13 +123,6 @@
     },
     {
       "doi": "10.1086/744131",
-      "reasons": [
-        "publisher first-online date not independently verified",
-        "abstract absent or suspect"
-      ]
-    },
-    {
-      "doi": "10.1086/744327",
       "reasons": [
         "publisher first-online date not independently verified",
         "abstract absent or suspect"
@@ -186,13 +147,14 @@
   "all_journal_coverage": {
     "manifest_count": 178,
     "audited_count": 178,
-    "run_id": "53040128716",
-    "audit_date": "2027-01-01",
+    "run_id": "53203713393",
+    "audit_date": "2027-01-02",
     "source_gap_ids": [
       "J009",
       "J011",
       "J012",
       "J016",
+      "J040",
       "J042",
       "J046",
       "J051",
@@ -228,22 +190,21 @@
   "errors": [],
   "warnings": [
     "some journals not successfully checked: checked=167 of 173",
-    "All-journal audit not updated today; carry prior pending candidates and use current independent sources",
-    "33 journals have zero or unconfirmed metadata/publisher coverage; never interpret this as new-article zero",
+    "34 journals have zero or unconfirmed metadata/publisher coverage; never interpret this as new-article zero",
     "item 1: missing title or authors",
     "item 2: missing title or authors",
     "item 3: missing title or authors",
     "item 4: missing title or authors",
     "item 10: missing title or authors",
-    "item 12: missing title or authors",
+    "item 11: missing title or authors",
+    "item 13: missing title or authors",
     "item 15: missing title or authors",
-    "item 17: missing title or authors",
+    "item 16: missing title or authors",
     "item 18: missing title or authors",
-    "item 23: missing title or authors",
-    "item 26: missing title or authors",
-    "item 27: missing title or authors",
-    "14 research candidates lack abstracts",
-    "26 eligible candidates require manual semantic verification"
+    "item 20: missing title or authors",
+    "item 21: missing title or authors",
+    "11 research candidates lack abstracts",
+    "20 eligible candidates require manual semantic verification"
   ],
   "meaning": "Structural gate only. No automatic confirmation of first publication, substantive abstract accuracy, article type or delivery."
 }
